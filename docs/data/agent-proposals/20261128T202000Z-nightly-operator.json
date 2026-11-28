@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "agent": "nightly-operator",
+  "generated_utc": "20261128T202000Z",
+  "proposals": [
+    {
+      "action": "enrich",
+      "target": {
+        "url": "https://rappel.conso.gouv.fr/fiche-rappel/24203/interne"
+      },
+      "changes": {
+        "Company": "Montardis (U Express Montargis)"
+      },
+      "reason": "Company repeated the brand 'Marque U'. The fiche names the operator under 'Origine de la fiche'. Read on fiche 24203 tonight.",
+      "evidence": [
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24203/interne",
+          "quote": "Origine de la fiche : MONTARDIS U EXPRESS MONTARGIS",
+          "retrieved_utc": "2026-11-28T20:20:00Z"
+        }
+      ],
+      "confidence": 0.95,
+      "agent": "nightly-operator"
+    },
+    {
+      "action": "enrich",
+      "target": {
+        "url": "https://rappel.conso.gouv.fr/fiche-rappel/24197/interne"
+      },
+      "changes": {
+        "Company": "Lavida (E.Leclerc Les Portes d'Albi)"
+      },
+      "reason": "Company repeated the brand. The fiche names the operating company and store under 'Origine de la fiche'. Read on fiche 24197 tonight.",
+      "evidence": [
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24197/interne",
+          "quote": "Origine de la fiche : SOCIETE LAVIDA E. Leclerc Les Portes d'Albi",
+          "retrieved_utc": "2026-11-28T20:20:00Z"
+        }
+      ],
+      "confidence": 0.95,
+      "agent": "nightly-operator"
+    },
+    {
+      "action": "enrich",
+      "target": {
+        "url": "https://rappel.conso.gouv.fr/fiche-rappel/24209/interne"
+      },
+      "changes": {
+        "Company": "Alrine (Intermarché Pierre de Bresse)"
+      },
+      "reason": "Company repeated the brand/store name. The fiche names the operating company under 'Origine de la fiche'. Read on fiche 24209 tonight.",
+      "evidence": [
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24209/interne",
+          "quote": "Origine de la fiche : ALRINE INTERMARCHE",
+          "retrieved_utc": "2026-11-28T20:20:00Z"
+        }
+      ],
+      "confidence": 0.95,
+      "agent": "nightly-operator"
+    },
+    {
+      "action": "enrich",
+      "target": {
+        "url": "https://recalls-rappels.canada.ca/en/alert-recall/cold-grind-brand-organic-turmeric-powder-may-be-unsafe-due-non-permitted-colour"
+      },
+      "changes": {
+        "Company": "Nature's Emporium"
+      },
+      "reason": "Company was the placeholder '(not named in CFIA alert RA-78452)'. CFIA's follow-up RECALL of the same product and UPC 6 28110 34220 1 (recall date 2026-11-26, Class 2, distribution Ontario) names the recalling firm. The follow-up notice is the same event and is archived as a duplicate rather than published as a second row.",
+      "evidence": [
+        {
+          "kind": "regulator_page",
+          "url": "https://recalls-rappels.canada.ca/en/alert-recall/cold-grind-brand-organic-turmeric-powder-recalled-due-non-permitted-colour",
+          "quote": "Cold Grind brand Organic Turmeric Powder recalled due to non-permitted colour. Recalling firm: Nature's Emporium",
+          "retrieved_utc": "2026-11-28T20:20:00Z"
+        }
+      ],
+      "confidence": 0.95,
+      "agent": "nightly-operator"
+    }
+  ]
+}
