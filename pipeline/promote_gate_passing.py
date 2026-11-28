@@ -173,6 +173,18 @@ def supersede_archived_copies(xlsx_path, promoted_urls) -> int:
                     "ends in a truncation ellipsis",
                     "fallback text, and it names nothing",
                     "contains no letter or digit",
+                    # ── 2026-11-28. THE ALERT-VOCABULARY VERDICT. ───────────
+                    # "Pathogen '…' matches no word any subscriber alert offers" is
+                    # a judgement on the Pathogen FIELD's value, not on the recall:
+                    # the gate's own message says "Either the value is wrong (check
+                    # the regulator's own notice …)". THE ROW THAT FOUND IT: EFET
+                    # (GR) item 5431, frozen chicken burger, archived 2026-11-28
+                    # with Pathogen 'Not specified' — a placeholder the extractor
+                    # wrote, on the regulator's own per-recall URL. It had
+                    # tests/test_every_field_defect_is_repairable.py red on main.
+                    # Condition 2 (the full publish gate on the repaired row) is
+                    # unchanged.
+                    "matches no word any subscriber alert offers",
                     # 2026-11-19: merge_master.REPAIRABLE_DEFECTS gained the
                     # publish gate's enum verdict ("Region 'Quebec' is not
                     # one of [...]") — CFIA 2026-11-12 Archibald Inc. beer,
