@@ -330,6 +330,75 @@ CHECKS = (check_register, check_summaries, check_gap_finders, check_daily,
           check_encoding)
 
 
+def source_freshness(rows, today, labels):
+    """Per-regulator verdicts from published rows (pure; unit-tested).
+
+    `rows` are (Source, Date) pairs from the Recalls sheet, `labels` the
+    official sources in tools/monitored_sources.py. Each source is judged
+    against its OWN publishing rate over the last year, so a regulator that
+    issues four recalls a year is not called dark after a quiet month:
+
+        avg_gap = days between its first and last row this year / (n - 1)
+        WARN  at max(14, 2 x avg_gap) days without a row
+        STALE at max(30, 3 x avg_gap) days without a row
+
+    A source with fewer than four rows this year has no rate to judge by; it
+    is WARN past 90 days and STALE past 180. Why this exists (2026-11-29):
+    ANMAT, INVIMA, COFEPRIS, MSP Uruguay, MFDS, VFA, FDA Philippines, NCC and
+    COMESA had produced nothing for 223-326 days and no check said so —
+    every collector run exited green.
+    """
+    by: dict = {}
+    for src, date in rows:
+        if src not in labels:
+            continue
+        age = _age_days(date, today)
+        if age is None or age < 0:
+            continue
+        by.setdefault(src, []).append(age)
+    out = []
+    for src in sorted(labels):
+        ages = sorted(by.get(src, []))
+        if not ages:
+            continue                       # never published: nothing to judge
+        last = ages[0]
+        year = [a for a in ages if a <= 365]
+        if len(year) >= 4:
+            gap = (max(year) - min(year)) / (len(year) - 1)
+            warn, stale = max(14, round(2 * gap)), max(30, round(3 * gap))
+            basis = "avg gap %.0fd over %d rows this year" % (gap, len(year))
+        else:
+            warn, stale = 90, 180
+            basis = "%d row(s) this year — no rate; fixed 90/180d" % len(year)
+        out.append(dict(
+            component="source: %s" % src,
+            last=(today - dt.timedelta(days=last)).isoformat(), age=last,
+            verdict=_verdict(last, warn, stale),
+            detail="warn %dd / stale %dd (%s)" % (warn, stale, basis)))
+    return out
+
+
+def check_sources(today):
+    """Each official regulator's newest published row, against its own rate."""
+    from openpyxl import load_workbook
+    sys.path.insert(0, str(ROOT))
+    from tools.monitored_sources import SOURCES
+    labels = {s[0] for s in SOURCES}
+    xlsx = DATA / "recalls.xlsx"
+    if not xlsx.exists():
+        return []
+    wb = load_workbook(xlsx, read_only=True, data_only=True)
+    it = wb["Recalls"].iter_rows(values_only=True)
+    hdr = [str(c or "") for c in next(it)]
+    i_s, i_d = hdr.index("Source"), hdr.index("Date")
+    pairs = [(r[i_s], str(r[i_d] or "")[:10]) for r in it]
+    wb.close()
+    return source_freshness(pairs, today, labels)
+
+
+CHECKS = CHECKS + (check_sources,)
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__,
                                  formatter_class=argparse.RawDescriptionHelpFormatter)
