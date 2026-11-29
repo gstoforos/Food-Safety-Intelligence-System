@@ -186,7 +186,16 @@ def supersede_archived_copies(xlsx_path, promoted_urls) -> int:
                     # firm"), which two BVL rows in that morning's
                     # workbook carried. Moved together, per the
                     # 2026-09-30 rule above.
-                    "is the website that published this notice")
+                    "is the website that published this notice",
+                    # 2026-11-29: merge_master.REPAIRABLE_DEFECTS gained the
+                    # publish gate's alert-reachability verdict (EFET (GR)
+                    # Hamburger, Pathogen 'Not specified'). The two lists
+                    # must move together or a re-promoted row leaves its
+                    # archive copy silently contradicting the register —
+                    # held by
+                    # tests/test_every_field_defect_is_repairable.py
+                    # ::test_the_two_lists_agree_on_every_field_defect.
+                    "matches no word any subscriber alert offers")
     wb = openpyxl.load_workbook(xlsx_path)
     want = {str(u).strip().lower() for u in promoted_urls if str(u).strip()}
     stamped = 0
@@ -392,7 +401,9 @@ def main() -> int:
     import pandas as pd
     import openpyxl
     from pipeline._publish_gate import publish_blockers
-    from pipeline.merge_master import promote_approved, mirror_json_from_xlsx
+    from pipeline.merge_master import (promote_approved,
+                                       mirror_json_from_xlsx,
+                                       _normalize_url_for_dedup as mm_norm)
 
     pend = pd.read_excel(args.xlsx, "Pending").to_dict("records")
     rec = pd.read_excel(args.xlsx, "Recalls").to_dict("records")
@@ -478,6 +489,43 @@ def main() -> int:
                                          archive_immediately=False)
     print(f"\npromote_approved -> {len(new)} row(s) to Recalls "
           f"({len(_arch)} it would archive are deliberately IGNORED)")
+
+    # ── A GATE-PASSING ROW THAT DOES NOT PROMOTE MUST SAY WHY. 2026-11-29 ─
+    # This script prints "pass the full publish gate: N" from its OWN gate
+    # run, then hands the rows to promote_approved, which applies several
+    # further guards (date-consistency, near-duplicate, re-promotion, the
+    # non-promotable statuses) and appends a reason to the row for some of
+    # them and NOTHING for others. So a row could be reported as passing
+    # and silently not arrive, and the operator's only clue was that the
+    # two numbers disagreed.
+    #
+    # MEASURED 2026-11-29 on the FDA PRE-FORMANCE BLACK row: printed as
+    # gate-passing, promoted 0, no reason anywhere. The cause was the
+    # date-consistency gate reading a quoted 2023 DISTRIBUTION date as a
+    # stale page (fixed in merge_master._check_date_consistency the same
+    # morning) — but the silence was the worse half, because it is the
+    # half that hides the next one.
+    _arrived = {mm_norm(str(r.get("URL") or "")) for r in new}
+    _lost = [r for r in stamped
+             if mm_norm(str(r.get("URL") or "")) not in _arrived]
+    if _lost:
+        print(f"\n!! {len(_lost)} row(s) passed this script's publish gate "
+              f"and were NOT promoted by promote_approved:")
+        for r in _lost:
+            kept = next((k for k in _keep
+                         if mm_norm(str(k.get("URL") or ""))
+                         == mm_norm(str(r.get("URL") or ""))), None)
+            why = ""
+            if kept is not None:
+                tail = str(kept.get("Notes") or "")
+                why = (f"Status={kept.get('Status')!r}; "
+                       f"Notes tail: ...{tail[-220:]}")
+            else:
+                why = "not returned in kept_in_pending either"
+            print(f"   {str(r.get('Source'))[:16]:17} "
+                  f"{str(r.get('Product'))[:46]:47}")
+            print(f"      {str(r.get('URL'))[:110]}")
+            print(f"      {why}")
     if not new:
         print("ROWS_REMOVED=0")
         return 0

@@ -646,8 +646,42 @@ def _check_date_consistency(row: Dict[str, Any]) -> Optional[str]:
         return None
 
     # Find all 4-digit years mentioned in date contexts in Notes
+    #
+    # ── A DISTRIBUTION DATE IS NOT A STALE PAGE. 2026-11-29. ────────────
+    # This gate exists to catch today's date stamped on an ARCHIVED page.
+    # It read every dated phrase in Notes as evidence of that, including
+    # the one thing recall notices say most often: how long the product
+    # had been on sale. Any note quoting a distribution start two or more
+    # years back therefore killed the promotion — silently, because
+    # promote_approved appends no reason on this path and
+    # promote_gate_passing had already printed the row as gate-passing.
+    #
+    # MEASURED 2026-11-29. The operator row for FDA's PRE-FORMANCE BLACK
+    # recall (undeclared DMAA, FDA publish date 27 Nov 2026) was refused
+    # because its verification note quotes the FDA's own sentence
+    # "distributed to consumers across the United States through
+    # AdvancedSupps.com ... beginning May 6, 2023". Date 2026-11-27,
+    # oldest year in Notes 2023, so the row was held as a date-extractor
+    # fallback on an archived page. Nothing about it was stale: 2023 is
+    # when the product went on sale, which is why the recall is wide.
+    #
+    # So a year in a DISTRIBUTION or SALE context is skipped. The stale-
+    # page signal this gate wants is a PUBLICATION date, and those
+    # phrases are not among the ones below. Narrow by construction: the
+    # context word must sit within 60 characters before the match, so an
+    # unqualified old date still trips the gate exactly as before.
+    _DIST_CONTEXT = (
+        "distribut", "sold", "sale", "on sale", "beginning", "since",
+        "from ", "commercialis", "commercializ", "marketed", "supplied",
+        "shipped", "produced", "manufactur", "packed", "vendu",
+        "commercialisé", "commercialise", "verkauft", "vendido",
+        "venduto", "solgt", "myyty", "sprzedaw",
+    )
     years_found = []
     for m in _PROMOTION_OLD_DATE_RX.finditer(notes):
+        lead = notes[max(0, m.start() - 60):m.start()].lower()
+        if any(w in lead for w in _DIST_CONTEXT):
+            continue
         for g in m.groups():
             if g and g.isdigit() and len(g) == 4:
                 yr = int(g)
@@ -3077,6 +3111,32 @@ def promote_approved(
                 # scope verdict. Condition 2 — the full publish gate must
                 # pass on the repaired row — is unchanged.
                 "is the website that published this notice",
+                # ── 2026-11-29. THE ALERT-REACHABILITY VERDICT. ──────────
+                # Sixth instance of the 2026-10-05 Mattilsynet shape. The
+                # gate's verdict "Pathogen 'Not specified' matches no word
+                # any subscriber alert offers — a published hazard no alert
+                # can reach is invisible to every subscriber" is a judgement
+                # on a FIELD's shape in the same sense as "contains no
+                # letter": the hazard is named on the regulator's notice and
+                # the row simply does not carry it yet. Repairing the
+                # Pathogen — or adding the term to tools/alert_vocab.py, the
+                # two remedies the verdict itself names — makes the row
+                # publishable, which is the definition this tuple uses.
+                #
+                # It was the only publish-gate FIELD verdict in this
+                # workbook that nothing above matched, so the row it
+                # archived — EFET (GR) 2026-11-25, Hamburger, on EFET's own
+                # per-recall URL — could never be re-promoted after repair.
+                # tests/test_every_field_defect_is_repairable went red on
+                # exactly that row this morning.
+                #
+                # The gate emits this phrase for Pathogen and nothing else
+                # (pipeline/_publish_gate.py, _alert_reachability_blockers),
+                # so it cannot swallow a scope verdict. Condition 2 — the
+                # full publish gate must pass on the repaired row — is
+                # unchanged, so a row whose hazard is still unreachable
+                # stays refused.
+                "matches no word any subscriber alert offers",
             )
             _low = _prior_reason.lower()
             if any(d in _low for d in REPAIRABLE_DEFECTS):

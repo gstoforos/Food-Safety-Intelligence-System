@@ -708,6 +708,44 @@ HAZARD_CLASS_KEYWORDS = {
         "nicht zugelassener zusatzstoff",
         "additivo non autorizzato", "colorante no autorizado",
         "食品添加物使用基準",
+        # ── THE NORDIC HALF OF THE SAME CLASS (morning fix 2026-11-29) ──
+        #
+        # Every additive form above is English, French, German, Italian,
+        # Spanish or Japanese. A Nordic regulator writing the same verdict
+        # in its own language named a hazard this class could not see —
+        # and the generic shape ("an unapproved SUBSTANCE", with no
+        # "additive"/"colour" noun anywhere) was missing in EVERY
+        # language, English included: "unauthorised additive" is here,
+        # "unapproved substance" was not.
+        #
+        # MEASURED 2026-11-29. Mattilsynet's own notice of 26.11.2026,
+        # "11 varianter av Monster Energy i 500 ml bokser tilbakekalles
+        # på grunn av innhold av et ulovlig stoff", recalls ELEVEN
+        # variants of a mass-market energy drink because the importer's
+        # own checks found L-karnitin-L-tartrat, "et stoff som ikke er
+        # godkjent for bruk i energidrikker i Norge". classify_hazard()
+        # returned the EMPTY SET for both the headline and that sentence,
+        # so pipeline/gap_finder/rules.py — which imports this very class
+        # — fell through every branch to "unknown: No matching hazard
+        # category" and archived the row in Weekly_Rejected WITH
+        # MATTILSYNET'S OWN PER-RECALL URL ALREADY ON IT. The register
+        # has published the same class from CFIA all along (Cold Grind
+        # organic turmeric, "non-permitted colour", 2026-11-12), so this
+        # is the 2026-11-23 chlorpyrifos asymmetry exactly: same source,
+        # same hazard class, one language over.
+        #
+        # Two-word forms only, like the additive block above: a bare
+        # "ulovlig" would match "ulovlig import" and a bare "stoff" is
+        # the ordinary Norwegian word for "substance".
+        "ulovlig stoff", "ulovlige stoffer", "ulovligt stof",
+        "ikke godkjent", "ikke er godkjent", "ikke godkjent for bruk",
+        "ikke godkjent tilsetningsstoff",
+        "ulovlig tilsetningsstoff", "forbudte stoffet", "forbudt stoff",
+        "otillåtet tillsatsämne", "otillåten tillsats",
+        "otillåtet ämne", "icke godkänd tillsats",
+        "unapproved substance", "unauthorised substance",
+        "unauthorized substance", "not approved for use",
+        "not authorised for use", "not authorized for use",
         # ── THE ACTIVE SUBSTANCE ON ITS OWN (morning fix 2026-11-23) ──
         #
         # The note above already spotted half of this: "Chlorpyrifos
