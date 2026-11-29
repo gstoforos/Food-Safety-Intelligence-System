@@ -1,0 +1,44 @@
+[
+  {
+    "Date": "2026-11-26",
+    "Source": "GIS (PL)",
+    "Company": "SEKO S.A.",
+    "Brand": "K Classic",
+    "Product": "Salted herring fillets in oil (K-Classic a'la Matjas), 250 g, batch 264WO (use by 05.12.2026) and batch 265KE (use by 06.12.2026); made for Kaufland Polska",
+    "Pathogen": "Listeria monocytogenes",
+    "Reason": "Listeria monocytogenes detected; the producer began withdrawing both batches on 20.11.2026 and Kaufland accepts returns",
+    "Class": "Alert",
+    "Country": "Poland",
+    "Outbreak": 0,
+    "URL": "https://www.gov.pl/web/gis/ostrzezenie-publiczne-dotyczace-zywnosci-wykrycie-obecnosci-bakterii-listeria-monocytogenes-w-filetach-sledziowych-w-oleju",
+    "Notes": "Added by the daily-global review 2026-11-29 (found but rejected: a Weekly_Rejected copy with this URL read 'Cod fillets in oil' and Date 2026-11-28, so the confirmer judged the page to describe something else — marked SUPERSEDED). Read on the GIS public warning dated \"26.11.2026\": \"K-Classic a'la Matjas Filety śledziowe solone w oleju, 250 g\"; producer \"SEKO S.A., ul. Zakładowa 3, 89-620 Chojnice\"; \"Wyprodukowano dla: Kaufland Polska Markety\"; batches \"264WO\" use by \"05.12.2026\" and \"265KE\" use by \"06.12.2026\"; Listeria monocytogenes; withdrawal started \"20.11.2026\". [original product: K-Classic a'la Matjas Filety śledziowe solone w oleju, 250 g]"
+  },
+  {
+    "Date": "2026-11-25",
+    "Source": "EFET (GR)",
+    "Company": "MEATKA S.A.",
+    "Brand": "",
+    "Product": "Frozen chicken burger patties (chicken hamburger), 850 g, lot 18726, frozen 06/07/2026, use by 06/07/2027",
+    "Pathogen": "Salmonella",
+    "Reason": "Salmonella spp. confirmed by the Veterinary Laboratory of Ioannina in a sample taken by EFET's Epirus office under its 2026 official microbiological checks; EFET ordered the recall of the whole lot",
+    "Class": "Recall",
+    "Country": "Greece",
+    "Outbreak": 0,
+    "URL": "https://www.efet.gr/index.php/el/enimerosi/deltia-typou/anakleiseis-cat/item/5431-deltio-typou-anaklisi-mi-asfaloys-trofimou-bifteki-kotopoulo-hamburger-katepsygmeno",
+    "Notes": "Added on George's request 2026-11-29 (the only copy was a Weekly_Rejected row with Company 'ΜΠΙΦΤΕΚΙ ΚΟΤΟΠΟΥΛΟ' and hazard 'Not specified' — marked SUPERSEDED). efet.gr returned a client error from this pass; fields are from EFET's press release of Wednesday 25 November 2026 as reproduced by Newsbomb (story 1778971) and matched by Ethnos, Libre and Creta24: \"ΜΠΙΦΤΕΚΙ ΚΟΤΟΠΟΥΛΟ HAMBURGER (κατεψυγμένο)\", \"ΜΕΑΤΚΑ Α.Ε.\", \"850 γρ.\", \"Lot 18726\", frozen \"06/07/2026\", use by \"06/07/2027\", Salmonella spp. A separate lot from the MEATKA S.A. recall of 2026-10-22 (lot 15626). Re-read from efet.gr when reachable. [original product: ΜΠΙΦΤΕΚΙ ΚΟΤΟΠΟΥΛΟ HAMBURGER (κατεψυγμένο)]"
+  },
+  {
+    "Date": "2026-11-27",
+    "Source": "Mattilsynet",
+    "Company": "Normal AS",
+    "Brand": "Monster Energy",
+    "Product": "Monster Energy 500 ml cans sold by Normal, six variants (Ultra White Zero Sugar, Juiced Mango Loco, Ultra Strawberry Zero Sugar, Ultra Rosa Zero Sugar, Juiced Rio Punch, Green), all best-before dates and batches",
+    "Pathogen": "Unapproved food additive (L-carnitine-L-tartrate)",
+    "Reason": "The cans contain L-carnitine L-tartrate, a substance that is not approved for use in energy drinks in Norway; not an acute health risk at these levels, but high intake can cause nausea, stomach pain and diarrhea",
+    "Class": "Recall",
+    "Country": "Norway",
+    "Outbreak": 0,
+    "URL": "https://www.mattilsynet.no/tilbakekallinger/tilbakekalling-av-monster-energy-utvides-normal-tilbakekaller-seks-varianter",
+    "Notes": "Added by the daily-global review 2026-11-29. Read on the Mattilsynet notice \"Publisert 27.11.2026\": \"Normal AS kaller tilbake seks varianter av Monster Energy (500 ml) fra alle sine butikker i Norge\"; the six variants listed; \"Gjelder alle best før-datoer og batchnummer\"; \"Årsaken er at boksene inneholder stoffet L-karnitin-L-tartrat, et stoff som ikke er tillatt i energidrikker i Norge\"; \"Stoffet anses ikke å utgjøre en akutt helserisiko ved de aktuelle nivåene\". Extension of the 26.11 Olenka Delikatesser AS recall published by the morning pass (11 variants); a second firm and a second notice. [original reason: boksene inneholder stoffet L-karnitin-L-tartrat, et stoff som ikke er tillatt i energidrikker i Norge]"
+  }
+]
