@@ -988,6 +988,19 @@ FOREIGN_MATTER = {
     # language. They are all six characters or more, so substring matching
     # covers declensions (German "Fremdkörpern", Italian "corpi estranei"
     # is listed separately because the plural changes both words).
+    # ── THE BARE METAL NOUN (morning fix 2026-11-29) ────────────────────
+    # Glass and plastic each have a bare noun here in a dozen languages
+    # ("verre", "vetro", "plastique", "kunststoff", …). Metal had only
+    # Italian "metallo" and Greek "μέταλλο"; every other language was
+    # compound-only ("metal pieces", "fragments métalliques"). So
+    # "morceaux de verre" matched and "morceaux de métal" did not. See the
+    # MAPAQ Poissonneries Odessa measurement beside _FM_BARE_MATERIALS,
+    # where every word below is also listed so the context guard applies:
+    # a bare metal noun accepts ONLY when the hazard text also says
+    # something is IN the food, so packaging ("boîte en métal") is safe.
+    "metal", "métal", "metall", "metaal", "metalli",            # EN/FR/DE+No/NL/FI
+    "metalu", "málmur", "metálico", "metalico",                 # PL decl./IS/ES-PT
+    "métallique", "metallique", "metallisch",                   # FR/DE adjectives
     "corpo estraneo", "corpi estranei",                         # Italian
     "cuerpo extraño", "cuerpos extraños",                       # Spanish
     "corpo estranho", "corpos estranhos",                       # Portuguese
@@ -1287,12 +1300,41 @@ _FOREIGN_MATTER_N = _normalize_set(FOREIGN_MATTER)
 # / 'Yellowstone'; 'glass' in 'fiberglass' / 'eyeglasses'). Multilingual
 # variants for these concepts are separate entries in the lexicon (πέτρα,
 # verre, vidrio, etc.) and aren't affected.
-_FM_BOUND = {"stone", "glass", "insect", "rubber"}
+_FM_BOUND = {"stone", "glass", "insect", "rubber",
+             # 2026-11-29: bare metal nouns are bounded for the same reason
+             # "stone" is — "metal" must not match inside "metallurgical",
+             # and "plast" (Nordic) must not match inside "plastisk".
+             "metal", "metall", "metaal", "metalli", "metalu", "malmur"}
 
 # Bare material nouns in FOREIGN_MATTER — accepted only with context below.
+#
+# ── THE MISSING METAL (morning fix 2026-11-29) ───────────────────────────
+# Glass had ELEVEN language forms here and plastic THIRTEEN; metal had TWO,
+# Greek and Italian. There was no bare metal noun for French, English,
+# German, Spanish, Portuguese, Dutch, Polish or the Nordics in this set OR
+# anywhere in FOREIGN_MATTER — only compounds ("metal pieces", "fragments
+# métalliques", "metallteile"). So "morceaux de verre" matched on bare
+# "verre" while "morceaux de métal" — the ordinary French phrasing, and
+# the one RappelConso and MAPAQ both use — matched NOTHING, and bare
+# English "metal" with a context word matched nothing either.
+#
+# MEASURED 2026-11-29. MAPAQ's notice of 27.11.2026, "Présence possible de
+# morceaux de métal dans les coquilles du pêcheur ... Les Poissonneries
+# Odessa inc.", classified as reject/allergen on the word "poisson" and
+# went to Weekly_Rejected. The morning pass of 2026-11-28 added the recall
+# BY HAND from an efoodalert digest; the register therefore held the recall
+# AND an archive row calling it an out-of-scope allergen, which is what
+# tests/test_a_recall_is_not_both_published_and_rejected.py went red on
+# this morning. The lexicon gap behind it was never fixed.
+#
+# The _FM_CONTEXT_N guard below still applies to every word added here, so
+# "boîte en métal", "metal can" and "metalldose" cannot become foreign-body
+# recalls on packaging wording alone — exactly as "glass jar" cannot today.
 _FM_BARE_MATERIALS = _normalize_set({
     "glass", "γυαλί", "γυαλι", "verre", "vetro", "cristal", "vidrio", "vidro",
     "glas", "szkło", "üveg", "lasi", "gler", "μέταλλο", "μεταλλο", "metallo",
+    "metal", "métal", "metall", "metaal", "metalli", "metalu", "málmur",
+    "metálico", "metalico", "métallique", "metallique", "metallisch",
     "plastic", "πλαστικό", "πλαστικο", "plastica", "plástico", "plastico",
     "kunststoff", "plastik", "kunststof", "plastique", "tworzywo sztuczne",
     "műanyag", "plast", "muovi", "stone", "πέτρα", "πετρα", "insect",
@@ -1485,9 +1527,29 @@ def classify(
     # signal and is dangerous as an accept one: "packaged in a glass jar" is
     # not a foreign-body recall. Accept on a bare word only when the hazard
     # text also says something is IN the food (fragment, pieces, foreign...).
+    #
+    # ── THE VETO USED TO DISCARD THE WHOLE MATCH. 2026-11-29. ───────────
+    # _contains_any returns the FIRST matching needle, and `needles` is a
+    # set, so which of several matching terms comes back depends on hash
+    # order. When a hazard text contained both a bare material noun and an
+    # unambiguous foreign-matter term, the guard could be handed the bare
+    # one, veto it, and throw away a match the unambiguous term had already
+    # earned — a different verdict for the same row between runs, since
+    # PYTHONHASHSEED varies per process.
+    #
+    # MEASURED 2026-11-29 on "fremmedlegeme av metall" (Norwegian: a
+    # foreign body of metal). "fremmedlegeme" is in FOREIGN_MATTER and is
+    # not a bare material; bare "metall" is. Whichever came back first
+    # decided whether Mattilsynet's plainest foreign-body wording was a
+    # recall or nothing. Adding the bare metal nouns above made the race
+    # far more likely, so the guard is made order-independent here: a
+    # vetoed bare word falls back to the rest of the lexicon instead of
+    # abandoning the row.
     if _fm and _fm in _FM_BARE_MATERIALS and not any(
             t in reject_blob for t in _FM_CONTEXT_N):
-        _fm = None
+        _fm = _contains_any(reject_blob, _FOREIGN_MATTER_N - _FM_BARE_MATERIALS,
+                            bound_extra=_FM_BOUND,
+                            _haystack_accented=reject_blob_acc)
     _hm = _contains_any(reject_blob, _HEAVY_METALS_N,
                         _haystack_accented=reject_blob_acc)
     _sc = _contains_any(reject_blob, _SYNTHETIC_CHEMICALS_N,
@@ -1660,6 +1722,72 @@ def classify(
     m = _contains_any(blob, _ALLERGENS_N,
                      _haystack_accented=blob_acc)
     if m:
+        # ── THE ALLERGEN LEXICON HAD THE WIDER HAYSTACK. 2026-11-29. ────
+        # Every accept above reads `reject_blob` — pathogen + reason, the
+        # HAZARD text only — because a product description must not make a
+        # recall a foreign-body one ("glass jar", audit 2026-06-26). This
+        # reject reads `blob`, which ALSO includes the product. So the one
+        # branch that throws a recall away could see a field none of the
+        # branches that keep it could, and the asymmetry ran one way only:
+        # a row whose hazard wording sits in the PRODUCT field — which is
+        # where every news-discovered gap-finder row puts the regulator's
+        # headline — could be rejected on an allergen ingredient word
+        # while the in-scope hazard named in the same string was invisible.
+        #
+        # MEASURED 2026-11-29, MAPAQ Poissonneries Odessa: Product held
+        # "Présence possible de morceaux de métal …", Pathogen held
+        # "poisson". Metal was unreachable from reject_blob; "poisson"
+        # was reachable from blob; verdict reject/allergen. Even with the
+        # metal lexicon gap fixed above, this row STILL rejected.
+        #
+        # So before throwing the row away, look for an in-scope hazard in
+        # the SAME text the allergen word was found in. This is a VETO on
+        # the reject, never a new accept path: it can only fire where the
+        # verdict was already "reject/allergen", so no row that classifies
+        # as anything else today changes. The bare-material context guard
+        # is applied here exactly as above, so "glass jar" still cannot
+        # become a foreign-body recall.
+        #
+        # The file's own cost asymmetry decides the direction (see the
+        # Hungarian-milk note beside _ALLERGENS_N): a false allergen match
+        # REJECTS a real recall, while letting an allergen-only row
+        # through merely puts it in front of the publish gate, which
+        # refuses allergen-only recalls on its own.
+        _veto = _contains_any(blob, _FOREIGN_MATTER_N, bound_extra=_FM_BOUND,
+                              _haystack_accented=blob_acc)
+        if _veto and _veto in _FM_BARE_MATERIALS and not any(
+                t in blob for t in _FM_CONTEXT_N):
+            _veto = None
+        if _veto:
+            return Classification(
+                verdict="accept", category="foreign_matter", tier=3,
+                matched_term=_veto,
+                rule="Foreign matter named in the row's own text — in AFTS "
+                     "scope. Allergen reject vetoed (asymmetry fixed "
+                     "2026-11-29).",
+                outbreak_qualifies=False,
+            )
+        for _set, _cat, _tier, _why in (
+                (_HEAVY_METALS_N, "heavy_metal", 2, "Heavy metal"),
+                (_SYNTHETIC_CHEMICALS_N, "synthetic_chemical", 3,
+                 "Synthetic/environmental chemical"),
+                (_GATE_CHEMICAL_N, "chemical", 3,
+                 "Chemical contaminant, residue or undeclared medicine"),
+                (_GATE_BIOTOXIN_N, "biotoxin", 2, "Biotoxin / natural toxin"),
+                (_GATE_PEST_N, "pest", 3, "Pest"),
+                (_UNINSPECTED_N, "uninspected", 2,
+                 "Uninspected product / import-eligibility violation"),
+        ):
+            _v = _contains_any(blob, _set, _haystack_accented=blob_acc)
+            if _v:
+                return Classification(
+                    verdict="accept", category=_cat, tier=_tier,
+                    matched_term=_v,
+                    rule=f"{_why} named in the row's own text — in AFTS "
+                         f"scope. Allergen reject vetoed (asymmetry fixed "
+                         f"2026-11-29).",
+                    outbreak_qualifies=False,
+                )
         return Classification(
             verdict="reject", category="allergen", tier=None,
             matched_term=m, rule="Undeclared allergen — out of scope (Rule B reject).",
