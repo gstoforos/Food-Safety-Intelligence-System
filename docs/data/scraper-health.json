@@ -1,151 +1,147 @@
 {
-  "generated_utc": "2026-11-22T02:45:42+00:00",
+  "generated_utc": "2026-11-29T02:46:05+00:00",
   "totals": {
     "scrapers": 55,
-    "ok": 20,
-    "ok_returning_data": 7,
-    "ok_empty_window": 13,
-    "silent_stale": 5,
-    "never_produced": 18,
-    "failed": 12,
-    "fail_pct": 21.8
+    "ok": 18,
+    "ok_returning_data": 6,
+    "ok_empty_window": 12,
+    "silent_stale": 4,
+    "never_produced": 19,
+    "failed": 14,
+    "fail_pct": 25.5
   },
   "silent": 23,
   "by_state": {
-    "OK_EMPTY": 13,
-    "SILENT_STALE": 5,
-    "FAIL_DNS": 2,
-    "OK": 7,
-    "NEVER_PRODUCED": 18,
+    "OK": 6,
+    "OK_EMPTY": 12,
+    "SILENT_STALE": 4,
+    "NEVER_PRODUCED": 19,
+    "FAIL_DNS": 1,
     "FAIL_403": 3,
+    "FAIL_OTHER": 1,
     "FAIL_SSL": 1,
     "FAIL_404": 2,
-    "FAIL_TIMEOUT": 4
+    "FAIL_TIMEOUT": 6
   },
   "per_scraper": {
-    "CFIA/Canada": "OK_EMPTY",
+    "CFIA/Canada": "OK",
     "FDA/USA": "OK_EMPTY",
-    "AFSCA (BE)/Belgium": "OK_EMPTY",
     "ANMAT (AR)/Argentina": "SILENT_STALE",
+    "AFSCA (BE)/Belgium": "OK_EMPTY",
     "AGES (AT)/Austria": "OK_EMPTY",
+    "DIGESA (PE)/Peru": "NEVER_PRODUCED",
     "AESAN (ES)/Spain": "OK_EMPTY",
-    "BFSA (BG)/Bulgaria": "FAIL_DNS",
-    "ASAE (PT)/Portugal": "FAIL_DNS",
     "FSAI (IE)/Ireland": "OK",
     "Fødevarestyrelsen (DK)/Denmark": "OK_EMPTY",
+    "BFSA (BG)/Bulgaria": "FAIL_DNS",
     "Livsmedelsverket (SE)/Sweden": "OK_EMPTY",
-    "DIGESA (PE)/Peru": "NEVER_PRODUCED",
     "MAST (IS)/Iceland": "OK_EMPTY",
     "Mattilsynet (NO)/Norway": "NEVER_PRODUCED",
     "NVWA (NL)/Netherlands": "OK_EMPTY",
     "Nébih (HU)/Hungary": "NEVER_PRODUCED",
     "PVD (LV)/Latvia": "NEVER_PRODUCED",
-    "Ruokavirasto (FI)/Finland": "OK_EMPTY",
-    "EFET (GR)/Greece": "OK_EMPTY",
+    "GIS (PL)/Poland": "OK",
+    "EFET (GR)/Greece": "OK",
+    "RappelConso (FR)/France": "OK",
     "VMVT (LT)/Lithuania": "FAIL_403",
     "UVHVVR (SI)/Slovenia": "NEVER_PRODUCED",
-    "RappelConso (FR)/France": "OK",
     "VTA (EE)/Estonia": "NEVER_PRODUCED",
-    "BLV (CH)/Switzerland": "OK",
     "ŠVPS (SK)/Slovakia": "NEVER_PRODUCED",
-    "GIS (PL)/Poland": "OK",
-    "FDA (PH)/Philippines": "SILENT_STALE",
-    "HAH (HR)/Croatia": "OK",
-    "KKM (MY)/Malaysia": "NEVER_PRODUCED",
+    "BLV (CH)/Switzerland": "OK",
+    "BVL (DE)/Germany": "FAIL_403",
+    "FDA (PH)/Philippines": "FAIL_OTHER",
     "BPOM (ID)/Indonesia": "NEVER_PRODUCED",
-    "SAMR (CN)/China": "NEVER_PRODUCED",
+    "KKM (MY)/Malaysia": "NEVER_PRODUCED",
+    "HAH (HR)/Croatia": "OK_EMPTY",
     "MHLW (JP)/Japan": "NEVER_PRODUCED",
     "SFA (SG)/Singapore": "OK_EMPTY",
-    "BVL (DE)/Germany": "OK",
+    "SAMR (CN)/China": "NEVER_PRODUCED",
     "TFDA (TW)/Taiwan": "NEVER_PRODUCED",
-    "FDA (GH)/Ghana": "FAIL_403",
-    "FSANZ (AU)/Australia": "OK",
+    "FSANZ (AU)/Australia": "OK_EMPTY",
+    "FDA (GH)/Ghana": "NEVER_PRODUCED",
+    "COMESA/Kenya": "SILENT_STALE",
     "NAFDAC (NG)/Nigeria": "NEVER_PRODUCED",
     "KEBS (KE)/Kenya": "FAIL_SSL",
-    "COMESA/Kenya": "SILENT_STALE",
-    "ANVISA (BR)/Brazil": "OK_EMPTY",
+    "FSSAI (IN)/India": "NEVER_PRODUCED",
     "ARCSA (EC)/Ecuador": "NEVER_PRODUCED",
     "COFEPRIS (MX)/Mexico": "FAIL_404",
-    "ISP (CL)/Chile": "FAIL_404",
-    "FSSAI (IN)/India": "NEVER_PRODUCED",
-    "MoH (IL)/Israel": "FAIL_403",
-    "MSP (UY)/Uruguay": "SILENT_STALE",
-    "MoPH (QA)/Qatar": "NEVER_PRODUCED",
-    "TGTHB (TR)/Turkey": "NEVER_PRODUCED",
-    "MoCCAE (AE)/UAE": "NEVER_PRODUCED",
+    "Ruokavirasto (FI)/Finland": "OK_EMPTY",
     "INVIMA (CO)/Colombia": "SILENT_STALE",
+    "ISP (CL)/Chile": "FAIL_404",
+    "MSP (UY)/Uruguay": "SILENT_STALE",
+    "MoH (IL)/Israel": "FAIL_403",
+    "MoPH (QA)/Qatar": "NEVER_PRODUCED",
+    "MoCCAE (AE)/UAE": "NEVER_PRODUCED",
+    "TGTHB (TR)/Turkey": "NEVER_PRODUCED",
+    "ANVISA (BR)/Brazil": "FAIL_TIMEOUT",
     "ANSVSA (RO)/Romania": "FAIL_TIMEOUT",
+    "ASAE (PT)/Portugal": "FAIL_TIMEOUT",
     "VFA (VN)/Vietnam": "FAIL_TIMEOUT",
     "NFSA (EG)/Egypt": "FAIL_TIMEOUT",
     "ONSSA (MA)/Morocco": "FAIL_TIMEOUT"
   },
   "silence_evidence": {
-    "CFIA/Canada": {
-      "rows": 72,
-      "last_row": "2026-11-13",
-      "days_since_last_row": 9,
-      "p90_gap_days": 13,
-      "pooled_p99_gap_days": 108,
-      "source_key": "CFIA",
-      "threshold_basis": "2x this source's own p90 gap",
-      "stale_threshold_days": 26
-    },
     "FDA/USA": {
-      "rows": 120,
-      "last_row": "2026-11-19",
-      "days_since_last_row": 3,
+      "rows": 123,
+      "last_row": "2026-11-27",
+      "days_since_last_row": 2,
       "p90_gap_days": 7,
-      "pooled_p99_gap_days": 108,
+      "pooled_p99_gap_days": 95,
       "source_key": "FDA",
       "threshold_basis": "2x this source's own p90 gap",
       "stale_threshold_days": 21
     },
+    "ANMAT (AR)/Argentina": {
+      "rows": 1,
+      "last_row": "2026-01-07",
+      "days_since_last_row": 326,
+      "p90_gap_days": null,
+      "pooled_p99_gap_days": 95,
+      "source_key": "ANMAT (AR)",
+      "stale_threshold_days": 95,
+      "threshold_basis": "pooled p99 (thin history)"
+    },
     "AFSCA (BE)/Belgium": {
       "rows": 11,
       "last_row": "2026-07-30",
-      "days_since_last_row": 115,
+      "days_since_last_row": 122,
       "p90_gap_days": 108,
-      "pooled_p99_gap_days": 108,
+      "pooled_p99_gap_days": 95,
       "source_key": "AFSCA (BE)",
       "threshold_basis": "2x this source's own p90 gap",
       "stale_threshold_days": 216
     },
-    "ANMAT (AR)/Argentina": {
-      "rows": 1,
-      "last_row": "2026-01-07",
-      "days_since_last_row": 319,
-      "p90_gap_days": null,
-      "pooled_p99_gap_days": 108,
-      "source_key": "ANMAT (AR)",
-      "stale_threshold_days": 108,
-      "threshold_basis": "pooled p99 (thin history)"
-    },
     "AGES (AT)/Austria": {
-      "rows": 10,
+      "rows": 11,
       "last_row": "2026-11-12",
-      "days_since_last_row": 10,
+      "days_since_last_row": 17,
       "p90_gap_days": 142,
-      "pooled_p99_gap_days": 108,
+      "pooled_p99_gap_days": 95,
       "source_key": "AGES (AT)",
       "threshold_basis": "2x this source's own p90 gap",
       "stale_threshold_days": 284
     },
+    "DIGESA (PE)/Peru": {
+      "source_key": "DIGESA (PE)",
+      "rows": 0,
+      "note": "no rows under this Source label"
+    },
     "AESAN (ES)/Spain": {
-      "rows": 25,
-      "last_row": "2026-11-09",
-      "days_since_last_row": 13,
+      "rows": 28,
+      "last_row": "2026-11-25",
+      "days_since_last_row": 4,
       "p90_gap_days": 14,
-      "pooled_p99_gap_days": 108,
+      "pooled_p99_gap_days": 95,
       "source_key": "AESAN (ES)",
       "threshold_basis": "2x this source's own p90 gap",
       "stale_threshold_days": 28
     },
     "Fødevarestyrelsen (DK)/Denmark": {
-      "rows": 4,
-      "last_row": "2026-11-13",
-      "days_since_last_row": 9,
+      "rows": 6,
+      "last_row": "2026-11-23",
+      "days_since_last_row": 6,
       "p90_gap_days": 15,
-      "pooled_p99_gap_days": 108,
+      "pooled_p99_gap_days": 95,
       "source_key": "Fødevarestyrelsen (DK)",
       "threshold_basis": "2x this source's own p90 gap",
       "stale_threshold_days": 30
@@ -153,24 +149,19 @@
     "Livsmedelsverket (SE)/Sweden": {
       "rows": 1,
       "last_row": "2026-10-26",
-      "days_since_last_row": 27,
+      "days_since_last_row": 34,
       "p90_gap_days": null,
-      "pooled_p99_gap_days": 108,
+      "pooled_p99_gap_days": 95,
       "source_key": "Livsmedelsverket (SE)",
-      "stale_threshold_days": 108,
+      "stale_threshold_days": 95,
       "threshold_basis": "pooled p99 (thin history)"
-    },
-    "DIGESA (PE)/Peru": {
-      "source_key": "DIGESA (PE)",
-      "rows": 0,
-      "note": "no rows under this Source label"
     },
     "MAST (IS)/Iceland": {
       "rows": 2,
       "last_row": "2026-11-10",
-      "days_since_last_row": 12,
+      "days_since_last_row": 19,
       "p90_gap_days": 28,
-      "pooled_p99_gap_days": 108,
+      "pooled_p99_gap_days": 95,
       "source_key": "MAST (IS)",
       "threshold_basis": "2x this source's own p90 gap",
       "stale_threshold_days": 56
@@ -181,11 +172,11 @@
       "note": "no rows under this Source label"
     },
     "NVWA (NL)/Netherlands": {
-      "rows": 15,
-      "last_row": "2026-11-13",
-      "days_since_last_row": 9,
+      "rows": 16,
+      "last_row": "2026-11-26",
+      "days_since_last_row": 3,
       "p90_gap_days": 95,
-      "pooled_p99_gap_days": 108,
+      "pooled_p99_gap_days": 95,
       "source_key": "NVWA (NL)",
       "threshold_basis": "2x this source's own p90 gap",
       "stale_threshold_days": 190
@@ -199,26 +190,6 @@
       "source_key": "PVD (LV)",
       "rows": 0,
       "note": "no rows under this Source label"
-    },
-    "Ruokavirasto (FI)/Finland": {
-      "rows": 1,
-      "last_row": "2026-10-09",
-      "days_since_last_row": 44,
-      "p90_gap_days": null,
-      "pooled_p99_gap_days": 108,
-      "source_key": "Ruokavirasto (FI)",
-      "stale_threshold_days": 108,
-      "threshold_basis": "pooled p99 (thin history)"
-    },
-    "EFET (GR)/Greece": {
-      "rows": 14,
-      "last_row": "2026-11-17",
-      "days_since_last_row": 5,
-      "p90_gap_days": 54,
-      "pooled_p99_gap_days": 108,
-      "source_key": "EFET (GR)",
-      "threshold_basis": "2x this source's own p90 gap",
-      "stale_threshold_days": 108
     },
     "UVHVVR (SI)/Slovenia": {
       "source_key": "UVHVVR (SI)",
@@ -235,30 +206,25 @@
       "rows": 0,
       "note": "no rows under this Source label"
     },
-    "FDA (PH)/Philippines": {
-      "rows": 2,
-      "last_row": "2026-04-08",
-      "days_since_last_row": 228,
-      "p90_gap_days": 85,
-      "pooled_p99_gap_days": 108,
-      "source_key": "FDA (PH)",
-      "threshold_basis": "2x this source's own p90 gap",
-      "stale_threshold_days": 170
+    "BPOM (ID)/Indonesia": {
+      "source_key": "BPOM (ID)",
+      "rows": 0,
+      "note": "no rows under this Source label"
     },
     "KKM (MY)/Malaysia": {
       "source_key": "KKM (MY)",
       "rows": 0,
       "note": "no rows under this Source label"
     },
-    "BPOM (ID)/Indonesia": {
-      "source_key": "BPOM (ID)",
-      "rows": 0,
-      "note": "no rows under this Source label"
-    },
-    "SAMR (CN)/China": {
-      "source_key": "SAMR (CN)",
-      "rows": 0,
-      "note": "no rows under this Source label"
+    "HAH (HR)/Croatia": {
+      "rows": 7,
+      "last_row": "2026-11-20",
+      "days_since_last_row": 9,
+      "p90_gap_days": 18,
+      "pooled_p99_gap_days": 95,
+      "source_key": "HAH (HR)",
+      "threshold_basis": "2x this source's own p90 gap",
+      "stale_threshold_days": 36
     },
     "MHLW (JP)/Japan": {
       "source_key": "MHLW (JP)",
@@ -268,45 +234,50 @@
     "SFA (SG)/Singapore": {
       "rows": 3,
       "last_row": "2026-10-26",
-      "days_since_last_row": 27,
+      "days_since_last_row": 34,
       "p90_gap_days": 194,
-      "pooled_p99_gap_days": 108,
+      "pooled_p99_gap_days": 95,
       "source_key": "SFA (SG)",
       "threshold_basis": "2x this source's own p90 gap",
       "stale_threshold_days": 388
+    },
+    "SAMR (CN)/China": {
+      "source_key": "SAMR (CN)",
+      "rows": 0,
+      "note": "no rows under this Source label"
     },
     "TFDA (TW)/Taiwan": {
       "source_key": "TFDA (TW)",
       "rows": 0,
       "note": "no rows under this Source label"
     },
-    "NAFDAC (NG)/Nigeria": {
-      "source_key": "NAFDAC (NG)",
+    "FSANZ (AU)/Australia": {
+      "rows": 21,
+      "last_row": "2026-11-19",
+      "days_since_last_row": 10,
+      "p90_gap_days": 30,
+      "pooled_p99_gap_days": 95,
+      "source_key": "FSANZ (AU)",
+      "threshold_basis": "2x this source's own p90 gap",
+      "stale_threshold_days": 60
+    },
+    "FDA (GH)/Ghana": {
+      "source_key": "FDA (GH)",
       "rows": 0,
       "note": "no rows under this Source label"
     },
     "COMESA/Kenya": {
       "rows": 1,
       "last_row": "2026-03-26",
-      "days_since_last_row": 241,
+      "days_since_last_row": 248,
       "p90_gap_days": null,
-      "pooled_p99_gap_days": 108,
+      "pooled_p99_gap_days": 95,
       "source_key": "COMESA",
-      "stale_threshold_days": 108,
+      "stale_threshold_days": 95,
       "threshold_basis": "pooled p99 (thin history)"
     },
-    "ANVISA (BR)/Brazil": {
-      "rows": 3,
-      "last_row": "2026-10-28",
-      "days_since_last_row": 25,
-      "p90_gap_days": 203,
-      "pooled_p99_gap_days": 108,
-      "source_key": "ANVISA (BR)",
-      "threshold_basis": "2x this source's own p90 gap",
-      "stale_threshold_days": 406
-    },
-    "ARCSA (EC)/Ecuador": {
-      "source_key": "ARCSA (EC)",
+    "NAFDAC (NG)/Nigeria": {
+      "source_key": "NAFDAC (NG)",
       "rows": 0,
       "note": "no rows under this Source label"
     },
@@ -315,23 +286,43 @@
       "rows": 0,
       "note": "no rows under this Source label"
     },
+    "ARCSA (EC)/Ecuador": {
+      "source_key": "ARCSA (EC)",
+      "rows": 0,
+      "note": "no rows under this Source label"
+    },
+    "Ruokavirasto (FI)/Finland": {
+      "rows": 4,
+      "last_row": "2026-11-25",
+      "days_since_last_row": 4,
+      "p90_gap_days": 45,
+      "pooled_p99_gap_days": 95,
+      "source_key": "Ruokavirasto (FI)",
+      "threshold_basis": "2x this source's own p90 gap",
+      "stale_threshold_days": 90
+    },
+    "INVIMA (CO)/Colombia": {
+      "rows": 1,
+      "last_row": "2026-01-19",
+      "days_since_last_row": 314,
+      "p90_gap_days": null,
+      "pooled_p99_gap_days": 95,
+      "source_key": "INVIMA (CO)",
+      "stale_threshold_days": 95,
+      "threshold_basis": "pooled p99 (thin history)"
+    },
     "MSP (UY)/Uruguay": {
       "rows": 1,
       "last_row": "2026-04-01",
-      "days_since_last_row": 235,
+      "days_since_last_row": 242,
       "p90_gap_days": null,
-      "pooled_p99_gap_days": 108,
+      "pooled_p99_gap_days": 95,
       "source_key": "MSP (UY)",
-      "stale_threshold_days": 108,
+      "stale_threshold_days": 95,
       "threshold_basis": "pooled p99 (thin history)"
     },
     "MoPH (QA)/Qatar": {
       "source_key": "MoPH (QA)",
-      "rows": 0,
-      "note": "no rows under this Source label"
-    },
-    "TGTHB (TR)/Turkey": {
-      "source_key": "TGTHB (TR)",
       "rows": 0,
       "note": "no rows under this Source label"
     },
@@ -340,15 +331,10 @@
       "rows": 0,
       "note": "no rows under this Source label"
     },
-    "INVIMA (CO)/Colombia": {
-      "rows": 1,
-      "last_row": "2026-01-19",
-      "days_since_last_row": 307,
-      "p90_gap_days": null,
-      "pooled_p99_gap_days": 108,
-      "source_key": "INVIMA (CO)",
-      "stale_threshold_days": 108,
-      "threshold_basis": "pooled p99 (thin history)"
+    "TGTHB (TR)/Turkey": {
+      "source_key": "TGTHB (TR)",
+      "rows": 0,
+      "note": "no rows under this Source label"
     }
   },
   "fail_threshold_pct": 33.0,
