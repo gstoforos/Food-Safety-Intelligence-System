@@ -1,8 +1,8 @@
 {
   "week_end": "2026-11-29",
-  "generated_utc": "2026-11-29T08:14:50+00:00",
-  "row_count": 95,
-  "tier1_count": 48,
+  "generated_utc": "2026-11-29T15:41:38+00:00",
+  "row_count": 96,
+  "tier1_count": 49,
   "outbreak_count": 3,
   "dissent_count": 0,
   "rows": [
@@ -926,6 +926,27 @@
       "Notes": "Discovered via news: foodsafetynews.com [locality: California, Texas, Florida] [reviewer-1 holds: verify-and-tag-only; reviewer 3 publishes]",
       "DateAdded": "2026-11-25",
       "LastUpdated": "2026-11-25",
+      "LastChecked": "",
+      "Week_Added": "2026-11-29",
+      "Reviewed": "N"
+    },
+    {
+      "Date": "2026-11-20",
+      "Source": "ANSA (MD)",
+      "Company": "Centrul de Sănătate Publică Bălți",
+      "Brand": "",
+      "Product": "Swordfish, frozen products",
+      "Pathogen": "Expired fish, re-frozen and re-frozen products, Salmonella",
+      "Reason": "Presence of expired fish, partially de-frozen and re-frozen products, and Salmonella bacteria in multiple food items (Recall ID 1441)",
+      "Class": "Recall",
+      "Country": "Moldova",
+      "Region": "Europe",
+      "Tier": 1,
+      "Outbreak": 0,
+      "URL": "https://www.ansa.gov.md/media/rechemare-retragere/atentie-rechemare-de-produs.html-6",
+      "Notes": "Discovered via news: stiri.md [locality: Bălți] [re-promotion allowed 2026-09-27: was archived as 'gap_finder/md/rules.py: unknown: No matching hazard category — defer to manual review. | Discovered via news: ansa.gov.md | No matching hazard category — defer '; that defect is repaired and the row now passes every publish-gate rule] [reviewer-1 holds: verify-and-tag-only; reviewer 3 publishes] [re-promotion allowed 2026-09-27: was archived as 'gap_finder/md/rules.py: unknown: No matching hazard category — defer to manual review. | Discovered via news: ansa.gov.md | No matching hazard category — defer '; that defect is repaired and the row now passes every publish-gate rule]",
+      "DateAdded": "2026-11-29",
+      "LastUpdated": "2026-11-29",
       "LastChecked": "",
       "Week_Added": "2026-11-29",
       "Reviewed": "N"
@@ -2001,5 +2022,7 @@
       "Week_Added": "2026-11-29",
       "Reviewed": "N"
     }
-  ]
+  ],
+  "sheet_wiped_utc": "2026-11-29T15:41:39+00:00",
+  "note": "Weekly_Review was cleared for this window after the Sunday 17:00 Athens email. These are the rows that email covered, kept so a re-send is correct rather than empty. week_end identifies the window; the next promotion replaces this file."
 }
