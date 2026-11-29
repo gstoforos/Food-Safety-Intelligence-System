@@ -364,6 +364,8 @@ def _row_for(rec, header):
     # cross-check during review.
     if rec.raw.get("_news_url") and rec.raw["_news_url"] != rec.url:
         prov.append(f"[news_src={rec.raw['_news_url']}]")
+    if rec.raw.get("notes_extra"):
+        prov.append(rec.raw["notes_extra"])
     notes = " ".join(prov)
 
     # Status flag: if URL resolution found no authority URL for a GNews
@@ -379,8 +381,11 @@ def _row_for(rec, header):
         "Company": rec.company,
         "Brand": rec.company,
         "Product": rec.product or rec.title,
-        "Pathogen": _pathogen_name(rec),
-        "Reason": rec.hazard or rec.title,
+        # A source that already mapped its native hazard onto the register's
+        # English vocabulary (CAA portal, 2026-11-29) keeps that wording —
+        # the matched classifier term drops detail such as "(metal)".
+        "Pathogen": rec.raw.get("hazard_en") or _pathogen_name(rec),
+        "Reason": rec.raw.get("reason_en") or rec.hazard or rec.title,
         "Class": rec.recall_class or _CLASS_MAP.get(rec.alert_type, "Recall"),
         "Country": rec.country_name,
         "Region": rec.region,
