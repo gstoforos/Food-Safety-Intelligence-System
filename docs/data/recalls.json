@@ -304,6 +304,38 @@
   "Notes": "FDA HTML fallback — claude-check needs to enrich Date+Pathogen [url-agent 2026-11-28: pending_enrichment→pending_gap_v2 URL confirmed] [review-agent 2026-11-28: pending_gap_v2 → pending_gap_v3 (Qwen verified; awaiting reviewer 3 confirmation)] [date-normalised Pending: 'November 27, 2026' -> 2026-11-27] [confirm-agent 2026-11-28: pending_gap_v3 → pending; deterministic checks passed] [tier-guard: Clostridium botulinum is always Tier 1; forced from Tier 3]"
  },
  {
+  "Date": "2026-11-27",
+  "Source": "RASFF (EU)",
+  "Company": "Origin: France | Notifying: Germany",
+  "Brand": "—",
+  "Product": "Salmonella spp. in organic walnuts in shell from France",
+  "Pathogen": "Salmonella",
+  "Reason": "Salmonella spp. in organic walnuts in shell from France; risk: serious; category: nuts, nut products and seeds",
+  "Class": "Alert",
+  "Country": "France",
+  "Region": "Europe",
+  "Tier": 1,
+  "Outbreak": 0,
+  "URL": "https://webgate.ec.europa.eu/rasff-window/screen/notification/890075",
+  "Notes": "[RASFF #2026.10612; classification: alert notification; category: nuts, nut products and seeds; notifId=890075] [reviewer-1 holds: verify-and-tag-only; reviewer 3 publishes]"
+ },
+ {
+  "Date": "2026-11-27",
+  "Source": "RASFF (EU)",
+  "Company": "Origin: Greece | Notifying: Germany",
+  "Brand": "—",
+  "Product": "Listeria monocytogenes in Greek shepherd's cheese",
+  "Pathogen": "Listeria monocytogenes",
+  "Reason": "Listeria monocytogenes in Greek shepherd's cheese; risk: potential risk; category: milk and milk products",
+  "Class": "Information",
+  "Country": "Greece",
+  "Region": "Europe",
+  "Tier": 1,
+  "Outbreak": 0,
+  "URL": "https://webgate.ec.europa.eu/rasff-window/screen/notification/889911",
+  "Notes": "[RASFF #2026.10610; classification: information notification for follow-up; category: milk and milk products; notifId=889911] [reviewer-1 holds: verify-and-tag-only; reviewer 3 publishes]"
+ },
+ {
   "Date": "2026-11-26",
   "Source": "CAA (JP)",
   "Company": "Piago Daiji store",
