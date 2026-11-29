@@ -14,7 +14,7 @@
       "url": "daily/2026-11-27.html",
       "total": 22,
       "tier1": 11,
-      "outbreak": 1,
+      "outbreak": 0,
       "by_region": {
         "Europe": 16,
         "Oceania": 1,
@@ -22,7 +22,7 @@
         "Latin America": 1,
         "Asia": 1
       },
-      "generated": "2026-11-29T08:14:48Z"
+      "generated": "2026-11-29T14:45:07Z"
     },
     {
       "date": "2026-11-26",
@@ -66,14 +66,14 @@
     {
       "date": "2026-11-23",
       "url": "daily/2026-11-23.html",
-      "total": 17,
-      "tier1": 7,
-      "outbreak": 1,
+      "total": 16,
+      "tier1": 6,
+      "outbreak": 0,
       "by_region": {
         "Europe": 13,
-        "North America": 4
+        "North America": 3
       },
-      "generated": "2026-11-29T08:11:50Z"
+      "generated": "2026-11-29T14:45:05Z"
     },
     {
       "date": "2026-11-22",
