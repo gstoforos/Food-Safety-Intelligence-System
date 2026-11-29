@@ -1,0 +1,53 @@
+name: Probe all official sources
+
+# One live pass over every official-feed collector (25 countries), read-only.
+# Reports per source: records fetched from the regulator's own feed, how many
+# carry the regulator's URL, how many pass the classifier, the newest date,
+# and the source's last published register row. Writes nothing to the repo.
+# Manual only — no schedule (operator rule: no internal cron).
+on:
+  workflow_dispatch:
+    inputs:
+      only:
+        description: "Comma-separated source codes (blank = all)"
+        required: false
+        default: ""
+
+permissions:
+  contents: read
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: |
+          pip install -r requirements.txt
+          if [ -f requirements-additions.txt ]; then
+            pip install -r requirements-additions.txt
+          fi
+
+      - name: Probe every source
+        run: |
+          python -m tools.probe_all_sources \
+            --only "${{ github.event.inputs.only }}" \
+            --markdown probe.md --json probe.json
+          cat probe.md >> "$GITHUB_STEP_SUMMARY"
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: source-probe
+          path: |
+            probe.md
+            probe.json
