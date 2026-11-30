@@ -1067,9 +1067,11 @@ jobs:
                                      f"this row as {_why[:110]!r}; refused — the "
                                      f"official URL is on the row. Left in Pending "
                                      f"for a later run.]")
-                          _room = 1000 - len(tag) - 1
-                          row["Notes"] = ((note[:_room].rstrip() + " " + tag).strip()
-                                          if _room > 0 else tag[:1000])
+                          # Append the stamp without cutting a bracket group in half, and
+                          # without the 1,000-char cap that threw away half the provenance
+                          # of every mature row: see pipeline/_notes.py (2026-11-30).
+                          from pipeline._notes import append_stamp as _append_stamp
+                          row["Notes"] = _append_stamp(note, tag)
                       else:
                           rejected_flags[idx] = f"URL agent: {_why[:280]}"
 
