@@ -21,17 +21,17 @@
     {
       "date": "2026-11-27",
       "url": "daily/2026-11-27.html",
-      "total": 22,
+      "total": 24,
       "tier1": 11,
       "outbreak": 0,
       "by_region": {
-        "Europe": 16,
+        "Europe": 17,
         "Oceania": 1,
-        "North America": 3,
+        "North America": 4,
         "Latin America": 1,
         "Asia": 1
       },
-      "generated": "2026-11-30T08:11:49Z"
+      "generated": "2026-11-30T09:31:53Z"
     },
     {
       "date": "2026-11-26",
