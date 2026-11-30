@@ -389,3 +389,103 @@ __all__ = [
     "dedup_key",
     "row_rank",
 ]
+
+
+# ─────────────────────────────────────────────────────────────────────────
+# One row per URL in Pending (morning fix 2026-11-30)
+# ─────────────────────────────────────────────────────────────────────────
+# WHY. tests/test_pending_holds_one_row_per_url.py states the invariant and
+# the cost: reviewer 2 indexes the queue as url_to_idx[url] = i, one slot
+# per URL, last write wins. Every copy but the last is invisible to it — it
+# can never be corrected, promoted or refused, while reviewer 3 holds it
+# and the offline promoter reports it every morning.
+#
+# THE PAIR THAT BROKE IT, measured on the 2026-11-30 workbook:
+#
+#   Pending[2]  FSAI (IE), 2026-11-19, Company ''           , 'Candy Canes'
+#   Pending[3]  FSAI (IE), 2026-11-19, Company 'Card Factory', 'Candy Canes'
+#   both  fsai.ie/news-and-alerts/food-alerts/recall-of-a-batch-of-card-
+#         factory-candy-canes
+#
+# HOW IT GOT THERE. fsai.ie is in NO_STABLE_ID_HOSTS, so dedup_key is the
+# CONTENT key, and content_key puts Company in it. Filling the firm on a
+# content-keyed row therefore changes the row's IDENTITY. On 2026-11-30
+# 04:27 a "row-merged" retry unioned two divergent copies of the sheet —
+# one that had the firm, one that did not — and
+# xlsx_merge._merge_unique saw two keys and kept both. Commit history
+# shows Pending oscillating 1/3/4/5/7/8/9/10 rows across consecutive bot
+# commits that morning, so the divergence is routine, not a one-off.
+#
+# WHAT THIS DOES. Two rows carrying the SAME URL are the same alert — for
+# every host, always. Content keying exists because one alert can live at
+# several URLs; it never means one URL holds several alerts. So the writers
+# fold them: the richest copy survives and the others' Notes are appended
+# to it, so nothing is dropped. This is a QUEUE, not an archive: merging
+# two copies of one queued row is not a deletion.
+_IDENTITY_FIELDS = ("Date", "Company", "Brand", "Product", "Pathogen",
+                    "Reason")
+
+
+def _richness(row: Dict[str, Any]) -> int:
+    """How many identity fields this copy actually carries."""
+    return sum(1 for f in _IDENTITY_FIELDS
+               if str(row.get(f) or "").strip() not in ("", "—"))
+
+
+def collapse_one_row_per_url(rows, normalize_url, note_append=None):
+    """`rows` with at most one row per normalized URL. Order is preserved.
+
+    `normalize_url` is the caller's own normalizer, so merge_master stays
+    the single source of truth for protocol/www/query handling.
+    `note_append(notes, tag)` folds a discarded copy's Notes into the
+    survivor; when None, pipeline._notes.append_stamp is used.
+
+    Rows with no URL are never touched: there is nothing to key them on,
+    and collapsing them would merge unrelated rows.
+    """
+    if note_append is None:
+        from pipeline._notes import append_stamp as note_append
+    groups: Dict[str, list] = {}
+    order: list = []
+    out: list = []
+    for r in rows:
+        u = normalize_url(str(r.get("URL") or "").strip())
+        if not u:
+            out.append(r)
+            continue
+        if u not in groups:
+            groups[u] = []
+            order.append(u)
+        groups[u].append(r)
+    folded = []
+    for u in order:
+        bucket = groups[u]
+        if len(bucket) == 1:
+            folded.append(bucket[0])
+            continue
+        best = max(bucket, key=lambda r: (_richness(r), -bucket.index(r)))
+        kept_notes = str(best.get("Notes") or "")
+        for other in bucket:
+            if other is best:
+                continue
+            for group in re.findall(r"\[[^\[\]]{0,400}\]",
+                                    str(other.get("Notes") or "")):
+                if group not in kept_notes:
+                    kept_notes = note_append(kept_notes, group)
+        best = dict(best)
+        best["Notes"] = note_append(
+            kept_notes,
+            "[writer %s: folded %d duplicate queued row(s) on this URL; the "
+            "copy carrying the most fields was kept and the others' notes "
+            "appended. Reviewer 2 indexes the queue one slot per URL, so a "
+            "second copy is invisible to it.]"
+            % (_today_iso(), len(bucket) - 1))
+        folded.append(best)
+    # Put the url-less rows back where they were relative to the rest by
+    # simply appending them after: Pending is sorted by the caller.
+    return folded + out
+
+
+def _today_iso() -> str:
+    from datetime import datetime, timezone
+    return datetime.now(timezone.utc).strftime("%Y-%m-%d")

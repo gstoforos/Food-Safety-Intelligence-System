@@ -1328,12 +1328,11 @@ def main() -> int:
                        f"status {cur!r}; fields verified against the source, "
                        f"status left unchanged]")
 
-            # Truncate the OLD notes, never the new stamp. The cap bounds cell
-            # size; dropping the provenance it was added to record defeats it.
-            _room = 1000 - len(tag) - 1
-            full_pending[idx]["Notes"] = (
-                (notes[:_room].rstrip() + " " + tag).strip()
-                if _room > 0 else tag[:1000])
+            # Append the stamp without cutting a bracket group in half, and
+            # without the 1,000-char cap that threw away half the provenance
+            # of every mature row: see pipeline/_notes.py (2026-11-30).
+            from pipeline._notes import append_stamp as _append_stamp
+            full_pending[idx]["Notes"] = _append_stamp(notes, tag)
 
     # Rejects → rejected_flags (index → reason)
     #
@@ -1411,9 +1410,11 @@ def main() -> int:
             _tag = (f"[url-guard {today_iso}: reviewer 2 tried to reject this "
                     f"row as {_why[:110]!r}; refused — {_ref[:160]} Left in "
                     f"Pending for a later run.]")
-            _room = 1000 - len(_tag) - 1
-            _row["Notes"] = ((_notes[:_room].rstrip() + " " + _tag).strip()
-                             if _room > 0 else _tag[:1000])
+            # Append the stamp without cutting a bracket group in half, and
+            # without the 1,000-char cap that threw away half the provenance
+            # of every mature row: see pipeline/_notes.py (2026-11-30).
+            from pipeline._notes import append_stamp as _append_stamp
+            _row["Notes"] = _append_stamp(_notes, _tag)
             continue
         rejected_flags[idx] = f"Review agent: {_why[:280]}"
 

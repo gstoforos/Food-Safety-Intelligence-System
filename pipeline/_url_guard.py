@@ -195,7 +195,15 @@ _AUTHORITY_HOSTS = (
     "inspection.canada.ca", "recalls-rappels.canada.ca", "food.gov.uk",
     "rappel.conso.gouv.fr", "agriculture.gouv.fr", "mattilsynet.no",
     "livsmedelsverket.se", "ruokavirasto.fi", "nvwa.nl", "favv-afsca.be",
-    "blv.admin.ch", "ages.at", "bvl.bund.de", "lebensmittelwarnung.de",
+    "blv.admin.ch", "recallswiss.admin.ch",  # CH portal (2026-11-30): 21
+                                             # PUBLISHED Recalls rows cite
+                                             # it; its absence here meant
+                                             # reject_refusal could not fire
+                                             # on Rejected[4370], a Migros
+                                             # foreign-material recall
+                                             # discarded 2026-11-16 on
+                                             # "Hazard is foreign material".
+    "ages.at", "bvl.bund.de", "lebensmittelwarnung.de",
     "gov.pl", "efet.gr", "salute.gov.it", "aesan.gob.es", "asae.gov.pt",
     "webgate.ec.europa.eu", "ec.europa.eu", "foodstandards.gov.au",
     "mpi.govt.nz", "sfa.gov.sg", "cfs.gov.hk", "mfds.go.kr",
@@ -363,17 +371,81 @@ def host_is_authority(url: str) -> bool:
 #: below it, only when the row already carries a URL on the authority's
 #: own domain, so a row with nothing to contradict the model is left
 #: alone.
-_IN_SCOPE_HAZARD_REASON = re.compile(
-    r"hazard\s+is\s+(?:a\s+|an\s+|the\s+)?"
+#:
+#: WIDENED 2026-11-30 — THE SAME DEFECT, ONE HAZARD FAMILY ALONG.
+#:
+#: The 2026-11-26 fix enumerated the hazard words it had seen reviewer 1
+#: reject on. An enumeration only ever covers the instances that were
+#: measured, and four days later reviewer 1 discarded a real recall on a
+#: hazard word that was not in it:
+#:
+#:   Weekly_Rejected[932]  CFIA, 2026-11-27, "Cold Grind brand Organic
+#:                         Turmeric Powder recalled due to non-permitted
+#:                         colour", reason "URL agent: Hazard is
+#:                         non-permitted color, not a microbial pathogen",
+#:                         URL recalls-rappels.canada.ca/en/alert-recall/
+#:                         cold-grind-...-recalled-due-non-permitted-colour
+#:
+#:   Recalls[196]          THE SAME PRODUCT AND UPC, PUBLISHED — CFIA
+#:                         RA-78452 of 2026-11-12, Pathogen 'Sudan I
+#:                         (unauthorised dye)'.
+#:
+#: Recalls[196] is the proof again: the register publishes this exact
+#: hazard on this exact product, and reviewer 1 used the hazard as the
+#: ground for throwing the follow-up recall away. An unapproved or
+#: unauthorised additive, colour or dye is named in the register's own
+#: scope rule (R6) alongside foreign material and heavy metals.
+#:
+#: Added here: unauthorised colour / dye / additive / substance, plain and
+#: plant toxins, pyrrolizidine alkaloids, and "metallic contaminant" (the
+#: CFS cadmium wording of 2026-10-21, Rejected[2588]).
+#:
+#: DELIBERATELY NOT ADDED: "undeclared additive". Six rows carry that
+#: reason and every one of them is a CBD oil for cats or dogs
+#: (Rejected[927], [928], [930], [931], [1008], [1009]) — PET FOOD, which
+#: this guard leaves to reviewer 1 by design. Matching the phrase would
+#: refuse six rejections that were right and park six out-of-scope rows in
+#: Pending for good. "Undeclared drug" was already in the list and stays.
+#: WIDENED AGAIN, SAME DAY: the reason does not always put the hazard
+#: after "hazard is". Two of the measured rows state the scope verdict
+#: first and the hazard after a "but":
+#:
+#:   Rejected[2210]  BLV, "Hazard is not a microbial pathogen, but a toxic
+#:                   substance (Pyrrolizidinalkaloiden)" — savory, a plant
+#:                   toxin, blv.admin.ch's own notice
+#:   Rejected[3432]  RappelConso fiche 24003, "The hazard is not a
+#:                   microbial pathogen, but a risk of toxin
+#:                   contamination" — dried morels
+#:
+#: So the hazard vocabulary is factored out and matched under BOTH shapes:
+#: "hazard is <HAZ>" and "not a microbial pathogen … <HAZ>" within the
+#: same sentence. The second shape is bounded to 60 characters and stops
+#: at a full stop so it cannot reach into an unrelated sentence, and it
+#: still matches nothing when no in-scope hazard word is present — which
+#: is why "but an undeclared additive", "but a defect in organoleptic
+#: quality" and "but a sale after the expiration date" all still pass
+#: through to reviewer 1 untouched.
+_IN_SCOPE_HAZARD_WORDS = (
     r"(?:foreign\s+(?:body|bodies|material|matter|object)"
     r"|physical\s+(?:hazard|contaminant)"
     r"|glass|metal|plastic|wood|stone|rubber"
     r"|mould|mold|fungal\s+growth"
     r"|pest|insect|rodent"
     r"|heavy\s+metal|lead|cadmium|mercury|arsenic"
+    r"|metallic\s+contaminant"
     r"|chemical\s+contaminant|pesticide\s+residue"
     r"|biotoxin|marine\s+biotoxin|mycotoxin|aflatoxin|histamine"
-    r"|glycoalkaloid|bisphenol|moah|undeclared\s+drug)",
+    r"|(?:plant\s+|natural\s+|toxic\s+)?toxins?\b"
+    r"|toxic\s+substance|pyrrolizidin\w*|alkaloids?\b"
+    r"|(?:non[- ]permitted|not\s+permitted|unauthorised|unauthorized"
+    r"|unapproved|non[- ]approved|illegal|prohibited)\s+"
+    r"(?:colou?r|dye|colouring|coloring|additive|substance|ingredient)"
+    r"|glycoalkaloid|bisphenol|moah|undeclared\s+drug)"
+)
+
+_IN_SCOPE_HAZARD_REASON = re.compile(
+    r"hazard\s+is\s+(?:a\s+|an\s+|the\s+)?" + _IN_SCOPE_HAZARD_WORDS
+    + r"|not\s+a\s+microbial\s+pathogen[^.]{0,60}?" + _IN_SCOPE_HAZARD_WORDS,
     re.I)
 
 

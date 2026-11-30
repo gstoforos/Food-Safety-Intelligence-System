@@ -72,12 +72,46 @@ except Exception:  # pragma: no cover
         return ""
 
 
+def _normalize_url_for_dedup(url: str) -> str:
+    """merge_master's normalizer, or a lower-cased fallback.
+
+    DIVERGENCE FOUND 2026-11-30. _dedup_key below carried the docstring
+    "Same logic as pipeline.merge_master._dedup_key" and was not: it keyed
+    on `raw_url.lower()` while merge_master keys on
+    _normalize_url_for_dedup(raw_url). Every normalisation that function
+    performs was therefore absent from the retry merge — http:// vs
+    https://, a leading www., a trailing slash, a utm_* query — so the
+    union kept both halves of a pair merge_master would have collapsed.
+    That is the exact production failure _normalize_url_for_dedup was
+    written for (a Tavily http://www.fsis.usda.gov/... row slipping past
+    the gate with the https:// version already in Recalls, audit
+    2026-05-06), re-opened on the one code path that runs whenever two bot
+    commits collide — which on 2026-11-30 was seven times in six hours.
+
+    Imported lazily: merge_master does not import this module, so there is
+    no cycle today, but a module-level import would create one the moment
+    it did.
+    """
+    try:
+        from pipeline.merge_master import (                  # noqa: WPS433
+            _normalize_url_for_dedup as _mm_norm)
+    except Exception:                                        # noqa: BLE001
+        s = str(url or "").strip().lower()
+        for pre in ("https://", "http://"):
+            if s.startswith(pre):
+                s = s[len(pre):]
+        if s.startswith("www."):
+            s = s[4:]
+        return s.split("#", 1)[0].rstrip("/")
+    return _mm_norm(str(url or ""))
+
+
 def _dedup_key(row: Dict[str, Any]) -> str:
     """Same logic as pipeline.merge_master._dedup_key."""
     raw_url = str(row.get("URL") or "").strip()
     if raw_url and not _identity_has_stable_id(raw_url):
         return _identity_content_key(row)
-    url = raw_url.lower()
+    url = _normalize_url_for_dedup(raw_url)
     if url:
         return url
     co = unicodedata.normalize("NFD", str(row.get("Company") or "")) \
@@ -328,6 +362,29 @@ def merge_xlsx_with_remote(
     _assert_no_shrink("Pending (pre-filter)", pen_remote, pen_ours,
                       pen_merged_raw, _dedup_key)
     pen_merged = [r for r in pen_merged_raw if _dedup_key(r) not in rec_keys]
+
+    # ── ONE ROW PER URL (morning fix 2026-11-30) ─────────────────────────
+    # THIS UNION IS WHERE THE DUPLICATE WAS MINTED. _merge_unique keys both
+    # sides with _dedup_key, and for a NO_STABLE_ID host that key is the
+    # CONTENT key, which contains Company. A "row-merged" retry that unions
+    # a copy of the sheet carrying the firm with one that does not therefore
+    # sees two keys and keeps both rows. Measured 2026-11-30 04:27 on the
+    # FSAI Card Factory candy-canes row; see
+    # pipeline/_url_identity.collapse_one_row_per_url.
+    #
+    # Folded AFTER _assert_no_shrink above, so the union invariant is still
+    # checked against the raw union and this fold cannot mask a lost row.
+    try:
+        from pipeline._url_identity import collapse_one_row_per_url
+        _pen_before = len(pen_merged)
+        pen_merged = collapse_one_row_per_url(pen_merged,
+                                              _normalize_url_for_dedup)
+        if len(pen_merged) != _pen_before:
+            print("  [xlsx_merge] Pending: folded %d duplicate row(s) "
+                  "sharing a URL" % (_pen_before - len(pen_merged)))
+    except Exception as exc:                                 # noqa: BLE001
+        print("  [xlsx_merge] one-row-per-URL fold skipped: %s: %s"
+              % (type(exc).__name__, str(exc)[:80]))
 
     # A row the REMOTE side archived must not come back (2026-10-02). On the
     # night of 2026-10-01 reviewer 1 archived three re-scraped rows whose

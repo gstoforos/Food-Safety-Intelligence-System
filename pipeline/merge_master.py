@@ -604,6 +604,12 @@ def _dedup_key(row: Dict[str, Any]) -> str:
 # more than 1 year older than Date's year, the promotion is rejected and
 # the row stays in Pending for manual review.
 
+# A details-table row label leaked into a firm-name value (FDA press pages:
+# "Brand Name(s) No Brand"). Anchored at the start; see _write_sheet.
+_FDA_FIELD_LABEL = re.compile(
+    r"^\s*(?:brand\s+name\(s\)|brand\s+names?|company\s+name)\s*[:\-–]?\s+",
+    re.IGNORECASE)
+
 # Date-extraction regex used at the promotion gate. Matches:
 #   "Oct. 19, 2018"   "March 29, 2018"   "2018-10-19"   "19 March 2018"
 _PROMOTION_OLD_DATE_RX = re.compile(
@@ -4038,6 +4044,24 @@ def _write_sheet(wb: Workbook,
         c.font = Font(bold=True)
         if header_fill is not None:
             c.fill = header_fill
+    # ── ONE ROW PER URL IN PENDING (morning fix 2026-11-30) ──────────────
+    # Reviewer 2 indexes the queue url_to_idx[url] = i, one slot per URL,
+    # so a second copy of a queued row is invisible to it for good. See
+    # pipeline/_url_identity.collapse_one_row_per_url for the measured pair
+    # and why a content-keyed host mints the second copy. Pending only:
+    # Recalls is an append-only register and is not folded here.
+    if sheet_name == "Pending":
+        try:
+            from pipeline._url_identity import collapse_one_row_per_url
+            _before = len(rows)
+            rows = collapse_one_row_per_url(rows, _normalize_url_for_dedup)
+            if len(rows) != _before:
+                log.warning("writer [Pending]: folded %d duplicate queued "
+                            "row(s) sharing a URL", _before - len(rows))
+        except Exception as exc:                             # noqa: BLE001
+            log.warning("one-row-per-URL fold skipped at writer: %s: %s",
+                        type(exc).__name__, str(exc)[:80])
+
     # ── THE EXTRACTOR'S EMPTY-IDENTIFIER TEMPLATE (2026-10-05) ───────────
     # See strip_empty_identifier_template above. Runs first so no later
     # guard has to reason about "(Recall ID: N/A)" trailing a hazard.
@@ -4210,6 +4234,25 @@ def _write_sheet(wb: Workbook,
     if _space_hits:
         log.info("Collapsed internal whitespace in %d firm-name cell(s) [%s]",
                  _space_hits, sheet_name)
+
+    # FDA press pages print a details table whose row LABEL ("Brand Name(s)",
+    # "Company Name:") was read into the value on 2026-11-23 — Brand
+    # "Brand Name(s) No Brand" for Prime Food Processing's dried herring,
+    # published and ranked #4 in the W48 briefing. A firm name never starts
+    # with its own field label, so the label is stripped here, at the writer.
+    _label_hits = 0
+    for _row in rows:
+        for _col in ("Company", "Brand"):
+            _v = _row.get(_col)
+            if not isinstance(_v, str) or not _v:
+                continue
+            _n = _FDA_FIELD_LABEL.sub("", _v, count=1).strip()
+            if _n and _n != _v:
+                _row[_col] = _n
+                _label_hits += 1
+    if _label_hits:
+        log.info("Stripped a leaked field label from %d firm-name cell(s) [%s]",
+                 _label_hits, sheet_name)
 
     # Transcription artifacts — every sheet, every text column.
     _artifact_hits = 0

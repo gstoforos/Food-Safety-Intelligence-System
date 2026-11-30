@@ -469,8 +469,35 @@ _AGENCY_SUBJECT_COMPANY = re.compile(
 #: Case-SENSITIVE on purpose: a split leaves the word as the headline wrote
 #: it mid-sentence (lower case), while a real multi-item product list opens
 #: with a capital ("With fresh cheese 140g; ktipiti 175g …").
+#:
+#: WIDENED 2026-11-30 — THE SAME HOLE, ONE CONNECTIVE ALONG.
+#:
+#: The MPI headline "Specialist toddler milk recalled due to the presence
+#: of cereulide" cuts at "recalled" into
+#:
+#:     Company = Brand = 'Specialist toddler milk'   (a FOOD, not a firm)
+#:     Product          = 'due to the presence of ...'
+#:
+#: and "due" was in no list, so _split_is_a_headline returned False and the
+#: bad cut was kept. The morning pass of 2026-11-28 repaired that row by
+#: hand into Recalls[7] (Nestlé New Zealand Limited / Alfamino Junior 1+
+#: Years, cereulide, 2026-11-27) — and the DDGS gap-finder minted the
+#: identical garbage row again at 2026-11-30T00:11:43Z, because the
+#: extractor was never fixed. Two mintings of one defect is the measurement.
+#:
+#: Added: the connectives that open a headline's PREDICATE rather than name
+#: a food — due, owing, because, over, amid, following, as, linked,
+#: possibly, potentially, suspected, pending — plus the recall verbs
+#: themselves (recalled/withdrawn/removed), which only ever appear at the
+#: head of a product field when the cut landed in the wrong place.
+#:
+#: Measured over the 2026-11-30 workbook: this fires on the one Pending row
+#: that carries the defect and on no published Product in Recalls.
 _FUNCTION_WORD_PRODUCT = re.compile(
-    r"^(for|of|in|on|at|to|by|with|and|that|which|after|from|containing)\b")
+    r"^(for|of|in|on|at|to|by|with|and|that|which|after|from|containing"
+    r"|due|owing|because|over|amid|amidst|following|as|linked"
+    r"|possibly|potentially|suspected|pending"
+    r"|recalled|recalls|withdrawn|withdraws|removed|removes)\b")
 
 
 def _split_is_a_headline(company: str, product: str) -> bool:
