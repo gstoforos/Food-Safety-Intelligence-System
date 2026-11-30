@@ -262,7 +262,14 @@ def supersede_archived_copies(xlsx_path, promoted_urls) -> int:
                 m in low for m in ("reject", "refus", "out of scope",
                                    "out_of_scope", "not a food", "fabricat",
                                    "allergen", "labelling", "labeling",
-                                   "upheld", "superseded"))
+                                   "upheld", "superseded",
+                                   # 2026-11-30: an operator removal is a
+                                   # verdict. The ANSA (MD) row removed by
+                                   # review 2026-11-29d was stamped "records
+                                   # NO reason" because its reason said
+                                   # "removed from Recalls", not "rejected".
+                                   "removed from recalls", "un-published",
+                                   "not established"))
             if not (_is_refusal or _field_empty or _no_verdict
                     or any(d in low for d in SUPERSEDE_IF)):
                 continue

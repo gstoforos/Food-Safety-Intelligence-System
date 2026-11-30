@@ -1,0 +1,164 @@
+{
+  "schema": 1,
+  "agent": "nightly-operator",
+  "generated_utc": "20261130T202500Z",
+  "proposals": [
+    {
+      "action": "enrich",
+      "target": {
+        "url": "https://rappel.conso.gouv.fr/fiche-rappel/24208/interne"
+      },
+      "changes": {
+        "Company": "Carrefour France",
+        "Product": "Salers AOP cheese (Filière Qualité Carrefour), sold cut to order at the cheese counter, sold 03/11/2026 to 27/11/2026",
+        "Reason": "Presence of Listeria monocytogenes"
+      },
+      "reason": "Product was the French fiche wording and Reason carried a French accent ('listéria'); Company repeated the brand. Read on fiche 24208 tonight.",
+      "evidence": [
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24208/interne",
+          "quote": "Salers AOP FQC - vendu au rayon fromagerie à la coupe",
+          "retrieved_utc": "2026-11-30T20:25:00Z"
+        },
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24208/interne",
+          "quote": "Présence de Listéria Monocytogenes",
+          "retrieved_utc": "2026-11-30T20:25:00Z"
+        }
+      ],
+      "confidence": 0.95,
+      "agent": "nightly-operator"
+    },
+    {
+      "action": "enrich",
+      "target": {
+        "url": "https://rappel.conso.gouv.fr/fiche-rappel/24194/interne"
+      },
+      "changes": {
+        "Product": "Pumpkin soup (soupe courge), 750 ml glass bottle, lot S1020426, GTIN 3760020050429, best before 02/04/2029",
+        "Reason": "Presence of a foreign body (metal fragment)"
+      },
+      "reason": "Product and Reason were French. Read on fiche 24194 tonight.",
+      "evidence": [
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24194/interne",
+          "quote": "Soupe courge Lot S1020426",
+          "retrieved_utc": "2026-11-30T20:25:00Z"
+        },
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24194/interne",
+          "quote": "Présence d'un corps étranger (fragment métallique)",
+          "retrieved_utc": "2026-11-30T20:25:00Z"
+        }
+      ],
+      "confidence": 0.95,
+      "agent": "nightly-operator"
+    },
+    {
+      "action": "enrich",
+      "target": {
+        "url": "https://rappel.conso.gouv.fr/fiche-rappel/24122/interne"
+      },
+      "changes": {
+        "Product": "Perfetto Moka Nocciola and Multipack Perfetto Moka Nocciola, lots BD161B (best before 10/06/2027) and BD160B (best before 09/06/2027), GTIN 8006363031677 and 8006363032599",
+        "Reason": "Ochratoxin A levels above the authorised regulatory limits"
+      },
+      "reason": "Reason was French and Product carried no lot. Read on fiche 24122 tonight.",
+      "evidence": [
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24122/interne",
+          "quote": "Perfetto Moka Nocciola - Multipack Perfetto Moka Nocciola",
+          "retrieved_utc": "2026-11-30T20:25:00Z"
+        },
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24122/interne",
+          "quote": "Teneurs en ochratoxine A supérieures aux limites réglementaires autorisées.",
+          "retrieved_utc": "2026-11-30T20:25:00Z"
+        }
+      ],
+      "confidence": 0.95,
+      "agent": "nightly-operator"
+    },
+    {
+      "action": "enrich",
+      "target": {
+        "url": "https://rappel.conso.gouv.fr/fiche-rappel/24212/interne"
+      },
+      "changes": {
+        "Product": "Marinated pork spider steak (araignée de porc marinée), unpackaged, sold at the traditional counter 18/11/2026 to 20/11/2026"
+      },
+      "reason": "Product was French. Read on fiche 24212 tonight.",
+      "evidence": [
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24212/interne",
+          "quote": "Araignée de porc marinée vendu au rayon traditionnel",
+          "retrieved_utc": "2026-11-30T20:25:00Z"
+        }
+      ],
+      "confidence": 0.95,
+      "agent": "nightly-operator"
+    },
+    {
+      "action": "enrich",
+      "target": {
+        "url": "https://rappel.conso.gouv.fr/fiche-rappel/24200/interne"
+      },
+      "changes": {
+        "Product": "Organic Fairtrade cocoa powder, 125 g sachet, lots L4905PA2512, L4904PA2512 and L0060PA2601, GTIN 5600872803669",
+        "Reason": "Presence of ochratoxin above the regulatory limit"
+      },
+      "reason": "Product and Reason were French. Read on fiche 24200 tonight.",
+      "evidence": [
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24200/interne",
+          "quote": "Cacao en poudre FAIRTRADE Bio 125g",
+          "retrieved_utc": "2026-11-30T20:25:00Z"
+        },
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24200/interne",
+          "quote": "Présence d'ochratoxine à un seuil supérieur à la réglementation",
+          "retrieved_utc": "2026-11-30T20:25:00Z"
+        }
+      ],
+      "confidence": 0.95,
+      "agent": "nightly-operator"
+    },
+    {
+      "action": "enrich",
+      "target": {
+        "url": "https://rappel.conso.gouv.fr/fiche-rappel/24215/interne"
+      },
+      "changes": {
+        "Company": "Saint Jean (for Intermarché)",
+        "Product": "Goat cheese ravioles, 240 g tray, lot 63130348, GTIN 3250391631513, use by 04/12/2026",
+        "Reason": "Presence of Listeria monocytogenes <10 cfu/g"
+      },
+      "reason": "Product was French, Reason carried the French unit 'ufc/gr', Company repeated the brand. Read on fiche 24215 tonight.",
+      "evidence": [
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24215/interne",
+          "quote": "Ravioles au chevre barquette 240 gr",
+          "retrieved_utc": "2026-11-30T20:25:00Z"
+        },
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24215/interne",
+          "quote": "Présence de listeria Monocytogenes <10 ufc/gr",
+          "retrieved_utc": "2026-11-30T20:25:00Z"
+        }
+      ],
+      "confidence": 0.95,
+      "agent": "nightly-operator"
+    }
+  ]
+}
