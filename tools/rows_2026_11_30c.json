@@ -1,0 +1,58 @@
+[
+  {
+    "Date": "2026-11-27",
+    "Source": "RappelConso (FR)",
+    "Company": "COCA-COLA EUROPEAN PARTNERS FRANCE",
+    "Brand": "Fuze Tea",
+    "Product": "Fuze Tea Peach, soft drink with black tea extract, peach flavor, with sugar and sweetener, 1.25 L bottle (pack of 6), bottle codes 207388 or 207389, GTIN 05449000232250, best before 31/08/2027, sold 18/08/2026 to 19/10/2026",
+    "Pathogen": "Chlorate",
+    "Reason": "Chlorate content not compliant with quality standards",
+    "Class": "Recall",
+    "Country": "France",
+    "Outbreak": 0,
+    "URL": "https://rappel.conso.gouv.fr/fiche-rappel/24199/interne",
+    "Notes": "Added by operator review 2026-11-30 (George approved; found but rejected in Weekly_Rejected as 'Pathogen is empty' — a chemical contaminant carries no pathogen). Read on RappelConso fiche 24199, réf. 2026-11-0204 version 1, dated 27/11/2026: marque \"Fuze Tea Pêche\"; \"Bouteille 1l25 Boisson rafraîchissante à l'extrait de thé noir, saveur pêche, avec sucre et édulcorant.\"; \"Bouteille 1l25 x6 code présent sur la bouteille : 207388 ou 207389\"; GTIN \"05449000232250\"; \"Date de durabilité minimale 31/08/2027\"; \"Du 18/08/2026 au 19/10/2026\"; France entière; distributors Auchan, Leclerc, Carrefour, Casino, Intermarché, Metro, Monoprix, Netto, System U and others; motif \"Teneur en chlorate non conforme aux standards de Qualité\"; risques \"Autre risque\"; volontaire; source \"COCA-COLA EUROPEAN PARTNERS FRANCE\". [original product: Bouteille 1l25 Boisson rafraîchissante à l'extrait de thé noir, saveur pêche, avec sucre et édulcorant] [original reason: Teneur en chlorate non conforme aux standards de Qualité]"
+  },
+  {
+    "Date": "2026-11-19",
+    "Source": "FSAI (IE)",
+    "Company": "Card Factory",
+    "Brand": "Card Factory",
+    "Product": "Candy Canes, 144 g, batch M01S06072601, best before 06/06/2028, country of origin China, sold in Card Factory stores 02/11/2026 to 06/11/2026",
+    "Pathogen": "Foreign material (metal)",
+    "Reason": "Batch may contain pieces of metal; retailers to remove the batch from sale, consumers not to eat it",
+    "Class": "Recall",
+    "Country": "Ireland",
+    "Outbreak": 0,
+    "URL": "https://www.fsai.ie/news-and-alerts/food-alerts/recall-of-a-batch-of-card-factory-candy-canes",
+    "Notes": "Added by operator review 2026-11-30 (George approved a separate Irish row beside the published UK FSA-PRIN-53-2026 row). Read on the FSAI's own alert 2026.69, dated Thursday, 19 November 2026, \"For Action\": \"Recall of a batch of Candy Canes due to the possible presence of metal pieces\"; product \"Candy Canes\", pack size \"144g\", batch code \"M01S06072601\", best before \"06/06/2028\", country of origin China; sold in Card Factory stores 02/11/2026 to 06/11/2026; \"Retailers are requested to remove the implicated batch from sale.\"; \"Consumers are advised not to eat the implicated batch.\" The FSAI notice makes no reference to the UK FSA alert."
+  },
+  {
+    "Date": "2026-11-05",
+    "Source": "RappelConso (FR)",
+    "Company": "K 2 M PROMOCASH",
+    "Brand": "Champibon",
+    "Product": "Dried morel mushrooms, 400 g, GTIN 3760201600023, lot 262306, use by 01/12/2029, sold at Promocash 23/06/2026 to 03/11/2026",
+    "Pathogen": "Mushroom toxins (morels, suspected)",
+    "Reason": "Probable contamination of a lot of morels by a toxin that may cause food poisoning: diarrhea and/or vomiting within hours of consumption, in rare cases severe dehydration",
+    "Class": "Recall",
+    "Country": "France",
+    "Outbreak": 0,
+    "URL": "https://rappel.conso.gouv.fr/fiche-rappel/24016/interne",
+    "Notes": "Added by operator review 2026-11-30 (George approved recovery; outbreak flag stays 0 until a link to cases is confirmed, per his ruling of 2026-11-19; fiche 24047, the same lot re-published 09/11/2026, stays archived as he ruled). Read on RappelConso fiche 24016, réf. 2026-11-0035 version 1, dated 05/11/2026: marque \"CHAMPIBON\"; \"CHAMPIGNONS MORILLES SECHEES\"; GTIN \"3760201600023\"; lot \"262306\"; \"Date limite de consommation 01/12/2029\"; \"400g\"; \"Du 23/06/2026 au 03/11/2026\"; distributeur \"Promocash\", France entière; motif \"probable contamination d'un lot de morilles par une toxine susceptible d'être à l'origine d'intoxication alimentaire\"; \"symptômes indésirables de type diarrhées et/ou vomissements dans les heures qui suivent sa consommation\" \"pouvant, dans de rares cas, entraîner une déshydratation sévère\"; volontaire; source \"K 2 M PROMOCASH\". Fiches 24003 and 24012 (60 g, GTIN 3760201609743) could not be opened on 2026-11-30 and are not claimed. [original product: CHAMPIGNONS MORILLES SECHEES] [original reason: probable contamination d'un lot de morilles par une toxine susceptible d'être à l'origine d'intoxication alimentaire]"
+  },
+  {
+    "Date": "2026-10-21",
+    "Source": "CFS (HK)",
+    "Company": "Importer not named on the notice",
+    "Brand": "—",
+    "Product": "Crab, imported from the Philippines (import-level sample)",
+    "Pathogen": "Cadmium (heavy metal)",
+    "Reason": "Cadmium detected at 4.12 ppm against the legal limit of 2 ppm; the importer was instructed to stop sale and remove the affected product from shelves",
+    "Class": "Recall",
+    "Country": "Hong Kong",
+    "Outbreak": 0,
+    "URL": "https://www.cfs.gov.hk/english/press/20261021_12682.html",
+    "Notes": "Added by operator review 2026-11-30 (George approved recovery; archived earlier with no reason recorded). Read on the CFS's own press release of 21 October 2026, \"Excessive cadmium found in imported crab sample\": import-level sample under the routine Food Surveillance Programme; origin the Philippines; cadmium 4.12 ppm against a legal limit of 2 ppm; the importer was told to stop sales and remove the affected product from shelves; CFS tracing source and distribution. The importer is not named. The later CFS release of 19 November 2026 (5.6 ppm) is NOT added: that batch \"has not entered the market\", so no market action was taken."
+  }
+]

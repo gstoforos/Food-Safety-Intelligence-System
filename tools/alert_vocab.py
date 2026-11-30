@@ -248,6 +248,13 @@ PATHOGEN: dict[str, list[str]] = {
                                         "acetamiprid", "procymidone",
                                         "tolfenpyrad"],  # 6
     "Industrial chemical contaminant": ["pfoa", "pfas", "dioxin",
+                                        # 2026-11-30: RappelConso 24199,
+                                        # Fuze Tea Peach, "Teneur en
+                                        # chlorate non conforme" — the
+                                        # publish gate has admitted
+                                        # chlorate/perchlorate all along;
+                                        # no alert term reached it.
+                                        "chlorate",
                                         "ethylene oxide", "mineral oil",
                                         "moah", "mosh", "acrylamide",
                                         "melamine", "chemical hazard",

@@ -1,0 +1,72 @@
+[
+  {
+    "Date": "2026-11-27",
+    "Source": "CFIA",
+    "Company": "Nature's Emporium",
+    "Brand": "Cold Grind",
+    "Product": "Organic Turmeric Powder, 50 g (UPC 6 28110 34220 1); the notice prints \"none\" under Codes",
+    "Pathogen": "Sudan I (unauthorised dye)",
+    "Reason": "Non-permitted colour; CFIA issue type \"Food - Chemical\", Class 2, distributed in Ontario",
+    "Class": "Class 2",
+    "Country": "Canada",
+    "Outbreak": 0,
+    "URL": "https://recalls-rappels.canada.ca/en/alert-recall/cold-grind-brand-organic-turmeric-powder-recalled-due-non-permitted-colour",
+    "Notes": "RECOVERED FROM A WRONG REVIEWER-1 REJECTION, not newly found by a search. The row sat in Weekly_Rejected (row 932, dated 2026-11-27) with CFIA'S OWN PER-RECALL URL already on it, archived as \"URL agent: Hazard is non-permitted color, not a microbial pathogen\". An unapproved or unauthorised colour is in scope for this register on the same footing as foreign material and heavy metals, and the register already PUBLISHES this exact hazard on this exact product: Recalls row 196 carries CFIA RA-78452 of 2026-11-12, same brand, same 50 g size, same UPC, Pathogen 'Sudan I (unauthorised dye)'. The guard that is meant to catch a wrong reviewer-1 rejection enumerated hazard words and had no colour, dye or additive form in it; that is fixed in pipeline/_url_guard.py today and pinned by tests/test_morning_fix_2026_11_30.py. READ TODAY ON THE CFIA NOTICE ITSELF: headline \"Cold Grind brand Organic Turmeric Powder recalled due to non-permitted colour\"; identification number RA-83022 (CFIA ID 17678); \"Alert / recall type: Notification\"; Class 2; Issue \"Food - Chemical\"; category \"Food - Herbs and spices\"; \"Recalling firm: Nature's Emporium\"; affected-products table Brand \"Cold Grind\", Product \"Organic Turmeric Powder\", Size \"50 g\", UPC \"6 28110 34220 1\", Codes \"none\"; distribution \"Ontario\"; \"Do not use, sell, serve or distribute the affected product\"; audience Retail; original published date 2026-11-27, recall date 2026-11-26, last updated 2026-11-27. The notice reports no illnesses. THE DYE IS NOT NAMED ON RA-83022 and is not inferred from the hazard text: \"Sudan I\" was read today on CFIA RA-78452, the notice RA-83022 links under \"Related recalls and alerts\" for the same brand, product and UPC, whose Issue section reads \"due to non-permitted colour Sudan I\" and which states \"There have been no reported illnesses associated with the consumption of this product.\" RA-83022 is a SEPARATE regulatory action, not an update of RA-78452: a different identification number, a different alert type (Notification vs Food safety warning), a recall class where the warning had none, a named recalling firm where the warning named none, and Ontario distribution where the warning printed none. RA-78452 carries no link back to RA-83022."
+  },
+  {
+    "Date": "2026-11-30",
+    "Source": "CAA (JP)",
+    "Company": "Bonpex Japan",
+    "Brand": "—",
+    "Product": "Fried flour confectionery (abura-gashi): \"Bilu TOP PIZZA\"; sold at food shops catering to Brazilian customers",
+    "Pathogen": "Unapproved food additive (TBHQ)",
+    "Reason": "Imported and sold a product containing tert-butylhydroquinone (TBHQ), an additive not listed in Appended Table 1 of the Enforcement Regulations of the Food Sanitation Act",
+    "Class": "Recall",
+    "Country": "Japan",
+    "Outbreak": 0,
+    "URL": "https://www.recall.caa.go.jp/result/detail.php?rcl=00000036209&screenkbn=01",
+    "Notes": "Found by the morning fix pass 2026-11-30 missed-recall sweep of the Japan Consumer Affairs Agency food recall database (https://www.recall.caa.go.jp/result/index.php?screenkbn=01&category=1, page 1, sorted by keisaibi descending), which this morning carried FIVE notices with keisaibi (publication date) 2026/11/30 — rcl 36209 to 36213 — while the newest CAA (JP) row in the register was rcl 36201 of 2026-11-26. Absent from all five sheets: searched by URL, by rcl number, by company and by a distinctive product word across Recalls, Pending, Weekly_Review, Weekly_Rejected and Rejected. Date is the listing's keisaibi 2026/11/30, which is this register's established convention for a CAA row (see the Koyo squid and Beniya Shoji shirasu rows of 2026-11-24); the taio-kaishibi printed on the detail page is recorded below instead of being used as the Date. rcl 36211 of the same five is NOT taken: its reason is a best-before misprint (賞味期限の誤表示), which is labelling and out of scope. The CAA detail page prints no business, lot, batch, best-before or manufacture field for any of these rows and none is claimed here. READ TODAY ON THE CAA DETAIL PAGE AT THE URL ON THIS ROW: heading 「ボンペックスジャパン「油菓子：Bilu TOP PIZZA」（ブラジル人向け食品店で販売） - 返金/回收」; 商品名 「油菓子 / Bilu TOP PIZZA」; 回収理由 「食品衛生法施行規則別表第1に記載のないtert-ブチルヒドロキノン（TBHQ）を含む製品を輸入販売」; 対応開始日 2026年11月20日; reference p=RCL202603069 in the page's 参照情報 link. The page states no illness, injury or complaint. CAA PUBLISHES NO LATIN-SCRIPT COMPANY NAME on this page: the only Latin text is the product name \"Bilu TOP PIZZA\" and the abbreviation \"TBHQ\". Company is the katakana rendered to its evident Latin form, the way this register rendered ローヤルチョコ as \"Royal Choco\" on 2026-11-24. Pathogen follows the register's existing 'Unapproved food additive (…)' form, as used on the two Mattilsynet Monster Energy rows of 2026-11-26 and 2026-11-27. [original company: ボンペックスジャパン] [original product: 油菓子：Bilu TOP PIZZA] [original Reason (ja): \"食品衛生法施行規則別表第1に記載のないtert-ブチルヒドロキノン（TBHQ）を含む製品を輸入販売\"]"
+  },
+  {
+    "Date": "2026-11-30",
+    "Source": "CAA (JP)",
+    "Company": "Choko Shoyu Miso",
+    "Brand": "—",
+    "Product": "Rice-and-barley blended miso (kome-mugi awase miso), 880 g cup",
+    "Pathogen": "Foreign material (pest)",
+    "Reason": "Possible contamination with rice weevils (kokuzomushi)",
+    "Class": "Recall",
+    "Country": "Japan",
+    "Outbreak": 0,
+    "URL": "https://www.recall.caa.go.jp/result/detail.php?rcl=00000036210&screenkbn=01",
+    "Notes": "Found by the morning fix pass 2026-11-30 missed-recall sweep of the Japan Consumer Affairs Agency food recall database (https://www.recall.caa.go.jp/result/index.php?screenkbn=01&category=1, page 1, sorted by keisaibi descending), which this morning carried FIVE notices with keisaibi (publication date) 2026/11/30 — rcl 36209 to 36213 — while the newest CAA (JP) row in the register was rcl 36201 of 2026-11-26. Absent from all five sheets: searched by URL, by rcl number, by company and by a distinctive product word across Recalls, Pending, Weekly_Review, Weekly_Rejected and Rejected. Date is the listing's keisaibi 2026/11/30, which is this register's established convention for a CAA row (see the Koyo squid and Beniya Shoji shirasu rows of 2026-11-24); the taio-kaishibi printed on the detail page is recorded below instead of being used as the Date. rcl 36211 of the same five is NOT taken: its reason is a best-before misprint (賞味期限の誤表示), which is labelling and out of scope. The CAA detail page prints no business, lot, batch, best-before or manufacture field for any of these rows and none is claimed here. READ TODAY ON THE CAA DETAIL PAGE AT THE URL ON THIS ROW: heading 「長工醤油味噌「米麦あわせみそ880gカップ」 - 交換/返金」; 商品名 「米麦あわせみそ880gカップ」; 回収理由 「コクゾウムシが混入しているおそれ」; 対応開始日 2026年11月27日; reference p=RCL202603101. The page states no illness, injury or complaint. The only size printed is the 880 g inside the product name. CAA PUBLISHES NO LATIN-SCRIPT COMPANY NAME on this page; Company is the standard romanization of 長工醤油味噌, as this register did for 紅屋商事 (\"Beniya Shoji\") and 村田園芸 (\"Murata Engei\"). コクゾウムシ is the rice weevil (Sitophilus zeamais); the Pathogen is the register's existing 'Foreign material (pest)' label, which eight published rows already carry, and the Reason names the insect the notice names without adding a species the notice does not print. [original company: 長工醤油味噌] [original product: 米麦あわせみそ880gカップ] [original Reason (ja): \"コクゾウムシが混入しているおそれ\"]"
+  },
+  {
+    "Date": "2026-11-30",
+    "Source": "CAA (JP)",
+    "Company": "Utsumi Suisan",
+    "Brand": "—",
+    "Product": "Raw oysters (for raw consumption); sold at Oichi and Chubu Suisan",
+    "Pathogen": "Escherichia coli (generic)",
+    "Reason": "Escherichia coli detected at 490 per 100 g against the standard of 230 per 100 g or less",
+    "Class": "Recall",
+    "Country": "Japan",
+    "Outbreak": 0,
+    "URL": "https://www.recall.caa.go.jp/result/detail.php?rcl=00000036212&screenkbn=01",
+    "Notes": "Found by the morning fix pass 2026-11-30 missed-recall sweep of the Japan Consumer Affairs Agency food recall database (https://www.recall.caa.go.jp/result/index.php?screenkbn=01&category=1, page 1, sorted by keisaibi descending), which this morning carried FIVE notices with keisaibi (publication date) 2026/11/30 — rcl 36209 to 36213 — while the newest CAA (JP) row in the register was rcl 36201 of 2026-11-26. Absent from all five sheets: searched by URL, by rcl number, by company and by a distinctive product word across Recalls, Pending, Weekly_Review, Weekly_Rejected and Rejected. Date is the listing's keisaibi 2026/11/30, which is this register's established convention for a CAA row (see the Koyo squid and Beniya Shoji shirasu rows of 2026-11-24); the taio-kaishibi printed on the detail page is recorded below instead of being used as the Date. rcl 36211 of the same five is NOT taken: its reason is a best-before misprint (賞味期限の誤表示), which is labelling and out of scope. The CAA detail page prints no business, lot, batch, best-before or manufacture field for any of these rows and none is claimed here. READ TODAY ON THE CAA DETAIL PAGE AT THE URL ON THIS ROW: heading 「ウツミ水産「生かき（生食用）」（おいち、中部水産で販売） - 回収」; 商品名 「生かき（生食用）」; 回収理由 「大腸菌（E.coli）490/100gを検出（基準値：230/100g以下）」; 対応開始日 2026年11月26日; reference p=RCL202603099. The page gives a test result only and states no illness, injury or complaint. CAA PUBLISHES NO LATIN-SCRIPT COMPANY NAME on this page; Company is the standard romanization of ウツミ水産, and おいち / 中部水産 are the two selling outlets the heading names, romanized the same way. THE NOTICE NAMES NO SEROTYPE AND NONE IS INVENTED: it reports 大腸菌（E.coli） as an indicator organism over Japan's hygiene standard for oysters eaten raw, so the Pathogen is the register's existing generic label and not a STEC form. [original company: ウツミ水産] [original product: 生かき（生食用）] [original Reason (ja): \"大腸菌（E.coli）490/100gを検出（基準値：230/100g以下）\"]"
+  },
+  {
+    "Date": "2026-11-30",
+    "Source": "CAA (JP)",
+    "Company": "IH Meat Solution",
+    "Brand": "—",
+    "Product": "A26 stick steak with cheese (formed meat), 300 g and 750 g",
+    "Pathogen": "Foreign material (plastic)",
+    "Reason": "Foreign matter (vinyl) mixed into the product",
+    "Class": "Recall",
+    "Country": "Japan",
+    "Outbreak": 0,
+    "URL": "https://www.recall.caa.go.jp/result/detail.php?rcl=00000036213&screenkbn=01",
+    "Notes": "Found by the morning fix pass 2026-11-30 missed-recall sweep of the Japan Consumer Affairs Agency food recall database (https://www.recall.caa.go.jp/result/index.php?screenkbn=01&category=1, page 1, sorted by keisaibi descending), which this morning carried FIVE notices with keisaibi (publication date) 2026/11/30 — rcl 36209 to 36213 — while the newest CAA (JP) row in the register was rcl 36201 of 2026-11-26. Absent from all five sheets: searched by URL, by rcl number, by company and by a distinctive product word across Recalls, Pending, Weekly_Review, Weekly_Rejected and Rejected. Date is the listing's keisaibi 2026/11/30, which is this register's established convention for a CAA row (see the Koyo squid and Beniya Shoji shirasu rows of 2026-11-24); the taio-kaishibi printed on the detail page is recorded below instead of being used as the Date. rcl 36211 of the same five is NOT taken: its reason is a best-before misprint (賞味期限の誤表示), which is labelling and out of scope. The CAA detail page prints no business, lot, batch, best-before or manufacture field for any of these rows and none is claimed here. READ TODAY ON THE CAA DETAIL PAGE AT THE URL ON THIS ROW: heading 「IHミートソリューション「A26スティックステーキ チーズ入り(成型肉）300g、750g」 - 返金/回收」; 商品名 「A26スティックステーキ チーズ入り(成型肉）300g、750g」; 回収理由 「異物（ビニール）混入」; 対応開始日 2026年11月24日; reference p=RCL202603095. The page states no illness, injury or complaint. The only sizes printed are the 300 g and 750 g inside the product name. The \"IH\" and \"A26\" are Latin on the page as written; ミートソリューション is katakana for \"Meat Solution\" and is rendered as such. ビニール is Japanese for plastic film, so the Pathogen is the register's existing 'Foreign material (plastic)' label, as on the Koyo squid row of 2026-11-24; the Reason keeps the notice's own word. [original company: IHミートソリューション] [original product: A26スティックステーキ チーズ入り(成型肉）300g、750g] [original Reason (ja): \"異物（ビニール）混入\"]"
+  }
+]
