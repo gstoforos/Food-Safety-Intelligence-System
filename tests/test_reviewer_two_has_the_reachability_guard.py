@@ -79,8 +79,11 @@ class TestTheGuardIsWiredIn:
 
     def test_the_refusal_is_written_into_notes(self):
         assert "reviewer 2 tried to reject this" in AGENT2
-        assert "_room = 1000 - len(_tag) - 1" in AGENT2, (
+        # 2026-11-30: `_room = 1000 - len(_tag) - 1` → _notes.append_stamp.
+        assert ("from pipeline._notes import append_stamp as _append_stamp"
+                in AGENT2), (
             "same truncation rule as every other stamp")
+        assert "_append_stamp(_notes, _tag)" in AGENT2
 
     def test_there_is_a_failsafe_when_the_guard_module_is_missing(self):
         """Both reviewers are written to disk from their own heredoc, so the

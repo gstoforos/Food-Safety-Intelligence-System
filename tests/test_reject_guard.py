@@ -348,9 +348,17 @@ def test_the_escalation_does_not_invent_a_pathogen():
 
 def test_the_refusal_is_written_into_notes():
     assert "[url-guard {today}: reviewer 1 tried to reject" in AGENT
-    assert "_room = 1000 - len(tag) - 1" in AGENT, (
+    # 2026-11-30: the hand-rolled `_room = 1000 - len(tag) - 1` slice is
+    # replaced by pipeline/_notes.append_stamp, which keeps the invariant
+    # this assertion was written for (the stamp is never shortened) and
+    # adds two the slice did not have: the cap is no longer thirty times
+    # smaller than an .xlsx cell, and a truncation can no longer land
+    # inside a "[...]" group. Pinned behaviourally in
+    # tests/test_morning_fix_2026_11_30.py.
+    assert "from pipeline._notes import append_stamp as _append_stamp" in AGENT, (
         "same truncation rule as every other stamp — reserve room for the "
         "tag rather than appending and cutting it off")
+    assert "_append_stamp(note, tag)" in AGENT
 
 
 def test_there_is_a_failsafe_when_the_guard_module_is_missing():

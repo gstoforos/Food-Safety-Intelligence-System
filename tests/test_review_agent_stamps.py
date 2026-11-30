@@ -72,10 +72,14 @@ def test_plain_pending_is_still_not_an_advancing_status():
 
 def test_the_truncation_cannot_eat_the_stamp():
     """Truncate the OLD notes, never the tag that was just added."""
-    assert "_room = 1000 - len(tag)" in BLOCK, (
+    # 2026-11-30: `_room = 1000 - len(tag) - 1` → _notes.append_stamp.
+    # Same invariant, enforced in one place for all three reviewer call
+    # sites instead of copied into each; see
+    # tests/test_morning_fix_2026_11_30.py for the behaviour.
+    assert "from pipeline._notes import append_stamp as _append_stamp" in BLOCK, (
         "the stamp must be appended with room reserved for it; the old code "
         "did (notes + tag)[:1000], which drops the stamp on a long row")
-    assert "notes[:_room]" in BLOCK
+    assert "_append_stamp(notes, tag)" in BLOCK
 
 
 # --------------------------------------------------------------------------
