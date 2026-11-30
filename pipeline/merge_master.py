@@ -3279,6 +3279,30 @@ def promote_approved(
                     str(clean.get("URL", ""))[:90])
                 _repromote_ok = False
 
+            # ── OPERATOR-REMOVAL VETO (2026-11-30) ──────────────────────────
+            # A row an operator REMOVED FROM RECALLS after reading the page
+            # is not a field defect, and only the operator's own SUPERSEDED
+            # marker (the fourth exception) may re-open it.
+            #
+            # THE ROW THAT FOUND IT. ANSA (MD) "Swordfish", removed by review
+            # 2026-11-29d because the cited notice is two screenshot images
+            # and nothing on the row was read from it. The next day's promote
+            # re-published it unchanged: load_rejected_urls folds the archive
+            # row's Notes into the description, and those Notes still carried
+            # the row's own earlier "[re-promotion allowed ... No matching
+            # hazard category ...]" stamp, which REPAIRABLE_DEFECTS matched.
+            # Same shape as the duplicate veto above: a stale phrase in Notes
+            # outvoting the verdict written next to it.
+            if (_repromote_ok and _repromote_kind != "superseded"
+                    and any(m in _prior_reason.lower() for m in (
+                        "removed from recalls", "un-published by",
+                        "published copy was removed"))):
+                log.warning(
+                    "re-promotion VETOED %s — an operator removed this row "
+                    "from Recalls and has not superseded that verdict",
+                    str(clean.get("URL", ""))[:90])
+                _repromote_ok = False
+
             if _repromote_ok:
                 # Each exception tells a different story. The log and the
                 # Notes stamp must say WHICH one fired, or the sheet records a
