@@ -1,0 +1,169 @@
+{
+  "schema": 1,
+  "agent": "outbreak-intel",
+  "generated_utc": "20261201T075141Z",
+  "proposals": [
+    {
+      "action": "link_event",
+      "target": {
+        "url": "https://rappel.conso.gouv.fr/fiche-rappel/23866/interne"
+      },
+      "changes": {
+        "candidate_event": "https://www.foodsafetynews.com/2026/12/irish-authorities-report-e-coli-outbreak-at-nursery-school"
+      },
+      "reason": "Candidate relation to the reported outbreak, on retrieval only: pathogen genus shiga; serotype o157. NOT an assertion that this row belongs to that outbreak — the curator requires regulator evidence before any link is written.",
+      "evidence": [
+        {
+          "kind": "news_article",
+          "url": "https://www.foodsafetynews.com/2026/12/irish-authorities-report-e-coli-outbreak-at-nursery-school",
+          "quote": "The incident involves a nursery in the Southern Health and Social Care (HSC) Trust area.",
+          "retrieved_utc": "2026-12-01T07:43:32+00:00"
+        },
+        {
+          "kind": "corpus_row",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/23866/interne",
+          "quote": "2026-10-19 RappelConso (FR) Beef burger patties, 5% fat, Charolais (steaks hachés 5% charolais) — 2 x 125 g, GTIN 3700",
+          "retrieved_utc": "2026-12-01T07:43:32+00:00"
+        }
+      ],
+      "confidence": 0.75,
+      "agent": "outbreak-intel",
+      "proposal_id": "98e060d2fa33020f"
+    },
+    {
+      "action": "link_event",
+      "target": {
+        "url": "https://rappel.conso.gouv.fr/fiche-rappel/23865/interne"
+      },
+      "changes": {
+        "candidate_event": "https://www.foodsafetynews.com/2026/12/irish-authorities-report-e-coli-outbreak-at-nursery-school"
+      },
+      "reason": "Candidate relation to the reported outbreak, on retrieval only: pathogen genus shiga; serotype o157. NOT an assertion that this row belongs to that outbreak — the curator requires regulator evidence before any link is written.",
+      "evidence": [
+        {
+          "kind": "news_article",
+          "url": "https://www.foodsafetynews.com/2026/12/irish-authorities-report-e-coli-outbreak-at-nursery-school",
+          "quote": "The incident involves a nursery in the Southern Health and Social Care (HSC) Trust area.",
+          "retrieved_utc": "2026-12-01T07:43:32+00:00"
+        },
+        {
+          "kind": "corpus_row",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/23865/interne",
+          "quote": "2026-10-19 RappelConso (FR) Beef burger patties, 12% fat, Charolais (steaks hachés 12% charolais) — 2 x 125 g, 4 x 125",
+          "retrieved_utc": "2026-12-01T07:43:32+00:00"
+        }
+      ],
+      "confidence": 0.75,
+      "agent": "outbreak-intel",
+      "proposal_id": "3a5c5443de0b5a1c"
+    },
+    {
+      "action": "link_event",
+      "target": {
+        "url": "https://rappel.conso.gouv.fr/fiche-rappel/23864/interne"
+      },
+      "changes": {
+        "candidate_event": "https://www.foodsafetynews.com/2026/12/irish-authorities-report-e-coli-outbreak-at-nursery-school"
+      },
+      "reason": "Candidate relation to the reported outbreak, on retrieval only: pathogen genus shiga; serotype o157. NOT an assertion that this row belongs to that outbreak — the curator requires regulator evidence before any link is written.",
+      "evidence": [
+        {
+          "kind": "news_article",
+          "url": "https://www.foodsafetynews.com/2026/12/irish-authorities-report-e-coli-outbreak-at-nursery-school",
+          "quote": "The incident involves a nursery in the Southern Health and Social Care (HSC) Trust area.",
+          "retrieved_utc": "2026-12-01T07:43:32+00:00"
+        },
+        {
+          "kind": "corpus_row",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/23864/interne",
+          "quote": "2026-10-19 RappelConso (FR) Beef burger patties, 20% fat (steaks hachés 20%) — 6 x 100 g, GTIN 3700502701968, lot 2628",
+          "retrieved_utc": "2026-12-01T07:43:32+00:00"
+        }
+      ],
+      "confidence": 0.75,
+      "agent": "outbreak-intel",
+      "proposal_id": "8736d6e07770448b"
+    },
+    {
+      "action": "link_event",
+      "target": {
+        "url": "https://rappel.conso.gouv.fr/fiche-rappel/23863/interne"
+      },
+      "changes": {
+        "candidate_event": "https://www.foodsafetynews.com/2026/12/irish-authorities-report-e-coli-outbreak-at-nursery-school"
+      },
+      "reason": "Candidate relation to the reported outbreak, on retrieval only: pathogen genus shiga; serotype o157. NOT an assertion that this row belongs to that outbreak — the curator requires regulator evidence before any link is written.",
+      "evidence": [
+        {
+          "kind": "news_article",
+          "url": "https://www.foodsafetynews.com/2026/12/irish-authorities-report-e-coli-outbreak-at-nursery-school",
+          "quote": "The incident involves a nursery in the Southern Health and Social Care (HSC) Trust area.",
+          "retrieved_utc": "2026-12-01T07:43:32+00:00"
+        },
+        {
+          "kind": "corpus_row",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/23863/interne",
+          "quote": "2026-10-19 RappelConso (FR) Minced beef, 20% fat (viande hachée 20%) — 350 g and 650 g; GTIN 3700502701074, lot 28285-",
+          "retrieved_utc": "2026-12-01T07:43:32+00:00"
+        }
+      ],
+      "confidence": 0.75,
+      "agent": "outbreak-intel",
+      "proposal_id": "f80eddee94ea2391"
+    },
+    {
+      "action": "link_event",
+      "target": {
+        "url": "https://rappel.conso.gouv.fr/fiche-rappel/23851/interne"
+      },
+      "changes": {
+        "candidate_event": "https://www.foodsafetynews.com/2026/12/irish-authorities-report-e-coli-outbreak-at-nursery-school"
+      },
+      "reason": "Candidate relation to the reported outbreak, on retrieval only: pathogen genus shiga; serotype o157. NOT an assertion that this row belongs to that outbreak — the curator requires regulator evidence before any link is written.",
+      "evidence": [
+        {
+          "kind": "news_article",
+          "url": "https://www.foodsafetynews.com/2026/12/irish-authorities-report-e-coli-outbreak-at-nursery-school",
+          "quote": "The incident involves a nursery in the Southern Health and Social Care (HSC) Trust area.",
+          "retrieved_utc": "2026-12-01T07:43:32+00:00"
+        },
+        {
+          "kind": "corpus_row",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/23851/interne",
+          "quote": "2026-10-19 RappelConso (FR) Beef tartare \"Brasserie\", 5% fat, Charolais (tartare brasserie 5% charolais) — 2 x 180 g, ",
+          "retrieved_utc": "2026-12-01T07:43:32+00:00"
+        }
+      ],
+      "confidence": 0.75,
+      "agent": "outbreak-intel",
+      "proposal_id": "0f53ace6bcfd7359"
+    },
+    {
+      "action": "link_event",
+      "target": {
+        "url": "https://www.fsis.usda.gov/recalls-alerts/fsis-issues-public-health-alert-beef-kofta-products-served-kebab-shop-restaurant?ref=foodsafetynews.com"
+      },
+      "changes": {
+        "candidate_event": "https://www.foodsafetynews.com/2026/12/irish-authorities-report-e-coli-outbreak-at-nursery-school"
+      },
+      "reason": "Candidate relation to the reported outbreak, on retrieval only: pathogen genus shiga; serotype o157. NOT an assertion that this row belongs to that outbreak — the curator requires regulator evidence before any link is written.",
+      "evidence": [
+        {
+          "kind": "news_article",
+          "url": "https://www.foodsafetynews.com/2026/12/irish-authorities-report-e-coli-outbreak-at-nursery-school",
+          "quote": "The incident involves a nursery in the Southern Health and Social Care (HSC) Trust area.",
+          "retrieved_utc": "2026-12-01T07:43:32+00:00"
+        },
+        {
+          "kind": "corpus_row",
+          "url": "https://www.fsis.usda.gov/recalls-alerts/fsis-issues-public-health-alert-beef-kofta-products-served-kebab-shop-restaurant?ref=foodsafetynews.com",
+          "quote": "2026-11-20 USDA FSIS Beef Kofta",
+          "retrieved_utc": "2026-12-01T07:43:32+00:00"
+        }
+      ],
+      "confidence": 0.75,
+      "agent": "outbreak-intel",
+      "proposal_id": "7e6790c53884d6f3"
+    }
+  ]
+}
