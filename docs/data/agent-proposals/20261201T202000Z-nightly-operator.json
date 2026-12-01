@@ -1,0 +1,134 @@
+{
+  "schema": 1,
+  "agent": "nightly-operator",
+  "generated_utc": "20261201T202000Z",
+  "proposals": [
+    {
+      "action": "enrich",
+      "target": {
+        "url": "https://rappel.conso.gouv.fr/fiche-rappel/24215/interne"
+      },
+      "changes": {
+        "URL": "https://rappel.conso.gouv.fr/fiche-rappel/24225/interne",
+        "Product": "Goat cheese ravioles with herbs, 240 g tray, GTIN 3250391631513, lot 6 3130348, use by 04/12/2026, sold 12/11/2026 to 30/11/2026",
+        "Reason": "Presence of Listeria monocytogenes (<10 cfu/g)",
+        "Company": "Intermarché"
+      },
+      "reason": "Fiche 24215 no longer exists (the URL now serves the RappelConso listing); the same recall is fiche 24225, ref 2026-11-0220 version 2, dated 01/12/2026. Product was the French fiche wording and Reason carried 'ufc/gr'. Read on fiche 24225 tonight. Company held the private-label brand name; the fiche names Intermarché as the distributor, and the brand stays in Brand.",
+      "evidence": [
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24225/interne",
+          "quote": "Ravioles au chevre barquette 240 gr",
+          "retrieved_utc": "2026-12-01T20:20:00Z"
+        },
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24225/interne",
+          "quote": "Présence de listeria Monocytogenes <10 ufc/gr",
+          "retrieved_utc": "2026-12-01T20:20:00Z"
+        },
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24225/interne",
+          "quote": "Intermarché",
+          "retrieved_utc": "2026-12-01T20:20:00Z"
+        }
+      ],
+      "confidence": 0.95,
+      "agent": "nightly-operator"
+    },
+    {
+      "action": "enrich",
+      "target": {
+        "url": "https://rappel.conso.gouv.fr/fiche-rappel/24226/interne"
+      },
+      "changes": {
+        "Product": "Maroilles pizza and Montagnarde pizza, GTIN 2000001328866 and 2000001328941, lot 28/11/2026, use by 02/12/2026, sold 28/11/2026 to 30/11/2026",
+        "Reason": "Raw materials used past their use-by date, which may lead to a bacteriological risk; the fiche names Bacillus cereus as the risk"
+      },
+      "reason": "Reason was published in French and Product was the fiche's lower-cased model string. Read on fiche 24226 (ref 2026-12-0001 version 1) tonight; the fiche itself names Bacillus cereus under risks.",
+      "evidence": [
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24226/interne",
+          "quote": "utilisation de matières premières à DLC dépassée pouvant entraîner un risque bactériologique",
+          "retrieved_utc": "2026-12-01T20:20:00Z"
+        },
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24226/interne",
+          "quote": "Bacillus cereus",
+          "retrieved_utc": "2026-12-01T20:20:00Z"
+        },
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24226/interne",
+          "quote": "PIZZA MAROILLES ET PIZZA MONTAGNARDE",
+          "retrieved_utc": "2026-12-01T20:20:00Z"
+        }
+      ],
+      "confidence": 0.95,
+      "agent": "nightly-operator"
+    },
+    {
+      "action": "enrich",
+      "target": {
+        "url": "https://rappel.conso.gouv.fr/fiche-rappel/24196/interne"
+      },
+      "changes": {
+        "Product": "Apple juice, 1 L glass bottle, lot 2609023, best before 11/09/2028",
+        "Reason": "Patulin above the regulatory limit"
+      },
+      "reason": "Product and Reason were published in French ('jus de pommes 1l', 'patuline supérieur à la norme'). Read on fiche 24196 tonight.",
+      "evidence": [
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24196/interne",
+          "quote": "Présence de patuline supérieur à la norme",
+          "retrieved_utc": "2026-12-01T20:20:00Z"
+        },
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24196/interne",
+          "quote": "Jus de pommes 1L",
+          "retrieved_utc": "2026-12-01T20:20:00Z"
+        },
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24196/interne",
+          "quote": "bouteille verre de 1L",
+          "retrieved_utc": "2026-12-01T20:20:00Z"
+        }
+      ],
+      "confidence": 0.95,
+      "agent": "nightly-operator"
+    },
+    {
+      "action": "enrich",
+      "target": {
+        "url": "https://rappel.conso.gouv.fr/fiche-rappel/24122/interne"
+      },
+      "changes": {
+        "Product": "Perfetto Moka Nocciola and Multipack Perfetto Moka Nocciola, GTIN 8006363031677 and 8006363032599, lots BD161B and BD160B, best before 09/06/2027 and 10/06/2027"
+      },
+      "reason": "Product was the fiche's lower-cased model string with no identifiers; lots, GTINs and dates added from fiche 24122 (ref 2026-11-0131 version 1), read tonight.",
+      "evidence": [
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24122/interne",
+          "quote": "Perfetto Moka Nocciola - Multipack Perfetto Moka Nocciola",
+          "retrieved_utc": "2026-12-01T20:20:00Z"
+        },
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24122/interne",
+          "quote": "Teneurs en ochratoxine A supérieures aux limites réglementaires autorisées.",
+          "retrieved_utc": "2026-12-01T20:20:00Z"
+        }
+      ],
+      "confidence": 0.95,
+      "agent": "nightly-operator"
+    }
+  ]
+}
