@@ -3279,6 +3279,41 @@ def promote_approved(
                     str(clean.get("URL", ""))[:90])
                 _repromote_ok = False
 
+            # ── REMOVAL-REVIEW VETO (2026-12-01) ────────────────────────────
+            # The same principle, for the other verdict an operator writes:
+            # a dated review that REMOVED the row from Recalls. "Removed
+            # from Recalls" is a statement about this page — someone read
+            # it and found it unpublishable — so no repairable-field
+            # exception answers it either. Only a later review may, and a
+            # later review says SUPERSEDED, which is handled above.
+            #
+            # THE ROW THAT FOUND IT. ANSA (MD)
+            # .../atentie-rechemare-de-produs.html-6 was removed from
+            # Recalls by review 2026-11-29d because "the cited ANSA notice
+            # (27.11.2026) is two screenshot images with no readable text".
+            # The Weekly_Rejected row was stamped "[UPHELD review
+            # 2026-11-29d — the published copy was removed; this rejection
+            # stands]". On 2026-11-30 the CATCH-ALL "repairable defect"
+            # exception re-promoted it anyway: _prior_reason quoted the
+            # removal note, nothing matched "superseded", and the row
+            # passed the publish gate, so the generic branch fired and
+            # wrote "[re-promotion allowed 2026-09-27: … that defect is
+            # repaired]" over an operator's explicit removal. The morning
+            # of 2026-12-01 found the register both publishing and
+            # rejecting that URL. Pinned by
+            # tests/test_morning_fix_2026_12_01.py.
+            if _repromote_ok and _repromote_kind not in ("superseded",):
+                _pr = _prior_reason.lower()
+                if ("removed from recalls" in _pr
+                        or "the published copy was removed" in _pr
+                        or "this rejection stands" in _pr):
+                    log.warning(
+                        "re-promotion VETOED %s — the archive verdict is an "
+                        "operator REMOVAL review (%s); only a later review "
+                        "marked SUPERSEDED may re-open it",
+                        str(clean.get("URL", ""))[:90], _prior_reason[:90])
+                    _repromote_ok = False
+
             if _repromote_ok:
                 # Each exception tells a different story. The log and the
                 # Notes stamp must say WHICH one fired, or the sheet records a
@@ -4504,7 +4539,14 @@ def _write_sheet(wb: Workbook,
                 # 2026-11-24: _reason_needs_english(), a superset of
                 # _looks_non_english(), so a one-accent French motif is
                 # stamped here too. See pipeline/_language.py.
-                elif _col == "Reason" and _reason_needs_english(_v):
+                # 2026-12-01: never on a RASFF row. Its Reason is the
+                # Commission's own notification subject, which the house
+                # rule forbids translating, so a stamp there can never be
+                # cleared by doing what it asks. The morning fix of
+                # 2026-12-01 cleared three such stamps; this writer put all
+                # three back on the next save.
+                elif (_col == "Reason" and _reason_needs_english(_v)
+                      and not str(_row.get("Source") or "").startswith("RASFF")):
                     _still_foreign += 1
                     # ── A LOG LINE IS NOT A HAND-OFF (2026-10-21) ────────
                     #

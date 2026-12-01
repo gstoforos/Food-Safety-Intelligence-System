@@ -387,7 +387,10 @@ def stamp_language_cleanup(row: dict) -> dict:
     # published 2026-11-23) has one French function word and one accent — so
     # this gate stamped nothing and the row went out in French. The new
     # predicate is a superset: it still calls looks_non_english() first.
-    if reason_needs_english(str(row.get("Reason") or "")):
+    # Never on a RASFF row — see merge_master (2026-12-01): its Reason is
+    # the Commission's notification subject and is not translated.
+    if (reason_needs_english(str(row.get("Reason") or ""))
+            and not str(row.get("Source") or "").startswith("RASFF")):
         _stamp_once("[needs cleanup: Reason not in English]")
     return row
 

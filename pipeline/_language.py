@@ -492,8 +492,67 @@ _FRENCH_FOOD_WORDS = frozenset(_FRENCH_FOOD_WORDS | {
     "conditionné", "conditionnée", "conditionnés", "conditionnées",
 })
 
+#
+# THREE MORE PRODUCTS AND THE REASON THAT CARRIED THEM (morning fix 2026-12-01).
+# Published 2026-11-30, four RappelConso fiches, none of them stamped
+# "[needs cleanup: Product not in English]":
+#
+#     'cacao en poudre fairtrade bio 125g'            (fiche 24200)
+#     'soupe courge; lot s1020426'                    (fiche 24194)
+#     'tablette noisette caramélisées noir 85g'        (fiche 24219)
+#
+# Measured causes, one per row, and the fifth consecutive morning on which
+# the by-hand sweep found what the stamp did not:
+#   • "poudre", "soupe", "courge", "tablette", "noisette" and "caramélisée"
+#     were in no list at all, so there was no French FOOD word to count,
+#     no French STRUCTURE word either, and nothing for the two-hit
+#     function-word detector. Every one of them is French-only with no
+#     English homograph ("powder", "soup", "squash", "tablet", "hazelnut",
+#     "caramelised"), which is what makes them safe to add where "râpé",
+#     "haché", "hareng" and "conditionné" already sit. "cacao" and "noir"
+#     are NOT added: both are English words in their own right.
+#   • 'soupe courge; lot s1020426' needed a second fix. The food-word rule
+#     only fires when NO English word stands beside the French one, and
+#     "lot" is in _ENGLISH_PRODUCT_WORDS — so a LOT NUMBER, which every
+#     RappelConso row carries and which is French ("le lot") as readily as
+#     English, was being counted as evidence that the description had been
+#     translated. _ENGLISH_HOMOGRAPHS already excludes "lot"/"lots" from
+#     the structure-word rule for exactly this reason; the food-word rule
+#     had not learned it. It now reads the same evidence set.
+#
+# MEASURED on all 2,597 published Products: the additions and the homograph
+# subtraction together flag the three rows above and NOTHING else.
+# Pinned by tests/test_morning_fix_2026_12_01.py.
+_FRENCH_FOOD_WORDS = frozenset(_FRENCH_FOOD_WORDS | {
+    "poudre", "poudres",
+    "soupe", "soupes",
+    "courge", "courges",
+    "noisette", "noisettes",
+    "tablette", "tablettes",
+    "caramélisé", "caramélisée", "caramélisés", "caramélisées",
+})
+
 _NAME_SAFE_FRENCH = frozenset("à a l au d de du des la le les un une".split())
 _ENGLISH_HOMOGRAPHS = frozenset("est lot lots detection presence analyse".split())
+#: The English product words that may be counted as EVIDENCE the description
+#: was translated. A word that is French as readily as English — a lot
+#: number above all — is not evidence of anything (2026-12-01; see the note
+#: on 'soupe courge; lot s1020426' above).
+_ENGLISH_PRODUCT_EVIDENCE = frozenset(_ENGLISH_PRODUCT_WORDS - _ENGLISH_HOMOGRAPHS)
+
+#: Parenthesised and bracketed spans. House style keeps the regulator's own
+#: wording beside the English one — "Black pudding, meat (boudin viande)",
+#: "Garlic dry sausage (saucisson à l'ail)" — so a French food word INSIDE
+#: brackets is a kept original, not an untranslated description. Dropping
+#: these spans is what lets the food-word rule believe a bare French head
+#: ("soupe courge") without flagging the 2026-10-20 boudin row, which is
+#: correctly translated (2026-12-01).
+_BRACKETED = re.compile(r"\([^()]*\)|\[[^\[\]]*\]|«[^«»]*»|\"[^\"]*\"")
+
+
+def _unbracketed(text) -> str:
+    """`text` with every parenthesised or quoted span removed."""
+    return _BRACKETED.sub(" ", str(text or ""))
 _FRENCH_STRUCTURE_WORDS = frozenset(
     w for w in _MARKERS["fr"]
     if w not in _NAME_SAFE_FRENCH and w not in _ENGLISH_HOMOGRAPHS)
@@ -515,7 +574,8 @@ def product_needs_english(text) -> bool:
     # "saucisse de filet de poulet halal", "bouchées aux crevettes",
     # "référence 3225164" — and neither the confirmer stamp nor the Morning
     # Fix (which reads what is stamped) ever saw them.
-    if (w & _FRENCH_FOOD_WORDS) and not (w & _ENGLISH_PRODUCT_WORDS):
+    if ((_words(_unbracketed(text)) & _FRENCH_FOOD_WORDS)
+            and not (w & _ENGLISH_PRODUCT_EVIDENCE)):
         return True
     # The same rule for German, Dutch and the Nordic languages (2026-11-15).
     # Both English vocabularies have to come up empty, so an English
@@ -1394,6 +1454,51 @@ _REASON_WORD = re.compile(r"[a-z']+")
 #: nothing else.
 _FRENCH_HAZARD_WORDS = frozenset({"biotoxines", "biotoxine"})
 
+#: THE HOUSE PREFIX IS NOT A TRANSLATION (morning fix 2026-12-01).
+#: Three Reasons published 2026-11-30 read as English to this function
+#: because the pipeline's OWN template prefix supplies the two English
+#: words that exempt the rest of the string:
+#:
+#:     'Presence of corps étrangers d'origine minérale'      (fiche 24221)
+#:     'Presence of corps étranger d'origine minérale'       (fiche 24219)
+#:     'Presence of listéria monocytogenes'                  (fiche 24208)
+#:
+#: "presence" and "of" are both in REASON_ENGLISH_WORDS, so every one of
+#: them cleared the two-English-word escape with a wholly French tail. The
+#: prefix is written by the extractor, not by a translator, so it cannot be
+#: evidence that the regulator's wording was translated. It is stripped
+#: before the English words are counted; the ACCENT floor still reads the
+#: whole string, so nothing about English Reasons changes.
+#:
+#: "listéria" is added to the hazard set for the third row: with the prefix
+#: gone it is two words and one accent, under the two-accent floor, and
+#: "listéria" is the French spelling — the English genus is "Listeria",
+#: unaccented, so the addition cannot touch an English Reason.
+_REASON_HOUSE_PREFIX = re.compile(
+    r"^\s*(?:presence|présence)\s+of\s+(?:a\s+|an\s+|the\s+)?",
+    re.IGNORECASE)
+
+#: ACCENTED FRENCH SPELLINGS OF A PATHOGEN THE REGISTER NAMES IN ENGLISH.
+#: Checked as substrings, because _REASON_WORD matches ASCII letters only —
+#: it tokenises "listéria" as "list" + "ria", so an accented word can never
+#: reach _FRENCH_HAZARD_WORDS. 'Presence of listéria monocytogenes' (fiche
+#: 24208, published 2026-11-30) is two words and one accent once the house
+#: prefix is stripped, under the two-accent floor, so nothing else in this
+#: function could see it. Every spelling here carries an accent the English
+#: name does not, so none of them can appear in a correct English Reason.
+#: MEASURED over all 1,771 non-RASFF published Reasons: fires on that one
+#: row and nothing else.
+#: ACCENT-BEARING ONLY. An accent-free French hazard word belongs in
+#: _FRENCH_HAZARD_WORDS, which is checked after the English escape, because
+#: an accent-free word can sit inside a correctly English Reason that
+#: quotes the regulator's own notice title — "Detection of Salmonella.
+#: Ministère de l'Agriculture, 'Cas groupés de salmonellose : retrait-rappel
+#: …'" (two rows, 2026-08-28) is such a Reason, and "salmonellose" in this
+#: decisive set flagged both of them.
+_FRENCH_ACCENTED_HAZARDS = (
+    "listéria", "listériose", "toxinogène", "ochratoxine",
+)
+
 #: Sources whose Reason is a Commission notification subject, kept verbatim.
 REASON_VERBATIM_SOURCES = ("RASFF (EU)",)
 
@@ -1408,7 +1513,19 @@ def reason_needs_english(text) -> bool:
     s = str(text or "")
     if looks_non_english(s):
         return True
-    w = frozenset(_REASON_WORD.findall(s.lower()))
+    # The house prefix is stripped before the English words are counted —
+    # the extractor writes it, so it is not evidence of a translation
+    # (2026-12-01; see the note on _REASON_HOUSE_PREFIX).
+    body = _REASON_HOUSE_PREFIX.sub("", s)
+    # An accented French spelling of a hazard the register names in English
+    # is decisive BEFORE the two-English-word escape: it cannot appear in a
+    # correct English Reason, so the English words around it are beside the
+    # point. Read outside brackets only, because house style keeps the
+    # regulator's own term in brackets beside the English one (2026-12-01).
+    low = _unbracketed(body).lower()
+    if any(h in low for h in _FRENCH_ACCENTED_HAZARDS):
+        return True
+    w = frozenset(_REASON_WORD.findall(body.lower()))
     if len(w & REASON_ENGLISH_WORDS) >= 2:
         return False
     # An accent-free French hazard word, with fewer than two English words

@@ -95,9 +95,12 @@ H_REG = _BODY["regular"]
 #   columns=1 → one list of ten
 #   columns=2 → two stacked fives, for the wide 16:9 card
 FORMATS: Dict[str, Dict[str, Any]] = {
-    "linkedin":  {"size": (1080.0, 1350.0), "cols": 1, "margin": 64, "scale": 1.00},
-    "instagram": {"size": (1080.0, 1080.0), "cols": 1, "margin": 48, "scale": 0.74},
-    "x":         {"size": (1600.0,  900.0), "cols": 2, "margin": 58, "scale": 0.80},
+    "linkedin":  {"size": (1080.0, 1350.0), "cols": 1, "margin": 56, "scale": 1.00},
+    "instagram": {"size": (1080.0, 1080.0), "cols": 1, "margin": 44, "scale": 0.80},
+    "x":         {"size": (1600.0,  900.0), "cols": 2, "margin": 52, "scale": 0.86},
+    # 9:16 — Instagram / LinkedIn story. Added 2026-12-01 with the readable
+    # two-line row; the tall card gets the largest type of the four.
+    "story":     {"size": (1080.0, 1920.0), "cols": 1, "margin": 64, "scale": 1.10},
 }
 
 
@@ -383,6 +386,109 @@ def _draw_row(c, x: float, y: float, col_w: float, s: float,
     return y_bottom
 
 
+# =============================================================================
+# READABLE ROW — 2026-12-01
+# =============================================================================
+# The one-line register row (above) set its body at 12.5pt on a 1080pt card:
+# 1.2% of the card width. LinkedIn, Instagram and X show a post at roughly
+# 360-400 device pixels wide on a phone, so that type landed at ~4px and the
+# November card could not be read in any feed (operator, 2026-12-01). The
+# fix keeps the layout language — rank, hazard, T1 flag, company, product,
+# country · source, ten rows, same palette — and stacks each incident on two
+# lines so every line can be set three times larger:
+#
+#     1  C. botulinum  [T1]                                 27 NOV
+#        Mericq SAS — Traditional fish soup, 750 mL…  France · RappelConso
+#
+# Type size is derived from the row pitch the card actually has, capped, so
+# the same function serves the 4:5, 1:1, 16:9 and 9:16 cards.
+
+def _draw_row2(c, x: float, y: float, col_w: float, s: float,
+               n: int, row: Dict[str, Any], rule: bool = True,
+               pitch: float = 0.0) -> float:
+    pathogen = abbreviate_pathogen(row.get("pathogen_raw")
+                                   or row.get("pathogen") or "")
+    company = display_company(row)
+    product = str(row.get("product") or "")
+    country = str(row.get("country") or "")
+    source = str(row.get("source") or "")
+    outbreak = bool(row.get("outbreak"))
+    tier1 = str(row.get("tier") or "") == "1"
+    url = str(row.get("url") or "").strip()
+
+    band = pitch if pitch > 0 else 90.0 * s
+    f1 = min(band * 0.30, 30.0 * s)          # hazard line
+    f2 = min(band * 0.225, 22.0 * s)         # company — product line
+    fm = f2 * 0.80                           # date, country · source (mono)
+    l1 = y - band * 0.44
+    l2 = y - band * 0.80
+    right = x + col_w
+
+    # Rank, centred on the two lines.
+    rank_w = f1 * 1.55
+    c.setFont(H_BOLD, f1 * 1.15)
+    c.setFillColor(ORANGE)
+    c.drawRightString(x + rank_w, (l1 + l2) / 2 - f1 * 0.15, str(n))
+    bx = x + rank_w + f1 * 0.6
+
+    # Line 1 — date (right), hazard, flags.
+    date_s = _fmt_date(row.get("date"))
+    c.setFont(H_MONO, fm)
+    c.setFillColor(MUTED)
+    c.drawRightString(right, l1, date_s)
+    date_w = _text_w(date_s, H_MONO, fm)
+
+    flag_w = (f1 * 1.9 if tier1 else 0) + (f1 * 0.9 if outbreak else 0)
+    hz = _clip(pathogen, H_BOLD, f1, right - date_w - bx - flag_w - f1)
+    c.setFont(H_BOLD, f1)
+    c.setFillColor(NAVY)
+    c.drawString(bx, l1, hz)
+    gx = bx + _text_w(hz, H_BOLD, f1) + f1 * 0.45
+    if tier1:
+        fs = f1 * 0.52
+        bw = _text_w("T1", H_BOLD, fs) + fs * 1.0
+        bh = fs * 1.45
+        c.setFillColor(NAVY)
+        c.rect(gx, l1 - fs * 0.2, bw, bh, fill=1, stroke=0)
+        c.setFillColor(WHITE)
+        c.setFont(H_BOLD, fs)
+        c.drawString(gx + fs * 0.5, l1 + fs * 0.12, "T1")
+        gx += bw + f1 * 0.35
+    if outbreak:
+        c.setFillColor(ORANGE)
+        r = f1 * 0.24
+        c.circle(gx + r, l1 + f1 * 0.32, r, fill=1, stroke=0)
+        c.setFont(H_BOLD, f1 * 0.5)
+        c.drawString(gx + 2.6 * r, l1 + f1 * 0.12, "OUTBREAK")
+
+    # Line 2 — country · source (right), company — product.
+    tail = " · ".join([p for p in (country, source) if p])
+    c.setFont(H_MONO, fm)
+    c.setFillColor(NAVY)
+    tail_s = _clip(tail, H_MONO, fm, col_w * 0.36)
+    c.drawRightString(right, l2, tail_s)
+    avail = right - _text_w(tail_s, H_MONO, fm) - f2 - bx
+    comp = _clip(company, H_BOLD, f2, avail * 0.55)
+    c.setFont(H_BOLD, f2)
+    c.setFillColor(INK)
+    c.drawString(bx, l2, comp)
+    cw = _text_w(comp, H_BOLD, f2)
+    rest = avail - cw
+    if product and rest > f2 * 3:
+        c.setFont(H_REG, f2)
+        c.setFillColor(MUTED)
+        c.drawString(bx + cw, l2, _clip(" — " + product, H_REG, f2, rest))
+
+    y_bottom = y - band
+    if url:
+        c.linkURL(url, (x, y_bottom, right, y), relative=0, thickness=0)
+    if rule:
+        c.setStrokeColor(LINE)
+        c.setLineWidth(0.9 * s)
+        c.line(x, y_bottom, right, y_bottom)
+    return y_bottom
+
+
 def _draw_footer(c, W: float, H: float, margin: float, s: float) -> float:
     """The marketing one-pager's footer, unchanged.
 
@@ -395,24 +501,32 @@ def _draw_footer(c, W: float, H: float, margin: float, s: float) -> float:
     Returns the band height so the row area can stop above it.
     """
     foot_h = min(46.0 * s * 1.8, H * 0.075)
-    tsize = foot_h * 0.152
+    # 0.152 set the tagline at ~4px in a phone feed (2026-12-01); 0.20 is
+    # the largest that keeps both tagline lines inside the band.
+    tsize = foot_h * 0.20
 
     c.setFillColor(NAVY)
     c.rect(0, 0, W, foot_h, fill=1, stroke=0)
 
-    _draw_letter_spaced(c, margin, foot_h / 2 - 2 * s,
-                        "ADVANCED FOOD-TECH SOLUTIONS · AFTS",
-                        H_BOLD, tsize, WHITE, tracking=0.8 * s)
 
     right_top = ("Food Process Engineering · Thermal Processing · "
                  "Regulatory Compliance")
-    right_bot = "advfood.tech · info@advfood.tech · Athens, Greece"
+    # The card is a sample of the live register — name where it lives.
+    right_bot = "fsis.advfood.tech · advfood.tech · info@advfood.tech"
+    # The left label and the right tagline share one band; on the narrow
+    # 9:16 card they collided. Shrink the type until both fit side by side.
+    _left = "ADVANCED FOOD-TECH SOLUTIONS · AFTS"
+    _need = (_text_w(_left, H_BOLD, 1.0) + 0.8 * s * len(_left)
+             + max(_text_w(right_top, H_REG, 1.0), _text_w(right_bot, H_REG, 1.0)))
+    tsize = min(tsize, (W - 2 * margin - 40 * s) / _need)
+    _draw_letter_spaced(c, margin, foot_h / 2 - tsize * 0.35, _left,
+                        H_BOLD, tsize, WHITE, tracking=0.8 * s)
     c.setFont(H_REG, tsize)
     c.setFillColor(WHITE)
     c.drawString(W - margin - _text_w(right_top, H_REG, tsize),
-                 foot_h / 2 + 4 * s, right_top)
+                 foot_h / 2 + tsize * 0.35, right_top)
     c.drawString(W - margin - _text_w(right_bot, H_REG, tsize),
-                 foot_h / 2 - 8 * s, right_bot)
+                 foot_h / 2 - tsize * 1.05, right_bot)
     return foot_h
 
 
@@ -451,15 +565,16 @@ def render_social_pdf(out_path: str, fmt: str, data: Dict[str, Any]) -> str:
 
     if cols == 1:
         col_w = W - 2 * margin
-        hdr_y = _draw_col_headers(c, margin, y0 - 12 * s, col_w, s)
-        avail = hdr_y - (foot_h + 30 * s)
-        pitch = _pitch(avail, len(rows))
+        hdr_y = y0 + 8 * s
+        avail = hdr_y - (foot_h + 18 * s)
+        pitch = avail / max(len(rows), 1)
         # Start directly under the headers. Centring the block split the
         # leftover height into a gap above AND below, which is what made the
         # 16:9 card look like a failed render.
         y = hdr_y - 4 * s
         for i, r in enumerate(rows, 1):
-            y = _draw_row(c, margin, y, col_w, s, i, r, rule=True, pitch=pitch)
+            y = _draw_row2(c, margin, y, col_w, s, i, r, rule=i < len(rows),
+                           pitch=pitch)
     else:
         gutter = 40 * s
         col_w = (W - 2 * margin - gutter) / 2.0
@@ -467,15 +582,15 @@ def render_social_pdf(out_path: str, fmt: str, data: Dict[str, Any]) -> str:
         hdr_ys = []
         for ci in range(2):
             x = margin + ci * (col_w + gutter)
-            hdr_ys.append(_draw_col_headers(c, x, y0 - 12 * s, col_w, s))
-        avail = hdr_ys[0] - (foot_h + 30 * s)
-        pitch = _pitch(avail, half)
+            hdr_ys.append(y0 + 8 * s)
+        avail = hdr_ys[0] - (foot_h + 18 * s)
+        pitch = avail / max(half, 1)
         for ci, chunk in enumerate((rows[:half], rows[half:])):
             x = margin + ci * (col_w + gutter)
             y = hdr_ys[ci] - 4 * s
             for j, r in enumerate(chunk):
-                y = _draw_row(c, x, y, col_w, s, ci * half + j + 1, r,
-                              rule=True, pitch=pitch)
+                y = _draw_row2(c, x, y, col_w, s, ci * half + j + 1, r,
+                               rule=j < len(chunk) - 1, pitch=pitch)
 
     _draw_footer(c, W, H, margin, s)
     c.showPage()
@@ -601,8 +716,8 @@ def main() -> int:
                     help="Path to monthly-summary-latest.json")
     ap.add_argument("--out-dir", required=True,
                     help="Directory to write <month>-<platform>.pdf into")
-    ap.add_argument("--formats", default="linkedin,instagram,x",
-                    help="Comma-separated subset of: linkedin, instagram, x")
+    ap.add_argument("--formats", default="linkedin,instagram,x,story",
+                    help="Comma-separated subset of: linkedin, instagram, x, story")
     ap.add_argument("--png-scale", type=float, default=2.0,
                     help="PNG raster scale (2.0 = 2160px wide for a 1080pt "
                          "card). 0 disables PNG export.")
