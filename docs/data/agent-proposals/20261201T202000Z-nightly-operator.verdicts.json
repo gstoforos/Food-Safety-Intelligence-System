@@ -4,27 +4,27 @@
     "action": "enrich",
     "applied": true,
     "refusals": [],
-    "detail": "Recalls row 12"
+    "detail": "Recalls row 14"
   },
   {
     "proposal_id": "034666aa82c4f0ac",
     "action": "enrich",
     "applied": true,
     "refusals": [],
-    "detail": "Recalls row 2604"
+    "detail": "Recalls row 3"
   },
   {
     "proposal_id": "9aa6ea0cddf2cdb2",
     "action": "enrich",
     "applied": true,
     "refusals": [],
-    "detail": "Recalls row 2605"
+    "detail": "Recalls row 4"
   },
   {
     "proposal_id": "9e77954a6d7711c8",
     "action": "enrich",
     "applied": true,
     "refusals": [],
-    "detail": "Recalls row 9"
+    "detail": "Recalls row 11"
   }
 ]

@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Nightly operator review 2026-12-01. Base: main at 6f1bbfb (21:11 Athens).
+"""Nightly operator review 2026-12-01. Base: main at 68e06b5 (22:11 Athens).
 
 Does only what the curator cannot; never deletes a row from the register
 (rows MOVE from Pending/Recalls to Rejected with a written reason).
@@ -43,6 +43,32 @@ PENDING_REJECTS = {
         "tadalafil'; the firm has no entry in the food enforcement endpoint (404, no match). "
         "The row itself has no Date and no hazard, and its Product and Reason are the page "
         "headline. fda.gov returned 401 to this session, so the press release was not read.",
+    "https://data.food.gov.uk/food-alerts/id.html?_limit=100&_offset=0&_sort=-created&_sort=notation&_view=full":
+        f"duplicate — {BY}: the row is FSA-PRIN-50-2026 (SuperValu and Centra salmon and prawn "
+        "cocktail products, Listeria monocytogenes, 2026-10-21), already published at its "
+        "canonical URL alerts.food.gov.uk/news-alerts/alert/fsa-prin-50-2026. The URL on this "
+        "row is the FSA linked-data LISTING of the latest 100 alerts, not a per-alert page; the "
+        "row has no Company and no Product, and its Notes are the listing's raw table. Queued "
+        "by the Tavily gap-finder at 20:11 UTC.",
+    "https://alerts.food.gov.uk/article/6841/Tesco-recalls-Tesco-Finest-Mozzarella-Pearls--Pesto-Orzo-Salad-because-of-possible-contamination-with-E.-coli-STEC":
+        f"duplicate — {BY}: FSA-PRIN-41-2026, published 2026-08-25 at "
+        "alerts.food.gov.uk/news-alerts/alert/fsa-prin-41-2026. This is the FSA's second "
+        "address for the same alert (/article/<id>/<slug>); the same URL was archived as "
+        "duplicate_already_approved before. The alert is three months old and the row has no "
+        "Date. Queued by the Tavily gap-finder at 20:11 UTC.",
+    "https://www.aesan.gob.es/alertas/2025_55_Amp":
+        f"stale — {BY}: the URL and the row's own text name AESAN alert 2025_55, 'Ref. "
+        "ES2025/648' — a 2025 alert (an extension of a Listeria alert on a meat product), not "
+        "a current recall. The row has no Date and no Company, and its Product is page "
+        "furniture ('arrow_back Volver atrás ...') in Spanish. Queued by the Tavily gap-finder "
+        "at 20:11 UTC. aesan.gob.es was not read from this session.",
+    "https://www.mhlw.go.jp/content/001241427.pdf":
+        f"stale / not a current recall — {BY}: an MHLW notice on Kobayashi Pharmaceutical's "
+        "red yeast rice (beni-koji) dietary supplements, archived twice before (Rejected, and "
+        "Weekly_Rejected: 'the recall is not confirmed by the official regulator'). The row has "
+        "no Date and no Company, its Product is two bullet points of the notice, and 'Mold' is "
+        "the extractor's reading of 'red mold rice', not a hazard the notice reports. Nothing "
+        "has changed since those rejections. Queued by the Tavily gap-finder at 20:11 UTC.",
 }
 
 UNPUBLISH = {
