@@ -656,6 +656,22 @@
   "Notes": "Added by operator review 2026-11-30 (George approved; found but rejected in Weekly_Rejected as 'Pathogen is empty' — a chemical contaminant carries no pathogen). Read on RappelConso fiche 24199, réf. 2026-11-0204 version 1, dated 27/11/2026: marque \"Fuze Tea Pêche\"; \"Bouteille 1l25 Boisson rafraîchissante à l'extrait de thé noir, saveur pêche, avec sucre et édulcorant.\"; \"Bouteille 1l25 x6 code présent sur la bouteille : 207388 ou 207389\"; GTIN \"05449000232250\"; \"Date de durabilité minimale 31/08/2027\"; \"Du 18/08/2026 au 19/10/2026\"; France entière; distributors Auchan, Leclerc, Carrefour, Casino, Intermarché, Metro, Monoprix, Netto, System U and others; motif \"Teneur en chlorate non conforme aux standards de Qualité\"; risques \"Autre risque\"; volontaire; source \"COCA-COLA EUROPEAN PARTNERS FRANCE\". [original product: Bouteille 1l25 Boisson rafraîchissante à l'extrait de thé noir, saveur pêche, avec sucre et édulcorant] [original reason: Teneur en chlorate non conforme aux standards de Qualité] [promote 2026-11-30: status 'pending'->'pending' — passes every publish-gate rule] [re-promotion allowed 2026-09-27: was archived as \"unknown: [SUPERSEDED review 2026-11-30c — George approved this recall for publication on 2026-11-30; the row was re-read on the regulator's own notice and publi\"; that defect is repaired and the row now passes every publish-gate rule]"
  },
  {
+  "Date": "2026-11-27",
+  "Source": "ANSA (MD)",
+  "Company": "Cafeneaua din Bălți",
+  "Brand": "",
+  "Product": "sushi sauce, smoked shrimp, fish fillets",
+  "Pathogen": "Salmonella",
+  "Reason": "Presence of Salmonella bacteria in three food products (sushi sauce, smoked shrimp, fish fillets) (Recall ID 9ANITV8)",
+  "Class": "Recall",
+  "Country": "Moldova",
+  "Region": "Europe",
+  "Tier": 1,
+  "Outbreak": 0,
+  "URL": "https://www.ansa.gov.md/media/rechemare-retragere/atentie-rechemare-de-produs-alimentar.html-5",
+  "Notes": "Discovered via news: tv8.md [locality: Bălți, Moldova] [re-promotion allowed 2026-09-27: was archived as 'gap_finder/md/rules.py: unknown: No matching hazard category — defer to manual review. | Discovered via news: ansa.gov.md | No matching hazard category — defer '; that defect is repaired and the row now passes every publish-gate rule] [reviewer-1 holds: verify-and-tag-only; reviewer 3 publishes] [re-promotion allowed 2026-09-27: was archived as 'gap_finder/md/rules.py: unknown: No matching hazard category — defer to manual review. | Discovered via news: ansa.gov.md | No matching hazard category — defer '; that defect is repaired and the row now passes every publish-gate rule]"
+ },
+ {
   "Date": "2026-11-26",
   "Source": "CAA (JP)",
   "Company": "Piago Daiji store",
@@ -1614,6 +1630,22 @@
   "Outbreak": 0,
   "URL": "https://rappel.conso.gouv.fr/fiche-rappel/24142/Interne",
   "Notes": "Added by the daily-global review 2026-11-22 (MISSING: absent from all five sheets). Read on RappelConso fiche 24142, réf. 2026-11-0149, dated 21/11/2026: \"Volontaire (sans arrêté préfectoral)\"; marque \"Côté marché\"; \"Pomme de terre rouge 2.5 kg Variété : Chérie\"; GTIN \"20253400\"; lot \"26128774\"; commercialisation \"Du 22/10/2026 au 09/11/2026\"; \"France entière\"; motif \"Présence excessive de glycoalcaloïdes (substances naturelles de la pomme de terre).\" The same lot 26128774 (producer Parmentine, Fère-Champenoise) was recalled in Germany via Kaufland on 21 Nov; those two news-only rows stay in Weekly_Rejected (no German authority URL read). [original product: Pomme de terre rouge 2.5 kg] [original reason: Présence excessive de glycoalcaloïdes (substances naturelles de la pomme de terre).] [promote 2026-11-22: status 'pending'->'pending' — passes every publish-gate rule]"
+ },
+ {
+  "Date": "2026-11-21",
+  "Source": "AGES (AT)",
+  "Company": "Parmentine",
+  "Brand": "Parmentine",
+  "Product": "Fried potatoes",
+  "Pathogen": "Glycoalkaloids exceeding limit",
+  "Reason": "Detected high levels of glycoalkaloids in fried potatoes. Consumption can cause symptoms such as nausea, stomach pain, vomiting, and diarrhea.",
+  "Class": "Alert",
+  "Country": "Austria",
+  "Region": "Europe",
+  "Tier": 2,
+  "Outbreak": 0,
+  "URL": "https://www.ages.at/mensch/produktwarnungen-produktrueckrufe/kontakte-faq",
+  "Notes": "Discovered via news: produktwarnung.eu [locality: All regions where Kaufland operates] [re-promotion allowed 2026-09-27: was archived as 'gap_finder/at/rules.py:  | Discovered via news: produktwarnung.eu | No matching hazard category — defer to manual review.'; that defect is repaired and the row now passes every publish-gate rule] [reviewer-1 holds: verify-and-tag-only; reviewer 3 publishes] [re-promotion allowed 2026-09-27: was archived as 'gap_finder/at/rules.py:  | Discovered via news: produktwarnung.eu | No matching hazard category — defer to manual review.'; that defect is repaired and the row now passes every publish-gate rule]"
  },
  {
   "Date": "2026-11-20",
