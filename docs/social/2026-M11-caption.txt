@@ -1,0 +1,30 @@
+AFTS Food Safety Intelligence System — NOVEMBER 2026
+Top 10 critical incidents · 01 NOV – 30 NOV 2026
+
+Every incident below links to the originating regulatory notice.
+
+1. 27 NOV · C. botulinum · Mericq SAS — France · RappelConso (FR)
+   https://rappel.conso.gouv.fr/fiche-rappel/24210/interne
+2. 24 NOV · C. botulinum · Ferme des Provins SENC — Canada · MAPAQ QC
+   https://www.quebec.ca/nouvelles/actualites/details/mise-en-garde-a-la-population-innocuite-non-assuree-de-tous-les-produits-conditionnes-dans-un-pot-en-verre-prepares-et-vendus-par-lentreprise-ferme-des-provins-senc-les-jardins-de-louise-73172
+3. 23 NOV · C. botulinum · Prime Food Processing LLC — United States · FDA
+   https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/prime-food-processing-llc-issues-safety-warning-regarding-two-uneviscerated-dried-fish-products
+4. 23 NOV · C. botulinum · Prime Food Processing LLC — United States · FDA
+   https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/prime-food-processing-llc-issues-safety-warning-regarding-uneviscerated-dried-herring-fish-0
+5. 17 NOV · C. botulinum · Aldi — United States · FDA
+   https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/aldi-recalls-priano-protein-carbonara-tortelloni-and-priano-protein-herb-cheese-tortelloni-because
+6. 06 NOV · C. botulinum · Pinton — France · RappelConso (FR)
+   https://rappel.conso.gouv.fr/fiche-rappel/24086/interne
+7. 30 NOV · Listeria · Filière Qualité Carrefour (Fqc) — France · RappelConso (FR)
+   https://rappel.conso.gouv.fr/fiche-rappel/24208/interne
+8. 30 NOV · Listeria · Itinéraires de Nos Régions — France · RappelConso (FR)
+   https://rappel.conso.gouv.fr/fiche-rappel/24215/interne
+9. 27 NOV · Listeria · Marque U — France · RappelConso (FR)
+   https://rappel.conso.gouv.fr/fiche-rappel/24203/interne
+10. 27 NOV · Listeria · Berschneider GmbH — Germany · BVL (DE)
+   https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/11_November/261127_34_BY_Entenbrust_Gaensebrust/261127_34_BY_Entenbrust_Gaensebrust.html
+
+Full month, all records and methodology:
+https://fsis.advfood.tech
+
+#foodsafety #foodrecall #HACCP #foodmanufacturing #qualityassurance

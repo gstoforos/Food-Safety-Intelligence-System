@@ -1,0 +1,457 @@
+{
+  "month": "2026-M11",
+  "month_tag": "2026-M11",
+  "month_name": "November",
+  "year": 2026,
+  "month_num": 11,
+  "window_start": "2026-11-01",
+  "window_end": "2026-11-30",
+  "month_end": "2026-11-30",
+  "stats": {
+    "total": 318,
+    "tier1": 164,
+    "outbreaks": 0,
+    "delta": -74,
+    "delta_pct": -19
+  },
+  "leading_pathogen": {
+    "name": "Salmonella spp.",
+    "cases": 75,
+    "pct": 24
+  },
+  "top_threats": [
+    {
+      "rank": 1,
+      "date": "2026-11-27",
+      "country": "France",
+      "pathogen": "Clostridium botulinum",
+      "company": "Mericq SAS",
+      "brand": "Unbranded",
+      "product": "Traditional fish soup (soupe poisson traditionnelle), 750 mL glass jar, reference PF 1C/6Ux750ml, GTIN 3770001302096, lot 60856138, best-before 24/09/2027",
+      "url": "https://rappel.conso.gouv.fr/fiche-rappel/24210/interne",
+      "tier": 1,
+      "outbreak": 0
+    },
+    {
+      "rank": 2,
+      "date": "2026-11-24",
+      "country": "Canada",
+      "pathogen": "Clostridium botulinum",
+      "company": "Ferme des Provins SENC",
+      "brand": "Les Jardins de Louise",
+      "product": "All products packaged in glass jars, sold at room temperature at the farm and at several public markets until 24 November 2026",
+      "url": "https://www.quebec.ca/nouvelles/actualites/details/mise-en-garde-a-la-population-innocuite-non-assuree-de-tous-les-produits-conditionnes-dans-un-pot-en-verre-prepares-et-vendus-par-lentreprise-ferme-des-provins-senc-les-jardins-de-louise-73172",
+      "tier": 1,
+      "outbreak": 0
+    },
+    {
+      "rank": 3,
+      "date": "2026-11-23",
+      "country": "United States",
+      "pathogen": "Clostridium botulinum",
+      "company": "Prime Food Processing LLC",
+      "brand": "No Brand",
+      "product": "Dried Croaker Fish",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/prime-food-processing-llc-issues-safety-warning-regarding-two-uneviscerated-dried-fish-products",
+      "tier": 1,
+      "outbreak": 0
+    },
+    {
+      "rank": 4,
+      "date": "2026-11-23",
+      "country": "United States",
+      "pathogen": "Clostridium botulinum",
+      "company": "Prime Food Processing LLC",
+      "brand": "No Brand",
+      "product": "Dried Herring Fish",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/prime-food-processing-llc-issues-safety-warning-regarding-uneviscerated-dried-herring-fish-0",
+      "tier": 1,
+      "outbreak": 0
+    },
+    {
+      "rank": 5,
+      "date": "2026-11-17",
+      "country": "United States",
+      "pathogen": "Clostridium botulinum",
+      "company": "Aldi",
+      "brand": "Priano",
+      "product": "Protein Carbonara Tortelloni and Protein Herb & Cheese Tortelloni",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/aldi-recalls-priano-protein-carbonara-tortelloni-and-priano-protein-herb-cheese-tortelloni-because",
+      "tier": 1,
+      "outbreak": 0
+    }
+  ],
+  "total": 318,
+  "tier1": 164,
+  "outbreaks": 0,
+  "delta": -74,
+  "delta_pct": -19,
+  "top_pathogen": [
+    "Salmonella spp.",
+    75
+  ],
+  "top_countries": [
+    [
+      "France",
+      102
+    ],
+    [
+      "Japan",
+      37
+    ],
+    [
+      "Germany",
+      20
+    ],
+    [
+      "United States",
+      19
+    ],
+    [
+      "Italy",
+      16
+    ]
+  ],
+  "top_sources": [
+    [
+      "RappelConso (FR)",
+      97
+    ],
+    [
+      "RASFF (EU)",
+      83
+    ],
+    [
+      "CAA (JP)",
+      37
+    ],
+    [
+      "BVL (DE)",
+      15
+    ],
+    [
+      "Ministero della Salute (IT)",
+      11
+    ]
+  ],
+  "mom_trend": {
+    "values": [
+      [
+        "2026-01",
+        36
+      ],
+      [
+        "2026-02",
+        32
+      ],
+      [
+        "2026-03",
+        70
+      ],
+      [
+        "2026-04",
+        364
+      ],
+      [
+        "2026-05",
+        256
+      ],
+      [
+        "2026-06",
+        242
+      ],
+      [
+        "2026-07",
+        306
+      ],
+      [
+        "2026-08",
+        236
+      ],
+      [
+        "2026-09",
+        291
+      ],
+      [
+        "2026-10",
+        392
+      ],
+      [
+        "2026-11",
+        318
+      ]
+    ],
+    "delta_pct": -19,
+    "direction": "down",
+    "z_score": 0.7,
+    "z_score_raw": 0.7,
+    "anomaly_flag": false,
+    "baseline_n": 10,
+    "baseline_too_narrow": false,
+    "rolling_mean": 222.0,
+    "rolling_std": 131.8
+  },
+  "hotspots": [
+    {
+      "country": "Japan",
+      "pathogen": "Mold",
+      "observed": 13,
+      "expected": 1.53,
+      "stdres": 9.26,
+      "ratio": 8.47
+    },
+    {
+      "country": "United States",
+      "pathogen": "Aflatoxin",
+      "observed": 7,
+      "expected": 0.71,
+      "stdres": 7.45,
+      "ratio": 9.83
+    }
+  ],
+  "clusters": [],
+  "concentration": {
+    "hhi_source": 1818.0,
+    "hhi_bucket": "moderately concentrated",
+    "gini_country": 0.669,
+    "gini_bucket": "highly concentrated",
+    "tier1_share": 0.516,
+    "baseline_tier1_share": 0.796,
+    "tier1_intensity_ratio": 0.65,
+    "n_countries": 44,
+    "n_sources": 26,
+    "top_country_share": 0.321
+  },
+  "severity": {
+    "score": 30.9,
+    "bucket": "moderate",
+    "tier1_count": 164,
+    "outbreak_count": 0,
+    "tier1_share": 0.516,
+    "outbreak_share": 0.0
+  },
+  "emerging": [
+    {
+      "pathogen": "Mycotoxin",
+      "count": 5,
+      "share_current": 0.016,
+      "share_hist_mean": 0.001,
+      "z_score": 10.7,
+      "growth_pct": 2466
+    },
+    {
+      "pathogen": "Foreign Material (Pest)",
+      "count": 5,
+      "share_current": 0.016,
+      "share_hist_mean": 0.001,
+      "z_score": 5.8,
+      "growth_pct": 1939
+    },
+    {
+      "pathogen": "Foreign Material (Metal)",
+      "count": 8,
+      "share_current": 0.025,
+      "share_hist_mean": 0.004,
+      "z_score": 4.0,
+      "growth_pct": 786
+    },
+    {
+      "pathogen": "Mold",
+      "count": 22,
+      "share_current": 0.069,
+      "share_hist_mean": 0.007,
+      "z_score": 4.0,
+      "growth_pct": 1197
+    },
+    {
+      "pathogen": "Physical hazard (plastic)",
+      "count": 5,
+      "share_current": 0.016,
+      "share_hist_mean": 0.003,
+      "z_score": 2.9,
+      "growth_pct": 703
+    }
+  ],
+  "linear_trend": {
+    "status": "active",
+    "n": 11,
+    "n_dof": 9,
+    "slope_per_month": 30.06,
+    "intercept": 80.86,
+    "r_squared": 0.604,
+    "slope_se": 8.122,
+    "t_stat": 3.7,
+    "slope_significant": true,
+    "report_significance": false,
+    "t_critical_05": 2.262,
+    "next_month_point": 412,
+    "next_month_ci95": [
+      182,
+      641
+    ],
+    "next_month_pi95": [
+      182,
+      641
+    ],
+    "note": "Direction: rising (slope +30.1/month, r²=0.60, t=3.70, df=9). The estimated slope is nominally significant at the 5% level (two-sided critical t at α=0.05 is approximately 2.262 for df=9), but the result remains highly uncertain and should be treated as exploratory: it rests on only 11 monthly observations and may be sensitive to individual months. AFTS does not lean on a trend claim below n ≥ 12 monthly observations — a house reporting rule, not a property of the test."
+  },
+  "narrative": "November 2026 produced 318 food-safety hazard recall incidents across the AFTS monitoring network, a -19% move below the prior month, a +0.7-sigma anomaly vs the prior-month baseline. Salmonella spp. dominated with 75 of 318 incidents (24%). The composite severity index closed at 30.9/100 (moderate), with 164 Tier-1 critical events and no outbreak-associated incidents on record. The standout hotspot was Japan × Mold, with 13 recalls against an independence-baseline expectation of 1.53 (stdres +9.26).\n\nStructurally, the month is strongly concentrated across a limited number of reported countries or origins with moderate source concentration (Source HHI 1818.0, Geographic Gini 0.669). For a Salmonella spp.-dominated month, the relevant failure modes are contaminated raw materials — poultry, eggs and low-moisture ingredients such as seeds, nuts, spices and powders — carried through processes whose kill step is absent or not validated for the matrix, together with raw-to-RTE cross-contamination and post-process contamination of low-moisture foods, where the organism survives for months. These are the leading hypotheses for a Salmonella spp.-dominated month; inadequate process delivery or other control failures cannot be excluded without event-specific evidence. The Tier-1 intensity ratio of 0.65× vs the rolling baseline indicates severity is below baseline.\n\nLooking forward, operators in Salmonella spp.-relevant commodity categories should re-verify the single highest-leverage control this month: environmental monitoring swab frequency on RTE deli and dairy lines, or product-specific thermal lethality validation for low-moisture commodities — measured under the actual water activity, formulation and process conditions rather than a generic D-value — whichever matches their product mix. The linear-trend projection for next month stands at 412 recalls (95% prediction interval [182, 641]), with r²=0.604, slope 30.06/month and t=3.7 on 9 degrees of freedom. The estimated slope is nominally significant at the 5% level (two-sided critical t at α=0.05 is approximately 2.262 for df=9), but the result remains highly uncertain and should be treated as exploratory: it rests on only 11 monthly observations and may be sensitive to individual months. AFTS withholds trend claims below twelve monthly observations as a model-maturity reporting rule, which is a house convention rather than a statistical definition of significance. Documentation packages should be ready for rapid regulatory response given continued inspection intensity.\n\nProcess Authority Note: This window includes Clostridium botulinum or botulism-relevant recalls. The control review for such events is product-specific. For shelf-stable low-acid, acidified, aseptic, or commercially sterile products, scheduled-process adequacy under a qualified process authority is the central control. For refrigerated anaerobic products — peeled garlic, sous-vide, vacuum or modified-atmosphere packs, smoked or fermented fish — the operative controls are validated refrigeration discipline, water-activity, pH, salt content, oxygen barrier integrity, and shelf-life qualification, with or without a thermal step. Across global jurisdictions the regulatory architecture differs but the engineering principle converges. In the United States, FDA 21 CFR 113 (thermally processed low-acid canned foods) and 21 CFR 114 (acidified foods) require a scheduled process established by a qualified process authority. In the European Union, Regulation 852/2004 imposes general hygiene and HACCP obligations on food-business operators, and Regulation 2073/2005 fixes microbiological criteria — neither is a direct equivalent of US LACF/acidified-food filing, but both presuppose process control validated against a documented hazard analysis, with national LACF/acidified-food rules layered on top in some Member States. Canada's Safe Food for Canadians Regulations, FSA / FSS in the UK, FSANZ in Australia and New Zealand, and Japan's MHLW each impose comparable preventive-control obligations. The common engineering principle: shelf-stable low-acid, aseptic and commercially sterile products require a scientifically established and validated process, executed under documented GMP oversight. In the United States that process must be established by a qualified process authority under the LACF and acidified-food rules; other jurisdictions apply their own validation, HACCP and preventive-control requirements to the same end. Recall events in this category most commonly trace to one of: an unfiled or outdated scheduled process; a deviation resolved without qualified review; a formulation or packaging change introduced without process re-evaluation; a temperature-abuse event in the cold chain; or seal-integrity loss in anaerobic packaging. Manufacturers producing low-acid canned, acidified, fermented, or anaerobically packaged products — including refrigerated anaerobic products — should confirm with a qualified process authority that filings, multi-hurdle controls, GMP programmes, and deviation handling remain current before any production change.",
+  "report_url": "https://fsis.advfood.tech/2026-M11.html",
+  "all_month_url": "https://fsis.advfood.tech/2026-M11-all.html",
+  "dashboard_url": "https://www.advfood.tech/fsis-recalls",
+  "top10": [
+    {
+      "rank": 1,
+      "date": "2026-11-27",
+      "pathogen": "Clostridium botulinum",
+      "pathogen_raw": "Clostridium botulinum",
+      "company": "Mericq SAS",
+      "brand": "Unbranded",
+      "product": "Traditional fish soup (soupe poisson traditionnelle), 750 mL glass jar, reference PF 1C/6Ux750ml, GTIN 3770001302096, lot 60856138, best-before 24/09/2027",
+      "country": "France",
+      "source": "RappelConso (FR)",
+      "tier": 1,
+      "outbreak": 0,
+      "url": "https://rappel.conso.gouv.fr/fiche-rappel/24210/interne",
+      "url_ok": true
+    },
+    {
+      "rank": 2,
+      "date": "2026-11-24",
+      "pathogen": "Clostridium botulinum",
+      "pathogen_raw": "Clostridium botulinum",
+      "company": "Ferme des Provins SENC",
+      "brand": "Les Jardins de Louise",
+      "product": "All products packaged in glass jars, sold at room temperature at the farm and at several public markets until 24 November 2026",
+      "country": "Canada",
+      "source": "MAPAQ QC",
+      "tier": 1,
+      "outbreak": 0,
+      "url": "https://www.quebec.ca/nouvelles/actualites/details/mise-en-garde-a-la-population-innocuite-non-assuree-de-tous-les-produits-conditionnes-dans-un-pot-en-verre-prepares-et-vendus-par-lentreprise-ferme-des-provins-senc-les-jardins-de-louise-73172",
+      "url_ok": true
+    },
+    {
+      "rank": 3,
+      "date": "2026-11-23",
+      "pathogen": "Clostridium botulinum",
+      "pathogen_raw": "Clostridium botulinum",
+      "company": "Prime Food Processing LLC",
+      "brand": "No Brand",
+      "product": "Dried Croaker Fish",
+      "country": "United States",
+      "source": "FDA",
+      "tier": 1,
+      "outbreak": 0,
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/prime-food-processing-llc-issues-safety-warning-regarding-two-uneviscerated-dried-fish-products",
+      "url_ok": true
+    },
+    {
+      "rank": 4,
+      "date": "2026-11-23",
+      "pathogen": "Clostridium botulinum",
+      "pathogen_raw": "Clostridium botulinum",
+      "company": "Prime Food Processing LLC",
+      "brand": "No Brand",
+      "product": "Dried Herring Fish",
+      "country": "United States",
+      "source": "FDA",
+      "tier": 1,
+      "outbreak": 0,
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/prime-food-processing-llc-issues-safety-warning-regarding-uneviscerated-dried-herring-fish-0",
+      "url_ok": true
+    },
+    {
+      "rank": 5,
+      "date": "2026-11-17",
+      "pathogen": "Clostridium botulinum",
+      "pathogen_raw": "Clostridium botulinum",
+      "company": "Aldi",
+      "brand": "Priano",
+      "product": "Protein Carbonara Tortelloni and Protein Herb & Cheese Tortelloni",
+      "country": "United States",
+      "source": "FDA",
+      "tier": 1,
+      "outbreak": 0,
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/aldi-recalls-priano-protein-carbonara-tortelloni-and-priano-protein-herb-cheese-tortelloni-because",
+      "url_ok": true
+    },
+    {
+      "rank": 6,
+      "date": "2026-11-06",
+      "pathogen": "Clostridium botulinum",
+      "pathogen_raw": "Clostridium botulinum",
+      "company": "Pinton",
+      "brand": "Pinton",
+      "product": "Sardinella pâté, Pinton, 180 g tin",
+      "country": "France",
+      "source": "RappelConso (FR)",
+      "tier": 1,
+      "outbreak": 0,
+      "url": "https://rappel.conso.gouv.fr/fiche-rappel/24086/interne",
+      "url_ok": true
+    },
+    {
+      "rank": 7,
+      "date": "2026-11-30",
+      "pathogen": "Listeria monocytogenes",
+      "pathogen_raw": "Listeria monocytogenes",
+      "company": "Filière Qualité Carrefour (Fqc)",
+      "brand": "Filière Qualité Carrefour (Fqc)",
+      "product": "salers aop fqc - vendu au rayon fromagerie à la coupe",
+      "country": "France",
+      "source": "RappelConso (FR)",
+      "tier": 1,
+      "outbreak": 0,
+      "url": "https://rappel.conso.gouv.fr/fiche-rappel/24208/interne",
+      "url_ok": true
+    },
+    {
+      "rank": 8,
+      "date": "2026-11-30",
+      "pathogen": "Listeria monocytogenes",
+      "pathogen_raw": "Listeria monocytogenes",
+      "company": "Itinéraires de Nos Régions",
+      "brand": "Itinéraires de Nos Régions",
+      "product": "ravioles au chevre barquette 240 gr",
+      "country": "France",
+      "source": "RappelConso (FR)",
+      "tier": 1,
+      "outbreak": 0,
+      "url": "https://rappel.conso.gouv.fr/fiche-rappel/24215/interne",
+      "url_ok": true
+    },
+    {
+      "rank": 9,
+      "date": "2026-11-27",
+      "pathogen": "Listeria monocytogenes",
+      "pathogen_raw": "Listeria monocytogenes",
+      "company": "Marque U",
+      "brand": "Marque U",
+      "product": "Coffee moka (moka café), thawed, x2 and x1, 180 g plastic tray, GTIN 2000000286631, all lots, use-by 04/12/2026",
+      "country": "France",
+      "source": "RappelConso (FR)",
+      "tier": 1,
+      "outbreak": 0,
+      "url": "https://rappel.conso.gouv.fr/fiche-rappel/24203/interne",
+      "url_ok": true
+    },
+    {
+      "rank": 10,
+      "date": "2026-11-27",
+      "pathogen": "Listeria monocytogenes",
+      "pathogen_raw": "Listeria monocytogenes",
+      "company": "Berschneider GmbH",
+      "brand": "Finest Gourmet, Berschneider",
+      "product": "Smoked duck breast and goose breast, pre-sliced, 80 g; duck breast lot 40248 (best before 11.12.26, 12.12.26), goose breast lot 40897 (best before 10.12.26); sold at Norma",
+      "country": "Germany",
+      "source": "BVL (DE)",
+      "tier": 1,
+      "outbreak": 0,
+      "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/11_November/261127_34_BY_Entenbrust_Gaensebrust/261127_34_BY_Entenbrust_Gaensebrust.html",
+      "url_ok": false
+    }
+  ],
+  "email_html": "<!DOCTYPE html><html><body style=\"margin:0;padding:0;background:#f5f5f7;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;color:#1f2937\">\n<div style=\"max-width:600px;margin:20px auto;background:#fff;border:1px solid #e5e7eb\">\n\n<div style=\"background:#0a0e1a;color:#fff;padding:20px 24px\">\n<div style=\"font-family:Georgia,serif;font-weight:800;font-size:16px;text-transform:uppercase;letter-spacing:-0.01em\">\nAdvanced Food-Tech Solutions <span style=\"color:#E8601A\">·</span> AFTS</div>\n<div style=\"font-family:monospace;font-size:9px;color:#94a3b8;text-transform:uppercase;letter-spacing:0.14em;margin-top:3px\">\nMonthly Briefing · November 2026</div>\n</div>\n\n<div style=\"padding:28px 24px 16px\">\n<h1 style=\"font-family:Georgia,serif;font-weight:800;font-size:24px;margin:0 0 8px;color:#0a0e1a\">Hazard &amp; Pathogen Surveillance · November 2026</h1>\n<div style=\"font-family:monospace;font-size:10px;color:#6b7280;letter-spacing:0.1em;text-transform:uppercase;margin-bottom:18px\">\n01 Nov – 30 Nov 2026 · 318 recalls · 164 Tier-1 · 0 outbreaks\n</div>\n\n<table cellpadding=\"0\" cellspacing=\"0\" style=\"width:100%;border-collapse:collapse;margin-bottom:20px\">\n<tr>\n<td style=\"width:25%;padding:14px 12px;background:#f9fafb;border:1px solid #e5e7eb;text-align:center\">\n<div style=\"font-family:Georgia,serif;font-weight:800;font-size:26px;color:#0a0e1a\">318</div>\n<div style=\"font-family:monospace;font-size:9px;color:#6b7280;letter-spacing:0.08em;text-transform:uppercase;margin-top:4px\">Total</div>\n</td>\n<td style=\"width:25%;padding:14px 12px;background:#f9fafb;border:1px solid #e5e7eb;text-align:center\">\n<div style=\"font-family:Georgia,serif;font-weight:800;font-size:26px;color:#dc2626\">164</div>\n<div style=\"font-family:monospace;font-size:9px;color:#6b7280;letter-spacing:0.08em;text-transform:uppercase;margin-top:4px\">Tier-1</div>\n</td>\n<td style=\"width:25%;padding:14px 12px;background:#f9fafb;border:1px solid #e5e7eb;text-align:center\">\n<div style=\"font-family:Georgia,serif;font-weight:800;font-size:26px;color:#7c3aed\">0</div>\n<div style=\"font-family:monospace;font-size:9px;color:#6b7280;letter-spacing:0.08em;text-transform:uppercase;margin-top:4px\">Outbreak-assoc. records</div>\n</td>\n<td style=\"width:25%;padding:14px 12px;background:#f9fafb;border:1px solid #e5e7eb;text-align:center\">\n<div style=\"font-family:Georgia,serif;font-weight:800;font-size:18px;color:#E8601A;font-style:italic\">Salmonella spp.</div>\n<div style=\"font-family:monospace;font-size:9px;color:#6b7280;letter-spacing:0.08em;text-transform:uppercase;margin-top:4px\">Leading</div>\n</td>\n</tr>\n</table>\n\n<div style=\"background:#f9fafb;border-left:3px solid #E8601A;padding:14px 18px;margin-bottom:20px\">\n<div style=\"font-family:monospace;font-size:10px;color:#6b7280;letter-spacing:0.1em;text-transform:uppercase;font-weight:700;margin-bottom:6px\">Month signal</div>\n<div style=\"font-size:14px;line-height:1.55\"><strong>-19%</strong> vs prior month\n\n· severity index <strong>30.9/100</strong> (moderate).</div>\n<div style=\"font-size:13px;margin-top:8px\"><strong>Top hotspot:</strong> Japan × <em>Mold</em> (13 recalls, 8.47× expected).</div><div style=\"font-size:13px;margin-top:8px\"><strong>Next-month forecast:</strong> 412 recalls (95% prediction interval [182, 641]).</div>\n</div>\n\n<div style=\"text-align:center;margin:28px 0 12px\">\n<a href=\"https://fsis.advfood.tech/2026-M11.html\" target=\"_blank\" style=\"display:inline-block;background:#0a0e1a;color:#fff;padding:14px 28px;text-decoration:none;font-family:monospace;font-size:12px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;border-radius:3px\">View Full Monthly Report →</a>\n</div>\n\n<div style=\"font-size:11px;color:#94a3b8;text-align:center;margin-top:20px\">\nAdvanced Food-Tech Solutions · advfood.tech · info@advfood.tech\n</div>\n</div>\n</div>\n</body></html>",
+  "generated_utc": "2026-12-01T02:11:48.597929+00:00",
+  "generated_at": "2026-12-01T02:11:48.597935+00:00"
+}
