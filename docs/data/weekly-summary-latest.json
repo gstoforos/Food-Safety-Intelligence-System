@@ -10,16 +10,16 @@
   "week_end_display": "29 Nov 2026",
   "span_days": 7,
   "bridge_edition": false,
-  "generated_utc": "2026-11-30T16:27:20.343395+00:00",
-  "prev_total": 85,
+  "generated_utc": "2026-12-01T16:27:16.292106+00:00",
+  "prev_total": 86,
   "prev_span_days": 7,
   "delta_per_day_pct": null,
   "stats": {
-    "total": 82,
-    "tier1": 39,
+    "total": 84,
+    "tier1": 40,
     "outbreaks": 0,
-    "delta": -3,
-    "delta_pct": -4
+    "delta": -2,
+    "delta_pct": -2
   },
   "leading_pathogen": {
     "name": "Listeria monocytogenes",
@@ -99,5 +99,5 @@
       "url": "https://rappel.conso.gouv.fr/fiche-rappel/24203/interne"
     }
   ],
-  "country_count": 24
+  "country_count": 25
 }
