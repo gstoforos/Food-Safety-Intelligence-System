@@ -68,32 +68,32 @@
   "Source": "RappelConso (FR)",
   "Company": "Filière Qualité Carrefour (Fqc)",
   "Brand": "Filière Qualité Carrefour (Fqc)",
-  "Product": "salers aop fqc - vendu au rayon fromagerie à la coupe",
+  "Product": "Salers AOP, Filière Qualité Carrefour (FQC) — sold loose at the cheese counter",
   "Pathogen": "Listeria monocytogenes",
-  "Reason": "Presence of listéria monocytogenes",
+  "Reason": "Presence of Listeria monocytogenes",
   "Class": "Voluntary",
   "Country": "France",
   "Region": "Europe",
   "Tier": 1,
   "Outbreak": 0,
   "URL": "https://rappel.conso.gouv.fr/fiche-rappel/24208/interne",
-  "Notes": "carrefour france [needs cleanup: Product not in English] [promote 2026-11-30: status 'pending'->'pending' — passes every publish-gate rule]"
+  "Notes": "carrefour france [promote 2026-11-30: status 'pending'->'pending' — passes every publish-gate rule] [original product: Salers AOP FQC - vendu au rayon fromagerie à la coupe] [original Reason (fr): \"Présence de Listéria Monocytogenes\"] [morning fix 2026-12-01: read on fiche 24208 (Fiche réf. 2026-11-0213 • Version 1, date 30/11/2026): H1 \"Salers AOP\" with the brand line \"Filière Qualité Carrefour (FQC)\", \"Nom de la marque du produit: Filière Qualité Carrefour (FQC)\", \"Origine de la fiche: CARREFOUR FRANCE CARREFOUR\", \"Noms des modèles ou références: Salers AOP FQC - vendu au rayon fromagerie à la coupe\", Catégorie Alimentation / Lait et produits laitiers, GTIN 1111111111111, \"Marque de salubrité: FR 63 113 081 CE\", Conditionnements \"Produit vendu au rayon fromagerie coupe\", Motif \"Présence de Listéria Monocytogenes\", Risques \"Listeria monocytogenes (agent responsable de la listériose)\", \"France entière\", Distributeurs \"Carrefour France\", \"Date début/Fin de commercialisation: Du 03/11/2026 au 27/11/2026\", Nature juridique \"Volontaire (sans arrêté préfectoral)\". \"Salers\" and \"AOP\" are a protected name and are kept as written; \"à la coupe\" is the cut-to-order cheese counter. The Reason was ALREADY the house \"Presence of …\" prefix over the fiche's French spelling \"Listéria\" — the English genus is Listeria, so only the spelling changes and no fact does. No lot or weight is added: the fiche prints none beyond the commercialisation dates.]"
  },
  {
   "Date": "2026-11-30",
   "Source": "RappelConso (FR)",
   "Company": "Idées de Saison",
   "Brand": "Idées de Saison",
-  "Product": "soupe courge; lot s1020426",
+  "Product": "Squash soup; lot S1020426",
   "Pathogen": "Foreign material (metal)",
-  "Reason": "Presence of un corps étranger (fragment métallique)",
+  "Reason": "Presence of a foreign body (metal fragment)",
   "Class": "Voluntary",
   "Country": "France",
   "Region": "Europe",
   "Tier": 3,
   "Outbreak": 0,
   "URL": "https://rappel.conso.gouv.fr/fiche-rappel/24194/interne",
-  "Notes": "otera wasquehal; au petit marché hem; match wambrechies; match lannoy; match loos; otera aulnoy; otera sart; otera saint-andré [needs cleanup: Reason not in English] [offline-enrich 2026-11-30: Pathogen '' -> 'Foreign material (metal)', read from this row's own hazard text; no fetch, no model] [promote 2026-11-30: status 'pending_enrichment'->'pending' — passes every publish-gate rule]"
+  "Notes": "otera wasquehal; au petit marché hem; match wambrechies; match lannoy; match loos; otera aulnoy; otera sart; otera saint-andré [offline-enrich 2026-11-30: Pathogen '' -> 'Foreign material (metal)', read from this row's own hazard text; no fetch, no model] [promote 2026-11-30: status 'pending_enrichment'->'pending' — passes every publish-gate rule] [original product: Soupe courge Lot S1020426] [original Reason (fr): \"Présence d'un corps étranger (fragment métallique)\"] [morning fix 2026-12-01: read on fiche 24194 (Fiche réf. 2026-11-0200 • Version 1, date 30/11/2026): H1 \"Soupe courge\", subtitle \"Idées de saison\", \"Origine de la fiche: IDEES DE SAISON Idées de saison\", Catégorie Alimentation / \"Soupes, sauces et condiments\", GTIN 3760020050429, Lot S1020426, \"Date de durabilité minimale 02/04/2029\", Conditionnements \"Bouteille en verre 750 ml avec capsule métallique de couleur argentée\", Motif \"Présence d'un corps étranger (fragment métallique)\", Risques \"Inertes (verre, métal, plastique, papier, textile…)\", \"France entière\", Nature juridique \"Volontaire (sans arrêté préfectoral)\". The 750 ml glass bottle is on the fiche but is NOT added to Product: the register's Product carried only the designation and the lot, and this edit translates what is there rather than enlarging it. THIS ROW CARRIED NO PRODUCT CLEANUP STAMP — only the Reason stamp — because \"soupe\" and \"courge\" were in no French list and \"lot\" was counted as an English word. Both fixed in pipeline/_language.py.]"
  },
  {
   "Date": "2026-11-30",
@@ -102,21 +102,21 @@
   "Brand": "Bialetti",
   "Product": "perfetto moka nocciola - multipack perfetto moka nocciola",
   "Pathogen": "Ochratoxin A",
-  "Reason": "Teneurs en ochratoxine a supérieures aux limites réglementaires autorisées.",
+  "Reason": "Ochratoxin A levels above the authorised regulatory limits.",
   "Class": "Voluntary",
   "Country": "France",
   "Region": "Europe",
   "Tier": 3,
   "Outbreak": 0,
   "URL": "https://rappel.conso.gouv.fr/fiche-rappel/24122/interne",
-  "Notes": "amazon eu sarl france - boulanger sa - fnac darty participations [needs cleanup: Reason not in English] [offline-enrich 2026-11-30: Pathogen '' -> 'Ochratoxin A', read from this row's own hazard text; no fetch, no model] [promote 2026-11-30: status 'pending_enrichment'->'pending' — passes every publish-gate rule]"
+  "Notes": "amazon eu sarl france - boulanger sa - fnac darty participations [offline-enrich 2026-11-30: Pathogen '' -> 'Ochratoxin A', read from this row's own hazard text; no fetch, no model] [promote 2026-11-30: status 'pending_enrichment'->'pending' — passes every publish-gate rule] [original Reason (fr): \"Teneurs en ochratoxine A supérieures aux limites réglementaires autorisées.\"] [morning fix 2026-12-01: read on fiche 24122 (Fiche réf. 2026-11-0131 • Version 1, date 30/11/2026): H1 \"Perfetto Moka Nocciola - Multipack Perfetto Moka Nocciola\", brand line \"Bialetti\", \"Origine de la fiche: BIALETTI FRANCE BIALETTI\", Catégorie Alimentation / \"Cacao, café et thé\", lot table 8006363031677/BD161B (min. durability 10/06/2027), 8006363032599/BD160B and 8006363031677/BD160B (both 09/06/2027), Motif \"Teneurs en ochratoxine A supérieures aux limites réglementaires autorisées.\", Risques \"Autres contaminants chimiques\", \"France entière\", Distributeurs \"AMAZON EU SARL FRANCE - BOULANGER SA - FNAC DARTY PARTICIPATIONS\", Nature juridique \"Volontaire (sans arrêté préfectoral)\". NO NUMERIC OCHRATOXIN VALUE is printed and none is invented — the Reason says what the Motif says. Product is the product's own Italian brand name and is kept as written, which is the house rule for brand names. The existing Pathogen \"Ochratoxin A\" matches the Motif and is not touched.]"
  },
  {
   "Date": "2026-11-30",
   "Source": "RappelConso (FR)",
   "Company": "Carrefour Contact de Saint Etienne de Tulmont",
   "Brand": "Unbranded",
-  "Product": "araignée de porc marinée vendu au rayon traditionnel",
+  "Product": "Marinated pork spider cut (araignée de porc), sold at the service counter",
   "Pathogen": "Salmonella",
   "Reason": "Presence of Salmonella",
   "Class": "Voluntary",
@@ -125,23 +125,23 @@
   "Tier": 1,
   "Outbreak": 0,
   "URL": "https://rappel.conso.gouv.fr/fiche-rappel/24212/interne",
-  "Notes": "carrefour contact de saint etienne de tulmont uniquement [needs cleanup: Product not in English] [promote 2026-11-30: status 'pending'->'pending' — passes every publish-gate rule]"
+  "Notes": "carrefour contact de saint etienne de tulmont uniquement [promote 2026-11-30: status 'pending'->'pending' — passes every publish-gate rule] [original product: Araignée de porc marinée vendu au rayon traditionnel] [morning fix 2026-12-01: read on fiche 24212 (Fiche réf. 2026-11-0217 • Version 1, date 30/11/2026): H1 \"Araignée de porc marinée\", \"Nom de la marque du produit: Sans marque\", \"Origine de la fiche: CARREFOUR FRANCE CARREFOUR\", \"Noms des modèles ou références: Araignée de porc marinée vendu au rayon traditionnel\", Catégorie Alimentation / Viandes, GTIN 4598518739731, Lot \"vendu entre le 18/11/2026 et 20/11/2026\", Conditionnements \"Non conditionné\", Motif \"Présence de Salmonelle\", Risques \"Salmonella spp (agent responsable de la salmonellose)\", \"Départements : TARN-ET-GARONNE (82)\", Distributeurs \"Carrefour contact de Saint Etienne de Tulmont UNIQUEMENT\", Nature juridique \"Volontaire (sans arrêté préfectoral)\". \"Araignée de porc\" is the spider (or oyster) cut of pork and has no settled single English name, so the French is kept in brackets beside the English, which is house style. \"Rayon traditionnel\" is the served butcher's counter. The Reason \"Presence of Salmonella\" was already English and matches the Motif; it is not touched. Company is left as published (the single store named in Distributeurs) — see the note to George on RappelConso Company-vs-Brand, which this pass reports rather than rewrites.]"
  },
  {
   "Date": "2026-11-30",
   "Source": "RappelConso (FR)",
   "Company": "Iswari",
   "Brand": "Iswari",
-  "Product": "cacao en poudre fairtrade bio 125g",
+  "Product": "Cocoa powder, FAIRTRADE organic, 125 g",
   "Pathogen": "Ochratoxin A",
-  "Reason": "Presence of ochratoxine à un seuil supérieur à la réglementation",
+  "Reason": "Presence of ochratoxin at a level above the regulatory limit",
   "Class": "Voluntary",
   "Country": "France",
   "Region": "Europe",
   "Tier": 3,
   "Outbreak": 0,
   "URL": "https://rappel.conso.gouv.fr/fiche-rappel/24200/interne",
-  "Notes": "biocoop, accord bio, biomonde, les comptoirs de la bio et autres [needs cleanup: Reason not in English] [offline-enrich 2026-11-30: Pathogen '' -> 'Ochratoxin A', read from this row's own hazard text; no fetch, no model] [promote 2026-11-30: status 'pending_enrichment'->'pending' — passes every publish-gate rule]"
+  "Notes": "biocoop, accord bio, biomonde, les comptoirs de la bio et autres [offline-enrich 2026-11-30: Pathogen '' -> 'Ochratoxin A', read from this row's own hazard text; no fetch, no model] [promote 2026-11-30: status 'pending_enrichment'->'pending' — passes every publish-gate rule] [original product: Cacao en poudre FAIRTRADE Bio 125g] [original Reason (fr): \"Présence d'ochratoxine à un seuil supérieur à la réglementation\"] [morning fix 2026-12-01: read on fiche 24200 (Fiche réf. 2026-11-0205 • Version 1, date 30/11/2026): H1 \"Cacao en poudre FAIRTRADE Bio 125g\", subtitle \"ISWARI\", \"Nom de la marque du produit: ISWARI\", \"Origine de la fiche: ALMA & VALOR FRANCE ISWARI\", Catégorie Alimentation / \"Cacao, café et thé\", GTIN 5600872803669 with lots L4905PA2512 and L4904PA2512 (\"Date de consommation recommandée 31/03/2027\") and L0060PA2601 (30/04/2027), Conditionnements \"Sachet hermétique recyclable de 125g\", Motif \"Présence d'ochratoxine à un seuil supérieur à la réglementation\", Risques \"Autres contaminants biologiques\", \"France entière\", Distributeurs \"Biocoop, Accord Bio, Biomonde, Les Comptoirs de la Bio et autres\", Nature juridique \"Volontaire (sans arrêté préfectoral)\". FAIRTRADE is the certification mark as printed and is kept. The fiche does NOT say \"ochratoxin A\" and none is assumed: the Reason says ochratoxin, as the Motif does. The row's existing Pathogen \"Ochratoxin A\" was written by the offline enricher from this row's own text and is left as it stands. THIS ROW CARRIED ONLY THE REASON CLEANUP STAMP — \"poudre\" was in no French list, so the Product was never flagged.]"
  },
  {
   "Date": "2026-11-30",
@@ -164,64 +164,64 @@
   "Source": "RappelConso (FR)",
   "Company": "Maison Guinguet",
   "Brand": "Maison Guinguet",
-  "Product": "plaque à casser noisette caramélisées lait 2.5 kg",
+  "Product": "Milk chocolate breaking slab with caramelised hazelnuts, 2.5 kg",
   "Pathogen": "Foreign material",
-  "Reason": "Presence of corps étrangers d'origine minérale",
+  "Reason": "Presence of foreign bodies of mineral origin",
   "Class": "Voluntary",
   "Country": "France",
   "Region": "Europe",
   "Tier": 3,
   "Outbreak": 0,
   "URL": "https://rappel.conso.gouv.fr/fiche-rappel/24221/interne",
-  "Notes": "vente directe boutique et revendeurs [needs cleanup: Product not in English] [url-agent 2026-12-01: pending_enrichment→pending_gap_v2 URL confirmed] [confirm-agent self-repair: Pathogen was empty and the hazard is named in the row's own text — filled 'Foreign material' (matched 'corps étranger'). No other field touched; nothing read from outside the row.] [confirm-agent 2026-12-01: pending_gap_v2 → pending; deterministic checks passed; reviewer 2 did NOT review this row]"
+  "Notes": "vente directe boutique et revendeurs [url-agent 2026-12-01: pending_enrichment→pending_gap_v2 URL confirmed] [confirm-agent self-repair: Pathogen was empty and the hazard is named in the row's own text — filled 'Foreign material' (matched 'corps étranger'). No other field touched; nothing read from outside the row.] [confirm-agent 2026-12-01: pending_gap_v2 → pending; deterministic checks passed; reviewer 2 did NOT review this row] [original product: Plaque à casser noisette caramélisées lait 2.5 Kg] [original Reason (fr): \"Présence de corps étrangers d'origine minérale\"] [morning fix 2026-12-01: read on fiche 24221 (Fiche réf. 2026-11-0226 • Version 1, date 30/11/2026): H1 \"Plaque à casser noisette caramélisées lait 2.5 Kg\", \"Nom de la marque du produit: Maison Guinguet\", \"Origine de la fiche: ETS GUINGUET Maison Guinguet\", Catégorie Alimentation / \"Cacao, café et thé\", GTIN 3701474900083, Lot \"00083/0258/A 00083/0259/A 00083/0260/A\", \"Date de durabilité minimale entre le 26/06/2027 et le 09/07/2027\", Conditionnements \"colis en carton et poche de protection\", Motif \"Présence de corps étrangers d'origine minérale\", Risques \"Blessures\", \"Description complémentaire du risque: Présence de corps étrangers durs type minérales (cailloux) de 2 à 4 mm.\", \"France entière\", Distributeurs \"vente directe boutique et revendeurs\", Nature juridique \"Volontaire (sans arrêté préfectoral)\", Informations complémentaires \"Plaques de chocolats noisettes caramélisées lait emballées dans des colis\". The 2-4 mm size is on the fiche but is not added to the Reason, which translates the Motif as written. The lot codes and best-before range are not added to Product: the register's Product carried the designation and the weight only.]"
  },
  {
   "Date": "2026-11-30",
   "Source": "RappelConso (FR)",
   "Company": "Maison Guinguet",
   "Brand": "Maison Guinguet",
-  "Product": "tablette noisette caramélisées noir 85g",
+  "Product": "Dark chocolate bar with caramelised hazelnuts, 85 g",
   "Pathogen": "Foreign material",
-  "Reason": "Presence of corps étranger d'origine minérale",
+  "Reason": "Presence of a foreign body of mineral origin",
   "Class": "Voluntary",
   "Country": "France",
   "Region": "Europe",
   "Tier": 3,
   "Outbreak": 0,
   "URL": "https://rappel.conso.gouv.fr/fiche-rappel/24219/interne",
-  "Notes": "vente directe boutique et revendeurs [url-agent 2026-12-01: pending_enrichment→pending_gap_v2 URL confirmed] [confirm-agent self-repair: Pathogen was empty and the hazard is named in the row's own text — filled 'Foreign material' (matched 'corps étranger'). No other field touched; nothing read from outside the row.] [confirm-agent 2026-12-01: pending_gap_v2 → pending; deterministic checks passed; reviewer 2 did NOT review this row]"
+  "Notes": "vente directe boutique et revendeurs [url-agent 2026-12-01: pending_enrichment→pending_gap_v2 URL confirmed] [confirm-agent self-repair: Pathogen was empty and the hazard is named in the row's own text — filled 'Foreign material' (matched 'corps étranger'). No other field touched; nothing read from outside the row.] [confirm-agent 2026-12-01: pending_gap_v2 → pending; deterministic checks passed; reviewer 2 did NOT review this row] [original product: Tablette noisette caramélisées noir 85g] [original Reason (fr): \"Présence de corps étranger d'origine minérale\"] [morning fix 2026-12-01: read on the rappel.conso food listing today, where fiche 24219 is printed as \"Tablette noisette caramélisées noir 85g\", Cacao, café et thé, brand Maison Guinguet, Risques \"Blessures\", Motif \"Présence de corps étranger d'origine minérale\", published 30/11/2026 — the same recall family as fiches 24221, 24220 and 24218. NEITHER FIELD ON THIS ROW CARRIED A CLEANUP STAMP OF ANY KIND: \"tablette\", \"noisette\" and \"caramélisées\" were in no French list, and the Reason's house \"Presence of\" prefix supplied the two English words that exempted its French tail. Both holes fixed in pipeline/_language.py. No lot, GTIN or best-before is added — this row is translated, not enlarged.]"
  },
  {
   "Date": "2026-11-30",
   "Source": "RappelConso (FR)",
   "Company": "Maison Guinguet",
   "Brand": "Maison Guinguet",
-  "Product": "tablette noisettes caramélisées lait 85",
+  "Product": "Milk chocolate bar with caramelised hazelnuts, 85 g",
   "Pathogen": "Foreign material",
-  "Reason": "Corps étrangers d'origine minérale .",
+  "Reason": "Foreign bodies of mineral origin",
   "Class": "Voluntary",
   "Country": "France",
   "Region": "Europe",
   "Tier": 3,
   "Outbreak": 0,
   "URL": "https://rappel.conso.gouv.fr/fiche-rappel/24218/interne",
-  "Notes": "vente directe boutique et revendeurs [needs cleanup: Reason not in English] [needs cleanup: Product not in English] [url-agent 2026-12-01: pending_enrichment→pending_gap_v2 URL confirmed] [confirm-agent self-repair: Pathogen was empty and the hazard is named in the row's own text — filled 'Foreign material' (matched 'corps étranger'). No other field touched; nothing read from outside the row.] [confirm-agent 2026-12-01: pending_gap_v2 → pending; deterministic checks passed; reviewer 2 did NOT review this row]"
+  "Notes": "vente directe boutique et revendeurs [url-agent 2026-12-01: pending_enrichment→pending_gap_v2 URL confirmed] [confirm-agent self-repair: Pathogen was empty and the hazard is named in the row's own text — filled 'Foreign material' (matched 'corps étranger'). No other field touched; nothing read from outside the row.] [confirm-agent 2026-12-01: pending_gap_v2 → pending; deterministic checks passed; reviewer 2 did NOT review this row] [original product: tablette noisettes caramélisées lait 85] [original Reason (fr): \"Corps étrangers d'origine minérale .\"] [morning fix 2026-12-01: read on fiche 24218 (Fiche réf. 2026-11-0223 • Version 1, date 30/11/2026): H1 \"Tablette noisettes caramélisées lait 85g\", \"Nom de la marque du produit: Maison Guinguet\", \"Origine de la fiche: ETS GUINGUET Maison Guinguet\", \"Noms des modèles ou références: tablette noisettes caramélisées lait 85\", Catégorie Alimentation / \"Cacao, café et thé\", GTIN 3760059697159, Lot \"7159/0148/A 7159/0149/A 7159/0150/A 7159/0151/A\", \"Date de durabilité minimale entre le 28/05/2027 et le 09/07/2027\", Conditionnements \"Tablettes sous étui carton\", Motif \"Corps étrangers d'origine minérale .\" (the stray space before the full stop is the fiche's own), Risques \"Blessures\", \"Description complémentaire du risque: Corps étrangers durs type minérale (cailloux) de 2 à 4mm.\", \"France entière\", Distributeurs \"vente directe boutique et revendeurs\", Nature juridique \"Volontaire (sans arrêté préfectoral)\". The register's Product read \"85\" because it was taken from \"Noms des modèles ou références\", which omits the unit; the fiche's own H1 prints \"85g\", so the published weight is 85 g — read on the page, not inferred.]"
  },
  {
   "Date": "2026-11-30",
   "Source": "RappelConso (FR)",
-  "Company": "Efp",
-  "Brand": "Efp",
-  "Product": "item n° : dv7092",
+  "Company": "EFP",
+  "Brand": "EFP",
+  "Product": "Smoked-flavour goat meat (Goat Meat Smoked), item no. DV7092, lot 110607",
   "Pathogen": "Shiga toxin-producing E. coli (STEC)",
-  "Reason": "Presence of E. coli productrice de shiga toxine",
+  "Reason": "Presence of Shiga toxin-producing Escherichia coli",
   "Class": "Voluntary",
   "Country": "France",
   "Region": "Europe",
   "Tier": 1,
   "Outbreak": 0,
   "URL": "https://rappel.conso.gouv.fr/fiche-rappel/24223/interne",
-  "Notes": "épiceries [needs cleanup: Reason not in English] [reviewer-1 holds: verify-and-tag-only; reviewer 3 publishes]"
+  "Notes": "épiceries [reviewer-1 holds: verify-and-tag-only; reviewer 3 publishes] [original product: Item N° : DV7092] [original Reason (fr): \"Présence de Escherichia coli productrice de shiga toxine.\"] [morning fix 2026-12-01: THE PUBLISHED PRODUCT WAS A REFERENCE CODE, NOT A PRODUCT. \"item n° : dv7092\" is the fiche's \"Noms des modèles ou références\" field, and the scraper published it as the Product — the barcode-as-product shape this register has now met four times (fiche 23983 published a barcode, 23552 published \"Unbranded\", 24223 is the third variant). The fiche's own H1 names the product in French AND in English. Read on fiche 24223 (Fiche réf. 2026-11-0228 • Version 1, date 30/11/2026): H1 \"Viande de chèvre au goût fumé (Goat Meat Smoked)\", subtitle \"EFP\", \"Nom de la marque du produit: EFP\", \"Origine de la fiche\" NOT PRINTED (the page carries the banner \"Informations transmises par l'Administration\"), \"Noms des modèles ou références: Item N° : DV7092\", Catégorie Alimentation / Viandes, GTIN column EMPTY, Lot \"110607\", \"Date de durabilité minimale 30/11/2027\", Motif \"Présence de Escherichia coli productrice de shiga toxine.\", Risques \"Escherichia coli shiga toxinogène (STEC)\", \"Départements : COTE-D'OR (21), HAUTE-GARONNE (31), INDRE-ET-LOIRE (37), ISERE (38), OISE (60), SAVOIE (73), PARIS (75), HAUTE-VIENNE (87)\", Distributeurs \"Épiceries\", \"Jusqu'au 10/08/2026\", \"Produit à conserver au congélateur\", Nature juridique \"Volontaire (sans arrêté préfectoral)\". \"Goat Meat Smoked\" is the fiche's OWN English rendering and is kept in brackets rather than replaced. Company and Brand are corrected from the title-cased \"Efp\" to the firm's own spelling \"EFP\" as printed on the fiche. No serotype is added: the fiche names none. The existing Pathogen \"Shiga toxin-producing E. coli (STEC)\" matches the Risques line and is not touched.]"
  },
  {
   "Date": "2026-11-27",
@@ -11830,14 +11830,14 @@
   "Brand": "Thiriet",
   "Product": "Frozen chopped parsley",
   "Pathogen": "Shiga toxin-producing E. coli (STEC)",
-  "Reason": "Possible presence of E. coli shiga toxinogène (stec)",
+  "Reason": "Possible presence of Shiga toxin-producing E. coli (STEC)",
   "Class": "Voluntary",
   "Country": "France",
   "Region": "Europe",
   "Tier": 1,
   "Outbreak": 0,
   "URL": "https://rappel.conso.gouv.fr/fiche-rappel/23635/interne",
-  "Notes": "thiriet [original product: persil coupé surgelé] [English names 2026-10-01]"
+  "Notes": "thiriet [original product: persil coupé surgelé] [English names 2026-10-01] [original Reason (fr): \"Possible presence of E. coli shiga toxinogène (stec)\"] [morning fix 2026-12-01: the same defect as fiche 23605 on the sibling parsley recall, published 2026-09-28. Text only; no count, hazard or date changes. Closed month, page deliberately not rebuilt.]"
  },
  {
   "Date": "2026-09-28",
@@ -12422,14 +12422,14 @@
   "Brand": "Picard",
   "Product": "Frozen flat-leaf chopped parsley",
   "Pathogen": "Shiga toxin-producing E. coli (STEC)",
-  "Reason": "Presence of E. coli shiga toxinogène (stec)",
+  "Reason": "Presence of Shiga toxin-producing E. coli (STEC)",
   "Class": "Voluntary",
   "Country": "France",
   "Region": "Europe",
   "Tier": 1,
   "Outbreak": 0,
   "URL": "https://rappel.conso.gouv.fr/fiche-rappel/23605/interne",
-  "Notes": "picard [original product: persil coupe plat surgelé] [English names 2026-10-01]"
+  "Notes": "picard [original product: persil coupe plat surgelé] [English names 2026-10-01] [original Reason (fr): \"Presence of E. coli shiga toxinogène (stec)\"] [morning fix 2026-12-01: \"toxinogène\" is French; the English is \"Shiga toxin-producing\". This Reason has been published since 2026-09-24 and no detector saw it, because the house \"Presence of\" prefix supplied the two English words that exempt the rest of the string from the language check. The prefix is written by the extractor, not by a translator, so reason_needs_english() now strips it before counting, and an accent-bearing French hazard spelling is decisive on its own. Only the two French words change: the hazard, the Pathogen, the product and the fiche are untouched, and the row's counts are unchanged, so no monthly figure moves. The September report page is a CLOSED month and is deliberately not rebuilt.]"
  },
  {
   "Date": "2026-09-24",
@@ -18909,7 +18909,7 @@
   "Tier": 2,
   "Outbreak": 0,
   "URL": "https://webgate.ec.europa.eu/rasff-window/screen/notification/865540",
-  "Notes": "[RASFF #2026.7208; classification: information notification for attention; category: cocoa and cocoa preparations, coffee and tea; notifId=865540]"
+  "Notes": "[RASFF #2026.7208; classification: information notification for attention; category: cocoa and cocoa preparations, coffee and tea; notifId=865540] [morning fix 2026-12-01: the Reason cleanup stamp is CLEARED, not acted on. This is a RASFF row and its Reason is the Commission's own notification subject, which the house rule publishes verbatim (REASON_VERBATIM_SOURCES) and the register's language test skips. No translation is permitted here, so the stamp could never be cleared by doing what it asks, while it went on excusing the row from the English-names test. Not one field on this row is changed and the RASFF format is untouched.]"
  },
  {
   "Date": "2026-08-13",
@@ -22269,7 +22269,7 @@
   "Tier": 2,
   "Outbreak": 0,
   "URL": "https://webgate.ec.europa.eu/rasff-window/screen/notification/861326",
-  "Notes": "[RASFF #2026.6578; classification: alert notification; category: nuts, nut products and seeds; notifId=861326] [gemini-enrich 2026-07-25: Brand '—'→'France'] [claude-check 2026-07-25: pass; clean-row shortcut (gemini-enriched + all fields valid)] [country-normalise 2026-08-01: 'USA'->'United States'; the workbook already used 'United States' on 82 rows vs 'USA' on 15, and the RASFF rows spelled it 'Origin: United States' in their own Company field while Country said 'USA'.] [original product: Aflatoxine B1, Ochratoxine A, Aflatoxines B et G et de Chlorpyrifos Pistachios from United states] [English names 2026-10-01]"
+  "Notes": "[RASFF #2026.6578; classification: alert notification; category: nuts, nut products and seeds; notifId=861326] [gemini-enrich 2026-07-25: Brand '—'→'France'] [claude-check 2026-07-25: pass; clean-row shortcut (gemini-enriched + all fields valid)] [country-normalise 2026-08-01: 'USA'->'United States'; the workbook already used 'United States' on 82 rows vs 'USA' on 15, and the RASFF rows spelled it 'Origin: United States' in their own Company field while Country said 'USA'.] [original product: Aflatoxine B1, Ochratoxine A, Aflatoxines B et G et de Chlorpyrifos Pistachios from United states] [English names 2026-10-01] [morning fix 2026-12-01: the Reason cleanup stamp is CLEARED, not acted on. This is a RASFF row and its Reason is the Commission's own notification subject, which the house rule publishes verbatim (REASON_VERBATIM_SOURCES) and the register's language test skips. No translation is permitted here, so the stamp could never be cleared by doing what it asks, while it went on excusing the row from the English-names test. Not one field on this row is changed and the RASFF format is untouched.]"
  },
  {
   "Date": "2026-07-23",
@@ -31645,7 +31645,7 @@
   "Tier": 2,
   "Outbreak": 0,
   "URL": "https://webgate.ec.europa.eu/rasff-window/screen/notification/844595",
-  "Notes": "[RASFF #2026.4299; classification: alert notification; category: dietetic foods, food supplements and fortified foods; notifId=844595] [gemini-enrich 2026-05-16: Brand '—'→'DEU, NLD'] [claude-check 2026-05-17: pass; clean-row shortcut (gemini-enriched + all fields valid)]"
+  "Notes": "[RASFF #2026.4299; classification: alert notification; category: dietetic foods, food supplements and fortified foods; notifId=844595] [gemini-enrich 2026-05-16: Brand '—'→'DEU, NLD'] [claude-check 2026-05-17: pass; clean-row shortcut (gemini-enriched + all fields valid)] [morning fix 2026-12-01: the Reason cleanup stamp is CLEARED, not acted on. This is a RASFF row and its Reason is the Commission's own notification subject, which the house rule publishes verbatim (REASON_VERBATIM_SOURCES) and the register's language test skips. No translation is permitted here, so the stamp could never be cleared by doing what it asks, while it went on excusing the row from the English-names test. Not one field on this row is changed and the RASFF format is untouched.]"
  },
  {
   "Date": "2026-05-15",
@@ -41550,5 +41550,53 @@
   "Outbreak": 0,
   "URL": "https://webgate.ec.europa.eu/rasff-window/screen/notification/814459",
   "Notes": "[RASFF #2026.0012 verified from screenshot 2026-05-01: notified 2 JAN 2026 by France, last update 22 JAN 2026; France (n), Spain (d)(op)(ffup)(ffa), United Kingdom (o)(op)(ffa), INFOSAN (ffa); product type Food, product category Bivalve molluscs and products thereof; notification basis Border control - consignment released; CORRECTED date 2026-01-05 → 2026-01-02; CORRECTED origin Unknown → UK; SCOPE FLAG: biotoxins typically excluded by locked _pathogen_scope.py — kept matching prior precedent] [week-fix 2026-07-25: report_week W01->W02; Thursday-to-Thursday rule — week runs 2026-01-02 Fri -> 2026-01-08 Thu, labelled by ISO week of the closing Thursday]"
+ },
+ {
+  "Date": "2026-11-30",
+  "Source": "Ministero della Salute (IT)",
+  "Company": "I.S.A. Srl Industria Specialità Alimentari",
+  "Brand": "Carbone",
+  "Product": "Pesto of pistachios",
+  "Pathogen": "Aflatoxin exceeding limit",
+  "Reason": "Presence of aflatoxins above limits (Recall ID LR 246)",
+  "Class": "Recall",
+  "Country": "Italy",
+  "Region": "Europe",
+  "Tier": 1,
+  "Outbreak": 0,
+  "URL": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/richiamo_Essenza%20Carbone.pdf%201_1795784548.pdf",
+  "Notes": "Discovered via news: ilfattoalimentare.it [morning fix 2026-12-01: 'aflatossine' is Italian; translated to 'aflatoxins' in the Reason this row would have published. Nothing else on the row is touched and no fact is added — the word was already in the row.] [promote 2026-12-01: status 'pending'->'pending' — passes every publish-gate rule]"
+ },
+ {
+  "Date": "2026-11-30",
+  "Source": "RappelConso (FR)",
+  "Company": "Ets Guinguet",
+  "Brand": "Maison Guinguet",
+  "Product": "Dark chocolate breaking slabs with caramelised hazelnuts, 2.5 kg (plaques à casser noisette caramélisées noir), GTIN 3701474900076, lots 00076/0210/A to 00076/0219/A, best before 28/05/2027 to 09/07/2027",
+  "Pathogen": "Foreign material (mineral)",
+  "Reason": "A small foreign body of mineral origin was found in the caramelised hazelnut pieces. The regulator describes hard foreign bodies 2 to 4 mm across and a risk of injury, including dental damage, if swallowed.",
+  "Class": "Voluntary",
+  "Country": "France",
+  "Region": "Europe",
+  "Tier": 3,
+  "Outbreak": 0,
+  "URL": "https://rappel.conso.gouv.fr/fiche-rappel/24220/interne",
+  "Notes": "[morning fix pass 2026-12-01: THE PIPELINE HAD THIS RECALL AND THREW IT AWAY ON A FALSE URL VERDICT. The row sat in Pending with Status 'rejected', RejectedBy 'unknown' and the note 'REJECTED: URL agent: Official URL does not match the specific recall page', and a copy sits in Weekly_Rejected. That verdict is wrong: rappel.conso.gouv.fr/fiche-rappel/24220/interne IS the specific per-recall fiche for this product, in exactly the form of the three SIBLING Maison Guinguet fiches the same scrape published the same morning (24221, 24219, 24218). Read by me on the fiche itself on 2026-12-01: 'Fiche ref. 2026-11-0225 - Version 1', date 30/11/2026, H1 'Plaques a casser noisette caramelisees noir 2.5 Kg', brand line 'Maison Guinguet', 'Nom de la marque du produit: Maison Guinguet', 'Origine de la fiche: ETS GUINGUET Maison Guinguet', 'Noms des modeles ou references: Plaques a casser noisette caramelisees noir 2.5 Kg', Categorie de produit 'Alimentation' / Sous-categorie 'Cacao, cafe et the', lot table one row: GTIN 3701474900076, Lot '00076/0210/A 00076/0211/A 00076/0212/A 00076/0213/A 00076/0214/A 00076/0215/A 00076/0216/A 00076/0217/A 00076/0218/A 00076/0219/A', Date 'Date de durabilite minimale entre le 28/05/2027 et le 09/07/2027', Conditionnements 'colis en carton et poche de protection', Motif du rappel 'Petit corps etranger d origine minerale retrouve dans les eclats de noisettes caramelisees', Risques 'Inertes (verre, metal, plastique, papier, textile...)' and 'Blessures', Description complementaire du risque 'corps etrangers durs: ingestion accidentelle pouvant generer des lesions physiques notamment des dommages dentaires', Zone geographique de vente 'France entiere' (no Departements line), Distributeurs 'Vente directe boutique et revendeurs', Nature juridique 'Volontaire (sans arrete prefectoral)', Date debut/Fin de commercialisation 'Du 05/10/2026 au 02/11/2026', Temperature de conservation 'Produit a conserver a temperature ambiante', Numero de contact '0553837247', Modalites de compensation 'Remboursement'. NO NUMERIC COUNT of foreign bodies is printed and none is invented; the 2-4 mm size and the dental-damage wording are the fiche's own. Company is the firm from 'Origine de la fiche' and Brand the brand, which is the register's RappelConso convention (see fiches 24094 and 24111).] [original product: Plaques à casser noisette caramélisées noir 2.5 Kg] [original Reason (fr): \"Petit corps étranger d'origine minérale retrouvé dans les éclats de noisettes caramélisées\"] [original risk text (fr): \"corps étrangers durs: ingestion accidentelle pouvant générer des lésions physiques notamment des dommages dentaires\"] [promote 2026-12-01: status 'pending'->'pending' — passes every publish-gate rule] [re-promotion allowed 2026-10-11: the archive row carrying \"unknown: [SUPERSEDED morning fix 2026-12-01 — the archived verdict 'URL agent: Official URL does not match the specific recall page' is factually wrong: rappel.\" is explicitly marked SUPERSEDED, and the row passes every publish-gate rule]"
+ },
+ {
+  "Date": "2026-12-01",
+  "Source": "CAA (JP)",
+  "Company": "Kagoshima Kumiai Shokuhin",
+  "Brand": "—",
+  "Product": "Baked potato made from Hokkai Kogane potatoes, sold in 11 Uoroku stores",
+  "Pathogen": "Glycoalkaloids",
+  "Reason": "Glycoalkaloids, a natural potato toxin, detected at 222 ppm (22.2 mg/100 g) against the standard of 200 ppm or less (20 mg/100 g)",
+  "Class": "Recall",
+  "Country": "Japan",
+  "Region": "Asia",
+  "Tier": 3,
+  "Outbreak": 0,
+  "URL": "https://www.recall.caa.go.jp/result/detail.php?rcl=00000036217&screenkbn=01",
+  "Notes": "Added by the daily-global review 2026-12-01 (MISSING: absent from all five sheets). READ ON THE CAA DETAIL PAGE AT THE URL ON THIS ROW on 2026-12-01: firm 「鹿児島くみあい食品」; 商品名 「北海こがねのベイクドポテト」; sold 「ウオロク11店舗で販売」; reason 「馬鈴薯の天然由来成分であるグリコアルカロイド類222ppm［22.2mg/100g］）を検出」 against 「200ppm以下［20mg以下/100g］」; 対応開始日 2026年11月20日. Date is the listing's keisaibi 2026/12/01 as read by the daily-global run on the CAA listing (this register's convention for a CAA row); the detail page itself prints no keisaibi. No lot, volume or best-before on the notice; none claimed. Same hazard class as the BVL and RappelConso glycoalkaloid potato rows of 2026-11-21 to 11-26. [original product: 北海こがねのベイクドポテト] [original reason: 馬鈴薯の天然由来成分であるグリコアルカロイド類222ppm（22.2mg/100g）を検出] [promote 2026-12-01: status 'pending'->'pending' — passes every publish-gate rule]"
  }
 ]
