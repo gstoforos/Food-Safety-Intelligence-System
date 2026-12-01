@@ -1,0 +1,16 @@
+[
+  {
+    "Date": "2026-12-01",
+    "Source": "CAA (JP)",
+    "Company": "Kagoshima Kumiai Shokuhin",
+    "Brand": "—",
+    "Product": "Baked potato made from Hokkai Kogane potatoes, sold in 11 Uoroku stores",
+    "Pathogen": "Glycoalkaloids",
+    "Reason": "Glycoalkaloids, a natural potato toxin, detected at 222 ppm (22.2 mg/100 g) against the standard of 200 ppm or less (20 mg/100 g)",
+    "Class": "Recall",
+    "Country": "Japan",
+    "Outbreak": 0,
+    "URL": "https://www.recall.caa.go.jp/result/detail.php?rcl=00000036217&screenkbn=01",
+    "Notes": "Added by the daily-global review 2026-12-01 (MISSING: absent from all five sheets). READ ON THE CAA DETAIL PAGE AT THE URL ON THIS ROW on 2026-12-01: firm 「鹿児島くみあい食品」; 商品名 「北海こがねのベイクドポテト」; sold 「ウオロク11店舗で販売」; reason 「馬鈴薯の天然由来成分であるグリコアルカロイド類222ppm［22.2mg/100g］）を検出」 against 「200ppm以下［20mg以下/100g］」; 対応開始日 2026年11月20日. Date is the listing's keisaibi 2026/12/01 as read by the daily-global run on the CAA listing (this register's convention for a CAA row); the detail page itself prints no keisaibi. No lot, volume or best-before on the notice; none claimed. Same hazard class as the BVL and RappelConso glycoalkaloid potato rows of 2026-11-21 to 11-26. [original product: 北海こがねのベイクドポテト] [original reason: 馬鈴薯の天然由来成分であるグリコアルカロイド類222ppm（22.2mg/100g）を検出]"
+  }
+]
