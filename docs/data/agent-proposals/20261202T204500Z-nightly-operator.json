@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "agent": "nightly-operator",
+  "generated_utc": "20261202T204500Z",
+  "proposals": [
+    {
+      "action": "enrich",
+      "target": {
+        "url": "https://www.fsis.usda.gov/recalls-alerts/fsis-issues-public-health-alert-meat-and-poultry-products-containing-biscuits"
+      },
+      "changes": {
+        "Date": "2026-11-14"
+      },
+      "reason": "The row was published on 2026-12-02 with Date 2026-12-01. The pipeline's own capture of this FSIS page (Weekly_Rejected copy of the same URL, archived 2026-11-29) opens 'WASHINGTON, Nov. 14, 2026', and the row's own reference is PHA-11142026. fsis.usda.gov is not reachable from the operator session, so the evidence is the captured text, not a fresh page read.",
+      "evidence": [
+        {
+          "kind": "corpus_row",
+          "url": "https://www.fsis.usda.gov/recalls-alerts/fsis-issues-public-health-alert-meat-and-poultry-products-containing-biscuits",
+          "quote": "WASHINGTON, Nov. 14, 2026 – The U.S. Department of Agriculture’s Food Safety and Inspection Service (FSIS) is issuing a public health alert for meat and poultry products containing FDA-regulated biscuits that may be contaminated with Listeria monocytogenes (Lm).",
+          "retrieved_utc": "2026-12-02T20:45:00Z"
+        }
+      ],
+      "confidence": 0.85,
+      "agent": "nightly-operator"
+    }
+  ]
+}

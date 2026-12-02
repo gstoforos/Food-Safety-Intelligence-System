@@ -20,32 +20,32 @@
   "Source": "RappelConso (FR)",
   "Company": "Traiteur Leclerc",
   "Brand": "Traiteur Leclerc",
-  "Product": "pizza maroilles (200001328866); pizza montagnarde (2000001328941)",
+  "Product": "Maroilles pizza and Montagnarde pizza, GTIN 2000001328866 and 2000001328941, lot 28/11/2026, use by 02/12/2026, sold 28/11/2026 to 30/11/2026",
   "Pathogen": "Bacillus cereus",
-  "Reason": "Utilisation de matières premières à dlc dépassée pouvant entraîner un risque bactériologique",
+  "Reason": "Raw materials used past their use-by date, which may lead to a bacteriological risk; the fiche names Bacillus cereus as the risk",
   "Class": "Voluntary",
   "Country": "France",
   "Region": "Europe",
   "Tier": 1,
   "Outbreak": 0,
   "URL": "https://rappel.conso.gouv.fr/fiche-rappel/24226/interne",
-  "Notes": "centre e.leclerc laon chambry [needs cleanup: Reason not in English] [promote 2026-12-01: status 'pending'->'pending' — passes every publish-gate rule] [tier-guard: Bacillus cereus bare Bacillus cereus in low-moisture product (cereulide risk) is Tier 1; forced from Tier 2]"
+  "Notes": "centre e.leclerc laon chambry [promote 2026-12-01: status 'pending'->'pending' — passes every publish-gate rule] [tier-guard: Bacillus cereus bare Bacillus cereus in low-moisture product (cereulide risk) is Tier 1; forced from Tier 2] [agent nightly-operator proposal 034666aa82c4f0ac applied 2026-12-02: Reason was published in French and Product was the fiche's lower-cased model string. Re-read on fiche 24226 (ref 2026-12-0001 version 1) on 2026-12-02; the fiche itself names Bacillus cereus under risks.]"
  },
  {
   "Date": "2026-12-01",
   "Source": "RappelConso (FR)",
   "Company": "Vergers de Griffarin",
   "Brand": "Vergers de Griffarin",
-  "Product": "jus de pommes 1l",
+  "Product": "Apple juice, 1 L glass bottle, lot 2609023, best before 11/09/2028",
   "Pathogen": "Mycotoxin",
-  "Reason": "Presence of patuline supérieur à la norme",
+  "Reason": "Patulin above the regulatory limit",
   "Class": "Voluntary",
   "Country": "France",
   "Region": "Europe",
   "Tier": 2,
   "Outbreak": 0,
   "URL": "https://rappel.conso.gouv.fr/fiche-rappel/24196/interne",
-  "Notes": "vente directe [needs cleanup: Reason not in English] [needs cleanup: Product not in English] [promote 2026-12-01: status 'pending'->'pending' — passes every publish-gate rule]"
+  "Notes": "vente directe [promote 2026-12-01: status 'pending'->'pending' — passes every publish-gate rule] [agent nightly-operator proposal 9aa6ea0cddf2cdb2 applied 2026-12-02: Product and Reason were published in French ('jus de pommes 1l', 'patuline supérieur à la norme'). Re-read on fiche 24196 on 2026-12-02.]"
  },
  {
   "Date": "2026-12-01",
@@ -164,7 +164,7 @@
   "Source": "RappelConso (FR)",
   "Company": "Bialetti",
   "Brand": "Bialetti",
-  "Product": "perfetto moka nocciola - multipack perfetto moka nocciola",
+  "Product": "Perfetto Moka Nocciola and Multipack Perfetto Moka Nocciola, GTIN 8006363031677 and 8006363032599, lots BD161B and BD160B, best before 09/06/2027 and 10/06/2027",
   "Pathogen": "Ochratoxin A",
   "Reason": "Ochratoxin A levels above the authorised regulatory limits.",
   "Class": "Voluntary",
@@ -173,7 +173,7 @@
   "Tier": 3,
   "Outbreak": 0,
   "URL": "https://rappel.conso.gouv.fr/fiche-rappel/24122/interne",
-  "Notes": "amazon eu sarl france - boulanger sa - fnac darty participations [offline-enrich 2026-11-30: Pathogen '' -> 'Ochratoxin A', read from this row's own hazard text; no fetch, no model] [promote 2026-11-30: status 'pending_enrichment'->'pending' — passes every publish-gate rule] [original Reason (fr): \"Teneurs en ochratoxine A supérieures aux limites réglementaires autorisées.\"] [morning fix 2026-12-01: read on fiche 24122 (Fiche réf. 2026-11-0131 • Version 1, date 30/11/2026): H1 \"Perfetto Moka Nocciola - Multipack Perfetto Moka Nocciola\", brand line \"Bialetti\", \"Origine de la fiche: BIALETTI FRANCE BIALETTI\", Catégorie Alimentation / \"Cacao, café et thé\", lot table 8006363031677/BD161B (min. durability 10/06/2027), 8006363032599/BD160B and 8006363031677/BD160B (both 09/06/2027), Motif \"Teneurs en ochratoxine A supérieures aux limites réglementaires autorisées.\", Risques \"Autres contaminants chimiques\", \"France entière\", Distributeurs \"AMAZON EU SARL FRANCE - BOULANGER SA - FNAC DARTY PARTICIPATIONS\", Nature juridique \"Volontaire (sans arrêté préfectoral)\". NO NUMERIC OCHRATOXIN VALUE is printed and none is invented — the Reason says what the Motif says. Product is the product's own Italian brand name and is kept as written, which is the house rule for brand names. The existing Pathogen \"Ochratoxin A\" matches the Motif and is not touched.]"
+  "Notes": "amazon eu sarl france - boulanger sa - fnac darty participations [offline-enrich 2026-11-30: Pathogen '' -> 'Ochratoxin A', read from this row's own hazard text; no fetch, no model] [promote 2026-11-30: status 'pending_enrichment'->'pending' — passes every publish-gate rule] [original Reason (fr): \"Teneurs en ochratoxine A supérieures aux limites réglementaires autorisées.\"] [morning fix 2026-12-01: read on fiche 24122 (Fiche réf. 2026-11-0131 • Version 1, date 30/11/2026): H1 \"Perfetto Moka Nocciola - Multipack Perfetto Moka Nocciola\", brand line \"Bialetti\", \"Origine de la fiche: BIALETTI FRANCE BIALETTI\", Catégorie Alimentation / \"Cacao, café et thé\", lot table 8006363031677/BD161B (min. durability 10/06/2027), 8006363032599/BD160B and 8006363031677/BD160B (both 09/06/2027), Motif \"Teneurs en ochratoxine A supérieures aux limites réglementaires autorisées.\", Risques \"Autres contaminants chimiques\", \"France entière\", Distributeurs \"AMAZON EU SARL FRANCE - BOULANGER SA - FNAC DARTY PARTICIPATIONS\", Nature juridique \"Volontaire (sans arrêté préfectoral)\". NO NUMERIC OCHRATOXIN VALUE is printed and none is invented — the Reason says what the Motif says. Product is the product's own Italian brand name and is kept as written, which is the house rule for brand names. The existing Pathogen \"Ochratoxin A\" matches the Motif and is not touched.] [agent nightly-operator proposal 9e77954a6d7711c8 applied 2026-12-02: Product was the fiche's lower-cased model string with no identifiers; lots, GTINs and dates added from fiche 24122 (ref 2026-11-0131 version 1), re-read on 2026-12-02 (first read 2026-12-01; PR #62 was not merged).]"
  },
  {
   "Date": "2026-11-30",
@@ -210,18 +210,18 @@
  {
   "Date": "2026-11-30",
   "Source": "RappelConso (FR)",
-  "Company": "Itinéraires de Nos Régions",
+  "Company": "Intermarché",
   "Brand": "Itinéraires de Nos Régions",
-  "Product": "ravioles au chevre barquette 240 gr",
+  "Product": "Goat cheese ravioles with herbs, 240 g tray, GTIN 3250391631513, lot 6 3130348, use by 04/12/2026, sold 12/11/2026 to 30/11/2026",
   "Pathogen": "Listeria monocytogenes",
-  "Reason": "Presence of Listeria monocytogenes <10 ufc/gr",
+  "Reason": "Presence of Listeria monocytogenes (<10 cfu/g)",
   "Class": "Voluntary",
   "Country": "France",
   "Region": "Europe",
   "Tier": 1,
   "Outbreak": 0,
-  "URL": "https://rappel.conso.gouv.fr/fiche-rappel/24215/interne",
-  "Notes": "intermarché [promote 2026-11-30: status 'pending'->'pending' — passes every publish-gate rule]"
+  "URL": "https://rappel.conso.gouv.fr/fiche-rappel/24225/interne",
+  "Notes": "intermarché [promote 2026-11-30: status 'pending'->'pending' — passes every publish-gate rule] [agent nightly-operator proposal 120bd78e7933429c applied 2026-12-02: Fiche 24215 no longer exists (the URL now serves the RappelConso listing); the same recall is fiche 24225, ref 2026-11-0220 version 2, dated 01/12/2026. Product was the French fiche wording and Reason carried 'ufc/gr'. R]"
  },
  {
   "Date": "2026-11-30",
@@ -1792,22 +1792,6 @@
   "Notes": "Added by the daily-global review 2026-11-22 (MISSING: absent from all five sheets). Read on RappelConso fiche 24142, réf. 2026-11-0149, dated 21/11/2026: \"Volontaire (sans arrêté préfectoral)\"; marque \"Côté marché\"; \"Pomme de terre rouge 2.5 kg Variété : Chérie\"; GTIN \"20253400\"; lot \"26128774\"; commercialisation \"Du 22/10/2026 au 09/11/2026\"; \"France entière\"; motif \"Présence excessive de glycoalcaloïdes (substances naturelles de la pomme de terre).\" The same lot 26128774 (producer Parmentine, Fère-Champenoise) was recalled in Germany via Kaufland on 21 Nov; those two news-only rows stay in Weekly_Rejected (no German authority URL read). [original product: Pomme de terre rouge 2.5 kg] [original reason: Présence excessive de glycoalcaloïdes (substances naturelles de la pomme de terre).] [promote 2026-11-22: status 'pending'->'pending' — passes every publish-gate rule]"
  },
  {
-  "Date": "2026-11-21",
-  "Source": "AGES (AT)",
-  "Company": "Parmentine",
-  "Brand": "Parmentine",
-  "Product": "Fried potatoes",
-  "Pathogen": "Glycoalkaloids exceeding limit",
-  "Reason": "Detected high levels of glycoalkaloids in fried potatoes. Consumption can cause symptoms such as nausea, stomach pain, vomiting, and diarrhea.",
-  "Class": "Alert",
-  "Country": "Austria",
-  "Region": "Europe",
-  "Tier": 2,
-  "Outbreak": 0,
-  "URL": "https://www.ages.at/mensch/produktwarnungen-produktrueckrufe/kontakte-faq",
-  "Notes": "Discovered via news: produktwarnung.eu [locality: All regions where Kaufland operates] [re-promotion allowed 2026-09-27: was archived as 'gap_finder/at/rules.py:  | Discovered via news: produktwarnung.eu | No matching hazard category — defer to manual review.'; that defect is repaired and the row now passes every publish-gate rule] [reviewer-1 holds: verify-and-tag-only; reviewer 3 publishes] [re-promotion allowed 2026-09-27: was archived as 'gap_finder/at/rules.py:  | Discovered via news: produktwarnung.eu | No matching hazard category — defer to manual review.'; that defect is repaired and the row now passes every publish-gate rule]"
- },
- {
   "Date": "2026-11-20",
   "Source": "HAH (HR)",
   "Company": "Mijukić-Prom",
@@ -2606,22 +2590,6 @@
   "Outbreak": 0,
   "URL": "https://www.mattilsynet.no/tilbakekallinger/hewad-mohmand-kaller-tilbake-rosiner-etter-funn-av-plantevernmidler-i-produktet",
   "Notes": "Discovered via news: mattilsynet.no [locality: East Norway] [morning fix 2026-11-23: this row is now publishable because tools/alert_vocab.py gained the named pesticide actives already present in the register (chlorpyrifos/klorpirifos, acetamiprid, procymidone, tolfenpyrad). Until today every published pesticide hazard reached a subscriber alert only through the words \"pesticide residue\", a parenthetical the enrichment adds and which Mattilsynet's own wording (\"Chlorpyrifos exceeding limit\") has no reason to carry — so the publish gate's unreachable-hazard rule held an in-scope hazard (R6 names pesticide residues) that was never wrong. PROVENANCE: this pass did NOT read the Mattilsynet notice — mattilsynet.no refuses this sandbox (client_error, nothing retrieved) while the pipeline's own scraper reaches it from GitHub Actions. Every field on this row is the collector's; nothing here was added, corrected or inferred by the morning pass. Corroborated only by Norwegian national press of 2026-11-18, \"Afghanske rosiner trekkes: Inneholder plantevernmiddel\" — discovery, never the authority.] [promote 2026-11-23: status 'pending'->'pending' — passes every publish-gate rule]"
- },
- {
-  "Date": "2026-11-18",
-  "Source": "Ministero della Salute (IT)",
-  "Company": "POGGINO SALUMI S.R.L.",
-  "Brand": "Poggino Salumi",
-  "Product": "Cured Sausage",
-  "Pathogen": "Salmonella absent",
-  "Reason": "Cured Sausage (Revoked recall after official sampling by the competent authority with favorable result: Salmonella absent in all sampled units)",
-  "Class": "Recall",
-  "Country": "Italy",
-  "Region": "Europe",
-  "Tier": 1,
-  "Outbreak": 0,
-  "URL": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/REVOCADIRICHIAMO_1796052800.pdf",
-  "Notes": "Discovered via news: ilfattoalimentare.it [locality: Viterbo] [reviewer-1 holds: verify-and-tag-only; reviewer 3 publishes]"
  },
  {
   "Date": "2026-11-17",
