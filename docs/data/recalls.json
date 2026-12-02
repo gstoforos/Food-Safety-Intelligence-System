@@ -1,5 +1,37 @@
 [
  {
+  "Date": "2026-12-02",
+  "Source": "RappelConso (FR)",
+  "Company": "La Ferme de Charlin",
+  "Brand": "La Ferme de Charlin",
+  "Product": "tartinable; lentilles cuisinées à la graisse de canard et lardons; pois chiches cuisinés à la provençale; pois chiches cuisinées sauce colombo",
+  "Pathogen": "Clostridium botulinum",
+  "Reason": "L'appertisation ou la pasteurization par l'établissement délices de sologne représenté par mr nicolas valleye est non conforment à la réglementation en vigueur.",
+  "Class": "Voluntary",
+  "Country": "France",
+  "Region": "Europe",
+  "Tier": 1,
+  "Outbreak": 0,
+  "URL": "https://rappel.conso.gouv.fr/fiche-rappel/24247/interne",
+  "Notes": "cf listing des points de vente ci joint [needs cleanup: Reason not in English] [reviewer-1 holds: verify-and-tag-only; reviewer 3 publishes]"
+ },
+ {
+  "Date": "2026-12-02",
+  "Source": "RappelConso (FR)",
+  "Company": "La Ferme de Charlin",
+  "Brand": "La Ferme de Charlin",
+  "Product": "tartinable; lentilles cuisinées à la graisse de canard et lardons; pois chiches cuisinés à la provençale; pois chiches cuisinées sauce colombo",
+  "Pathogen": "Clostridium botulinum",
+  "Reason": "L'appertisation ou la pasteurization par l'établissement délices de sologne représenté par mr nicolas valleye est non conforment à la réglementation en vigueur.",
+  "Class": "Voluntary",
+  "Country": "France",
+  "Region": "Europe",
+  "Tier": 1,
+  "Outbreak": 0,
+  "URL": "https://rappel.conso.gouv.fr/fiche-rappel/24236/interne",
+  "Notes": "cf listing des points de vente ci joint [needs cleanup: Reason not in English] [reviewer-1 holds: verify-and-tag-only; reviewer 3 publishes]"
+ },
+ {
   "Date": "2026-12-01",
   "Source": "CAA (JP)",
   "Company": "Kagoshima Kumiai Shokuhin",
@@ -414,6 +446,22 @@
   "Outbreak": 0,
   "URL": "https://webgate.ec.europa.eu/rasff-window/screen/notification/890200",
   "Notes": "[RASFF #2026.10648; classification: border rejection notification; category: fruits and vegetables; notifId=890200] [promote 2026-12-01: status 'pending'->'pending' — passes every publish-gate rule]"
+ },
+ {
+  "Date": "2026-11-30",
+  "Source": "RASFF (EU)",
+  "Company": "Origin: Türkiye | Notifying: France",
+  "Brand": "—",
+  "Product": "Ochratoxin A in fig paste from Türkiye",
+  "Pathogen": "Ochratoxin",
+  "Reason": "Ochratoxin A in fig paste from Türkiye; risk: serious; category: fruits and vegetables",
+  "Class": "Border Rejection",
+  "Country": "Turkey",
+  "Region": "Europe",
+  "Tier": 2,
+  "Outbreak": 0,
+  "URL": "https://webgate.ec.europa.eu/rasff-window/screen/notification/890390",
+  "Notes": "[RASFF #2026.10667; classification: border rejection notification; category: fruits and vegetables; notifId=890390] [reviewer-1 holds: verify-and-tag-only; reviewer 3 publishes]"
  },
  {
   "Date": "2026-11-27",

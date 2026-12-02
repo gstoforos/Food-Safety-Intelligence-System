@@ -1,7 +1,7 @@
 {
   "week_end": "2026-12-06",
-  "generated_utc": "2026-12-02T14:26:59+00:00",
-  "row_count": 234,
+  "generated_utc": "2026-12-02T20:56:46+00:00",
+  "row_count": 235,
   "tier1_count": 3,
   "outbreak_count": 0,
   "by_reviewer": {
@@ -29,6 +29,7 @@
     "gap_finder/id/rules.py": 3,
     "gap_finder/no/rules.py": 2,
     "gap_finder/pt/rules.py": 2,
+    "gap_finder/alert_number_year_mismatch": 1,
     "gap_finder/gr/rules.py": 1,
     "gap_finder/ae/rules.py": 1,
     "gap_finder/za/rules.py": 1,
@@ -126,6 +127,29 @@
       "Week_Added": "2026-12-06",
       "RejectedBy": "unknown",
       "RejectionReason": "Confirmer: row was at pending_gap_v2 (not reviewed by reviewer 2) and Pathogen is empty",
+      "Reviewed": "N"
+    },
+    {
+      "Date": "2026-12-02",
+      "Source": "NAFDAC (NG)",
+      "Company": "",
+      "Brand": "",
+      "Product": "Face masks",
+      "Pathogen": "Non-compliance with regulatory standards",
+      "Reason": "Recalled by the Rwandan FDA due to non-compliance with regulatory standards",
+      "Class": "Alert",
+      "Country": "Nigeria",
+      "Region": "Africa",
+      "Tier": "3",
+      "Outbreak": "",
+      "URL": "https://nafdac.gov.ng/public-alert-no-018-2020-rwanda-fda-recalls-chinese-made-face-masks-over-non-compliance-with-regulatory-standards/",
+      "Notes": "Discovered via news: vanguardngr.com [locality: Rwanda] [gap-finder refusal 2026-12-02: alert_number_year_mismatch — the URL's own alert number ('public-alert-no-018-2020') is from 2020, the Date from 2026 — the Date is the discovery day, or the row re-publishes an old alert]",
+      "DateAdded": "",
+      "LastUpdated": "",
+      "LastChecked": "",
+      "Week_Added": "2026-12-06",
+      "RejectedBy": "gap_finder/alert_number_year_mismatch",
+      "RejectionReason": "alert_number_year_mismatch: the URL's own alert number ('public-alert-no-018-2020') is from 2020, the Date from 2026 — the Date is the discovery day, or the row re-publishes an old alert",
       "Reviewed": "N"
     },
     {
