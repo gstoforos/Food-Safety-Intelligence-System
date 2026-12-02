@@ -1,0 +1,11 @@
+[
+  {
+    "proposal_id": "c9e88d51198e5210",
+    "action": "enrich",
+    "applied": false,
+    "refusals": [
+      "URL unreachable (ProxyError) \u2014 cannot confirm provenance"
+    ],
+    "detail": ""
+  }
+]
