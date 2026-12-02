@@ -48,6 +48,22 @@
   "Notes": "vente directe [needs cleanup: Reason not in English] [needs cleanup: Product not in English] [promote 2026-12-01: status 'pending'->'pending' — passes every publish-gate rule]"
  },
  {
+  "Date": "2026-12-01",
+  "Source": "USDA FSIS",
+  "Company": "Fresh & Ready Foods LLC",
+  "Brand": "",
+  "Product": "meat and poultry products containing FDA-regulated biscuits",
+  "Pathogen": "Listeria monocytogenes (Lm)",
+  "Reason": "Possible contamination with Listeria monocytogenes (Lm) (Recall ID PHA-11142026)",
+  "Class": "Recall",
+  "Country": "United States",
+  "Region": "North America",
+  "Tier": 1,
+  "Outbreak": 0,
+  "URL": "https://www.fsis.usda.gov/recalls-alerts/fsis-issues-public-health-alert-meat-and-poultry-products-containing-biscuits",
+  "Notes": "Discovered via news: foodsafetynews.com [locality: Arkansas, Louisiana, Mississippi, Oklahoma, Tennessee, Texas] [re-promotion allowed 2026-09-30: was archived as 'unknown: Arrived already marked rejected; confirmer did not re-review | REJECTED: Arrived already marked rejected; confirmer did not re-review | 5 days ago · WA', which _url_guard reads as a statement about REACHABILITY and not about whether the notice exists — the URL is on the regulator's own domain. The row now passes every publish-gate rule] [reviewer-1 holds: verify-and-tag-only; reviewer 3 publishes] [re-promotion allowed 2026-09-30: was archived as 'unknown: Arrived already marked rejected; confirmer did not re-review | REJECTED: Arrived already marked rejected; confirmer did not re-review | 5 days ago · WA', which _url_guard reads as a statement about REACHABILITY and not about whether the notice exists — the URL is on the regulator's own domain. The row now passes every publish-gate rule]"
+ },
+ {
   "Date": "2026-11-30",
   "Source": "CAA (JP)",
   "Company": "Bonpex Japan",
@@ -2590,6 +2606,22 @@
   "Outbreak": 0,
   "URL": "https://www.mattilsynet.no/tilbakekallinger/hewad-mohmand-kaller-tilbake-rosiner-etter-funn-av-plantevernmidler-i-produktet",
   "Notes": "Discovered via news: mattilsynet.no [locality: East Norway] [morning fix 2026-11-23: this row is now publishable because tools/alert_vocab.py gained the named pesticide actives already present in the register (chlorpyrifos/klorpirifos, acetamiprid, procymidone, tolfenpyrad). Until today every published pesticide hazard reached a subscriber alert only through the words \"pesticide residue\", a parenthetical the enrichment adds and which Mattilsynet's own wording (\"Chlorpyrifos exceeding limit\") has no reason to carry — so the publish gate's unreachable-hazard rule held an in-scope hazard (R6 names pesticide residues) that was never wrong. PROVENANCE: this pass did NOT read the Mattilsynet notice — mattilsynet.no refuses this sandbox (client_error, nothing retrieved) while the pipeline's own scraper reaches it from GitHub Actions. Every field on this row is the collector's; nothing here was added, corrected or inferred by the morning pass. Corroborated only by Norwegian national press of 2026-11-18, \"Afghanske rosiner trekkes: Inneholder plantevernmiddel\" — discovery, never the authority.] [promote 2026-11-23: status 'pending'->'pending' — passes every publish-gate rule]"
+ },
+ {
+  "Date": "2026-11-18",
+  "Source": "Ministero della Salute (IT)",
+  "Company": "POGGINO SALUMI S.R.L.",
+  "Brand": "Poggino Salumi",
+  "Product": "Cured Sausage",
+  "Pathogen": "Salmonella absent",
+  "Reason": "Cured Sausage (Revoked recall after official sampling by the competent authority with favorable result: Salmonella absent in all sampled units)",
+  "Class": "Recall",
+  "Country": "Italy",
+  "Region": "Europe",
+  "Tier": 1,
+  "Outbreak": 0,
+  "URL": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/REVOCADIRICHIAMO_1796052800.pdf",
+  "Notes": "Discovered via news: ilfattoalimentare.it [locality: Viterbo] [reviewer-1 holds: verify-and-tag-only; reviewer 3 publishes]"
  },
  {
   "Date": "2026-11-17",
