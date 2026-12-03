@@ -101,6 +101,14 @@ KNOWN_REGULATOR_LANDINGS = frozenset({
     # fake company because the page section heading was extracted as the entity).
     "https://www.aesan.gob.es/aecosan/web/seguridad_alimentaria/subseccion/otras_alertas_alimentarias.htm",
     "https://www.ages.at/konsument/lebensmittelwarnungen",
+    # AGES moved its product-warning section to /mensch/ at some point
+    # before 2026-10; the listing root and its English twin were never
+    # added beside the old /konsument/ path. Read today: the listing is
+    # the index of every Austrian warning, food and non-food, and is the
+    # page the per-product URLs
+    # (/mensch/produktwarnungen-produktrueckrufe/produkt/<slug>) hang off.
+    "https://www.ages.at/mensch/produktwarnungen-produktrueckrufe",
+    "https://www.ages.at/en/human/product-warnings-product-recalls",
     "https://www.afsca.be/professionnels/publications/communications/rappels",
     "https://www.nvwa.nl/onderwerpen/voedselveiligheid/veiligheidswaarschuwingen",
     # Ministero della Salute (IT) — the food "avvisi e richiami" LISTING
@@ -190,7 +198,79 @@ GENERIC_URL_PATTERNS = (
     # /fiche-rappel/<id>/, /produkt/<slug>, /alertas/<id>, /alert/<id> or
     # /alert-recall/<slug>.
     r"/(?:sezione|sezioni|secci[oó]n|seccion|se[cç][aã]o|rubrique|"
-    r"kategorie|kategoria|kategorija|categoria|category)/[^/?#]+/?$",
+    r"kategorie|kategoria|kategorija|categoria|category|"
+    # ── A REGULATOR'S OWN TOPIC INDEX (morning fix 2026-12-03) ───────
+    # The same shape as the section index above, under the other word
+    # regulators use for it. salute.gov.it/new/it/tema/<slug>/ is the
+    # Italian ministry's standing TOPIC page — "tema" is Italian for
+    # theme/topic — and the DDGS gap finder queued
+    #   /new/it/tema/valutazione-e-comunicazione-del-rischio-alimentare/
+    # ("Food-risk assessment and communication") into Pending with the
+    # page heading cut mid-title as the Product, "Valutazione e
+    # comunicazione del ...", and Regulation (EU) 2024/2895 — a rule
+    # change — as the Reason. The 2026-12-01 morning fix rejected it with
+    # that reason written in. The gap finder queued THE SAME URL again at
+    # 00:11:41Z the next night, because nothing refuses the URL itself,
+    # and the re-queued row held
+    # tests/test_an_agency_headline_is_not_a_firm_and_a_food.py red on
+    # main this morning. A rejection that has to be repeated nightly is
+    # not a filter.
+    #
+    # MEASURED against the whole 2026-12-03 workbook — Recalls 2618,
+    # Pending 9, Weekly_Review 135, Weekly_Rejected 1228, Rejected 4661 —
+    # the topic alternation matches exactly three rows, all of them this
+    # shape and none of them a recall: Pending[6] and Rejected[4662] (the
+    # row above, queued and rejected) and Rejected[222]
+    # (/new/it/tema/sistema-di-controllo-della-sicurezza-alimentare,
+    # "Food-safety control system", archived 2026-06-08). It matches no
+    # published row, and it does not touch /fiche-rappel/<id>/,
+    # /produkt/<slug>, /alertas/<id>, /alert/<id>, /alert-recall/<slug>
+    # or any /new/sites/default/files/... recall PDF.
+    r"tema|temi|thema|themen|theme|themes|topic|topics|argomento|argomenti"
+    r")/[^/?#]+/?$",
+    # ── A REGULATOR'S HELP, CONTACT OR FAQ PAGE (morning fix 2026-12-03)
+    #
+    # Not a listing and not a section index: a help page. It was the one
+    # shape in this family nothing refused, and on 2026-11-21 it reached
+    # the PUBLIC REGISTER. Recalls[119] was published as
+    #
+    #     Date     2026-11-21
+    #     Source   AGES (AT)        Country  Austria   Tier 2
+    #     Company  Parmentine       Product  "Fried potatoes"
+    #     Pathogen Glycoalkaloids exceeding limit
+    #     URL      https://www.ages.at/mensch/produktwarnungen-
+    #              produktrueckrufe/kontakte-faq
+    #
+    # That URL is AGES's "Produktwarnungen & Produktrückrufe - Kontakte &
+    # FAQ" page — read today, its own meta description is "Hier finden Sie
+    # wichtige Kontakte sowie Fragen & Antworten zu den AGES
+    # Produktwarnungen". It is the same page for every recall, so it
+    # cannot identify one, and it collected unrelated rows: the FAQ URL is
+    # also on Weekly_Rejected[494], a Wittenseer Quelle soft-drink row,
+    # and on five further archive rows whose Product is the page title
+    # itself, "Produktwarnungen Kontakte & FAQ". Seven rejections of this
+    # one URL, and one publication.
+    #
+    # MEASURED against the whole 2026-12-03 workbook, the help/contact
+    # alternation matches exactly twelve rows and every one is a help,
+    # contact or "about this disease" page, never a recall: Recalls[119]
+    # and its Weekly_Review[120] copy; Weekly_Rejected[72] and [494];
+    # Rejected[489], [1098], [1568], [4083] and [4176] (all the same AGES
+    # FAQ page); Rejected[3545] (livsmedelsverket.se/om-oss/kontakt/);
+    # and Rejected[105] and [4427] (cdc.gov/<organism>/about/index.html).
+    # Recalls[119] is removed from the register by
+    # tools/repair_2026_12_03.py in the same pass, so after today this
+    # pattern matches no live row at all.
+    #
+    # DELIBERATELY NARROW. The segment must be the help word itself (an
+    # optional -suffix is allowed, for "kontakte-faq" and "about-us"), and
+    # it must be the last path segment, or the one before a bare
+    # index.html — which is the CDC shape, /<organism>/about/index.html.
+    # "faq" inside a longer word, and a recall slug that merely contains
+    # "contact" or "about", do not match.
+    r"/(?:kontakte[-_]?faq|faqs?|kontakte?|contacts?|contatti|contacto|"
+    r"about|about[-_]us|ueber[-_]uns|hilfe|help)(?:[-_][^/?#]*)?"
+    r"(?:/index\.html?)?/?$",
     r"/news-and-alerts/food-alerts/?$",      # FSAI alerts root
     r"/safety/recalls-market-withdrawals-safety-alerts/?$",  # FDA root
     r"/animal-veterinary/news-events/outbreaks-and-advisories/?$",  # FDA pet root

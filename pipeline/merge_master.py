@@ -878,8 +878,20 @@ _GENERIC_URL_PATTERNS = (
     # pipeline/_url_filters.py, which carries the full write-up:
     # salute.gov.it/new/it/sezione/norme-e-atti/ ("Rules and acts") was
     # published into Recalls as a Tier-1 Listeria recall on 2026-11-23.
+    # A regulator's own TOPIC index and its HELP/CONTACT/FAQ page.
+    # Mirror of pipeline/_url_filters.py (morning fix 2026-12-03), which
+    # carries the measurement: salute.gov.it/new/it/tema/<slug>/ was
+    # re-queued into Pending the night after it was rejected, and
+    # ages.at/mensch/produktwarnungen-produktrueckrufe/kontakte-faq — the
+    # AGES contacts & FAQ page — was PUBLISHED as Recalls[119] on
+    # 2026-11-21 and rejected seven other times.
     r"/(?:sezione|sezioni|secci[oó]n|seccion|se[cç][aã]o|rubrique|"
-    r"kategorie|kategoria|kategorija|categoria|category)/[^/?#]+/?$",
+    r"kategorie|kategoria|kategorija|categoria|category|"
+    r"tema|temi|thema|themen|theme|themes|topic|topics|argomento|argomenti"
+    r")/[^/?#]+/?$",
+    r"/(?:kontakte[-_]?faq|faqs?|kontakte?|contacts?|contatti|contacto|"
+    r"about|about[-_]us|ueber[-_]uns|hilfe|help)(?:[-_][^/?#]*)?"
+    r"(?:/index\.html?)?/?$",
     r"/news-and-alerts/food-alerts/?$",       # FSAI alerts root
     r"/safety/recalls-market-withdrawals-safety-alerts/?$",  # FDA root
     r"/animal-veterinary/news-events/outbreaks-and-advisories/?$",  # FDA pet root

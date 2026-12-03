@@ -160,6 +160,22 @@ _GOV_HINTS = (
 # A regulator HOMEPAGE or section index is not a recall. These patterns match
 # the path of a gov host and cause a reject.
 _GENERIC_URL_RES = (
+    # A regulator's own TOPIC index and its HELP/CONTACT/FAQ page.
+    # Mirror of pipeline/_url_filters.py (morning fix 2026-12-03), which
+    # carries the measurement. This list is the FOURTH independent copy of
+    # the generic-URL vocabulary in the tree, beside _url_filters,
+    # merge_master._GENERIC_URL_PATTERNS and
+    # review/url_validator.GENERIC_URL_PATTERNS; the four are held in step
+    # for these shapes by tests/test_a_help_or_topic_page_is_not_a_recall.py.
+    re.compile(
+        r"/(?:sezione|sezioni|secci[o\u00f3]n|seccion|se[c\u00e7][a\u00e3]o|rubrique|"
+        r"kategorie|kategoria|kategorija|categoria|category|"
+        r"tema|temi|thema|themen|theme|themes|topic|topics|argomento|argomenti"
+        r")/[^/?#]+/?$", re.I),
+    re.compile(
+        r"/(?:kontakte[-_]?faq|faqs?|kontakte?|contacts?|contatti|contacto|"
+        r"about|about[-_]us|ueber[-_]uns|hilfe|help)(?:[-_][^/?#]*)?"
+        r"(?:/index\.html?)?/?$", re.I),
     re.compile(r"/aecosan_inicio\.htm/?$", re.I),
     re.compile(r"/web/home/?$", re.I),
     re.compile(r"/sciri\.htm/?$", re.I),
