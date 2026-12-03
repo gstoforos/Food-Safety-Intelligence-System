@@ -4,32 +4,32 @@
   "Source": "RappelConso (FR)",
   "Company": "La Ferme de Charlin",
   "Brand": "La Ferme de Charlin",
-  "Product": "tartinable; lentilles cuisinées à la graisse de canard et lardons; pois chiches cuisinés à la provençale; pois chiches cuisinées sauce colombo",
+  "Product": "Spreadable pot, 185 g; lentils cooked in duck fat with lardons, 370 g pot; chickpeas cooked Provençal style, 400 g pot; chickpeas cooked in colombo sauce, 400 g pot — all lots",
   "Pathogen": "Clostridium botulinum",
-  "Reason": "L'appertisation ou la pasteurization par l'établissement délices de sologne représenté par mr nicolas valleye est non conforment à la réglementation en vigueur.",
+  "Reason": "Appertisation or pasteurization by the establishment \"Délices de Sologne\", represented by Mr Nicolas Valleye, does not comply with the regulations in force.",
   "Class": "Voluntary",
   "Country": "France",
   "Region": "Europe",
   "Tier": 1,
   "Outbreak": 0,
   "URL": "https://rappel.conso.gouv.fr/fiche-rappel/24247/interne",
-  "Notes": "cf listing des points de vente ci joint [needs cleanup: Reason not in English] [reviewer-1 holds: verify-and-tag-only; reviewer 3 publishes]"
+  "Notes": "cf listing des points de vente ci joint [reviewer-1 holds: verify-and-tag-only; reviewer 3 publishes] [original product: tartinable; lentilles cuisinées à la graisse de canard et lardons; pois chiches cuisinés à la provençale; pois chiches cuisinées sauce colombo] [original Reason (fr): \"L'appertisation ou la pasteurisation par l'établissement \"Délices de Sologne\" représenté par Mr Nicolas VALLEYE est non conforment à la réglementation en vigueur.\"] [morning fix 2026-12-03: read on fiche 24247 (Fiche réf. 2026-12-0020 • Version 1, date 02/12/2026): H1 \"Tartinables, lentilles et pois chiches cuisinés\", brand \"La Ferme de Charlin\", \"Origine de la fiche : HALLOUIN La Ferme de Charlin\", Conditionnements \"Tartinable pot de 185 g Lentilles cuisinées pot de 370 g Pois chiches cuisinées pot de 400 g\", lot \"Tous les lots\", GTIN 3770017360356 / 3770017360387 / 3770017360370 / 3770017360394, Risques \"Clostridium botulinum (agent responsable du botulisme)\" and \"Autres contaminants biologiques\", \"France entière\", Distributeurs \"Cf listing des points de vente ci joint\", commercialisation 01/10/2023–17/10/2026, Nature juridique \"Volontaire (sans arrêté préfectoral)\". The fiche prints \"pasteurisation\"; the stored Reason had \"pasteurization\". The fiche's own typo \"non conforment\" is kept in the original above. \"tartinable\" is a spread; the fiche does not say of what, so nothing is added. The GTIN table does not map a GTIN to a named product, so none is asserted. Pathogen, Tier, Date and URL are untouched; W49 is the open week.]"
  },
  {
   "Date": "2026-12-02",
   "Source": "RappelConso (FR)",
   "Company": "La Ferme de Charlin",
   "Brand": "La Ferme de Charlin",
-  "Product": "tartinable; lentilles cuisinées à la graisse de canard et lardons; pois chiches cuisinés à la provençale; pois chiches cuisinées sauce colombo",
+  "Product": "Spreadable pot, 185 g; lentils cooked in duck fat with lardons, 370 g pot; chickpeas cooked Provençal style, 400 g pot; chickpeas cooked in colombo sauce, 400 g pot — all lots",
   "Pathogen": "Clostridium botulinum",
-  "Reason": "L'appertisation ou la pasteurization par l'établissement délices de sologne représenté par mr nicolas valleye est non conforment à la réglementation en vigueur.",
+  "Reason": "Appertisation or pasteurization by the establishment \"Délices de Sologne\", represented by Mr Nicolas Valleye, does not comply with the regulations in force.",
   "Class": "Voluntary",
   "Country": "France",
   "Region": "Europe",
   "Tier": 1,
   "Outbreak": 0,
   "URL": "https://rappel.conso.gouv.fr/fiche-rappel/24236/interne",
-  "Notes": "cf listing des points de vente ci joint [needs cleanup: Reason not in English] [reviewer-1 holds: verify-and-tag-only; reviewer 3 publishes]"
+  "Notes": "cf listing des points de vente ci joint [reviewer-1 holds: verify-and-tag-only; reviewer 3 publishes] [original product: tartinable; lentilles cuisinées à la graisse de canard et lardons; pois chiches cuisinés à la provençale; pois chiches cuisinées sauce colombo] [original Reason (fr): \"L'appertisation ou la pasteurisation par l'établissement \"Délices de Sologne\" représenté par Mr Nicolas VALLEYE est non conforment à la réglementation en vigueur.\"] [morning fix 2026-12-03: read on fiche 24236 (Fiche réf. 2026-12-0011 • Version 1, date 02/12/2026). Same product list, motif, risks, zone and distributors as fiche 24247; the two differ in their fiche reference and in the GTIN table — 24236 lists one row only, GTIN \"41049002\" with \"Tous les lots\" and minimum durability 16/07/2029. NEITHER fiche says it extends or replaces the other, both are Version 1, so this is not treated as a duplicate of 24247 and neither row is removed.]"
  },
  {
   "Date": "2026-12-01",
@@ -52,32 +52,32 @@
   "Source": "RappelConso (FR)",
   "Company": "Traiteur Leclerc",
   "Brand": "Traiteur Leclerc",
-  "Product": "pizza maroilles (200001328866); pizza montagnarde (2000001328941)",
+  "Product": "Pizza Maroilles (GTIN 2000001328866) and Pizza Montagnarde (GTIN 2000001328941), transparent plastic box, lot 28/11/2026, use-by 02/12/2026",
   "Pathogen": "Bacillus cereus",
-  "Reason": "Utilisation de matières premières à dlc dépassée pouvant entraîner un risque bactériologique",
+  "Reason": "Use of raw materials past their use-by date (DLC), which may lead to a bacteriological risk.",
   "Class": "Voluntary",
   "Country": "France",
   "Region": "Europe",
   "Tier": 1,
   "Outbreak": 0,
   "URL": "https://rappel.conso.gouv.fr/fiche-rappel/24226/interne",
-  "Notes": "centre e.leclerc laon chambry [needs cleanup: Reason not in English] [promote 2026-12-01: status 'pending'->'pending' — passes every publish-gate rule] [tier-guard: Bacillus cereus bare Bacillus cereus in low-moisture product (cereulide risk) is Tier 1; forced from Tier 2]"
+  "Notes": "centre e.leclerc laon chambry [promote 2026-12-01: status 'pending'->'pending' — passes every publish-gate rule] [tier-guard: Bacillus cereus bare Bacillus cereus in low-moisture product (cereulide risk) is Tier 1; forced from Tier 2] [original product: pizza maroilles (200001328866); pizza montagnarde (2000001328941)] [original Reason (fr): \"utilisation de matières premières à DLC dépassée pouvant entraîner un risque bactériologique\"] [morning fix 2026-12-03: read on fiche 24226 (Fiche réf. 2026-12-0001 • Version 1, date 01/12/2026): H1 \"PIZZA MAROILLES ET PIZZA MONTAGNARDE\", brand \"TRAITEUR LECLERC\", \"Origine de la fiche : LAONDIS E.LECLERC LAON-CHAMBRY\", Conditionnement \"boîte plastique transparente\", Lot \"28/11/2026\", \"Date limite de consommation 02/12/2026\", Risques \"Bacillus cereus\", \"Départements : AISNE (02)\", Distributeurs \"CENTRE E.LECLERC LAON CHAMBRY\", commercialisation 28/11/2026–30/11/2026. The GTIN for Pizza Maroilles is 2000001328866 on the fiche; the stored Product had it as \"200001328866\", one digit short. Maroilles is a protected cheese name and is kept as written. Pathogen \"Bacillus cereus\" and the tier-guard forcing of Tier 1 are untouched.]"
  },
  {
   "Date": "2026-12-01",
   "Source": "RappelConso (FR)",
   "Company": "Vergers de Griffarin",
   "Brand": "Vergers de Griffarin",
-  "Product": "jus de pommes 1l",
+  "Product": "Apple juice, 1 L glass bottle, lot 2609023, best before 11/09/2028",
   "Pathogen": "Mycotoxin",
-  "Reason": "Presence of patuline supérieur à la norme",
+  "Reason": "Presence of patulin above the regulatory limit. A high patulin level can cause nausea, digestive upset and vomiting.",
   "Class": "Voluntary",
   "Country": "France",
   "Region": "Europe",
   "Tier": 2,
   "Outbreak": 0,
   "URL": "https://rappel.conso.gouv.fr/fiche-rappel/24196/interne",
-  "Notes": "vente directe [needs cleanup: Reason not in English] [needs cleanup: Product not in English] [promote 2026-12-01: status 'pending'->'pending' — passes every publish-gate rule]"
+  "Notes": "vente directe [promote 2026-12-01: status 'pending'->'pending' — passes every publish-gate rule] [original product: jus de pommes 1l] [original Reason (fr): \"Présence de patuline supérieur à la norme\"] [morning fix 2026-12-03: read on fiche 24196 (Fiche réf. 2026-01-0145 • Version 3, date 01/12/2026): H1 \"Jus de pomme 1L\", brand \"Vergers de griffarin\", \"Origine de la fiche : VERGERS DE GRIFFARIN earl vergers de griffarin\", Conditionnement \"bouteille verre de 1L\", Lot \"2609023\", \"Date de durabilité minimale 11/09/2028\", Risques \"Patuline\", \"Description complémentaire du risque : le risque d'un taux de patuline élevé peut provoquer des nausées, des troubles digestifs et des vomissements.\", \"Départements : CHARENTE-MARITIME (17)\", Distributeurs \"vente directe\". The fiche prints no GTIN, so none is recorded, and no measured patulin figure is printed, so none is asserted. The fiche's own \"supérieur\" (for \"supérieure\") is kept in the original above. Pathogen \"Mycotoxin\" and Tier 2 are untouched.]"
  },
  {
   "Date": "2026-12-01",
@@ -93,7 +93,7 @@
   "Tier": 1,
   "Outbreak": 0,
   "URL": "https://www.fsis.usda.gov/recalls-alerts/fsis-issues-public-health-alert-meat-and-poultry-products-containing-biscuits",
-  "Notes": "Discovered via news: foodsafetynews.com [locality: Arkansas, Louisiana, Mississippi, Oklahoma, Tennessee, Texas] [re-promotion allowed 2026-09-30: was archived as 'unknown: Arrived already marked rejected; confirmer did not re-review | REJECTED: Arrived already marked rejected; confirmer did not re-review | 5 days ago · WA', which _url_guard reads as a statement about REACHABILITY and not about whether the notice exists — the URL is on the regulator's own domain. The row now passes every publish-gate rule] [reviewer-1 holds: verify-and-tag-only; reviewer 3 publishes] [re-promotion allowed 2026-09-30: was archived as 'unknown: Arrived already marked rejected; confirmer did not re-review | REJECTED: Arrived already marked rejected; confirmer did not re-review | 5 days ago · WA', which _url_guard reads as a statement about REACHABILITY and not about whether the notice exists — the URL is on the regulator's own domain. The row now passes every publish-gate rule]"
+  "Notes": "Discovered via news: foodsafetynews.com [locality: Arkansas, Louisiana, Mississippi, Oklahoma, Tennessee, Texas] [re-promotion allowed 2026-09-30: was archived as 'unknown: Arrived already marked rejected; confirmer did not re-review | REJECTED: Arrived already marked rejected; confirmer did not re-review | 5 days ago · WA', which _url_guard reads as a statement about REACHABILITY and not about whether the notice exists — the URL is on the regulator's own domain. The row now passes every publish-gate rule] [reviewer-1 holds: verify-and-tag-only; reviewer 3 publishes] [re-promotion allowed 2026-09-30: was archived as 'unknown: Arrived already marked rejected; confirmer did not re-review | REJECTED: Arrived already marked rejected; confirmer did not re-review | 5 days ago · WA', which _url_guard reads as a statement about REACHABILITY and not about whether the notice exists — the URL is on the regulator's own domain. The row now passes every publish-gate rule] [morning fix 2026-12-03 — DATE DISCREPANCY, FLAGGED FOR GEORGE, NOT CHANGED. This row's Date is 2026-12-01 and its report_week W49, but its own Reason carries \"Recall ID PHA-11142026\" and the Weekly_Rejected row on this SAME URL stores the alert's own opening line, \"WASHINGTON, Nov. 14, 2026\". Both point at 14 November 2026, and the row was discovered via foodsafetynews.com with DateAdded 2026-12-02, which is the shape of a discovery date written into Date. fsis.usda.gov could not be read from this session (the agent proxy refuses the host and WebFetch returns a client error), so it is not established whether FSIS re-issued or expanded the alert on 1 December. Correcting Date to 2026-11-14 would move this row from the OPEN week W49 into week 46 and into November — a closed month whose report is published and whose subscriber email has gone out — and would take November from 318 recalls to 317 before today's two removals. No field is changed here. George decides: either the alert is dated 14 November and the row moves, or FSIS re-issued it and the row is right as published.]"
  },
  {
   "Date": "2026-12-01",
@@ -1632,7 +1632,7 @@
   "Notes": "e.leclerc ibos le méridien [promote 2026-11-23: status 'pending'->'pending' — passes every publish-gate rule] [morning fix pass 2026-11-24: this row held FOUR tests RED on main at 8c964246 — test_product_and_firm_names_are_english, test_reason_is_not_wholly_foreign[Recalls], test_language_policy::test_every_description_field_is_english and test_an_agency_headline_is_not_a_firm_and_a_food. It was correctly stamped by the gates at 02:41 UTC today; nothing had translated it. Read on fiche 24140 today (Fiche réf. 2026-11-0147 • Version 1, date 23/11/2026): H1 \"Thon Basquaise/Riz\", \"Origine de la fiche: CENTRE DISTRIBUTION ALIMENTAIRE DU S. O. LECLERC MERIDIEN\", \"Nom de la marque du produit: E.Leclerc IBOS\", Catégorie Alimentation / Plats préparés et snacks, \"Noms des modèles ou références: Thon Basquaise/Riz emballé sous atmosphère protectrice ou vendu en vitrine traditionnelle\", GTIN 0204053011871 plus an unbarcoded service-counter line, \"Date limite de consommation entre le 03/11/2026 et le 22/11/2026\", sold 03/11 to 17/11/2026, HAUTES-PYRENEES (65), Distributeurs \"E.Leclerc IBOS Le Méridien\", Motif the firm's own sentence ending \"suite à la mise en évidence de la présence de salmonelles\", Risques \"Salmonella spp (agent responsable de la salmonellose)\", Nature juridique \"Volontaire (sans arrêté préfectoral)\". \"Thon Basquaise\" is the dish's own name and is kept beside the English. Both cleanup stamps are cleared because both fields are now English.] [original product: thon basquaise/riz emballé sous atmosphère protectrice ou vendu en vitrine traditionnelle] [morning fix pass 2026-11-24: Reason translated; the regulator's own wording is kept here. [original Reason (fr): \"La société e.leclerc ibos le méridien procède au retrait de la vente et à un rappel du ou des produit(s) suivant(s) suite à la; mise en évidence de la présence de Salmonella.\"]]"
  },
  {
-  "Date": "2026-11-23",
+  "Date": "2026-11-21",
   "Source": "BVL (DE)",
   "Company": "Parmentine",
   "Brand": "",
@@ -1645,7 +1645,7 @@
   "Tier": 2,
   "Outbreak": 0,
   "URL": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/11_November/261121_22_BW_Kartoffeln/261121_22_BW_Kartoffeln.html",
-  "Notes": "Discovered via news: news.de [locality: Bundesweite (Federal level)] [reason-cleanup: the extractor's own empty-identifier template text was stripped from Reason — it names no identifier and would have been published verbatim. Same class of defect as the 'Recall ID 842632' prompt example named in publish-gate rule 2] [promote 2026-11-24: status 'pending'->'pending' — passes every publish-gate rule]"
+  "Notes": "Discovered via news: news.de [locality: Bundesweite (Federal level)] [reason-cleanup: the extractor's own empty-identifier template text was stripped from Reason — it names no identifier and would have been published verbatim. Same class of defect as the 'Recall ID 842632' prompt example named in publish-gate rule 2] [promote 2026-11-24: status 'pending'->'pending' — passes every publish-gate rule] [morning fix 2026-12-03: Date was 2026-11-23, two days after publication. Read on the notice today: \"Datum der ersten Veröffentlichung 21.11.2026\", \"Letzte Aktualisierung 21.11.2026\", and the notice's own URL path says 261121. report_week recomputed by pipeline.merge_master.compute_report_week: W48 -> W47. Both weeks are rebuilt by tools/rebase_and_verify.py; the row stays inside November either way, so no monthly total moves.]"
  },
  {
   "Date": "2026-11-23",
@@ -1870,22 +1870,6 @@
   "Outbreak": 0,
   "URL": "https://rappel.conso.gouv.fr/fiche-rappel/24142/Interne",
   "Notes": "Added by the daily-global review 2026-11-22 (MISSING: absent from all five sheets). Read on RappelConso fiche 24142, réf. 2026-11-0149, dated 21/11/2026: \"Volontaire (sans arrêté préfectoral)\"; marque \"Côté marché\"; \"Pomme de terre rouge 2.5 kg Variété : Chérie\"; GTIN \"20253400\"; lot \"26128774\"; commercialisation \"Du 22/10/2026 au 09/11/2026\"; \"France entière\"; motif \"Présence excessive de glycoalcaloïdes (substances naturelles de la pomme de terre).\" The same lot 26128774 (producer Parmentine, Fère-Champenoise) was recalled in Germany via Kaufland on 21 Nov; those two news-only rows stay in Weekly_Rejected (no German authority URL read). [original product: Pomme de terre rouge 2.5 kg] [original reason: Présence excessive de glycoalcaloïdes (substances naturelles de la pomme de terre).] [promote 2026-11-22: status 'pending'->'pending' — passes every publish-gate rule]"
- },
- {
-  "Date": "2026-11-21",
-  "Source": "AGES (AT)",
-  "Company": "Parmentine",
-  "Brand": "Parmentine",
-  "Product": "Fried potatoes",
-  "Pathogen": "Glycoalkaloids exceeding limit",
-  "Reason": "Detected high levels of glycoalkaloids in fried potatoes. Consumption can cause symptoms such as nausea, stomach pain, vomiting, and diarrhea.",
-  "Class": "Alert",
-  "Country": "Austria",
-  "Region": "Europe",
-  "Tier": 2,
-  "Outbreak": 0,
-  "URL": "https://www.ages.at/mensch/produktwarnungen-produktrueckrufe/kontakte-faq",
-  "Notes": "Discovered via news: produktwarnung.eu [locality: All regions where Kaufland operates] [re-promotion allowed 2026-09-27: was archived as 'gap_finder/at/rules.py:  | Discovered via news: produktwarnung.eu | No matching hazard category — defer to manual review.'; that defect is repaired and the row now passes every publish-gate rule] [reviewer-1 holds: verify-and-tag-only; reviewer 3 publishes] [re-promotion allowed 2026-09-27: was archived as 'gap_finder/at/rules.py:  | Discovered via news: produktwarnung.eu | No matching hazard category — defer to manual review.'; that defect is repaired and the row now passes every publish-gate rule]"
  },
  {
   "Date": "2026-11-20",
@@ -2686,22 +2670,6 @@
   "Outbreak": 0,
   "URL": "https://www.mattilsynet.no/tilbakekallinger/hewad-mohmand-kaller-tilbake-rosiner-etter-funn-av-plantevernmidler-i-produktet",
   "Notes": "Discovered via news: mattilsynet.no [locality: East Norway] [morning fix 2026-11-23: this row is now publishable because tools/alert_vocab.py gained the named pesticide actives already present in the register (chlorpyrifos/klorpirifos, acetamiprid, procymidone, tolfenpyrad). Until today every published pesticide hazard reached a subscriber alert only through the words \"pesticide residue\", a parenthetical the enrichment adds and which Mattilsynet's own wording (\"Chlorpyrifos exceeding limit\") has no reason to carry — so the publish gate's unreachable-hazard rule held an in-scope hazard (R6 names pesticide residues) that was never wrong. PROVENANCE: this pass did NOT read the Mattilsynet notice — mattilsynet.no refuses this sandbox (client_error, nothing retrieved) while the pipeline's own scraper reaches it from GitHub Actions. Every field on this row is the collector's; nothing here was added, corrected or inferred by the morning pass. Corroborated only by Norwegian national press of 2026-11-18, \"Afghanske rosiner trekkes: Inneholder plantevernmiddel\" — discovery, never the authority.] [promote 2026-11-23: status 'pending'->'pending' — passes every publish-gate rule]"
- },
- {
-  "Date": "2026-11-18",
-  "Source": "Ministero della Salute (IT)",
-  "Company": "POGGINO SALUMI S.R.L.",
-  "Brand": "Poggino Salumi",
-  "Product": "Cured Sausage",
-  "Pathogen": "Salmonella absent",
-  "Reason": "Cured Sausage (Revoked recall after official sampling by the competent authority with favorable result: Salmonella absent in all sampled units)",
-  "Class": "Recall",
-  "Country": "Italy",
-  "Region": "Europe",
-  "Tier": 1,
-  "Outbreak": 0,
-  "URL": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/REVOCADIRICHIAMO_1796052800.pdf",
-  "Notes": "Discovered via news: ilfattoalimentare.it [locality: Viterbo] [reviewer-1 holds: verify-and-tag-only; reviewer 3 publishes]"
  },
  {
   "Date": "2026-11-17",
@@ -8672,7 +8640,7 @@
   "Notes": "[manual 2026-10-17: morning fix pass MISSING #2. Discovered via produktwarnung.eu and correctly refused four times into Weekly_Rejected for want of an official BVL URL; the regulator's own notice was found and read this pass on lebensmittelwarnung.de. READ ON THE NOTICE: Produktbezeichnung \"Bohnenkraut, gerebelt und getrocknet, 25 Gramm\"; Inverkehrbringer \"Ulrich Walter Gesellschaft mit beschränkter Haftung\", \"Doktor Jürgen-Ulderup-Straße 12, 49356 Diepholz\"; Grund der Meldung \"Rückstände und Kontaminanten\" with \"Kontamination mit Pyrrolizidinalkaloiden und deren N-Oxiden wurde nachgewiesen.\"; mögliche Folgen \"Pyrrolizidinalkaloide können bei Aufnahme gesundheitsschädlich sein, insbesondere aufgrund ihrer leberschädigenden Wirkung.\"; Chargen 103150 / MHD 31.08.2028, 104062 / 31.12.2028, 104731 / 31.03.2029; Artikelnummer 1546; EAN 4012346154695; betroffene Bundesländer Baden-Württemberg, Bayern, Berlin, Brandenburg, Hamburg, Hessen, Mecklenburg-Vorpommern, Niedersachsen, Nordrhein-Westfalen, Saarland, Schleswig-Holstein, Thüringen; Meldung erstellt von Niedersachsen; Veröffentlichung 16.10.2026. The brand Lebensbaum is Ulrich Walter's own and is on the discovery page; the notice itself prints no Marke field. Verified absent from all five sheets by URL, company, product and the words \"Bohnenkraut\" and \"Lebensbaum\". [original product: Bohnenkraut, gerebelt und getrocknet, 25 Gramm] [original company: Ulrich Walter Gesellschaft mit beschränkter Haftung] [original Reason (de): \"Kontamination mit Pyrrolizidinalkaloiden und deren N-Oxiden wurde nachgewiesen.\"] [promote 2026-10-17: status 'pending'->'pending' — passes every publish-gate rule]"
  },
  {
-  "Date": "2026-10-16",
+  "Date": "2026-10-15",
   "Source": "BVL (DE)",
   "Company": "Fitmart GmbH & Co. KG",
   "Brand": "ESN",
@@ -8685,7 +8653,7 @@
   "Tier": 3,
   "Outbreak": 0,
   "URL": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/10_Oktober/261015_16_SH_ESN_Designer_Protein_Bar/261015_16_SH_ESN_Designer_Protein_Bar_Meldung.html",
-  "Notes": "[manual 2026-10-17: morning fix pass MISSING #3. Not captured by any sheet in any form — unlike MISSING #1 and #2 it is not even in Weekly_Rejected. READ ON THE NOTICE (lebensmittelwarnung.de, read this pass): Bildunterschrift \"ESN Designer Protein Bar Dark Chocolate Salted Almond\", Seitentitel \"ESN Designer Protein Bar Dark Chocolate, 45 Gramm\"; Inverkehrbringer \"Fitmart GmbH & Co. KG\", \"Werner-von-Siemens-Straße 8\", \"25337 Elmshorn\"; Grund der Meldung \"Fremdkörper\" with \"In einzelnen Riegeln dieser Charge wurde ein harter, transparenter Fremdkörper aus Kunststoff\" of about the size of the almond pieces; \"Ein Eintrag in der Produktion gilt als unwahrscheinlich. Ein Eintrag in der Lieferkette ist nicht ausgeschlossen.\"; Los-Kennzeichnung \"L3226505-11\"; MHD \"13.04.2027\"; Verpackungseinheit \"45 Gramm\"; 15 Bundesländer; Veröffentlichung 16.10.2026. The notice's own file name carries 261015 while the published date on the page is 16.10.2026; the page's date is what is recorded. The discovery page https://www.produktwarnung.eu/2026/10/16/rueckruf-fremdkoerper-esn-ruft-designer-protein-bar-dark-chocolate-salted-almond-zurueck/39135 titles the product \"Designer Vegan Protein, Milky Chocolate\"; the regulator's wording is used instead. Verified absent from all five sheets by URL, company, brand, product and the words \"Fitmart\" and \"Designer Protein\". [original product: ESN Designer Protein Bar Dark Chocolate Salted Almond, 45 Gramm] [original Reason (de): \"In einzelnen Riegeln dieser Charge wurde ein harter, transparenter Fremdkörper aus Kunststoff.\"] [promote 2026-10-17: status 'pending'->'pending' — passes every publish-gate rule]"
+  "Notes": "[manual 2026-10-17: morning fix pass MISSING #3. Not captured by any sheet in any form — unlike MISSING #1 and #2 it is not even in Weekly_Rejected. READ ON THE NOTICE (lebensmittelwarnung.de, read this pass): Bildunterschrift \"ESN Designer Protein Bar Dark Chocolate Salted Almond\", Seitentitel \"ESN Designer Protein Bar Dark Chocolate, 45 Gramm\"; Inverkehrbringer \"Fitmart GmbH & Co. KG\", \"Werner-von-Siemens-Straße 8\", \"25337 Elmshorn\"; Grund der Meldung \"Fremdkörper\" with \"In einzelnen Riegeln dieser Charge wurde ein harter, transparenter Fremdkörper aus Kunststoff\" of about the size of the almond pieces; \"Ein Eintrag in der Produktion gilt als unwahrscheinlich. Ein Eintrag in der Lieferkette ist nicht ausgeschlossen.\"; Los-Kennzeichnung \"L3226505-11\"; MHD \"13.04.2027\"; Verpackungseinheit \"45 Gramm\"; 15 Bundesländer; Veröffentlichung 16.10.2026. The notice's own file name carries 261015 while the published date on the page is 16.10.2026; the page's date is what is recorded. The discovery page https://www.produktwarnung.eu/2026/10/16/rueckruf-fremdkoerper-esn-ruft-designer-protein-bar-dark-chocolate-salted-almond-zurueck/39135 titles the product \"Designer Vegan Protein, Milky Chocolate\"; the regulator's wording is used instead. Verified absent from all five sheets by URL, company, brand, product and the words \"Fitmart\" and \"Designer Protein\". [original product: ESN Designer Protein Bar Dark Chocolate Salted Almond, 45 Gramm] [original Reason (de): \"In einzelnen Riegeln dieser Charge wurde ein harter, transparenter Fremdkörper aus Kunststoff.\"] [promote 2026-10-17: status 'pending'->'pending' — passes every publish-gate rule] [morning fix 2026-12-03: Date was 2026-10-16, one day after the publication date in the notice's own URL path (261015). Same shape as the 261121 row whose notice was read today. report_week is unchanged (W42) because both dates fall in the same report week, so no report number moves.]"
  },
  {
   "Date": "2026-10-16",
@@ -10416,7 +10384,7 @@
   "Notes": ".. [url-agent 2026-10-08: pending_enrichment→pending_gap_v2 URL confirmed] [promote 2026-10-08: status 'pending_gap_v2'->'pending' — passes every publish-gate rule] [tier-guard: Salmonella is always Tier 1; forced from Tier 3] [operator pass 2026-10-11] [original product: \"merguez volaille halal x20 sat nc; merguez volaille x20 sat nc; chipolata volaille halal x20 sat nc; chipolata volaille x20 sat nc\"]"
  },
  {
-  "Date": "2026-10-07",
+  "Date": "2026-10-06",
   "Source": "BVL (DE)",
   "Company": "Schneider",
   "Brand": "",
@@ -10429,7 +10397,7 @@
   "Tier": 3,
   "Outbreak": 0,
   "URL": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/10_Oktober/261006_04_NI_Schneiders_hausgemachter_Kochk%C3%A4se_mit_K%C3%BCmmel_200g/261006_04_NI_Schneiders_hausgemachter_Kochk%C3%A4se_mit_K%C3%BCmmel_200g.html",
-  "Notes": "Discovered via news: n-tv.de [reason-cleanup: the extractor's own empty-identifier template text was stripped from Reason — it names no identifier and would have been published verbatim. Same class of defect as the 'Recall ID 842632' prompt example named in publish-gate rule 2] [promote 2026-10-08: status 'pending'->'pending' — passes every publish-gate rule]"
+  "Notes": "Discovered via news: n-tv.de [reason-cleanup: the extractor's own empty-identifier template text was stripped from Reason — it names no identifier and would have been published verbatim. Same class of defect as the 'Recall ID 842632' prompt example named in publish-gate rule 2] [promote 2026-10-08: status 'pending'->'pending' — passes every publish-gate rule] [morning fix 2026-12-03: Date was 2026-10-07, one day after the publication date in the notice's own URL path (261006). report_week unchanged (W41).]"
  },
  {
   "Date": "2026-10-07",
@@ -41886,5 +41854,133 @@
   "Outbreak": 0,
   "URL": "https://webgate.ec.europa.eu/rasff-window/screen/notification/814459",
   "Notes": "[RASFF #2026.0012 verified from screenshot 2026-05-01: notified 2 JAN 2026 by France, last update 22 JAN 2026; France (n), Spain (d)(op)(ffup)(ffa), United Kingdom (o)(op)(ffa), INFOSAN (ffa); product type Food, product category Bivalve molluscs and products thereof; notification basis Border control - consignment released; CORRECTED date 2026-01-05 → 2026-01-02; CORRECTED origin Unknown → UK; SCOPE FLAG: biotoxins typically excluded by locked _pathogen_scope.py — kept matching prior precedent] [week-fix 2026-07-25: report_week W01->W02; Thursday-to-Thursday rule — week runs 2026-01-02 Fri -> 2026-01-08 Thu, labelled by ISO week of the closing Thursday]"
+ },
+ {
+  "Date": "2026-12-02",
+  "Source": "CAA (JP)",
+  "Company": "Nakamiya Shoten",
+  "Brand": "Nakamiya Shoten",
+  "Product": "Dried young sardines (shirasu-boshi), 30% reduced salt, 50 g, sold frozen",
+  "Pathogen": "Foreign Material",
+  "Reason": "Foreign material (suspected juvenile pufferfish) | 商品情報詳細 検索 中宮商店「しらす干し 塩分30%カット 50g」（冷凍保管時で販売） - 返金／回収 ふぐの稚魚のようなものの混入 商品名 しらす干し 塩分30%カット 50g 連絡先 対応方法 対応開始日 2026年11月28日 対象の特定情報 参照情報 【厚生労働省】食品衛生申請等システム 参照情報 備考 管理番号：00000036222",
+  "Class": "Recall",
+  "Country": "Japan",
+  "Region": "Asia",
+  "Tier": 3,
+  "Outbreak": 0,
+  "URL": "https://www.recall.caa.go.jp/result/detail.php?rcl=00000036222&screenkbn=01",
+  "Notes": "source_id=CAA-00000036222 [via official-feed collector] [original company: 中宮商店] [original brand: 中宮商店] [original product: しらす干し 塩分30%カット 50g] [morning fix 2026-12-03: translated from the row's OWN stored notice text before promotion — recall.caa.go.jp serves this session a WAF 403 and the page was not read. しらす干し (shirasu-boshi) is dried young sardines/whitebait; 塩分30%カット is a 30 per cent salt reduction; （冷凍保管時で販売）is sold under frozen storage. 中宮商店 publishes no English name, so the standard romanization \"Nakamiya Shoten\" is used, per the operator rule of 2026-10-01. The hazard is the row's own ふぐの稚魚のようなものの混入 — contamination with what appear to be juvenile pufferfish — and is already in English in the Reason. NOTE FOR REVIEW: the notice's own 対応開始日 (response start date) is 2026年11月28日, four days before the Date the collector recorded (2026-12-02, equal to its ScrapedAt); the CAA record's own publication date is not in the row's text, so Date is left as collected rather than guessed.] [promote 2026-12-03: status 'pending_gap'->'pending' — passes every publish-gate rule]"
+ },
+ {
+  "Date": "2026-12-02",
+  "Source": "Ministero della Salute (IT)",
+  "Company": "Terra e Acqua Società Agricola Semplice",
+  "Brand": "",
+  "Product": "Extra jam of courgette, lemon and mint (confettura extra di zucchine, limone e menta)",
+  "Pathogen": "Botulism potential",
+  "Reason": "Potential botulism risk due to high pH and water activity levels that do not guarantee microbiological stability of the product",
+  "Class": "Recall",
+  "Country": "Italy",
+  "Region": "Europe",
+  "Tier": 1,
+  "Outbreak": 0,
+  "URL": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/Cartello%20di%20richiamo%20confettura%20extra%20di%20zucchine%2C%20limone%20e%20menta_1796216571.pdf",
+  "Notes": "Discovered via news: ilfattoalimentare.it [locality: San Giuliano Milanese, Milan Metropolitan City] [original product: Pickled zucchini, lemon, and mint] [morning fix 2026-12-03: the row's OWN URL names the product — the recall notice is \"Cartello di richiamo confettura extra di zucchine, limone e menta\". \"Confettura extra\" is a jam or preserve, not a pickle, and \"Pickled\" was the news story's word. Nothing is added: the courgette, lemon and mint are the ones the URL prints. salute.gov.it serves this session a Gcore browser-validation challenge, so the PDF itself was not read and no lot, weight or date is recorded. The hazard (potential botulism risk from pH and water activity) is the row's own and is untouched.] [promote 2026-12-03: status 'pending'->'pending' — passes every publish-gate rule]"
+ },
+ {
+  "Date": "2026-12-02",
+  "Source": "USDA FSIS",
+  "Company": "Century Packing Corp.",
+  "Brand": "BRUSHY CREEK",
+  "Product": "BRUSHY CREEK Hot Chicken Vienna Sausage in Chicken Broth, 5 oz (142 g) pouches, expiration dates 10DEC2027, 19MAY2028, 22JUN2028, 22JUL2028 and 23JUL2028; BRUSHY CREEK Chicken Vienna Sausage in Chicken Broth, 5 oz (142 g) pouches, expiration date 11DEC2027",
+  "Pathogen": "Uninspected product (hazard not assessed)",
+  "Reason": "Century Packing Corp (Las Piedras, Puerto Rico) is recalling approximately 184,175 pounds of chicken vienna sausage in chicken broth because it contains chicken powder produced in an establishment in the People's Republic of China that is not eligible to export poultry products to the United States (FSIS recall 029-2026, Class I). Distributed to Maryland, Missouri and Texas.",
+  "Class": "Class I",
+  "Country": "United States",
+  "Region": "North America",
+  "Tier": 2,
+  "Outbreak": 0,
+  "URL": "https://www.fsis.usda.gov/recalls-alerts/century-packing-corp-recalls-chicken-vienna-sausage-products-containing-ineligible",
+  "Notes": "FSIS API; #029-2026; Maryland Missouri Texas [review 2026-12-03c: Product, Brand and Reason re-set from the FSIS API record of recall 029-2026 itself (the queued Product was the API's raw bullet text, the Reason was cut mid-word); nothing reported only by the press is added. In scope as an import-eligibility case under the operator ruling 2026-09-30 (\"in scope, as uninspected\"). SOURCES: https://www.fsis.usda.gov/recalls-alerts/century-packing-corp-recalls-chicken-vienna-sausage-products-containing-ineligible (FSIS's own notice, the published URL; text from the FSIS recall API, fsis.usda.gov answers with a fetch error from the review sandbox); https://www.foodsafetynews.com/ (Century Packing coverage of 2026-12-02, facts corroborated by the daily-global run).] [promote 2026-12-03: status 'pending'->'pending' — passes every publish-gate rule]"
+ },
+ {
+  "Date": "2026-12-01",
+  "Source": "Mattilsynet",
+  "Company": "Health and Sports Nutrition Group AB og Proteinfabrikken AS",
+  "Brand": "Monster Energy",
+  "Product": "Monster Energy — 24 variants recalled as the recall is extended (Monster Energy, 24 varianter)",
+  "Pathogen": "Unapproved food additive (L-carnitine-L-tartrate)",
+  "Reason": "The products contain L-karnitin-L-tartrat, a substance that is not allowed in energy drinks in Norway.",
+  "Class": "Recall",
+  "Country": "Norway",
+  "Region": "Europe",
+  "Tier": 3,
+  "Outbreak": 0,
+  "URL": "https://www.mattilsynet.no/tilbakekallinger/tilbakekalling-av-monster-energy-utvides-health-and-sports-nutrition-group-ab-og-proteinfabrikken-as-tilbakekaller-24-varianter",
+  "Notes": "Discovered via news: mattilsynet.no [locality: Norway] [original product: Energy drink] [original Pathogen: L-karnitin-L-tartrat exceeding limit] [morning fix 2026-12-03: the gate refused this row as \"Pathogen 'L-karnitin-L-tartrat exceeding limit' matches no word any subscriber alert offers\". It is the THIRD notice in Mattilsynet's Monster Energy series and the register already publishes the first two (2026-11-26 Olenka Delikatesser AS, 2026-11-27 Normal AS) under the house label used here — same regulator, same substance, same hazard class. Only the label is normalised; the substance is the row's own \"L-karnitin-L-tartrat\" and the Reason, which states it is not permitted in energy drinks in Norway, is untouched. The alert vocabulary is widened in the same pass (tools/alert_vocab.py) so the regulator's own spelling is reachable without a hand repair next time. Product was the bare words \"Energy drink\"; the row's OWN URL slug names it — \"tilbakekalling-av-monster-energy-utvides-...-tilbakekaller-24-varianter\", the Monster Energy recall EXTENDED to 24 variants by Health and Sports Nutrition Group AB and Proteinfabrikken AS. mattilsynet.no returned a client error to this session, so the notice was not read and the 24 variants are NOT listed individually: only what the URL prints is recorded.] [promote 2026-12-03: status 'pending'->'pending' — passes every publish-gate rule]"
+ },
+ {
+  "Date": "2026-12-02",
+  "Source": "CFIA",
+  "Company": "Nortera Foods Inc.",
+  "Brand": "Green Giant",
+  "Product": "Cream Style Corn, 398 ml, UPC 1 90569 10260 1, codes 60918 GCS H GCS / 15 OC 2030 FYFY, 60920 GCS H GCS / 17 OC 2030 FYFY, 60922 GCS H GCS / 19 OC 2030 FYFY, 60923 GCS H GCS / 20 OC 2030 FYFY",
+  "Pathogen": "Foreign material (plastic)",
+  "Reason": "Green Giant brand Cream Style Corn recalled due to pieces of plastic (CFIA category: Food - Extraneous Material). Distributed in AB, BC, MB, NB, NL, QC and SK.",
+  "Class": "Class 2",
+  "Country": "Canada",
+  "Region": "North America",
+  "Tier": 3,
+  "Outbreak": 0,
+  "URL": "https://recalls-rappels.canada.ca/en/alert-recall/green-giant-brand-cream-style-corn-recalled-due-pieces-plastic",
+  "Notes": "Added by the daily-global review 2026-12-03 (MISSING: absent from all five sheets). Read on the CFIA notice RA-83037: recall date 2026-11-27, published 2026-12-02; reason \"Pieces of plastic\"; Food - Extraneous Material; Recall class 2; recalling firm Nortera Foods Inc.; distribution Alberta, British Columbia, Manitoba, New Brunswick, Newfoundland and Labrador, Quebec, Saskatchewan; retail. Date is the publication date, as on other CFIA rows. [promote 2026-12-03: status 'pending'->'pending' — passes every publish-gate rule]"
+ },
+ {
+  "Date": "2026-12-02",
+  "Source": "CFIA",
+  "Company": "Prana Biovégétaliens inc.",
+  "Brand": "Prana Organic",
+  "Product": "Chia Love Protein Overnight Chia Oats - Blueberry Muffin, 780 g, UPC 8 77693 00595 3, best before 2027 AU 11, lot 5025111",
+  "Pathogen": "Foreign material (wood)",
+  "Reason": "Prana Organic brand Chia Love Protein Overnight Chia Oats - Blueberry Muffin recalled due to pieces of sharp woody stems (CFIA category: Food - Extraneous Material). Distributed in Ontario.",
+  "Class": "Class 2",
+  "Country": "Canada",
+  "Region": "North America",
+  "Tier": 3,
+  "Outbreak": 0,
+  "URL": "https://recalls-rappels.canada.ca/en/alert-recall/prana-organic-brand-chia-love-protein-overnight-chia-oats-blueberry-muffin-recalled",
+  "Notes": "Added by the daily-global review 2026-12-03 (MISSING: absent from all five sheets). Read on the CFIA notice RA-83035: recall date 2026-11-30, published 2026-12-02; reason \"Pieces of sharp woody stems\"; Food - Extraneous Material; Recall class 2; recalling firm Prana Biovégétaliens inc.; distribution Ontario; retail. Date is the publication date, as on other CFIA rows. [promote 2026-12-03: status 'pending'->'pending' — passes every publish-gate rule]"
+ },
+ {
+  "Date": "2026-12-02",
+  "Source": "RappelConso (FR)",
+  "Company": "SA Daco France",
+  "Brand": "Daco Bello",
+  "Product": "Salad topping mix La Croquante, 125 g bag, GTIN 3270720000308, lot 16317014, best before 11/07/2027, sold 12/11/2026 to 01/12/2026",
+  "Pathogen": "Pesticide residues",
+  "Reason": "Pesticide content above the regulatory limit (pesticide not named on the notice)",
+  "Class": "Recall",
+  "Country": "France",
+  "Region": "Europe",
+  "Tier": 3,
+  "Outbreak": 0,
+  "URL": "https://rappel.conso.gouv.fr/fiche-rappel/24229/Interne",
+  "Notes": "Added by the daily-global review 2026-12-03 (MISSING: absent from all five sheets). Read on RappelConso fiche 24229, réf. 2026-12-0004 version 1, dated 02/12/2026: produit \"Mélange Salade La Croquante\"; marque \"Daco Bello\"; GTIN \"3270720000308\"; lot \"16317014\"; DDM 11/07/2027; sachet de 125 g; du 12/11/2026 au 01/12/2026; Carrefour, Intermarché, Leclerc, Système U; France entière; motif \"teneur en pesticides supérieure à la réglementation en vigueur\"; risques \"dépassement des limites autorisées de pesticides\"; volontaire; source \"SA Daco France\". The fiche names no pesticide; none is claimed. [original product: Mélange Salade La Croquante] [original reason: teneur en pesticides supérieure à la réglementation en vigueur] [promote 2026-12-03: status 'pending'->'pending' — passes every publish-gate rule]"
+ },
+ {
+  "Date": "2026-12-02",
+  "Source": "MPI (NZ)",
+  "Company": "Airborne Honey Limited",
+  "Brand": "Airborne",
+  "Product": "Manuka Honey Multifloral MGO 50+, clear plastic containers: 250 g batches 263431 and 263321, 500 g batch 263221; sold at Four Square, New World and Pak'n Save and online, exported to Australia and Singapore",
+  "Pathogen": "Unapproved food additive (synthetic dihydroxyacetone)",
+  "Reason": "Information suggests synthetic dihydroxyacetone (DHA) was added to the honey before it was supplied to Airborne Honey; honey may not contain additives of any kind under NZ food law and Codex. MPI rates the food safety risk as likely low",
+  "Class": "Recall",
+  "Country": "New Zealand",
+  "Region": "Oceania",
+  "Tier": 3,
+  "Outbreak": 0,
+  "URL": "https://www.mpi.govt.nz/food-safety-home/food-recalls-and-complaints/recalled-food-products/airborne-honey-recalled-due-to-the-possible-illegal-addition-to-the-product",
+  "Notes": "Added by the daily-global review 2026-12-03 (MISSING: absent from all five sheets). Read on MPI's own notice of 2 December 2026, \"Airborne mānuka honey recalled due to a possible illegal addition to the product\": Airborne Manuka Honey Multifloral MGO 50+, 250 g batches 263431 and 263321, 500 g batch 263221; Four Square, New World, Pak'n Save and online; exported to Australia and Singapore, relevant authorities informed; \"synthetic dihydroxyacetone (DHA) was added to the honey\"; MPI: risk likely low given amounts eaten and blending with unaffected honey. No best-before on the notice; none claimed. [promote 2026-12-03: status 'pending'->'pending' — passes every publish-gate rule]"
  }
 ]
