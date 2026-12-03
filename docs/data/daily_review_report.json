@@ -1,17 +1,17 @@
 {
-  "generated": "2026-11-15T15:05:59+02:00",
-  "date": "2026-11-15",
+  "generated": "2026-12-03T10:47:19+02:00",
+  "date": "2026-12-03",
   "mode": "live",
-  "in_progress_week": "W46",
+  "in_progress_week": "W49",
   "counts": {
-    "recalls_rows": 2404,
+    "recalls_rows": 2618,
     "duplicate_url_groups": 0,
     "shared_nonspecific_urls": 0,
     "blank_field_rows": 0,
     "mistiered_rows": 0,
     "date_issue_rows": 0,
     "lane_a_changes": 0,
-    "proposed_deletions": 21,
+    "proposed_deletions": 22,
     "ledger_resolved": 0,
     "asset_issues": 1
   },
@@ -292,6 +292,32 @@
         "duplicate_of": null
       },
       {
+        "id": "c37b43f7d35065f3",
+        "category": "cfia_duplicate",
+        "confidence": "high",
+        "reason": "CFIA slug variants of one recall (shared stem: cold-colour-grind-non-organic-permitted-powder-turmeric)",
+        "row": {
+          "Date": "2026-11-27",
+          "Source": "CFIA",
+          "Company": "Nature's Emporium",
+          "Product": "Organic Turmeric Powder, 50 g (UPC 6 28110 34220 1); the notice prints \"none\" under Codes",
+          "Pathogen": "Sudan I (unauthorised dye)",
+          "Country": "Canada",
+          "Tier": 3,
+          "URL": "https://recalls-rappels.canada.ca/en/alert-recall/cold-grind-brand-organic-turmeric-powder-recalled-due-non-permitted-colour"
+        },
+        "duplicate_of": {
+          "Date": "2026-11-12",
+          "Source": "CFIA",
+          "Company": "(not named in CFIA alert RA-78452)",
+          "Product": "Cold Grind brand Organic Turmeric Powder, 50 g (UPC 6 28110 34220 1), all packages",
+          "Pathogen": "Sudan I (unauthorised dye)",
+          "Country": "Canada",
+          "Tier": 3,
+          "URL": "https://recalls-rappels.canada.ca/en/alert-recall/cold-grind-brand-organic-turmeric-powder-may-be-unsafe-due-non-permitted-colour"
+        }
+      },
+      {
         "id": "4ae9dcc6ef9bc9fc",
         "category": "cfia_duplicate",
         "confidence": "high",
@@ -454,26 +480,35 @@
   "stale_reports": {
     "weeklies": [
       "W06",
+      "W14",
       "W26",
       "W34",
       "W36",
       "W37",
-      "W40"
+      "W40",
+      "W47"
     ],
     "monthlies": [
+      "M04",
       "M08",
-      "M09"
+      "M09",
+      "M10",
+      "M11"
     ]
   },
   "rebuilt": {
     "weeklies": [
       "W06",
+      "W14",
       "W26",
       "W34",
       "W36",
       "W37",
-      "W40"
+      "W40",
+      "W47"
     ],
-    "monthlies": []
+    "monthlies": [
+      "M04"
+    ]
   }
 }

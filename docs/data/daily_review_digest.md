@@ -1,7 +1,7 @@
-# FSIS Daily Review — 2026-11-15 (Athens)
+# FSIS Daily Review — 2026-12-03 (Athens)
 
-Mode: **live** · generated 2026-11-15T15:05:59+02:00
-Recalls rows reviewed: **2404** · in-progress week (never published): **W46**
+Mode: **live** · generated 2026-12-03T10:47:19+02:00
+Recalls rows reviewed: **2618** · in-progress week (never published): **W49**
 
 ## 1. Integrity
 - Duplicate URL groups: **0**
@@ -59,6 +59,10 @@ Recalls rows reviewed: **2404** · in-progress week (never published): **W46**
 - **[cfs_foreign_repost · high]** 2026-03-02 · Czech Agriculture & Food Inspection · Bacillus cereus / cereulide — https://www.cfs.gov.hk/english/rc/subject/files/20260302_1.pdf
   - Evidence: cfs.gov.hk row whose origin Country is not Hong Kong — cross-source re-post of an upstream regulator's recall
   - id `524140746fb766d1` — Approve: ⟨token⟩ · Reject: ⟨token⟩  _(Phase 2 fills signed links)_
+- **[cfia_duplicate · high]** 2026-11-27 · Nature's Emporium · Sudan I (unauthorised dye) — https://recalls-rappels.canada.ca/en/alert-recall/cold-grind-brand-organic-turmeric-powder-recalled-due-non-permitted-colour
+  - Evidence: CFIA slug variants of one recall (shared stem: cold-colour-grind-non-organic-permitted-powder-turmeric)
+  - Duplicate of: https://recalls-rappels.canada.ca/en/alert-recall/cold-grind-brand-organic-turmeric-powder-may-be-unsafe-due-non-permitted-colour
+  - id `c37b43f7d35065f3` — Approve: ⟨token⟩ · Reject: ⟨token⟩  _(Phase 2 fills signed links)_
 - **[cfia_duplicate · high]** 2026-07-10 · Boucherie Charcuterie Lyn Tremblay Inc. · Listeria monocytogenes — https://recalls-rappels.canada.ca/en/alert-recall/charcuterie-charlevoisienne-and-joe-smoked-meat-brand-meat-products-recalled-due
   - Evidence: CFIA slug variants of one recall (shared stem: charlevoisienne-joe-meat-smoked)
   - Duplicate of: https://recalls-rappels.canada.ca/en/alert-recall/charlevoisienne-and-joe-smoked-meat-brand-meat-products-recalled-due-listeria
@@ -85,8 +89,8 @@ Recalls rows reviewed: **2404** · in-progress week (never published): **W46**
   - id `29c0d765f326ca61` — Approve: ⟨token⟩ · Reject: ⟨token⟩  _(Phase 2 fills signed links)_
 
 ## 4. Reports flagged stale (rebuild → UPDATED masthead)
-- Weeklies: W06, W26, W34, W36, W37, W40
-- Monthlies: M08, M09
+- Weeklies: W06, W14, W26, W34, W36, W37, W40, W47
+- Monthlies: M04, M08, M09, M10, M11
 
 ## 5. Asset / deliverable integrity
 - **[unexpected_pdf_link]** M01: M01 has a pdf_url but is HTML-only by rule
