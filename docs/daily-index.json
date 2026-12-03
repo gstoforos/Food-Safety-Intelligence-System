@@ -1,29 +1,41 @@
 {
   "entries": [
     {
+      "date": "2026-12-02",
+      "url": "daily/2026-12-02.html",
+      "total": 2,
+      "tier1": 2,
+      "outbreak": 0,
+      "by_region": {
+        "Europe": 2
+      },
+      "generated": "2026-12-03T08:11:48Z"
+    },
+    {
       "date": "2026-12-01",
       "url": "daily/2026-12-01.html",
-      "total": 3,
-      "tier1": 1,
+      "total": 6,
+      "tier1": 4,
       "outbreak": 0,
       "by_region": {
         "Asia": 1,
-        "Europe": 2
+        "Europe": 4,
+        "North America": 1
       },
-      "generated": "2026-12-02T08:11:42Z"
+      "generated": "2026-12-03T08:11:50Z"
     },
     {
       "date": "2026-11-30",
       "url": "daily/2026-11-30.html",
-      "total": 22,
+      "total": 23,
       "tier1": 9,
       "outbreak": 0,
       "by_region": {
         "Asia": 4,
-        "Europe": 17,
+        "Europe": 18,
         "Latin America": 1
       },
-      "generated": "2026-12-02T08:11:44Z"
+      "generated": "2026-12-03T08:11:53Z"
     },
     {
       "date": "2026-11-29",
@@ -32,7 +44,7 @@
       "tier1": 0,
       "outbreak": 0,
       "by_region": {},
-      "generated": "2026-12-02T08:11:45Z"
+      "generated": "2026-12-03T08:11:55Z"
     },
     {
       "date": "2026-11-28",
@@ -41,7 +53,7 @@
       "tier1": 0,
       "outbreak": 0,
       "by_region": {},
-      "generated": "2026-12-02T08:11:47Z"
+      "generated": "2026-12-03T08:11:57Z"
     },
     {
       "date": "2026-11-27",
@@ -56,7 +68,7 @@
         "Latin America": 1,
         "Asia": 1
       },
-      "generated": "2026-12-02T08:11:48Z"
+      "generated": "2026-12-03T08:11:59Z"
     },
     {
       "date": "2026-11-26",
@@ -69,18 +81,7 @@
         "Europe": 15,
         "Africa": 1
       },
-      "generated": "2026-12-02T08:11:50Z"
-    },
-    {
-      "date": "2026-11-25",
-      "url": "daily/2026-11-25.html",
-      "total": 10,
-      "tier1": 7,
-      "outbreak": 0,
-      "by_region": {
-        "Europe": 10
-      },
-      "generated": "2026-12-02T08:11:51Z"
+      "generated": "2026-12-03T08:12:01Z"
     }
   ]
 }
