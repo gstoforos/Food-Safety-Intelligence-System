@@ -170,7 +170,10 @@ class TestTheRegisterRows:
                     # 2026-10-16 (operator: "no name"): FSIS PHA-10062026-01,
                     # Grace chicken Vienna sausages from Jamaica — the alert
                     # names no firm, only "the importer".
-                    "importer; brand grace")
+                    "importer; brand grace",
+                    # 2026-12-03: FSIS 029-2026, chicken vienna sausage with
+                    # chicken powder from an ineligible PRC establishment.
+                    "century packing")
 
     @classmethod
     def _is_import(cls, r):
