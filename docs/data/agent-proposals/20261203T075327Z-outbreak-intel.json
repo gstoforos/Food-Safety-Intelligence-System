@@ -1,0 +1,250 @@
+{
+  "schema": 1,
+  "agent": "outbreak-intel",
+  "generated_utc": "20261203T075327Z",
+  "proposals": [
+    {
+      "action": "link_event",
+      "target": {
+        "url": "https://www.fda.gov/food/outbreaks-foodborne-illness/outbreak-investigation-shiga-toxin-producing-e-coli-salmonella-sprouts-august-2026"
+      },
+      "changes": {
+        "candidate_event": "https://www.foodsafetynews.com/2026/12/new-e-coli-outbreak-identified-investigations-into-other-outbreaks-closed"
+      },
+      "reason": "Candidate relation to the reported outbreak, on retrieval only: pathogen genus e.; country named in the article. NOT an assertion that this row belongs to that outbreak — the curator requires regulator evidence before any link is written.",
+      "evidence": [
+        {
+          "kind": "news_article",
+          "url": "https://www.foodsafetynews.com/2026/12/new-e-coli-outbreak-identified-investigations-into-other-outbreaks-closed",
+          "quote": "As of Dec. 2, there were 35 confirmed patients.",
+          "retrieved_utc": "2026-12-03T07:43:27+00:00"
+        },
+        {
+          "kind": "corpus_row",
+          "url": "https://www.fda.gov/food/outbreaks-foodborne-illness/outbreak-investigation-shiga-toxin-producing-e-coli-salmonella-sprouts-august-2026",
+          "quote": "2026-08-22 FDA Alfalfa Sprouts, 5 oz plastic containers; Crunchy Protein Sprout Mix; Zesty Garlic Mix (lo",
+          "retrieved_utc": "2026-12-03T07:43:27+00:00"
+        }
+      ],
+      "confidence": 0.7,
+      "agent": "outbreak-intel",
+      "proposal_id": "ceef298f038761d5"
+    },
+    {
+      "action": "link_event",
+      "target": {
+        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/everything-sprouts-llc-expands-voluntarily-recall-include-robust-radish-mix-due-potential-e-coli-and"
+      },
+      "changes": {
+        "candidate_event": "https://www.foodsafetynews.com/2026/12/new-e-coli-outbreak-identified-investigations-into-other-outbreaks-closed"
+      },
+      "reason": "Candidate relation to the reported outbreak, on retrieval only: pathogen genus e.; country named in the article. NOT an assertion that this row belongs to that outbreak — the curator requires regulator evidence before any link is written.",
+      "evidence": [
+        {
+          "kind": "news_article",
+          "url": "https://www.foodsafetynews.com/2026/12/new-e-coli-outbreak-identified-investigations-into-other-outbreaks-closed",
+          "quote": "As of Dec. 2, there were 35 confirmed patients.",
+          "retrieved_utc": "2026-12-03T07:43:27+00:00"
+        },
+        {
+          "kind": "corpus_row",
+          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/everything-sprouts-llc-expands-voluntarily-recall-include-robust-radish-mix-due-potential-e-coli-and",
+          "quote": "2026-08-29 FDA Robust Radish Mix, 5oz Cups",
+          "retrieved_utc": "2026-12-03T07:43:27+00:00"
+        }
+      ],
+      "confidence": 0.7,
+      "agent": "outbreak-intel",
+      "proposal_id": "22e218877f7ba02c"
+    },
+    {
+      "action": "link_event",
+      "target": {
+        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/frutas-y-hortalizas-del-sur-sa-expands-recall-include-one-lot-great-value-frozen-organic-triple"
+      },
+      "changes": {
+        "candidate_event": "https://www.foodsafetynews.com/2026/12/new-e-coli-outbreak-identified-investigations-into-other-outbreaks-closed"
+      },
+      "reason": "Candidate relation to the reported outbreak, on retrieval only: pathogen genus e.; country named in the article. NOT an assertion that this row belongs to that outbreak — the curator requires regulator evidence before any link is written.",
+      "evidence": [
+        {
+          "kind": "news_article",
+          "url": "https://www.foodsafetynews.com/2026/12/new-e-coli-outbreak-identified-investigations-into-other-outbreaks-closed",
+          "quote": "As of Dec. 2, there were 35 confirmed patients.",
+          "retrieved_utc": "2026-12-03T07:43:27+00:00"
+        },
+        {
+          "kind": "corpus_row",
+          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/frutas-y-hortalizas-del-sur-sa-expands-recall-include-one-lot-great-value-frozen-organic-triple",
+          "quote": "2026-09-03 FDA Organic Triple Berry Blend",
+          "retrieved_utc": "2026-12-03T07:43:27+00:00"
+        }
+      ],
+      "confidence": 0.7,
+      "agent": "outbreak-intel",
+      "proposal_id": "74fc393c487d0cd6"
+    },
+    {
+      "action": "link_event",
+      "target": {
+        "url": "https://www.cdc.gov/ecoli/outbreaks/blueberries-07-26/index.html"
+      },
+      "changes": {
+        "candidate_event": "https://www.foodsafetynews.com/2026/12/new-e-coli-outbreak-identified-investigations-into-other-outbreaks-closed"
+      },
+      "reason": "Candidate relation to the reported outbreak, on retrieval only: pathogen genus e.; country named in the article. NOT an assertion that this row belongs to that outbreak — the curator requires regulator evidence before any link is written.",
+      "evidence": [
+        {
+          "kind": "news_article",
+          "url": "https://www.foodsafetynews.com/2026/12/new-e-coli-outbreak-identified-investigations-into-other-outbreaks-closed",
+          "quote": "As of Dec. 2, there were 35 confirmed patients.",
+          "retrieved_utc": "2026-12-03T07:43:27+00:00"
+        },
+        {
+          "kind": "corpus_row",
+          "url": "https://www.cdc.gov/ecoli/outbreaks/blueberries-07-26/index.html",
+          "quote": "2026-09-03 CDC Frozen berries — GreenWise Organic IQF Blueberries 10 oz, GreenWise Whole Mixed Berries, G",
+          "retrieved_utc": "2026-12-03T07:43:27+00:00"
+        }
+      ],
+      "confidence": 0.7,
+      "agent": "outbreak-intel",
+      "proposal_id": "a693486d6677537f"
+    },
+    {
+      "action": "link_event",
+      "target": {
+        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/berlin-seeds-recalls-alfalfa-sprouting-seed-because-possible-health-risk"
+      },
+      "changes": {
+        "candidate_event": "https://www.foodsafetynews.com/2026/12/new-e-coli-outbreak-identified-investigations-into-other-outbreaks-closed"
+      },
+      "reason": "Candidate relation to the reported outbreak, on retrieval only: pathogen genus e.; country named in the article. NOT an assertion that this row belongs to that outbreak — the curator requires regulator evidence before any link is written.",
+      "evidence": [
+        {
+          "kind": "news_article",
+          "url": "https://www.foodsafetynews.com/2026/12/new-e-coli-outbreak-identified-investigations-into-other-outbreaks-closed",
+          "quote": "As of Dec. 2, there were 35 confirmed patients.",
+          "retrieved_utc": "2026-12-03T07:43:27+00:00"
+        },
+        {
+          "kind": "corpus_row",
+          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/berlin-seeds-recalls-alfalfa-sprouting-seed-because-possible-health-risk",
+          "quote": "2026-09-23 FDA Alfalfa sprouting seeds",
+          "retrieved_utc": "2026-12-03T07:43:27+00:00"
+        }
+      ],
+      "confidence": 0.7,
+      "agent": "outbreak-intel",
+      "proposal_id": "198e45b1580bf08a"
+    },
+    {
+      "action": "link_event",
+      "target": {
+        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/sierra-nevada-cheese-company-recalls-graziers-raw-milk-cheese-because-possible-health-risk"
+      },
+      "changes": {
+        "candidate_event": "https://www.foodsafetynews.com/2026/12/new-e-coli-outbreak-identified-investigations-into-other-outbreaks-closed"
+      },
+      "reason": "Candidate relation to the reported outbreak, on retrieval only: pathogen genus e.; country named in the article. NOT an assertion that this row belongs to that outbreak — the curator requires regulator evidence before any link is written.",
+      "evidence": [
+        {
+          "kind": "news_article",
+          "url": "https://www.foodsafetynews.com/2026/12/new-e-coli-outbreak-identified-investigations-into-other-outbreaks-closed",
+          "quote": "As of Dec. 2, there were 35 confirmed patients.",
+          "retrieved_utc": "2026-12-03T07:43:27+00:00"
+        },
+        {
+          "kind": "corpus_row",
+          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/sierra-nevada-cheese-company-recalls-graziers-raw-milk-cheese-because-possible-health-risk",
+          "quote": "2026-09-29 FDA Monterey Jack, Jalapeno Jack, Medium Cheddar, and Sharp Cheddar raw milk cheeses",
+          "retrieved_utc": "2026-12-03T07:43:27+00:00"
+        }
+      ],
+      "confidence": 0.7,
+      "agent": "outbreak-intel",
+      "proposal_id": "051ecddd866db9d6"
+    },
+    {
+      "action": "link_event",
+      "target": {
+        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/frutas-y-hortalizas-del-sur-sa-expands-recalls-include-additional-lots-great-value-frozen-organic"
+      },
+      "changes": {
+        "candidate_event": "https://www.foodsafetynews.com/2026/12/new-e-coli-outbreak-identified-investigations-into-other-outbreaks-closed"
+      },
+      "reason": "Candidate relation to the reported outbreak, on retrieval only: pathogen genus e.; country named in the article. NOT an assertion that this row belongs to that outbreak — the curator requires regulator evidence before any link is written.",
+      "evidence": [
+        {
+          "kind": "news_article",
+          "url": "https://www.foodsafetynews.com/2026/12/new-e-coli-outbreak-identified-investigations-into-other-outbreaks-closed",
+          "quote": "As of Dec. 2, there were 35 confirmed patients.",
+          "retrieved_utc": "2026-12-03T07:43:27+00:00"
+        },
+        {
+          "kind": "corpus_row",
+          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/frutas-y-hortalizas-del-sur-sa-expands-recalls-include-additional-lots-great-value-frozen-organic",
+          "quote": "2026-10-02 FDA Organic Blueberries, Triple Berry Blend and Mixed Berry Blend",
+          "retrieved_utc": "2026-12-03T07:43:27+00:00"
+        }
+      ],
+      "confidence": 0.7,
+      "agent": "outbreak-intel",
+      "proposal_id": "0b04d5916f135058"
+    },
+    {
+      "action": "link_event",
+      "target": {
+        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/family-farmstead-dairy-announces-recall-raw-mild-cheddar-cheese-due-potential-e-coli-o26h11-and"
+      },
+      "changes": {
+        "candidate_event": "https://www.foodsafetynews.com/2026/12/new-e-coli-outbreak-identified-investigations-into-other-outbreaks-closed"
+      },
+      "reason": "Candidate relation to the reported outbreak, on retrieval only: pathogen genus e.; country named in the article. NOT an assertion that this row belongs to that outbreak — the curator requires regulator evidence before any link is written.",
+      "evidence": [
+        {
+          "kind": "news_article",
+          "url": "https://www.foodsafetynews.com/2026/12/new-e-coli-outbreak-identified-investigations-into-other-outbreaks-closed",
+          "quote": "As of Dec. 2, there were 35 confirmed patients.",
+          "retrieved_utc": "2026-12-03T07:43:27+00:00"
+        },
+        {
+          "kind": "corpus_row",
+          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/family-farmstead-dairy-announces-recall-raw-mild-cheddar-cheese-due-potential-e-coli-o26h11-and",
+          "quote": "2026-10-15 FDA Raw Mild Cheddar Cheese",
+          "retrieved_utc": "2026-12-03T07:43:27+00:00"
+        }
+      ],
+      "confidence": 0.7,
+      "agent": "outbreak-intel",
+      "proposal_id": "93f885918574392e"
+    },
+    {
+      "action": "link_event",
+      "target": {
+        "url": "https://www.fsis.usda.gov/recalls-alerts/fsis-issues-public-health-alert-beef-kofta-products-served-kebab-shop-restaurant?ref=foodsafetynews.com"
+      },
+      "changes": {
+        "candidate_event": "https://www.foodsafetynews.com/2026/12/new-e-coli-outbreak-identified-investigations-into-other-outbreaks-closed"
+      },
+      "reason": "Candidate relation to the reported outbreak, on retrieval only: pathogen genus e.; country named in the article. NOT an assertion that this row belongs to that outbreak — the curator requires regulator evidence before any link is written.",
+      "evidence": [
+        {
+          "kind": "news_article",
+          "url": "https://www.foodsafetynews.com/2026/12/new-e-coli-outbreak-identified-investigations-into-other-outbreaks-closed",
+          "quote": "As of Dec. 2, there were 35 confirmed patients.",
+          "retrieved_utc": "2026-12-03T07:43:27+00:00"
+        },
+        {
+          "kind": "corpus_row",
+          "url": "https://www.fsis.usda.gov/recalls-alerts/fsis-issues-public-health-alert-beef-kofta-products-served-kebab-shop-restaurant?ref=foodsafetynews.com",
+          "quote": "2026-11-20 USDA FSIS Beef Kofta",
+          "retrieved_utc": "2026-12-03T07:43:27+00:00"
+        }
+      ],
+      "confidence": 0.7,
+      "agent": "outbreak-intel",
+      "proposal_id": "d103fa926e913c72"
+    }
+  ]
+}
