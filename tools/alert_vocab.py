@@ -343,7 +343,41 @@ PATHOGEN: dict[str, list[str]] = {
                                    "unauthorized additive",
                                    "unauthorised dye", "unauthorized dye",
                                    "unauthorised colour", "unauthorized color",
-                                   "additive above"],               # 1
+                                   "additive above",
+    # ── THE ACTIVE SUBSTANCE, IN THE REGULATOR'S OWN SPELLING ────────────
+    # (morning fix 2026-12-03)
+    #
+    # The 2026-11-29 pass closed this exact gap one gate earlier, in
+    # _publish_gate.classify_hazard, and stopped there. Mattilsynet's
+    # recall of 11 Monster Energy variants for L-carnitine-L-tartrate —
+    # "et stoff som ikke er godkjent for bruk i energidrikker i Norge" —
+    # is PUBLISHED twice in this register (2026-11-26 Olenka Delikatesser
+    # AS, 2026-11-27 Normal AS) and both rows are reachable, but only
+    # because a hand repair had already rewritten their Pathogen into the
+    # house form "Unapproved food additive (L-carnitine-L-tartrate)",
+    # which "food additive" above then matches.
+    #
+    # MEASURED 2026-12-03. The THIRD notice in the same series — "24
+    # varianter", Health and Sports Nutrition Group AB and
+    # Proteinfabrikken AS, 2026-12-01 — reached Pending carrying the
+    # regulator's own spelling, "L-karnitin-L-tartrat exceeding limit",
+    # and pipeline/promote_gate_passing.py refused it: "Pathogen
+    # 'L-karnitin-L-tartrat exceeding limit' matches no word any
+    # subscriber alert offers". So the register publishes this hazard when
+    # a human renames it and refuses it when the regulator names it. A
+    # vocabulary that only works after a repair is not a vocabulary.
+    #
+    # Named the way the pesticide block in _publish_gate.py is: only the
+    # active this register ALREADY holds, in the spellings the Nordic
+    # regulators actually print, so each needle is grounded in a notice.
+    # "karnitin"/"carnitine" are not free-standing nutrients here — they
+    # are the substance a recall names — and they are specific enough not
+    # to collide with ordinary product prose, because the pathogen
+    # haystack is the Pathogen field alone.
+                                   "l-carnitine", "l-karnitin",
+                                   "karnitin", "carnitine",
+                                   "karnitin-l-tartrat",
+                                   "carnitine-l-tartrate"],         # 1
 
     # --- physical / other -----------------------------------------------
     "Foreign material / physical hazard": ["foreign material", "foreign body",

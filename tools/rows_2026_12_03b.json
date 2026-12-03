@@ -1,0 +1,38 @@
+[
+  {
+    "Date": "2026-12-02", "Source": "CFIA", "Company": "Nortera Foods Inc.", "Brand": "Green Giant",
+    "Product": "Cream Style Corn, 398 ml, UPC 1 90569 10260 1, codes 60918 GCS H GCS / 15 OC 2030 FYFY, 60920 GCS H GCS / 17 OC 2030 FYFY, 60922 GCS H GCS / 19 OC 2030 FYFY, 60923 GCS H GCS / 20 OC 2030 FYFY",
+    "Pathogen": "Foreign material (plastic)",
+    "Reason": "Green Giant brand Cream Style Corn recalled due to pieces of plastic (CFIA category: Food - Extraneous Material). Distributed in AB, BC, MB, NB, NL, QC and SK.",
+    "Class": "Class 2", "Country": "Canada", "Outbreak": 0,
+    "URL": "https://recalls-rappels.canada.ca/en/alert-recall/green-giant-brand-cream-style-corn-recalled-due-pieces-plastic",
+    "Notes": "Added by the daily-global review 2026-12-03 (MISSING: absent from all five sheets). Read on the CFIA notice RA-83037: recall date 2026-11-27, published 2026-12-02; reason \"Pieces of plastic\"; Food - Extraneous Material; Recall class 2; recalling firm Nortera Foods Inc.; distribution Alberta, British Columbia, Manitoba, New Brunswick, Newfoundland and Labrador, Quebec, Saskatchewan; retail. Date is the publication date, as on other CFIA rows."
+  },
+  {
+    "Date": "2026-12-02", "Source": "CFIA", "Company": "Prana Biovégétaliens inc.", "Brand": "Prana Organic",
+    "Product": "Chia Love Protein Overnight Chia Oats - Blueberry Muffin, 780 g, UPC 8 77693 00595 3, best before 2027 AU 11, lot 5025111",
+    "Pathogen": "Foreign material (wood)",
+    "Reason": "Prana Organic brand Chia Love Protein Overnight Chia Oats - Blueberry Muffin recalled due to pieces of sharp woody stems (CFIA category: Food - Extraneous Material). Distributed in Ontario.",
+    "Class": "Class 2", "Country": "Canada", "Outbreak": 0,
+    "URL": "https://recalls-rappels.canada.ca/en/alert-recall/prana-organic-brand-chia-love-protein-overnight-chia-oats-blueberry-muffin-recalled",
+    "Notes": "Added by the daily-global review 2026-12-03 (MISSING: absent from all five sheets). Read on the CFIA notice RA-83035: recall date 2026-11-30, published 2026-12-02; reason \"Pieces of sharp woody stems\"; Food - Extraneous Material; Recall class 2; recalling firm Prana Biovégétaliens inc.; distribution Ontario; retail. Date is the publication date, as on other CFIA rows."
+  },
+  {
+    "Date": "2026-12-02", "Source": "RappelConso (FR)", "Company": "SA Daco France", "Brand": "Daco Bello",
+    "Product": "Salad topping mix La Croquante, 125 g bag, GTIN 3270720000308, lot 16317014, best before 11/07/2027, sold 12/11/2026 to 01/12/2026",
+    "Pathogen": "Pesticide residues",
+    "Reason": "Pesticide content above the regulatory limit (pesticide not named on the notice)",
+    "Class": "Recall", "Country": "France", "Outbreak": 0,
+    "URL": "https://rappel.conso.gouv.fr/fiche-rappel/24229/Interne",
+    "Notes": "Added by the daily-global review 2026-12-03 (MISSING: absent from all five sheets). Read on RappelConso fiche 24229, réf. 2026-12-0004 version 1, dated 02/12/2026: produit \"Mélange Salade La Croquante\"; marque \"Daco Bello\"; GTIN \"3270720000308\"; lot \"16317014\"; DDM 11/07/2027; sachet de 125 g; du 12/11/2026 au 01/12/2026; Carrefour, Intermarché, Leclerc, Système U; France entière; motif \"teneur en pesticides supérieure à la réglementation en vigueur\"; risques \"dépassement des limites autorisées de pesticides\"; volontaire; source \"SA Daco France\". The fiche names no pesticide; none is claimed. [original product: Mélange Salade La Croquante] [original reason: teneur en pesticides supérieure à la réglementation en vigueur]"
+  },
+  {
+    "Date": "2026-12-02", "Source": "MPI (NZ)", "Company": "Airborne Honey Limited", "Brand": "Airborne",
+    "Product": "Manuka Honey Multifloral MGO 50+, clear plastic containers: 250 g batches 263431 and 263321, 500 g batch 263221; sold at Four Square, New World and Pak'n Save and online, exported to Australia and Singapore",
+    "Pathogen": "Unapproved food additive (synthetic dihydroxyacetone)",
+    "Reason": "Information suggests synthetic dihydroxyacetone (DHA) was added to the honey before it was supplied to Airborne Honey; honey may not contain additives of any kind under NZ food law and Codex. MPI rates the food safety risk as likely low",
+    "Class": "Recall", "Country": "New Zealand", "Outbreak": 0,
+    "URL": "https://www.mpi.govt.nz/food-safety-home/food-recalls-and-complaints/recalled-food-products/airborne-honey-recalled-due-to-the-possible-illegal-addition-to-the-product",
+    "Notes": "Added by the daily-global review 2026-12-03 (MISSING: absent from all five sheets). Read on MPI's own notice of 2 December 2026, \"Airborne mānuka honey recalled due to a possible illegal addition to the product\": Airborne Manuka Honey Multifloral MGO 50+, 250 g batches 263431 and 263321, 500 g batch 263221; Four Square, New World, Pak'n Save and online; exported to Australia and Singapore, relevant authorities informed; \"synthetic dihydroxyacetone (DHA) was added to the honey\"; MPI: risk likely low given amounts eaten and blending with unaffected honey. No best-before on the notice; none claimed."
+  }
+]
