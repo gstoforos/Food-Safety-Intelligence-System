@@ -96,6 +96,38 @@
   "Notes": "Discovered via news: foodsafetynews.com [locality: Arkansas, Louisiana, Mississippi, Oklahoma, Tennessee, Texas] [re-promotion allowed 2026-09-30: was archived as 'unknown: Arrived already marked rejected; confirmer did not re-review | REJECTED: Arrived already marked rejected; confirmer did not re-review | 5 days ago · WA', which _url_guard reads as a statement about REACHABILITY and not about whether the notice exists — the URL is on the regulator's own domain. The row now passes every publish-gate rule] [reviewer-1 holds: verify-and-tag-only; reviewer 3 publishes] [re-promotion allowed 2026-09-30: was archived as 'unknown: Arrived already marked rejected; confirmer did not re-review | REJECTED: Arrived already marked rejected; confirmer did not re-review | 5 days ago · WA', which _url_guard reads as a statement about REACHABILITY and not about whether the notice exists — the URL is on the regulator's own domain. The row now passes every publish-gate rule]"
  },
  {
+  "Date": "2026-12-01",
+  "Source": "RASFF (EU)",
+  "Company": "Origin: Denmark | Notifying: Sweden",
+  "Brand": "—",
+  "Product": "Salmonella detected in beef",
+  "Pathogen": "Salmonella",
+  "Reason": "Salmonella detected in beef; risk: potentially serious; category: meat and meat products (other than poultry)",
+  "Class": "Alert",
+  "Country": "Denmark",
+  "Region": "Europe",
+  "Tier": 1,
+  "Outbreak": 0,
+  "URL": "https://webgate.ec.europa.eu/rasff-window/screen/notification/890657",
+  "Notes": "[RASFF #2026.10686; classification: alert notification; category: meat and meat products (other than poultry); notifId=890657] [confirm-agent 2026-12-03: pending → pending; deterministic checks passed; reviewer 2 did NOT review this row]"
+ },
+ {
+  "Date": "2026-12-01",
+  "Source": "RASFF (EU)",
+  "Company": "Origin: France | Notifying: France",
+  "Brand": "—",
+  "Product": "Listeria in smoked salmon",
+  "Pathogen": "Listeria monocytogenes",
+  "Reason": "Listeria in smoked salmon; risk: serious; category: fish and fish products",
+  "Class": "Alert",
+  "Country": "France",
+  "Region": "Europe",
+  "Tier": 1,
+  "Outbreak": 0,
+  "URL": "https://webgate.ec.europa.eu/rasff-window/screen/notification/890682",
+  "Notes": "[RASFF #2026.10685; classification: alert notification; category: fish and fish products; notifId=890682] [confirm-agent 2026-12-03: pending → pending; deterministic checks passed; reviewer 2 did NOT review this row]"
+ },
+ {
   "Date": "2026-11-30",
   "Source": "CAA (JP)",
   "Company": "Bonpex Japan",
