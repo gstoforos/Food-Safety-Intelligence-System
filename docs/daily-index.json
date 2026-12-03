@@ -3,26 +3,29 @@
     {
       "date": "2026-12-02",
       "url": "daily/2026-12-02.html",
-      "total": 2,
-      "tier1": 2,
+      "total": 9,
+      "tier1": 3,
       "outbreak": 0,
       "by_region": {
-        "Europe": 2
+        "Europe": 4,
+        "Asia": 1,
+        "North America": 3,
+        "Oceania": 1
       },
-      "generated": "2026-12-03T08:11:48Z"
+      "generated": "2026-12-03T13:07:35Z"
     },
     {
       "date": "2026-12-01",
       "url": "daily/2026-12-01.html",
-      "total": 6,
+      "total": 7,
       "tier1": 4,
       "outbreak": 0,
       "by_region": {
         "Asia": 1,
-        "Europe": 4,
+        "Europe": 5,
         "North America": 1
       },
-      "generated": "2026-12-03T08:11:50Z"
+      "generated": "2026-12-03T13:07:33Z"
     },
     {
       "date": "2026-11-30",
