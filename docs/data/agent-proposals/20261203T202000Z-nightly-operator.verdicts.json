@@ -1,0 +1,39 @@
+[
+  {
+    "proposal_id": "120bd78e7933429c",
+    "action": "enrich",
+    "applied": true,
+    "refusals": [],
+    "detail": "Recalls row 32"
+  },
+  {
+    "proposal_id": "ded4aadb826eeb6b",
+    "action": "enrich",
+    "applied": true,
+    "refusals": [],
+    "detail": "Recalls row 2"
+  },
+  {
+    "proposal_id": "1275fb50ca4346f3",
+    "action": "enrich",
+    "applied": true,
+    "refusals": [],
+    "detail": "Recalls row 3"
+  },
+  {
+    "proposal_id": "25a125f9db76b4e0",
+    "action": "enrich",
+    "applied": true,
+    "refusals": [],
+    "detail": "Recalls row 4"
+  },
+  {
+    "proposal_id": "0546a5b4609efad8",
+    "action": "promote",
+    "applied": false,
+    "refusals": [
+      "Pathogen 'Other biological contaminants' matches no word any subscriber alert offers \u2014 a published hazard no alert can reach is invisible to every subscriber. Either the value is wrong (check the regulator's own notice: a bare genus such as 'Bacillus' is usually a misread headline), or tools/alert_vocab.py needs the term and `python3 tools/gen_alert_vocab.py --write` re-run"
+    ],
+    "detail": ""
+  }
+]

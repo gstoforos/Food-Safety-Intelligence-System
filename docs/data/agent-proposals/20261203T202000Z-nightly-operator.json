@@ -1,0 +1,169 @@
+{
+  "schema": 1,
+  "agent": "nightly-operator",
+  "generated_utc": "20261203T202000Z",
+  "proposals": [
+    {
+      "action": "enrich",
+      "target": {
+        "url": "https://rappel.conso.gouv.fr/fiche-rappel/24215/interne"
+      },
+      "changes": {
+        "URL": "https://rappel.conso.gouv.fr/fiche-rappel/24225/interne",
+        "Product": "Goat cheese ravioles with herbs, 240 g tray, GTIN 3250391631513, lot 6 3130348, use by 04/12/2026, sold 12/11/2026 to 30/11/2026",
+        "Reason": "Presence of Listeria monocytogenes (<10 cfu/g)",
+        "Company": "Intermarché"
+      },
+      "reason": "Fiche 24215 serves the RappelConso listing, not a fiche (re-read 2026-12-03); the same recall is fiche 24225, ref 2026-11-0220 version 2, dated 01/12/2026. Product was the French fiche wording, Reason carried 'ufc/gr'. The fiche names Intermarché as distributor; the private-label brand stays in Brand. Third night this correction is applied; PRs #62 and #63 were not merged.",
+      "evidence": [
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24225/interne",
+          "quote": "Ravioles au chevre barquette 240 gr",
+          "retrieved_utc": "2026-12-03T20:20:00Z"
+        },
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24225/interne",
+          "quote": "Présence de listeria Monocytogenes <10 ufc/gr",
+          "retrieved_utc": "2026-12-03T20:20:00Z"
+        },
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24225/interne",
+          "quote": "Intermarché",
+          "retrieved_utc": "2026-12-03T20:20:00Z"
+        }
+      ],
+      "confidence": 0.95,
+      "agent": "nightly-operator"
+    },
+    {
+      "action": "enrich",
+      "target": {
+        "url": "https://rappel.conso.gouv.fr/fiche-rappel/24256/interne"
+      },
+      "changes": {
+        "Product": "Poultry rillettes / chicken rillettes, 180 g and 280 g pots, all lots, sold 01/06/2023 to 01/12/2026",
+        "Reason": "Failure to control the canning (appertisation) process; the fiche names Clostridium botulinum as the risk"
+      },
+      "reason": "Published today with Product and Reason in French. Read on fiche 24256 (ref 2026-12-0029 version 1, 03/12/2026).",
+      "evidence": [
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24256/interne",
+          "quote": "Rillette de volailles/rillette de poulet",
+          "retrieved_utc": "2026-12-03T20:20:00Z"
+        },
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24256/interne",
+          "quote": "defaut de maitrise du procédé d'appertisation",
+          "retrieved_utc": "2026-12-03T20:20:00Z"
+        },
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24256/interne",
+          "quote": "Clostridium botulinum (agent responsable du botulisme)",
+          "retrieved_utc": "2026-12-03T20:20:00Z"
+        }
+      ],
+      "confidence": 0.95,
+      "agent": "nightly-operator"
+    },
+    {
+      "action": "enrich",
+      "target": {
+        "url": "https://rappel.conso.gouv.fr/fiche-rappel/24235/interne"
+      },
+      "changes": {
+        "Product": "Pistachio roulade (Roulade pistache FE), tray packed under protective atmosphere, GTIN 0202089000000, lots 299 to 331, use by 26/10/2026 to 09/12/2026, sold 26/10/2026 to 01/12/2026",
+        "Reason": "Aflatoxin B1 in the pistachios used in the roulade; recall following a RASFF alert relayed by the local food-safety authority (DDPP)"
+      },
+      "reason": "Published today with Product and Reason in French. Read on fiche 24235 (ref 2026-12-0010 version 1, 03/12/2026).",
+      "evidence": [
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24235/interne",
+          "quote": "ROULADE PISTACHE FE barquette sous atmosphère protectrice",
+          "retrieved_utc": "2026-12-03T20:20:00Z"
+        },
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24235/interne",
+          "quote": "Aflatoxine B1 sur pistaches - rappel suite alerte RASFF relayée par DDPP",
+          "retrieved_utc": "2026-12-03T20:20:00Z"
+        }
+      ],
+      "confidence": 0.95,
+      "agent": "nightly-operator"
+    },
+    {
+      "action": "enrich",
+      "target": {
+        "url": "https://rappel.conso.gouv.fr/fiche-rappel/24246/interne"
+      },
+      "changes": {
+        "Product": "Cooked ham, vacuum pack of 3 slices, lot 4202, use by 03/12/2026, sold 20/11/2026 to 30/11/2026",
+        "Reason": "Listeria monocytogenes detected in the product"
+      },
+      "reason": "Published today with Product and Reason in French. Read on fiche 24246 (ref 2026-12-0019 version 1, 03/12/2026).",
+      "evidence": [
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24246/interne",
+          "quote": "JAMBON CUIT",
+          "retrieved_utc": "2026-12-03T20:20:00Z"
+        },
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24246/interne",
+          "quote": "Mise en évidence de la présence de Listeria monocytogenes",
+          "retrieved_utc": "2026-12-03T20:20:00Z"
+        },
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24246/interne",
+          "quote": "Paquet de 3 tranches de jambon sous vide",
+          "retrieved_utc": "2026-12-03T20:20:00Z"
+        }
+      ],
+      "confidence": 0.95,
+      "agent": "nightly-operator"
+    },
+    {
+      "action": "promote",
+      "target": {
+        "url": "https://rappel.conso.gouv.fr/fiche-rappel/24239/interne"
+      },
+      "changes": {
+        "Product": "Wagyu beef preserves in glass jars: wagyu and vegetable stew (marmite), wagyu bolognese sauce, wagyu rillettes with citrus, wagyu terrine with ceps; all lots, use by 01/06/2023 to 30/06/2029, sold 01/01/2024 to 01/11/2026",
+        "Pathogen": "Other biological contaminants",
+        "Reason": "Recalled after the veterinary services contacted the firm about a food-safety risk on its products; the fiche gives the risk as 'other biological contaminants' and names no organism"
+      },
+      "reason": "Pending row had no hazard and French Product and Reason. Read on fiche 24239 (ref 2026-12-0013 version 2, 03/12/2026). The fiche names no organism, so none is claimed.",
+      "evidence": [
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24239/interne",
+          "quote": "Marmites de Wagyu et Légumes / Wagyu sauce bolognaise / Rillettes de Wagyu agrumes / Terrines de Wagyu Cèpes",
+          "retrieved_utc": "2026-12-03T20:20:00Z"
+        },
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24239/interne",
+          "quote": "Contacté par les services vétérinaires sur un risque alimentaire sur nos produits",
+          "retrieved_utc": "2026-12-03T20:20:00Z"
+        },
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24239/interne",
+          "quote": "Autres contaminants biologiques",
+          "retrieved_utc": "2026-12-03T20:20:00Z"
+        }
+      ],
+      "confidence": 0.95,
+      "agent": "nightly-operator"
+    }
+  ]
+}
