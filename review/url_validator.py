@@ -80,8 +80,15 @@ GENERIC_URL_PATTERNS = [
     r"/rubrik/lebensmittel/?$",                    # produktwarnung.eu category listing
     # A regulator's own section index in any of the languages they use.
     # Mirror of pipeline/_url_filters.py (morning fix 2026-11-23).
+    # Its TOPIC index, and its HELP/CONTACT/FAQ page. Mirror of
+    # pipeline/_url_filters.py (morning fix 2026-12-03).
     r"/(?:sezione|sezioni|secci[oó]n|seccion|se[cç][aã]o|rubrique|"
-    r"kategorie|kategoria|kategorija|categoria|category)/[^/?#]+/?$",
+    r"kategorie|kategoria|kategorija|categoria|category|"
+    r"tema|temi|thema|themen|theme|themes|topic|topics|argomento|argomenti"
+    r")/[^/?#]+/?$",
+    r"/(?:kontakte[-_]?faq|faqs?|kontakte?|contacts?|contatti|contacto|"
+    r"about|about[-_]us|ueber[-_]uns|hilfe|help)(?:[-_][^/?#]*)?"
+    r"(?:/index\.html?)?/?$",
     r"/portal/news/p3_2_1_3\.jsp",                 # Salute IT generic notizie
     r"/food-recalls/?$",                           # FSANZ landing
     r"/recalls?/?$",                               # generic /recalls
