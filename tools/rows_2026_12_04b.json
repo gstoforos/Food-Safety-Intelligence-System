@@ -1,0 +1,20 @@
+[
+  {
+    "Date": "2026-12-03", "Source": "MAPAQ QC", "Company": "Boulangerie Pâtisserie La Belle Bleue inc.", "Brand": "La Belle Bleue",
+    "Product": "Trompe-l'oeil pastries, all varieties made by the company, sold refrigerated up to and including 3 December 2026 at La Belle Bleue (1865 rue Jean-Talon Est, Montréal), Pâtisserie et café Mont Rose (Granby, Beloeil, Saint-Hyacinthe) and Tout est là tout est frais (Drummondville)",
+    "Pathogen": "Staphylococcus aureus",
+    "Reason": "The pastries may contain Staphylococcus aureus; consumers should not eat them. The company is recalling the products (Class 1)",
+    "Class": "Recall", "Country": "Canada", "Outbreak": 0,
+    "URL": "https://www.quebec.ca/nouvelles/actualites/details/mise-en-garde-a-la-population-presence-possible-de-staphylococcus-aureus-dans-les-patisseries-trompe-loeil-fabriquees-par-la-boulangerie-patisserie-la-belle-bleue-inc-73336",
+    "Notes": "Added by the daily-global review 2026-12-04 (MISSING: absent from all five sheets). READ ON THE AUTHORITY PAGE TODAY: quebec.ca \"Mise en garde à la population\" of 3 December 2026, issued by MAPAQ with the Division de l'inspection des aliments de la Ville de Montréal and the company; firm Boulangerie Pâtisserie La Belle Bleue inc., 1865, rue Jean-Talon Est, Montréal; all trompe-l'oeil pastries sold up to and including 3 December 2026, handed over on request and sold refrigerated, at the five outlets named in Product; advice \"ne consommer aucun trompe l'œil, car ils sont susceptibles de contenir la bactérie Staphylococcus aureus\"; the company is recalling the products; recall class 1, reference 5855. No illness reported on the notice. [original product: pâtisseries trompe-l'œil]"
+  },
+  {
+    "Date": "2026-12-03", "Source": "BVL (DE)", "Company": "Woelke Holsteinische Wurstmacherei GmbH", "Brand": "—",
+    "Product": "Pfefferbeisser sausage, 50 g and 250 g, self-service and counter goods; lot 23043, identification mark DE EV 1364 EG; best before 01.12.2026, 02.12.2026, 03.12.2026 (50 g REWE), 04.12.2026 and 08.12.2026 (250 g CITTI), 04.12.2026 and 11.12.2026 (50 g and 250 g Tegut)",
+    "Pathogen": "Listeria monocytogenes",
+    "Reason": "Listeria monocytogenes detected in 25 g of the food; sold at REWE, CITTI and Tegut in Bremen, Hamburg, Lower Saxony, Schleswig-Holstein, Hesse, Bavaria and Thuringia",
+    "Class": "Alert", "Country": "Germany", "Outbreak": 0,
+    "URL": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/12_Dezember/261203_01_SH_Pfefferbeisser/261203_01_SH_Pfefferbeisser_Meldung.html",
+    "Notes": "Added by the daily-global review 2026-12-04 (MISSING from every sheet as a published or queued row; seven news-only copies sit in Weekly_Rejected as 'no official BVL press-release URL', the regulator's own Meldung having never been looked up). Read on the lebensmittelwarnung.de Meldung (Meldungserstellung Schleswig-Holstein), Erstveröffentlichung \"03.12.2026\": \"Pfefferbeisser, 50 g\" and \"Pfefferbeisser, 250 g\", \"SB-Ware und Thekenware\"; Hersteller \"Woelke Holsteinische Wurstmacherei GmbH\", \"Preetzer Landstr. 44-46\", \"24625 Großharrie\"; Los/Charge \"23043\"; \"DE EV 1364 EG\"; Grund \"Krankheitserreger\", \"Nachweises von Listeria monocytogenes in 25 g Lebensmittel\"; Länder Bremen, Hamburg, Niedersachsen, Schleswig-Holstein, Hessen, Bayern, Thüringen; Märkte REWE, CITTI, Tegut. [original product: Pfefferbeisser] [original reason: Nachweises von Listeria monocytogenes in 25 g Lebensmittel]"
+  }
+]
