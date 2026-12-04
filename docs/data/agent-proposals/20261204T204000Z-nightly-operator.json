@@ -1,0 +1,428 @@
+{
+  "schema": 1,
+  "agent": "nightly-operator",
+  "generated_utc": "20261204T204000Z",
+  "proposals": [
+    {
+      "action": "enrich",
+      "target": {
+        "url": "https://rappel.conso.gouv.fr/fiche-rappel/24272/interne"
+      },
+      "changes": {
+        "Product": "Duck fat, 300 g glass jar with twist-off lid, all lots, sold 01/06/2023 to 06/10/2026",
+        "Reason": "The canning (appertisation) process cannot be guaranteed; the notice names Clostridium botulinum as the risk. Jars carry health mark FR 41 049 002"
+      },
+      "reason": "Published today with Product and Reason in French and both 'needs cleanup' stamps. Read on fiche 24272 tonight (La Ferme de la Faubonnière, 04/12/2026, Version 1): product names, jar sizes and 'Tous les lots' as quoted; Motif and Risques as quoted. Nothing is added that the fiche does not print.",
+      "evidence": [
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24272/interne",
+          "quote": "Graisse de canard",
+          "retrieved_utc": "2026-12-04T20:40:00Z"
+        },
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24272/interne",
+          "quote": "Bocal en verre avec capsule twist off 300g",
+          "retrieved_utc": "2026-12-04T20:40:00Z"
+        },
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24272/interne",
+          "quote": "Tous les lots",
+          "retrieved_utc": "2026-12-04T20:40:00Z"
+        },
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24272/interne",
+          "quote": "Absence de garantie du process d'appertisation",
+          "retrieved_utc": "2026-12-04T20:40:00Z"
+        },
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24272/interne",
+          "quote": "Clostridium botulinum (agent responsable du botulisme)",
+          "retrieved_utc": "2026-12-04T20:40:00Z"
+        }
+      ],
+      "confidence": 0.95,
+      "agent": "nightly-operator"
+    },
+    {
+      "action": "enrich",
+      "target": {
+        "url": "https://rappel.conso.gouv.fr/fiche-rappel/24269/interne"
+      },
+      "changes": {
+        "Product": "Duck foie gras (canned) and semi-cooked duck foie gras (semi-preserved), glass jars of 100 g, 180 g and 320 g, all lots, sold 01/06/2023 to 06/10/2026",
+        "Reason": "The canning (appertisation) process cannot be guaranteed; the notice names Clostridium botulinum as the risk. Jars carry health mark FR 41 049 002"
+      },
+      "reason": "Published today with Product and Reason in French and both 'needs cleanup' stamps. Read on fiche 24269 tonight (La Ferme de la Faubonnière, 04/12/2026, Version 1): product names, jar sizes and 'Tous les lots' as quoted; Motif and Risques as quoted. Nothing is added that the fiche does not print.",
+      "evidence": [
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24269/interne",
+          "quote": "Foie gras de canard",
+          "retrieved_utc": "2026-12-04T20:40:00Z"
+        },
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24269/interne",
+          "quote": "Absence de garantie du process d'appertisation",
+          "retrieved_utc": "2026-12-04T20:40:00Z"
+        },
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24269/interne",
+          "quote": "Clostridium botulinum (agent responsable du botulisme)",
+          "retrieved_utc": "2026-12-04T20:40:00Z"
+        }
+      ],
+      "confidence": 0.95,
+      "agent": "nightly-operator"
+    },
+    {
+      "action": "enrich",
+      "target": {
+        "url": "https://rappel.conso.gouv.fr/fiche-rappel/24267/interne"
+      },
+      "changes": {
+        "Product": "Duck rillons, 180 g glass jar with twist-off lid, all lots, sold 01/06/2023 to 06/10/2026",
+        "Reason": "The canning (appertisation) process cannot be guaranteed; the notice names Clostridium botulinum as the risk. Jars carry health mark FR 41 049 002"
+      },
+      "reason": "Published today with Product and Reason in French and both 'needs cleanup' stamps. Read on fiche 24267 tonight (La Ferme de la Faubonnière, 04/12/2026, Version 1): product names, jar sizes and 'Tous les lots' as quoted; Motif and Risques as quoted. Nothing is added that the fiche does not print.",
+      "evidence": [
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24267/interne",
+          "quote": "Rillons de canard",
+          "retrieved_utc": "2026-12-04T20:40:00Z"
+        },
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24267/interne",
+          "quote": "Bocal en verre avec capsule twist off 180g",
+          "retrieved_utc": "2026-12-04T20:40:00Z"
+        },
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24267/interne",
+          "quote": "Tous les lots",
+          "retrieved_utc": "2026-12-04T20:40:00Z"
+        },
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24267/interne",
+          "quote": "Absence de garantie du process d'appertisation",
+          "retrieved_utc": "2026-12-04T20:40:00Z"
+        },
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24267/interne",
+          "quote": "Clostridium botulinum (agent responsable du botulisme)",
+          "retrieved_utc": "2026-12-04T20:40:00Z"
+        }
+      ],
+      "confidence": 0.95,
+      "agent": "nightly-operator"
+    },
+    {
+      "action": "enrich",
+      "target": {
+        "url": "https://rappel.conso.gouv.fr/fiche-rappel/24266/interne"
+      },
+      "changes": {
+        "Product": "Ready meals in glass jars: coq au vin; duck sausages with beans; duck sausages with lentils; duck stew (civet); duck with morels; duck sauerkraut (choucroute) — jars of 320 g to 2.8 kg, all lots, sold 01/06/2023 to 06/10/2026",
+        "Reason": "The canning (appertisation) process cannot be guaranteed; the notice names Clostridium botulinum as the risk. Jars carry health mark FR 41 049 002"
+      },
+      "reason": "Published today with Product and Reason in French and both 'needs cleanup' stamps. Read on fiche 24266 tonight (La Ferme de la Faubonnière, 04/12/2026, Version 1): product names, jar sizes and 'Tous les lots' as quoted; Motif and Risques as quoted. Nothing is added that the fiche does not print.",
+      "evidence": [
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24266/interne",
+          "quote": "Coq au vin, Saucisses de canard aux haricots, Saucisses de canard aux lentilles, Civet de canard, Canard aux morilles",
+          "retrieved_utc": "2026-12-04T20:40:00Z"
+        },
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24266/interne",
+          "quote": "Choucroute de canard",
+          "retrieved_utc": "2026-12-04T20:40:00Z"
+        },
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24266/interne",
+          "quote": "Bocal en verre avec capsule twist off 320g, 375g, 600g, 750g, 900g, 950g, 1.4kg, 2.8 kg",
+          "retrieved_utc": "2026-12-04T20:40:00Z"
+        },
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24266/interne",
+          "quote": "Tous les lots",
+          "retrieved_utc": "2026-12-04T20:40:00Z"
+        },
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24266/interne",
+          "quote": "Absence de garantie du process d'appertisation",
+          "retrieved_utc": "2026-12-04T20:40:00Z"
+        },
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24266/interne",
+          "quote": "Clostridium botulinum (agent responsable du botulisme)",
+          "retrieved_utc": "2026-12-04T20:40:00Z"
+        }
+      ],
+      "confidence": 0.95,
+      "agent": "nightly-operator"
+    },
+    {
+      "action": "enrich",
+      "target": {
+        "url": "https://rappel.conso.gouv.fr/fiche-rappel/24264/interne"
+      },
+      "changes": {
+        "Product": "Duck confit preserves: duck confit with lentils; confit duck gizzards; confit duck gizzards and hearts; confit of 2 duck legs; confit of 2 duck breasts (magrets); duck confit with beans; cassoulet with duck confit — glass jars of 200 g to 950 g, all lots, sold 01/06/2023 to 06/10/2026",
+        "Reason": "The canning (appertisation) process cannot be guaranteed; the notice names Clostridium botulinum as the risk. Jars carry health mark FR 41 049 002"
+      },
+      "reason": "Published today with Product and Reason in French and both 'needs cleanup' stamps. Read on fiche 24264 tonight (La Ferme de la Faubonnière, 04/12/2026, Version 1): product names, jar sizes and 'Tous les lots' as quoted; Motif and Risques as quoted. Nothing is added that the fiche does not print.",
+      "evidence": [
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24264/interne",
+          "quote": "Conserves à base de confit de canard",
+          "retrieved_utc": "2026-12-04T20:40:00Z"
+        },
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24264/interne",
+          "quote": "cassoulet au confit de canard",
+          "retrieved_utc": "2026-12-04T20:40:00Z"
+        },
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24264/interne",
+          "quote": "Bocal en verre avec capsule twist off 200g, 650g, 750g, 900g, 950g",
+          "retrieved_utc": "2026-12-04T20:40:00Z"
+        },
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24264/interne",
+          "quote": "Tous les lots",
+          "retrieved_utc": "2026-12-04T20:40:00Z"
+        },
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24264/interne",
+          "quote": "Absence de garantie du process d'appertisation",
+          "retrieved_utc": "2026-12-04T20:40:00Z"
+        },
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24264/interne",
+          "quote": "Clostridium botulinum (agent responsable du botulisme)",
+          "retrieved_utc": "2026-12-04T20:40:00Z"
+        }
+      ],
+      "confidence": 0.95,
+      "agent": "nightly-operator"
+    },
+    {
+      "action": "enrich",
+      "target": {
+        "url": "https://rappel.conso.gouv.fr/fiche-rappel/24262/interne"
+      },
+      "changes": {
+        "Product": "Poultry terrines: duck terrine with foie gras; duck terrine with green peppercorn; guinea fowl terrine with morels; poultry liver terrine — glass jars of 100 g and 180 g, all lots, sold 01/06/2023 to 06/10/2026",
+        "Reason": "The canning (appertisation) process cannot be guaranteed; the notice names Clostridium botulinum as the risk. Jars carry health mark FR 41 049 002"
+      },
+      "reason": "Published today with Product and Reason in French and both 'needs cleanup' stamps. Read on fiche 24262 tonight (La Ferme de la Faubonnière, 04/12/2026, Version 1): product names, jar sizes and 'Tous les lots' as quoted; Motif and Risques as quoted. Nothing is added that the fiche does not print.",
+      "evidence": [
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24262/interne",
+          "quote": "terrine de pintade aux morilles",
+          "retrieved_utc": "2026-12-04T20:40:00Z"
+        },
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24262/interne",
+          "quote": "Absence de garantie du process d'appertisation",
+          "retrieved_utc": "2026-12-04T20:40:00Z"
+        },
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24262/interne",
+          "quote": "Clostridium botulinum (agent responsable du botulisme)",
+          "retrieved_utc": "2026-12-04T20:40:00Z"
+        }
+      ],
+      "confidence": 0.95,
+      "agent": "nightly-operator"
+    },
+    {
+      "action": "enrich",
+      "target": {
+        "url": "https://rappel.conso.gouv.fr/fiche-rappel/24261/interne"
+      },
+      "changes": {
+        "Product": "Poultry rillettes and spreads: duck duo; duck grattons (cracklings); duck rillettes with Cheverny; chicken rillettes — glass jars of 100 g, 150 g, 180 g and 280 g, all lots, sold 01/06/2023 to 06/10/2026",
+        "Reason": "The canning (appertisation) process cannot be guaranteed; the notice names Clostridium botulinum as the risk. Jars carry health mark FR 41 049 002"
+      },
+      "reason": "Published today with Product and Reason in French and both 'needs cleanup' stamps. Read on fiche 24261 tonight (La Ferme de la Faubonnière, 04/12/2026, Version 1): product names, jar sizes and 'Tous les lots' as quoted; Motif and Risques as quoted. Nothing is added that the fiche does not print.",
+      "evidence": [
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24261/interne",
+          "quote": "Duo de canard, grattons de canard, rillettes de canard au Cheverny, rillettes de poulet,",
+          "retrieved_utc": "2026-12-04T20:40:00Z"
+        },
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24261/interne",
+          "quote": "Bocal en verre avec capsule twist off 100 g, 150g, 180g, 280g",
+          "retrieved_utc": "2026-12-04T20:40:00Z"
+        },
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24261/interne",
+          "quote": "Tous les lots",
+          "retrieved_utc": "2026-12-04T20:40:00Z"
+        },
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24261/interne",
+          "quote": "Absence de garantie du process d'appertisation",
+          "retrieved_utc": "2026-12-04T20:40:00Z"
+        },
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24261/interne",
+          "quote": "Clostridium botulinum (agent responsable du botulisme)",
+          "retrieved_utc": "2026-12-04T20:40:00Z"
+        }
+      ],
+      "confidence": 0.95,
+      "agent": "nightly-operator"
+    },
+    {
+      "action": "enrich",
+      "target": {
+        "url": "https://rappel.conso.gouv.fr/fiche-rappel/24276/interne"
+      },
+      "changes": {
+        "Product": "Balanced salad with green lentils and tofu (Salade équilibre aux lentilles vertes et tofu), 160 g plastic tray, GTIN 3760018883176, lot K316B, use-by 10/12/2026, sold 16/11/2026 to 10/12/2026",
+        "Reason": "Detection of Listeria monocytogenes (<10 cfu/g)"
+      },
+      "reason": "Published today with a French Product ('needs cleanup' stamp) and 'ufc/g' in the Reason. Read on fiche 24276 tonight (Fiche réf. 2026-12-0049, Version 1, 04/12/2026).",
+      "evidence": [
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24276/interne",
+          "quote": "Salade équilibre aux lentilles vertes et tofu Carte Nature",
+          "retrieved_utc": "2026-12-04T20:40:00Z"
+        },
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24276/interne",
+          "quote": "3760018883176 | K316B | Date limite de consommation 10/12/2026",
+          "retrieved_utc": "2026-12-04T20:40:00Z"
+        },
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24276/interne",
+          "quote": "Barquette plastique 160g",
+          "retrieved_utc": "2026-12-04T20:40:00Z"
+        },
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24276/interne",
+          "quote": "Du 16/11/2026 au 10/12/2026",
+          "retrieved_utc": "2026-12-04T20:40:00Z"
+        },
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24276/interne",
+          "quote": "Détection Listeria monocytogenes <10 ufc/g",
+          "retrieved_utc": "2026-12-04T20:40:00Z"
+        }
+      ],
+      "confidence": 0.95,
+      "agent": "nightly-operator"
+    },
+    {
+      "action": "enrich",
+      "target": {
+        "url": "https://rappel.conso.gouv.fr/fiche-rappel/24215/interne"
+      },
+      "changes": {
+        "URL": "https://rappel.conso.gouv.fr/fiche-rappel/24225/interne",
+        "Product": "Goat cheese ravioles with herbs, 240 g tray, GTIN 3250391631513, lot 6 3130348, use by 04/12/2026, sold 12/11/2026 to 30/11/2026",
+        "Reason": "Presence of Listeria monocytogenes (<10 cfu/g)",
+        "Company": "Intermarché"
+      },
+      "reason": "Fiche 24215 serves the RappelConso listing, not a fiche (re-read 2026-12-04; the morning fix found the same). The same recall is fiche 24225, ref 2026-11-0220 version 2, dated 01/12/2026, read tonight. Reason carried 'ufc/gr'. The fiche names Intermarché as distributor; the private-label brand stays in Brand. Fourth night this correction is applied; PRs #62-#64 were not merged.",
+      "evidence": [
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24225/interne",
+          "quote": "Ravioles au chevre barquette 240 gr",
+          "retrieved_utc": "2026-12-04T20:40:00Z"
+        },
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24225/interne",
+          "quote": "3250391631513",
+          "retrieved_utc": "2026-12-04T20:40:00Z"
+        },
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24225/interne",
+          "quote": "Du 12/11/2026 au 30/11/2026",
+          "retrieved_utc": "2026-12-04T20:40:00Z"
+        },
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24225/interne",
+          "quote": "Présence de listeria Monocytogenes <10 ufc/gr",
+          "retrieved_utc": "2026-12-04T20:40:00Z"
+        },
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24225/interne",
+          "quote": "Intermarché",
+          "retrieved_utc": "2026-12-04T20:40:00Z"
+        }
+      ],
+      "confidence": 0.95,
+      "agent": "nightly-operator"
+    },
+    {
+      "action": "enrich",
+      "target": {
+        "url": "https://www.aesan.gob.es/alertas/2026_87"
+      },
+      "changes": {
+        "Product": "Fresh eggs, Eroski and Larrabe brands, sizes M, L and XL: barn-hen eggs (shell code 2ES4803810, lots 0222F) and caged-hen eggs (shell code 3ES4803810, lots 0233F), best before 22/11/2026 to 14/12/2026"
+      },
+      "reason": "AESAN extended alert ES2026/711 on 27/11/2026 (page 2026_87_ampliacion, read tonight): the withdrawal now covers the Larrabe brand and the caged-hen eggs. The published row named Eroski free-range eggs only. One alert, one row: the extension page queued in Pending is archived as a duplicate and its content is carried here.",
+      "evidence": [
+        {
+          "kind": "regulator_page",
+          "url": "https://aesan.gob.es/alertas/2026_87_ampliacion",
+          "quote": "Se amplía la retirada a la marca Larrabe, a los huevos frescos de jaula",
+          "retrieved_utc": "2026-12-04T20:40:00Z"
+        },
+        {
+          "kind": "regulator_page",
+          "url": "https://aesan.gob.es/alertas/2026_87_ampliacion",
+          "quote": "posible presencia de Salmonella Enteritidis en huevos procedentes de España",
+          "retrieved_utc": "2026-12-04T20:40:00Z"
+        }
+      ],
+      "confidence": 0.85,
+      "agent": "nightly-operator"
+    }
+  ]
+}

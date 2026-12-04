@@ -1,0 +1,88 @@
+[
+  {
+    "proposal_id": "8240052a8fb90a63",
+    "action": "enrich",
+    "applied": false,
+    "refusals": [
+      "Company is not English: 'La Ferme de la Faubonni\u00e8re'"
+    ],
+    "detail": ""
+  },
+  {
+    "proposal_id": "80b62ff1fd199799",
+    "action": "enrich",
+    "applied": false,
+    "refusals": [
+      "Company is not English: 'La Ferme de la Faubonni\u00e8re'"
+    ],
+    "detail": ""
+  },
+  {
+    "proposal_id": "cdb0319f89a4585c",
+    "action": "enrich",
+    "applied": false,
+    "refusals": [
+      "Company is not English: 'La Ferme de la Faubonni\u00e8re'"
+    ],
+    "detail": ""
+  },
+  {
+    "proposal_id": "d4ce2c9388dabf9c",
+    "action": "enrich",
+    "applied": false,
+    "refusals": [
+      "Company is not English: 'La Ferme de la Faubonni\u00e8re'"
+    ],
+    "detail": ""
+  },
+  {
+    "proposal_id": "d03225570bb1b92d",
+    "action": "enrich",
+    "applied": false,
+    "refusals": [
+      "Company is not English: 'La Ferme de la Faubonni\u00e8re'"
+    ],
+    "detail": ""
+  },
+  {
+    "proposal_id": "4625837158d273d8",
+    "action": "enrich",
+    "applied": false,
+    "refusals": [
+      "Company is not English: 'La Ferme de la Faubonni\u00e8re'"
+    ],
+    "detail": ""
+  },
+  {
+    "proposal_id": "f3ee99386ed1662f",
+    "action": "enrich",
+    "applied": false,
+    "refusals": [
+      "Company is not English: 'La Ferme de la Faubonni\u00e8re'"
+    ],
+    "detail": ""
+  },
+  {
+    "proposal_id": "51073cc71c755bf3",
+    "action": "enrich",
+    "applied": true,
+    "refusals": [],
+    "detail": "Recalls row 12"
+  },
+  {
+    "proposal_id": "120bd78e7933429c",
+    "action": "enrich",
+    "applied": true,
+    "refusals": [],
+    "detail": "Recalls row 58"
+  },
+  {
+    "proposal_id": "1ddc592cc9dc5102",
+    "action": "enrich",
+    "applied": false,
+    "refusals": [
+      "URL unreachable (ProxyError) \u2014 cannot confirm provenance"
+    ],
+    "detail": ""
+  }
+]
