@@ -169,16 +169,68 @@ def _norm(s: str) -> str:
     return re.sub(r"\s+", " ", s.lower())
 
 
+#: A NAME IN ANOTHER SCRIPT IS STILL A NAME (morning fix pass 2026-12-04).
+#:
+#: anchors_for() read names with ``[A-Za-zÀ-ÿ]{5,}`` — Latin letters only.
+#: A row whose Company, Brand and Product are all in Japanese therefore
+#: yielded NO anchors from the three fields that name the recall, fell
+#: through to the Pathogen fallback, and tested the page for the English
+#: word "pesticide". The CAA writes 農薬. So check() found no hit and
+#: returned the confident negative
+#:
+#:     page does not mention any of ['pesticide'] — the cited URL
+#:     describes something other than this row
+#:
+#: for rows whose own URL is the regulator's own per-recall page. Measured
+#: on the register this morning: five CAA (JP) rows carry that verdict and
+#: every one of them is wrong — Pending 2 and 3 (fiches 00000036235
+#: かんしょ（サツマイモ）, cyflumetofen 0.08 ppm against a 0.01 ppm limit, and
+#: 00000036236 しゅんぎく, malathion 0.03 ppm against 0.01 ppm, both read on
+#: recall.caa.go.jp today), their two Weekly_Rejected copies, and
+#: Weekly_Rejected 1193 of 2026-12-01. Two genuine pesticide-residue
+#: recalls were held out of the register by a check that could not read
+#: the page it was judging.
+#:
+#: The hazard words are the only anchors that survive translation, and
+#: they are exactly the anchors the docstring below calls useless. So the
+#: fields are now read in BOTH scripts, and the regulator's own wording,
+#: which translated rows keep in Notes as "[original product: …]", is read
+#: too — on a Greek, Thai or Japanese notice that string is what the page
+#: actually contains. Both changes only ever ADD anchors, and check()
+#: passes a row when ANY anchor hits, so neither can reject a row that
+#: passes today. Held by tests/test_morning_fix_2026_12_04.py.
+_NON_LATIN_RUN = re.compile(
+    r"[぀-ヿ㐀-䶿一-鿿豈-﫿"      # JA/ZH
+    r"가-힯ᄀ-ᇿ"                                  # KO
+    r"฀-๿"                                               # TH
+    r"Ͱ-Ͽἀ-῿"                                  # EL
+    r"Ѐ-ӿ"                                               # CY
+    r"֐-׿؀-ۿ]{2,}"                             # HE/AR
+)
+#: "[original product: …]", "[original company: …]", "[original brand: …]"
+_ORIGINAL_NOTE = re.compile(
+    r"\[original (?:product|company|brand)\s*:\s*([^\]]{1,200})\]",
+    re.IGNORECASE)
+
+
 def anchors_for(row: Dict[str, Any], limit: int = 10) -> List[str]:
     """Distinctive tokens the page must corroborate.
 
-    Company / Brand / Product first: those name THIS recall. Pathogen last and
-    only when nothing else is available, because a pathogen name appears on
-    every notice about that organism and cannot distinguish one from another.
+    Company / Brand / Product first: those name THIS recall, in whatever
+    script the regulator wrote them, plus the originals a translated row
+    keeps in Notes. Pathogen last and only when nothing else is available,
+    because a pathogen name appears on every notice about that organism and
+    cannot distinguish one from another.
     """
     out: List[str] = []
-    for field in ("Company", "Brand", "Product"):
-        for tok in re.findall(r"[A-Za-zÀ-ÿ]{5,}", str(row.get(field, "") or "")):
+    sources = [str(row.get(f, "") or "") for f in ("Company", "Brand", "Product")]
+    sources += _ORIGINAL_NOTE.findall(str(row.get("Notes", "") or ""))
+    for value in sources:
+        for tok in re.findall(r"[A-Za-zÀ-ÿ]{5,}", value):
+            t = _norm(tok)
+            if t and t not in _GENERIC:
+                out.append(t)
+        for tok in _NON_LATIN_RUN.findall(value):
             t = _norm(tok)
             if t and t not in _GENERIC:
                 out.append(t)

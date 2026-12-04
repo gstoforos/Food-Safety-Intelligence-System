@@ -329,7 +329,36 @@ _FRENCH_FOOD_WORDS = frozenset("""
     huîtres crustacés volaille volailles cervelas caissette tranché
     tranchée persillé persillée
     râpé râpée râpés râpées rapé rapée
+    barquette barquettes pistache pistaches protectrice protectrices
+    bûchette bûchettes buchette buchettes cendré cendrée cendree
 """.split())
+#
+# THE PACKAGING AND THE ASH (morning fix pass 2026-12-04). Published
+# 2026-12-03, both from RappelConso, both Tier 1:
+#
+#     Product 'roulade pistache fe barquette sous atmosphère protectrice'
+#             fiche 24235, aflatoxin B1 in the pistachios
+#     Product 'buchette cendree 150gr'
+#             fiche 24255, Listeria monocytogenes
+#
+# Neither had ONE hit in ANY list in this module — not a food word, not a
+# structure word, not an accent count that reaches looks_non_english()'s
+# floor. The second row carried no "needs cleanup" stamp at all, so it was
+# invisible to every gate and to the suite; only the by-hand read of every
+# Product published in the last 26 h found it. "roulade" is an English
+# culinary word and "sous" is English in "sous vide", so both are left out
+# deliberately — what is added is the vocabulary RappelConso prints that
+# English never uses: its tray ("barquette"), its protective atmosphere,
+# its pistachio spelling, and the ash-coated cheese family.
+#
+# MEASURED on all 2,633 published rows before adding: these thirteen words
+# flag exactly three Products — the two above and 'ravioles au chevre
+# barquette 240 gr' (fiche 24215, Listeria monocytogenes, published
+# 2026-11-30 and untranslated for four days) — and NOTHING else. The two
+# rows that keep the French name inside brackets, 'Vanilla praline rolled
+# yule log / mini log (bûche / bûchette roulée pralinée vanille)' and the
+# ash-coated-round row, still pass: the food-word clause reads
+# _unbracketed() text, which is the whole point of that clause.
 #
 # THE "râpé" FAMILY WAS MISSING (morning fix pass 2026-11-24). Published
 # 2026-11-23, fiche 24152, Top Budget, foreign material (glass):
