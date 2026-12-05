@@ -1,0 +1,141 @@
+[
+  {
+    "proposal_id": "51073cc71c755bf3",
+    "action": "enrich",
+    "applied": true,
+    "refusals": [],
+    "detail": "Recalls row 12"
+  },
+  {
+    "proposal_id": "120bd78e7933429c",
+    "action": "enrich",
+    "applied": true,
+    "refusals": [],
+    "detail": "Recalls row 57"
+  },
+  {
+    "proposal_id": "71fe39714b514159",
+    "action": "enrich",
+    "applied": true,
+    "refusals": [],
+    "detail": "Recalls row 5"
+  },
+  {
+    "proposal_id": "2048e5edbdef0960",
+    "action": "enrich",
+    "applied": true,
+    "refusals": [],
+    "detail": "Recalls row 6"
+  },
+  {
+    "proposal_id": "fbc0dc92ef83591f",
+    "action": "enrich",
+    "applied": true,
+    "refusals": [],
+    "detail": "Recalls row 7"
+  },
+  {
+    "proposal_id": "991b4d91a7ab46e1",
+    "action": "enrich",
+    "applied": true,
+    "refusals": [],
+    "detail": "Recalls row 8"
+  },
+  {
+    "proposal_id": "f54cdcf7206bb5e5",
+    "action": "enrich",
+    "applied": true,
+    "refusals": [],
+    "detail": "Recalls row 9"
+  },
+  {
+    "proposal_id": "2727dfad7944f04c",
+    "action": "enrich",
+    "applied": true,
+    "refusals": [],
+    "detail": "Recalls row 10"
+  },
+  {
+    "proposal_id": "c7939e90505ee878",
+    "action": "enrich",
+    "applied": true,
+    "refusals": [],
+    "detail": "Recalls row 11"
+  },
+  {
+    "proposal_id": "63ba3895cf1bbfad",
+    "action": "promote",
+    "applied": true,
+    "refusals": [],
+    "detail": "Pending row 8"
+  },
+  {
+    "proposal_id": "8e64c063a1a3b3b0",
+    "action": "promote",
+    "applied": true,
+    "refusals": [],
+    "detail": "Pending row 9"
+  },
+  {
+    "proposal_id": "2c390eaaeea6d85d",
+    "action": "promote",
+    "applied": true,
+    "refusals": [],
+    "detail": "Pending row 10"
+  },
+  {
+    "proposal_id": "a5ae17ede62372f5",
+    "action": "promote",
+    "applied": true,
+    "refusals": [],
+    "detail": "Pending row 11"
+  },
+  {
+    "proposal_id": "d6818f07524e9657",
+    "action": "promote",
+    "applied": true,
+    "refusals": [],
+    "detail": "Pending row 12"
+  },
+  {
+    "proposal_id": "c79d23bcf6702314",
+    "action": "promote",
+    "applied": true,
+    "refusals": [],
+    "detail": "Pending row 13"
+  },
+  {
+    "proposal_id": "127ec553881e54aa",
+    "action": "promote",
+    "applied": true,
+    "refusals": [],
+    "detail": "Pending row 14"
+  },
+  {
+    "proposal_id": "3f5445e3afc51678",
+    "action": "enrich",
+    "applied": false,
+    "refusals": [
+      "page does not mention any of ['salmonella', 'origin', 'poland', 'notifying', 'detection', 'samples'] \u2014 the URL describes something other than this row"
+    ],
+    "detail": ""
+  },
+  {
+    "proposal_id": "a4f444e5853840f0",
+    "action": "enrich",
+    "applied": false,
+    "refusals": [
+      "page does not mention any of ['salmonella', 'origin', 'poland', 'notifying', 'poultry', 'preparations'] \u2014 the URL describes something other than this row"
+    ],
+    "detail": ""
+  },
+  {
+    "proposal_id": "256a29dd340ba943",
+    "action": "enrich",
+    "applied": false,
+    "refusals": [
+      "page does not mention any of ['salmonella', 'origin', 'poland', 'notifying', 'frozen', 'chicken'] \u2014 the URL describes something other than this row"
+    ],
+    "detail": ""
+  }
+]
