@@ -1,0 +1,367 @@
+{
+  "schema": 1,
+  "agent": "nightly-operator",
+  "generated_utc": "20261206T204000Z",
+  "proposals": [
+    {
+      "action": "enrich",
+      "target": {
+        "url": "https://rappel.conso.gouv.fr/fiche-rappel/24215/interne"
+      },
+      "changes": {
+        "URL": "https://rappel.conso.gouv.fr/fiche-rappel/24225/interne",
+        "Product": "Goat cheese ravioles with herbs, 240 g tray, GTIN 3250391631513, lot 6 3130348, use by 04/12/2026, sold 12/11/2026 to 30/11/2026",
+        "Reason": "Presence of Listeria monocytogenes (<10 cfu/g)",
+        "Company": "Intermarché"
+      },
+      "reason": "RE-SUBMITTED 2026-12-06: accepted by the curator on 2026-12-04 and 2026-12-05 (PRs #65, #66, not merged), so main still publishes the dead URL. Fiche 24215 serves the RappelConso listing, not a fiche (re-read tonight: 'Produits rappelés dans toutes les catégories'). The same recall is fiche 24225, ref 2026-11-0220 version 2, re-read tonight: brand, product, GTIN, lot, use-by date, motif and risk as quoted. The sale period and the distributor Intermarché were read on the fiche on 2026-12-05 and are re-checked by the curator's own fetch. Reason carried 'ufc/gr'.",
+      "evidence": [
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24225/interne",
+          "quote": "Ravioles au chevre barquette 240 gr",
+          "retrieved_utc": "2026-12-06T20:40:00Z"
+        },
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24225/interne",
+          "quote": "3250391631513",
+          "retrieved_utc": "2026-12-06T20:40:00Z"
+        },
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24225/interne",
+          "quote": "Présence de listeria Monocytogenes <10 ufc/gr",
+          "retrieved_utc": "2026-12-06T20:40:00Z"
+        },
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24225/interne",
+          "quote": "Listeria monocytogenes (agent responsable de la listériose)",
+          "retrieved_utc": "2026-12-06T20:40:00Z"
+        }
+      ],
+      "confidence": 0.95,
+      "agent": "nightly-operator"
+    },
+    {
+      "action": "promote",
+      "target": {
+        "url": "https://rappel.conso.gouv.fr/fiche-rappel/24296/interne"
+      },
+      "changes": {},
+      "reason": "Queued tonight by tools/add_manual_row.py; missing from every sheet since 04/12 (queued and published on 2026-12-05 in PR #66, not merged). Fiche re-read tonight; fields are a translation of what the fiche prints, nothing added.",
+      "evidence": [
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24296/interne",
+          "quote": "Tripes de boeuf",
+          "retrieved_utc": "2026-12-06T20:40:00Z"
+        },
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24296/interne",
+          "quote": "Bocal en verre avec capsule twist off 400g",
+          "retrieved_utc": "2026-12-06T20:40:00Z"
+        },
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24296/interne",
+          "quote": "Absence de garantie du process d'appertisation",
+          "retrieved_utc": "2026-12-06T20:40:00Z"
+        },
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24296/interne",
+          "quote": "Clostridium botulinum (agent responsable du botulisme)",
+          "retrieved_utc": "2026-12-06T20:40:00Z"
+        }
+      ],
+      "confidence": 0.95,
+      "agent": "nightly-operator"
+    },
+    {
+      "action": "promote",
+      "target": {
+        "url": "https://rappel.conso.gouv.fr/fiche-rappel/24282/interne"
+      },
+      "changes": {},
+      "reason": "Queued tonight by tools/add_manual_row.py; missing from every sheet since 04/12 (queued and published on 2026-12-05 in PR #66, not merged). Fiche re-read tonight; fields are a translation of what the fiche prints, nothing added.",
+      "evidence": [
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24282/interne",
+          "quote": "Clostridium botulinum (agent responsable du botulisme)",
+          "retrieved_utc": "2026-12-06T20:40:00Z"
+        },
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24282/interne",
+          "quote": "FR 41.049.002",
+          "retrieved_utc": "2026-12-06T20:40:00Z"
+        },
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24282/interne",
+          "quote": "Du 01/06/2023 au 01/12/2026",
+          "retrieved_utc": "2026-12-06T20:40:00Z"
+        }
+      ],
+      "confidence": 0.95,
+      "agent": "nightly-operator"
+    },
+    {
+      "action": "promote",
+      "target": {
+        "url": "https://rappel.conso.gouv.fr/fiche-rappel/24284/interne"
+      },
+      "changes": {},
+      "reason": "Queued tonight by tools/add_manual_row.py; missing from every sheet since 04/12 (queued and published on 2026-12-05 in PR #66, not merged). Fiche re-read tonight; fields are a translation of what the fiche prints, nothing added.",
+      "evidence": [
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24284/interne",
+          "quote": "Poulet aux écrevisses",
+          "retrieved_utc": "2026-12-06T20:40:00Z"
+        },
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24284/interne",
+          "quote": "pot en verre 750g",
+          "retrieved_utc": "2026-12-06T20:40:00Z"
+        },
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24284/interne",
+          "quote": "Defaut de maitrise du processus d'apertisation",
+          "retrieved_utc": "2026-12-06T20:40:00Z"
+        },
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24284/interne",
+          "quote": "Clostridium botulinum (agent responsable du botulisme)",
+          "retrieved_utc": "2026-12-06T20:40:00Z"
+        }
+      ],
+      "confidence": 0.95,
+      "agent": "nightly-operator"
+    },
+    {
+      "action": "promote",
+      "target": {
+        "url": "https://rappel.conso.gouv.fr/fiche-rappel/24286/interne"
+      },
+      "changes": {},
+      "reason": "Queued tonight by tools/add_manual_row.py; missing from every sheet since 04/12 (queued and published on 2026-12-05 in PR #66, not merged). Fiche re-read tonight; fields are a translation of what the fiche prints, nothing added.",
+      "evidence": [
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24286/interne",
+          "quote": "pot en verre 750g",
+          "retrieved_utc": "2026-12-06T20:40:00Z"
+        },
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24286/interne",
+          "quote": "Defaut de maitrise du processus d'apertisation",
+          "retrieved_utc": "2026-12-06T20:40:00Z"
+        },
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24286/interne",
+          "quote": "Clostridium botulinum (agent responsable du botulisme)",
+          "retrieved_utc": "2026-12-06T20:40:00Z"
+        }
+      ],
+      "confidence": 0.95,
+      "agent": "nightly-operator"
+    },
+    {
+      "action": "promote",
+      "target": {
+        "url": "https://rappel.conso.gouv.fr/fiche-rappel/24287/interne"
+      },
+      "changes": {},
+      "reason": "Queued tonight by tools/add_manual_row.py; missing from every sheet since 04/12 (queued and published on 2026-12-05 in PR #66, not merged). Fiche re-read tonight; fields are a translation of what the fiche prints, nothing added.",
+      "evidence": [
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24287/interne",
+          "quote": "Defaut de maitrise du processus d'apertisation",
+          "retrieved_utc": "2026-12-06T20:40:00Z"
+        },
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24287/interne",
+          "quote": "Clostridium botulinum (agent responsable du botulisme)",
+          "retrieved_utc": "2026-12-06T20:40:00Z"
+        }
+      ],
+      "confidence": 0.95,
+      "agent": "nightly-operator"
+    },
+    {
+      "action": "promote",
+      "target": {
+        "url": "https://rappel.conso.gouv.fr/fiche-rappel/24288/interne"
+      },
+      "changes": {},
+      "reason": "Queued tonight by tools/add_manual_row.py; missing from every sheet since 04/12 (queued and published on 2026-12-05 in PR #66, not merged). Fiche re-read tonight; fields are a translation of what the fiche prints, nothing added.",
+      "evidence": [
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24288/interne",
+          "quote": "Rillettes d'esturgeon",
+          "retrieved_utc": "2026-12-06T20:40:00Z"
+        },
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24288/interne",
+          "quote": "pot en verre 185g",
+          "retrieved_utc": "2026-12-06T20:40:00Z"
+        },
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24288/interne",
+          "quote": "Defaut de maitrise du processus d'apertisation",
+          "retrieved_utc": "2026-12-06T20:40:00Z"
+        },
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24288/interne",
+          "quote": "Clostridium botulinum (agent responsable du botulisme)",
+          "retrieved_utc": "2026-12-06T20:40:00Z"
+        }
+      ],
+      "confidence": 0.95,
+      "agent": "nightly-operator"
+    },
+    {
+      "action": "promote",
+      "target": {
+        "url": "https://rappel.conso.gouv.fr/fiche-rappel/24300/interne"
+      },
+      "changes": {},
+      "reason": "Queued tonight by tools/add_manual_row.py; missing from every sheet since 04/12 (queued and published on 2026-12-05 in PR #66, not merged). Fiche re-read tonight; fields are a translation of what the fiche prints, nothing added.",
+      "evidence": [
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24300/interne",
+          "quote": "Viandes et abats de bœuf ( hampes, onglets, langues, bavettes, filets) au rayon boucherie",
+          "retrieved_utc": "2026-12-06T20:40:00Z"
+        },
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24300/interne",
+          "quote": "R4204437; 64500257; R4205174; R4205120; R4205118",
+          "retrieved_utc": "2026-12-06T20:40:00Z"
+        },
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24300/interne",
+          "quote": "Suspicion de contaminants",
+          "retrieved_utc": "2026-12-06T20:40:00Z"
+        },
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24300/interne",
+          "quote": "Autres contaminants chimiques",
+          "retrieved_utc": "2026-12-06T20:40:00Z"
+        },
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24300/interne",
+          "quote": "PFAS",
+          "retrieved_utc": "2026-12-06T20:40:00Z"
+        }
+      ],
+      "confidence": 0.95,
+      "agent": "nightly-operator"
+    },
+    {
+      "action": "promote",
+      "target": {
+        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/novacab-sapi-de-cv-recalls-multiple-cake-products-because-possible-health-risk"
+      },
+      "changes": {
+        "Date": "2026-12-04",
+        "Brand": "Suspiros Cakes",
+        "Product": "Suspiros Cakes cakes, 29 flavours (including Tres Leches, Chocobombón, Cajeta, Carrot Cake, Red Velvet, Nutellísimo and Chocoflan) in 15-person, 4-person and pocket sizes; lot codes L11186, L11196, L11206, L11216, L11236 and L11246 only; sold from refrigerated display cases at Suspiros Cakes retail locations in Arizona and California, 20 November to 2 December 2026",
+        "Pathogen": "Listeria monocytogenes",
+        "Reason": "Potential contamination with Listeria monocytogenes, identified by the company's routine testing. Cakes sold in Texas are not included. No illnesses reported"
+      },
+      "reason": "Pending since 2026-12-05 with no Date and no hazard (FDA HTML fallback). READ ON FDA'S COMPANY-ANNOUNCEMENT PAGE TONIGHT: Company Announcement Date December 03, 2026; FDA Publish Date December 04, 2026; Product Type Food & Beverages; firm of Nogales, Sonora, Mexico. Date is the FDA publish date, the register's convention for FDA rows. THIS REVERSES THE 2026-12-05 REVIEW (PR #66, not merged), which rejected the row as a 2025 allergen recall on the strength of an openFDA record for the same firm (event 97244) while fda.gov returned 401; that record is an older, different recall. Company is left as the row's own 'Novacab Sapi De Cv': the curator refused the page's spelling 'Novacab S.A.P.I. de C.V.' as not English, and that refusal is accepted.",
+      "evidence": [
+        {
+          "kind": "regulator_page",
+          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/novacab-sapi-de-cv-recalls-multiple-cake-products-because-possible-health-risk",
+          "quote": "NOVACAB S.A.P.I. de C.V. RECALLS MULTIPLE CAKE PRODUCTS BECAUSE OF POSSIBLE HEALTH RISK",
+          "retrieved_utc": "2026-12-06T20:40:00Z"
+        },
+        {
+          "kind": "regulator_page",
+          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/novacab-sapi-de-cv-recalls-multiple-cake-products-because-possible-health-risk",
+          "quote": "Potential to be contaminated with Listeria monocytogenes",
+          "retrieved_utc": "2026-12-06T20:40:00Z"
+        },
+        {
+          "kind": "regulator_page",
+          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/novacab-sapi-de-cv-recalls-multiple-cake-products-because-possible-health-risk",
+          "quote": "L11186",
+          "retrieved_utc": "2026-12-06T20:40:00Z"
+        },
+        {
+          "kind": "regulator_page",
+          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/novacab-sapi-de-cv-recalls-multiple-cake-products-because-possible-health-risk",
+          "quote": "No illnesses have been reported to date in connection with this product.",
+          "retrieved_utc": "2026-12-06T20:40:00Z"
+        }
+      ],
+      "confidence": 0.9,
+      "agent": "nightly-operator"
+    },
+    {
+      "action": "promote",
+      "target": {
+        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/raw-shrooms-recalls-rest-blend-gummies-due-possible-health-risk"
+      },
+      "changes": {
+        "Date": "2026-12-03",
+        "Company": "Raw Shrooms",
+        "Brand": "Raw Shrooms",
+        "Product": "Rest Blend Gummies, white bottle with a purple mushroom-shaped cap with white spots, five 5 g gummies per bottle; all bottles (no lot or date code needed); manufactured for The Raw Shrooms, LLC, Stockton, CA",
+        "Pathogen": "Mushroom toxins (Amanita muscaria)",
+        "Reason": "Contains Amanita muscaria (fly agaric), which FDA has not authorized for use in conventional food; eating the product may cause poisoning. About 936 bottles were distributed to wholesale accounts in 2023, and FDA found the product at a retailer in Oregon in 2026. No illnesses or injuries reported"
+      },
+      "reason": "Pending since 2026-12-05 with no Date and no hazard; archived once in Weekly_Rejected only because 'Date is empty; Pathogen is empty', which this proposal repairs. READ ON FDA'S COMPANY-ANNOUNCEMENT PAGE TONIGHT (fda.gov returned 401 on 2026-12-05): Company Announcement Date and FDA Publish Date December 03, 2026; Product Type Food & Beverages. Pathogen follows the register's existing 'Mushroom toxins (...)' form; the page names the mushroom, not a toxin, so no toxin name is written.",
+      "evidence": [
+        {
+          "kind": "regulator_page",
+          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/raw-shrooms-recalls-rest-blend-gummies-due-possible-health-risk",
+          "quote": "Raw Shrooms Recalls Rest Blend Gummies Due to Possible Health Risk",
+          "retrieved_utc": "2026-12-06T20:40:00Z"
+        },
+        {
+          "kind": "regulator_page",
+          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/raw-shrooms-recalls-rest-blend-gummies-due-possible-health-risk",
+          "quote": "Contain Amanita muscaria.",
+          "retrieved_utc": "2026-12-06T20:40:00Z"
+        },
+        {
+          "kind": "regulator_page",
+          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/raw-shrooms-recalls-rest-blend-gummies-due-possible-health-risk",
+          "quote": "Eating this product may cause poisoning.",
+          "retrieved_utc": "2026-12-06T20:40:00Z"
+        },
+        {
+          "kind": "regulator_page",
+          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/raw-shrooms-recalls-rest-blend-gummies-due-possible-health-risk",
+          "quote": "No illnesses or injuries related to this product have been reported to the recall contact to date.",
+          "retrieved_utc": "2026-12-06T20:40:00Z"
+        }
+      ],
+      "confidence": 0.9,
+      "agent": "nightly-operator"
+    }
+  ]
+}
