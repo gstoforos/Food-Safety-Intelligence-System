@@ -10,21 +10,21 @@
   "week_end_display": "6 Dec 2026",
   "span_days": 7,
   "bridge_edition": false,
-  "generated_utc": "2026-12-06T16:27:07.176635+00:00",
+  "generated_utc": "2026-12-06T20:13:52.943934+00:00",
   "prev_total": 83,
   "prev_span_days": 7,
   "delta_per_day_pct": null,
   "stats": {
-    "total": 86,
-    "tier1": 48,
+    "total": 94,
+    "tier1": 54,
     "outbreaks": 0,
-    "delta": 3,
-    "delta_pct": 4
+    "delta": 11,
+    "delta_pct": 13
   },
   "leading_pathogen": {
     "name": "Clostridium botulinum",
-    "cases": 15,
-    "pct": 17
+    "cases": 20,
+    "pct": 21
   },
   "ai_lead_paragraph": "",
   "top_threats": [
@@ -86,17 +86,17 @@
     },
     {
       "rank": 5,
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "pathogen": "Listeria monocytogenes",
       "pathogen_raw": "Listeria monocytogenes",
       "tier": 1,
       "outbreak": false,
-      "company": "Woelke Holsteinische Wurstmacherei GmbH",
-      "brand": "—",
-      "product": "Pfefferbeisser sausage, 50 g and 250 g, self-service and counter goods; lot 23043, identification mark DE EV 1364 EG; best before 01.12.2026, 02.12.2026, 03.12.2026 (50 g REWE), 04.12.2026 and 08.12.2026 (250 g CITTI), 04.12.2026 and 11.12.2026 (50 g and 250 g Tegut)",
-      "country": "Germany",
-      "source": "BVL (DE)",
-      "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/12_Dezember/261203_01_SH_Pfefferbeisser/261203_01_SH_Pfefferbeisser_Meldung.html"
+      "company": "Novacab Sapi De Cv",
+      "brand": "Suspiros Cakes",
+      "product": "Suspiros Cakes cakes, 29 flavours (including Tres Leches, Chocobombón, Cajeta, Carrot Cake, Red Velvet, Nutellísimo and Chocoflan) in 15-person, 4-person and pocket sizes; lot codes L11186, L11196, L11206, L11216, L11236 and L11246 only; sold from refrigerated display cases at Suspiros Cakes retail locations in Arizona and California, 20 November to 2 December 2026",
+      "country": "United States",
+      "source": "FDA",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/novacab-sapi-de-cv-recalls-multiple-cake-products-because-possible-health-risk"
     }
   ],
   "country_count": 19
