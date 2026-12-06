@@ -442,7 +442,19 @@ def _pathogen_name(rec) -> str:
     if matched in _PATHOGEN_DISPLAY:
         return _PATHOGEN_DISPLAY[matched]
     if matched:
-        return matched.title()
+        # A needle that carries no Latin letter can never reach a subscriber
+        # alert: every token in tools/alert_vocab.py is Latin, and the
+        # matcher compares on word boundaries, so a Japanese, Chinese,
+        # Korean, Thai, Greek, Cyrillic or Arabic needle matches nothing.
+        # Writing it into Pathogen does not hold information the row lacks —
+        # the row's own Reason already carries the mapped English hazard —
+        # it only converts a clean "Pathogen is empty" hold into an
+        # "unreachable hazard" rejection, which is how CAA 00000036244
+        # (カビによる汚染 — mould, explicitly in scope) was thrown away on
+        # 2026-12-04 under the Pathogen 'カヒ'. Fall through instead.
+        # (morning fix 2026-12-05)
+        if re.search(r"[A-Za-z]", matched):
+            return matched.title()
     cat = rec.raw.get("_category", "")
     return "Mycotoxin" if cat == "microbial_toxin" else "Pathogen"
 
@@ -477,8 +489,15 @@ def _row_for(rec, header):
         "Company": rec.company,
         "Brand": rec.company,
         "Product": rec.product or rec.title,
-        "Pathogen": _pathogen_name(rec),
-        "Reason": rec.hazard or rec.title,
+        # hazard_en / reason_en are the source collector's own mapped
+        # English (pipeline/official_feeds/sources/japan.map_caa_hazard and
+        # its siblings). They must win over _pathogen_name, which only ever
+        # sees the raw matcher needle. official_feeds_main.py has preferred
+        # them since the CAA notice of 2026-11-24; this module — the ONLY
+        # one any workflow runs — did not, so every mapped non-Latin hazard
+        # was discarded here. (morning fix 2026-12-05)
+        "Pathogen": rec.raw.get("hazard_en") or _pathogen_name(rec),
+        "Reason": rec.raw.get("reason_en") or rec.hazard or rec.title,
         "Class": rec.recall_class or _CLASS_MAP.get(rec.alert_type, "Recall"),
         "Country": rec.country_name,
         "Region": rec.region,

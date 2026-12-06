@@ -15,6 +15,8 @@ Flow per source:
 
 from __future__ import annotations
 
+import re
+
 import argparse
 from datetime import datetime, timezone
 
@@ -344,7 +346,19 @@ def _pathogen_name(rec) -> str:
     if matched in _PATHOGEN_DISPLAY:
         return _PATHOGEN_DISPLAY[matched]
     if matched:
-        return matched.title()
+        # A needle that carries no Latin letter can never reach a subscriber
+        # alert: every token in tools/alert_vocab.py is Latin, and the
+        # matcher compares on word boundaries, so a Japanese, Chinese,
+        # Korean, Thai, Greek, Cyrillic or Arabic needle matches nothing.
+        # Writing it into Pathogen does not hold information the row lacks —
+        # the row's own Reason already carries the mapped English hazard —
+        # it only converts a clean "Pathogen is empty" hold into an
+        # "unreachable hazard" rejection, which is how CAA 00000036244
+        # (カビによる汚染 — mould, explicitly in scope) was thrown away on
+        # 2026-12-04 under the Pathogen 'カヒ'. Fall through instead.
+        # (morning fix 2026-12-05)
+        if re.search(r"[A-Za-z]", matched):
+            return matched.title()
     cat = rec.raw.get("_category", "")
     return "Mycotoxin" if cat == "microbial_toxin" else "Pathogen"
 
