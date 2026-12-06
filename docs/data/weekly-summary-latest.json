@@ -10,21 +10,21 @@
   "week_end_display": "6 Dec 2026",
   "span_days": 7,
   "bridge_edition": false,
-  "generated_utc": "2026-12-06T04:27:02.637456+00:00",
+  "generated_utc": "2026-12-06T13:36:24.024291+00:00",
   "prev_total": 83,
   "prev_span_days": 7,
   "delta_per_day_pct": null,
   "stats": {
-    "total": 78,
-    "tier1": 46,
+    "total": 86,
+    "tier1": 48,
     "outbreaks": 0,
-    "delta": -5,
-    "delta_pct": -6
+    "delta": 3,
+    "delta_pct": 4
   },
   "leading_pathogen": {
     "name": "Clostridium botulinum",
-    "cases": 14,
-    "pct": 18
+    "cases": 15,
+    "pct": 17
   },
   "ai_lead_paragraph": "",
   "top_threats": [
@@ -35,12 +35,12 @@
       "pathogen_raw": "Clostridium botulinum",
       "tier": 1,
       "outbreak": false,
-      "company": "La Ferme de la Faubonnière",
-      "brand": "La Ferme de la Faubonnière",
-      "product": "graisse de canard",
-      "country": "France",
-      "source": "RappelConso (FR)",
-      "url": "https://rappel.conso.gouv.fr/fiche-rappel/24272/interne"
+      "company": "Multiservices casse-croûte Saut-Mathurine",
+      "brand": "—",
+      "product": "Haitian spice mix (\"ÉPICE HAÏTIENNE\"), single units in a clear plastic container, sold refrigerated only at the firm (6342 rue Sherbrooke Est, Montréal) up to 1 December 2026; label carried no keep-refrigerated statement or shelf-life information",
+      "country": "Canada",
+      "source": "MAPAQ QC",
+      "url": "https://www.quebec.ca/nouvelles/actualites/details/mise-en-garde-a-la-population-innocuite-non-assuree-du-melange-depices-haitiennes-prepare-et-vendu-par-lentreprise-multiservices-casse-croute-saut-mathurine-73368"
     },
     {
       "rank": 2,
@@ -51,13 +51,41 @@
       "outbreak": false,
       "company": "La Ferme de la Faubonnière",
       "brand": "La Ferme de la Faubonnière",
-      "product": "foie gras de canard (conserve), foie gras de canard mi-cuit (semi-conserve)",
+      "product": "Duck fat, 300 g glass jar with twist-off cap, all lots",
+      "country": "France",
+      "source": "RappelConso (FR)",
+      "url": "https://rappel.conso.gouv.fr/fiche-rappel/24272/interne"
+    },
+    {
+      "rank": 3,
+      "date": "2026-12-04",
+      "pathogen": "Clostridium botulinum",
+      "pathogen_raw": "Clostridium botulinum",
+      "tier": 1,
+      "outbreak": false,
+      "company": "La Ferme de la Faubonnière",
+      "brand": "La Ferme de la Faubonnière",
+      "product": "Duck foie gras: fully sterilised (conserve) in 100 g, 180 g and 320 g twist-off glass jars; half-cooked semi-preserved (mi-cuit) in 100 g, 180 g and 320 g \"Le Parfait\" glass jars with orange rubber seal — all lots",
       "country": "France",
       "source": "RappelConso (FR)",
       "url": "https://rappel.conso.gouv.fr/fiche-rappel/24269/interne"
     },
     {
-      "rank": 3,
+      "rank": 4,
+      "date": "2026-12-05",
+      "pathogen": "Listeria monocytogenes",
+      "pathogen_raw": "Listeria monocytogenes",
+      "tier": 1,
+      "outbreak": false,
+      "company": "Le Fromage au Village Inc.",
+      "brand": "Le Fromage au Village",
+      "product": "Fleurs d'ail unripened firm cheese, garlic flower seasoning, 160 g, UPC 6 73536 00053 2, manufacture date code N 310, best before 23JN2027",
+      "country": "Canada",
+      "source": "CFIA",
+      "url": "https://recalls-rappels.canada.ca/en/alert-recall/fromage-au-village-inc-brand-fleurs-ail-cheese-recalled-due-listeria-monocytogenes"
+    },
+    {
+      "rank": 5,
       "date": "2026-12-03",
       "pathogen": "Listeria monocytogenes",
       "pathogen_raw": "Listeria monocytogenes",
@@ -69,34 +97,6 @@
       "country": "Germany",
       "source": "BVL (DE)",
       "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/12_Dezember/261203_01_SH_Pfefferbeisser/261203_01_SH_Pfefferbeisser_Meldung.html"
-    },
-    {
-      "rank": 4,
-      "date": "2026-12-03",
-      "pathogen": "Listeria monocytogenes",
-      "pathogen_raw": "Listeria monocytogenes",
-      "tier": 1,
-      "outbreak": false,
-      "company": "Manor AG",
-      "brand": "CT Oceane",
-      "product": "Smoked salmon fillets, smoked salmon slices",
-      "country": "Switzerland",
-      "source": "BLV (CH)",
-      "url": "https://www.blv.admin.ch/de/newnsb/XOtInOpS75hr"
-    },
-    {
-      "rank": 5,
-      "date": "2026-12-02",
-      "pathogen": "Listeria monocytogenes",
-      "pathogen_raw": "Listeria monocytogenes",
-      "tier": 1,
-      "outbreak": false,
-      "company": "Origin: Poland | Notifying: Slovakia",
-      "brand": "—",
-      "product": "Listeria monocytogenes in herring fillets à la Matjes in rapeseed oil from Poland",
-      "country": "Poland",
-      "source": "RASFF (EU)",
-      "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/890500"
     }
   ],
   "country_count": 19
