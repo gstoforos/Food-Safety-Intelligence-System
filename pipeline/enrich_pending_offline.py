@@ -66,6 +66,29 @@ RULES: Tuple[Tuple[str, str], ...] = (
     (r"ochratox|ochratoxine",                    "Ochratoxin A"),
     (r"aflatox",                                 "Aflatoxin"),
     (r"\bpatulin",                               "Patulin"),
+    # GAP FOUND 2026-12-06, and it is the same shape as every other entry
+    # in this block: the SPECIFIC mycotoxins were all here (ochratoxin,
+    # aflatoxin, patulin) and the GENERIC word was not, so a notice that
+    # names the class instead of the substance had nothing to match.
+    #
+    # The two rows that found it: BLV (CH) 02.12.2026, Lidl Schweiz
+    # «GETROCKNETE FEIGEN» (recallswiss notices 1202 and 1203), whose own
+    # FSVO title says "wegen ueberschrittenem Hoechstwert von Mykotoxinen"
+    # — mycotoxins over the maximum level, the hazard named in the row's
+    # own text, in the row since 02.12. Both sat in Pending with Pathogen
+    # empty and the publish gate refusing them for it.
+    #
+    # "Mycotoxin" is this register's own label (9 published rows carry it)
+    # and tools/alert_vocab.py reaches it under "Mycotoxins (other)", so
+    # the value is both producible and alertable. The spellings are the
+    # ones the regulators actually print, taken from the same list
+    # pipeline/gap_finder_tavily.py has carried since 2026-10:
+    # German/Nordic "mykotoxin", Spanish/Portuguese "micotoxin", Italian
+    # "micotossin", Norwegian/Danish "mykotoksin". Deliberately LAST of
+    # the mycotoxins so a notice that names the substance still gets the
+    # substance's own label.
+    (r"mycotoxin|mykotoxin|mykotoksin|micotoxin|micotossin|"
+     r"mycotoxine|mykotoxine",                   "Mycotoxin"),
     # GAP FOUND 2026-11-06. RappelConso fiche 24011 (04/11/2026, CARREFOUR,
     # "tout produit ficelé avec de la ficelle blanche vendu au rayon
     # boucherie") sat in Pending with Pathogen empty and this enricher
@@ -93,8 +116,21 @@ RULES: Tuple[Tuple[str, str], ...] = (
     # that knows which substance, which a generic rule cannot and must not
     # guess. "MRL" is matched because the FSA, FSANZ and Mattilsynet word
     # it that way.
+    # WIDENED 2026-12-06. "plant protection product residu" wanted all
+    # four words in that order. Mattilsynet's MACI AS recall of the VIET
+    # SAN "Dried Whole Chilli" (02.12.2026) states its hazard as "Found
+    # plant protection chemicals (ethion, fipronil (sum), tolfenpyrad)
+    # exceeding limits" — plant protection CHEMICALS, no "product", no
+    # "residue" — and nothing here spoke it. The Norwegian stem
+    # "plantevernmid" is the one pipeline/gap_finder/rules.py has used
+    # since 2026-10-17 and covers plantevernmiddel / plantevernmidler /
+    # plantevernmiddelrester; it is kept here because no Nordic language
+    # is in pipeline/_language._MARKERS, so a Norwegian hazard sentence is
+    # invisible to the language detector and this table is what has to
+    # read it.
     (r"pesticid|\bmrl\b|maximum residue (?:limit|level)|"
-     r"plant protection product residu",         "Pesticide residues"),
+     r"plant protection (?:product|chemical|agent|substance)s?|"
+     r"plantevernmid",                           "Pesticide residues"),
     (r"\blead\b|\bplomb\b",                      "Lead (heavy metal)"),
     (r"\bcadmium\b",                             "Cadmium (heavy metal)"),
     (r"\bmercur|\bmercure\b",                    "Mercury (heavy metal)"),
@@ -280,6 +316,59 @@ HEADLINE_SOURCES = ("CFIA HTML listing fallback", "FSAI HTML listing fallback",
                     "FDA HTML fallback")
 
 
+#: Collectors that write the regulator's own headline into NOTES rather
+#: than into Reason. For these the headline is the only hazard sentence the
+#: row has, and it is on the row — so it is the row's own text.
+#:
+#: GAP FOUND 2026-12-06. The two BLV (CH) rows for Lidl Schweiz
+#: «GETROCKNETE FEIGEN» (recallswiss 1202 and 1203, 02.12.2026) arrived
+#: with Reason EMPTY, Product "GETROCKNETE FEIGEN" — a food name, no
+#: hazard — and their Notes carrying
+#:
+#:     listing (deterministic parse); FSVO title: "Lidl Schweiz ruft das
+#:     Produkt «GETROCKNETE FEIGEN» wegen ueberschrittenem Hoechstwert
+#:     von Mykotoxinen zurueck"
+#:
+#: hazard_text() looked at Reason, and at Product for three named listing
+#: fallbacks, and NEVER at Notes. So it returned the empty string and this
+#: module reported "no hazard text on the row" for a row that states its
+#: hazard in its own Notes — the exact defect the morning pass is told to
+#: find first: a row blocked on a field whose value is already in its own
+#: Reason/Notes/URL. Both rows had sat in Pending since 02.12, with the
+#: url-guard re-stamping them on 04.12 and twice on 05.12.
+#:
+#: Narrow on purpose: only a QUOTED title behind one of these labels is
+#: read, never the whole Notes field. Notes also accumulates reviewer
+#: verdicts, locality tags and repair annotations, and reading those as
+#: hazard text would let a rejection note ("Hazard is a foreign body
+#: (glass)") decide a row's Pathogen.
+NOTES_TITLE_LABELS = ("FSVO title", "BLV title", "regulator title",
+                      "notice title", "listing title")
+#:
+#: The quote delimiters are matched in PAIRS, not pooled into one character
+#: class. A pooled class cost the whole fix on the first attempt: the FSVO
+#: title is wrapped in ASCII double quotes AND contains guillemets of its
+#: own around the product name, so a class that treated \u00bb as a closing
+#: delimiter stopped the capture at «GETROCKNETE FEIGEN» and threw away the
+#: half of the headline that names the hazard.
+_NOTES_TITLE = re.compile(
+    r"(?:" + "|".join(NOTES_TITLE_LABELS) + r")\s*:\s*"
+    r"(?:"
+    r"\"([^\"]{3,400})\""
+    r"|\u201c([^\u201d]{3,400})\u201d"
+    r"|\u00ab([^\u00bb]{3,400})\u00bb"
+    r")",
+    re.I)
+
+
+def notes_headline(row: Dict) -> str:
+    """The regulator's own headline, when a collector put it in Notes."""
+    m = _NOTES_TITLE.search(str(row.get("Notes") or ""))
+    if not m:
+        return ""
+    return next((g for g in m.groups() if g), "")
+
+
 def hazard_text(row: Dict) -> str:
     """The text this row states its hazard in — its own fields only."""
     parts = [str(row.get("Reason") or "")]
@@ -287,7 +376,8 @@ def hazard_text(row: Dict) -> str:
     if any(m in notes for m in HEADLINE_SOURCES):
         # The headline carries the hazard for these; Reason repeats it.
         parts.append(str(row.get("Product") or ""))
-    return " ".join(parts)
+    parts.append(notes_headline(row))
+    return " ".join(p for p in parts if p)
 
 
 def infer_pathogen(row: Dict) -> Tuple[Optional[str], str]:
@@ -368,6 +458,98 @@ def canonical_hazard_word(value) -> Optional[str]:
     return canon
 
 
+# ── A PATHOGEN NO ALERT CAN REACH IS NOT A DECISION (audit 2026-12-06) ───
+#
+# BARE_HAZARD_WORDS above is deliberately narrow, and its note says why: a
+# filled Pathogen is a decision some stage already made, so this module
+# does not re-run the RULES table over it.
+#
+# That reasoning holds for a value the pipeline can USE. It does not hold
+# for one the publish gate refuses, because such a value is not a decision
+# — it is a row that can never leave Pending. pipeline/_publish_gate.py
+# ::_unreachable_hazard_blockers refuses any Pathogen that matches no term
+# in tools/alert_vocab.py, on the ground that a published hazard no alert
+# can reach is invisible to every subscriber. The gate is right. But the
+# row then sits in Pending until a human renames the field by hand, and
+# that has now happened three times in two weeks, always to the same
+# shape — the regulator's own foreign word plus "exceeding limit":
+#
+#   2026-11-23  Mattilsynet  "Chlorpyrifos exceeding limit"        (hand)
+#   2026-12-01  Mattilsynet  "L-karnitin-L-tartrat exceeding limit"(hand)
+#   2026-12-06  Mattilsynet  "Plant vernemidler exceeding limit"   (here)
+#
+# tools/alert_vocab.py's own comment on the second one puts it exactly
+# right: "So the register publishes this hazard when a human renames it
+# and refuses it when the regulator names it. A vocabulary that only works
+# after a repair is not a vocabulary." The two earlier fixes both widened
+# the VOCABULARY, which is the right move when the hazard word itself is
+# the thing missing. It cannot be the move here: tools/alert_vocab
+# ::test_every_pathogen_term_is_producible will only offer a word some
+# published row already matches, and no row carries "vernemidler" — nor
+# should one, because Pathogen is a field this register publishes in
+# English.
+#
+# So this closes it on the other side. When a Pathogen reaches NO alert
+# term and the row's own hazard text yields a canonical label through the
+# RULES table above, the unreachable value is replaced by that label and
+# the regulator's own wording is kept in Notes. Nothing is fetched and
+# nothing is guessed: the label comes from a regex over text that is
+# already on the row, which is the same standard every other inference in
+# this module is held to.
+#
+# THREE GUARDS, so this can never quietly overwrite a good value:
+#   1. it runs only when the alert vocabulary matches nothing at all, so a
+#      Pathogen any subscriber can reach is never touched;
+#   2. it runs only when the RULES table returns a label, so a value
+#      nobody can improve is left exactly as the regulator wrote it;
+#   3. it refuses when the vocabulary cannot be loaded — "I could not read
+#      it" is not "it is gone", the same rule _publish_gate states for its
+#      own fallback.
+def _alert_vocab():
+    """tools/alert_vocab, via the publish gate's own loader. None if absent."""
+    try:
+        from pipeline._publish_gate import _load_alert_vocab
+    except Exception:                                   # pragma: no cover
+        return None
+    try:
+        return _load_alert_vocab()
+    except Exception:                                   # pragma: no cover
+        return None
+
+
+def hazard_reaches_an_alert(row: Dict) -> Optional[bool]:
+    """Does this row's Pathogen match any subscriber alert term?
+
+    None when the vocabulary could not be read, so callers can decline to
+    act rather than act on a blank.
+    """
+    vocab = _alert_vocab()
+    if vocab is None:                                   # pragma: no cover
+        return None
+    try:
+        return any(vocab.matches(row, "pathogen", t) for t in vocab.PATHOGEN)
+    except Exception:                                   # pragma: no cover
+        return None
+
+
+def unreachable_hazard_rewrite(row: Dict) -> Optional[Tuple[str, str]]:
+    """(canonical label, note) for a Pathogen no alert can reach.
+
+    None when the field is empty, when some alert term already reaches it,
+    when the vocabulary is unavailable, when the row's own text yields
+    nothing, or when the label is what the field already says.
+    """
+    current = " ".join(str(row.get("Pathogen") or "").split())
+    if not current:
+        return None                      # rule 1 of the gate refuses it
+    if hazard_reaches_an_alert(row) is not False:
+        return None                      # reachable, or unknown
+    canonical, why = infer_pathogen(row)
+    if not canonical or canonical == current:
+        return None
+    return canonical, why
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--xlsx", default=str(XLSX))
@@ -389,17 +571,24 @@ def main() -> int:
         row = {head[i]: ws.cell(r, i + 1).value for i in range(len(head))}
         if str(row.get("Pathogen") or "").strip():
             canon = canonical_hazard_word(row.get("Pathogen"))
+            kind = "bare hazard word canonicalised"
+            if canon is None:
+                rewrite = unreachable_hazard_rewrite(row)
+                if rewrite:
+                    canon, why = rewrite
+                    kind = (f"no subscriber alert reached the regulator's "
+                            f"own value; {why}")
             if canon:
                 was = " ".join(str(row.get("Pathogen")).split())
                 label = (f"{str(row.get('Source'))[:14]:15} "
                          f"{str(row.get('Product'))[:44]}")
-                filled.append(f"{label}  {was!r} -> {canon}   "
-                              f"(bare hazard word canonicalised)")
+                filled.append(f"{label}  {was!r} -> {canon}   ({kind})")
                 if args.apply:
                     ws.cell(r, pcol).value = canon
                     stamp = (f"[offline-enrich {dt.date.today().isoformat()}: "
                              f"Pathogen {was!r} -> {canon!r}, the register's "
-                             f"own label for this hazard; no fetch, no model]")
+                             f"own label for this hazard; no fetch, no model] "
+                             f"[original Pathogen: {was}]")
                     prev = str(ws.cell(r, ncol).value or "")
                     if stamp not in prev:
                         ws.cell(r, ncol).value = (prev + " " + stamp).strip()

@@ -570,6 +570,66 @@ def main() -> int:
         print(f"empty-identifier strip skipped: "
               f"{type(_te).__name__}: {str(_te)[:80]}")
 
+    # ── ONE SPELLING PER FIRM, ON THIS PATH TOO (morning fix 2026-12-06) ──
+    # The third guard ported across the same bypass, and the note above
+    # named it in advance: "The REST of the bypass is not closed here."
+    # merge_master._write_sheet runs pipeline._firm_names.unify_firm_names
+    # on every Recalls write, because the same name written two ways counts
+    # as two firms — in the dashboard search, in the per-firm counts and in
+    # every report. This path appends with R.append(), so that guard had
+    # never run on a promoted row.
+    #
+    # THE ROW THAT FOUND IT. Mattilsynet published two recalls by the same
+    # importer within a day: "Maci AS" (Red Holy Basil, 02.12.2026,
+    # already in Recalls) and, through the news route, "MACI AS" (VIET SAN
+    # Dried Whole Chilli, 02.12.2026). The second was blocked on an
+    # unreadable Pathogen; the moment the enricher repaired that and this
+    # function promoted it, tests/test_firm_names_are_uniform.py
+    # ::test_the_register_has_one_spelling_per_name went RED on one pair,
+    # ('MACI AS', 'Maci AS'). The upload gate refused the pass for it,
+    # which is the gate doing its job — and the defect it was refusing is
+    # that a promote can publish a second spelling of a firm the register
+    # already names.
+    #
+    # DELIBERATELY ONE-DIRECTIONAL. The map is computed over the register
+    # AND the incoming rows, so an incoming spelling converges on the form
+    # the register already uses; but it is APPLIED to the incoming rows
+    # only. A promote must never rewrite a published cell: canonical_map
+    # picks its winner by count, and a batch of new rows large enough to
+    # outvote the register would otherwise rename the register from a
+    # promotion. Re-spelling what is already published is the writer's own
+    # sweep to do, not this one's.
+    #
+    # RASFF is exempt inside canonical_map (it reads Source), which is why
+    # the register rows are passed as full dicts rather than name strings.
+    try:
+        from pipeline._firm_names import EXEMPT_SOURCES as _FN_EXEMPT
+        from pipeline._firm_names import FIELDS as _FN_FIELDS
+        from pipeline._firm_names import canonical_map as _canonical_map
+        _probe = openpyxl.load_workbook(args.xlsx, read_only=True,
+                                        data_only=True)
+        _rws = _probe["Recalls"]
+        _rows_it = _rws.iter_rows(values_only=True)
+        _hdr = [str(c) if c is not None else "" for c in next(_rows_it)]
+        _published = [dict(zip(_hdr, r)) for r in _rows_it]
+        _probe.close()
+        _map = _canonical_map(_published + list(new))
+        _fn = 0
+        for _row in new:
+            if str(_row.get("Source") or "") in _FN_EXEMPT:
+                continue
+            for _f in _FN_FIELDS:
+                _v = str(_row.get(_f) or "").strip()
+                if _v in _map:
+                    _row[_f] = _map[_v]
+                    _fn += 1
+        if _fn:
+            print(f"unified {_fn} firm-name cell(s) on the promoted rows "
+                  f"against the register's own spelling")
+    except Exception as _fe:                                 # noqa: BLE001
+        print(f"firm-name unification skipped: "
+              f"{type(_fe).__name__}: {str(_fe)[:80]}")
+
     promoted = {str(r.get("URL", "")).strip() for r in new}
     wb = openpyxl.load_workbook(args.xlsx)
     R, P = wb["Recalls"], wb["Pending"]

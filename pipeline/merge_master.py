@@ -1703,6 +1703,19 @@ _NON_TERMINAL_MARKERS = (
     "timeout",
     "did not resolve",
     "unreachable",
+    # 2026-12-05. The one transport word its siblings did not cover. The
+    # BLV (CH) dried-fig recalls of 02.12.2026 (recallswiss portal ids 1202
+    # and 1203) are archived in Weekly_Rejected with a RejectionReason of
+    # exactly "network" — a socket failure, not a verdict on the recall —
+    # and "network" is in neither this tuple nor _url_guard._NOT_FOUND_
+    # REASON, which is the vocabulary the re-promotion reachability
+    # exception consults. So both rows read as TERMINAL and were barred for
+    # ever, even once their Pathogen and Reason were supplied from their own
+    # FSVO title and they passed the full publish gate. Measured on this
+    # workbook: 2 of 6,084 archived rows carry a bare "network" verdict, so
+    # this admits exactly those two, and condition 2 — the full publish gate
+    # — still has to pass for either of them to land.
+    "network",
 )
 
 

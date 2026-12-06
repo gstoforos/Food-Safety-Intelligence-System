@@ -235,6 +235,35 @@ UMBRELLA_HOSTS = ("gov.br", "gob.mx", "quebec.ca")   # quebec.ca: whole Québec 
 
 #: Reject reasons that are a claim about REACHABILITY, not about content.
 #: Anything here is answerable by the URL already on the row.
+# ── A BARE TRANSPORT VERDICT IS A REACHABILITY CLAIM TOO (2026-12-05) ────
+#
+# Everything in _NOT_FOUND_REASON below is a SENTENCE about reachability.
+# The collectors also write the bare transport word on its own, with a
+# prefix and nothing else: "unknown: network", "REJECTED: http_error". Those
+# say the same thing in one token, and merge_master._NON_TERMINAL_MARKERS
+# has listed http_error / timeout / unreachable / "did not resolve" as
+# transient since the start — but THIS regex is the vocabulary the
+# re-promotion reachability exception consults, and it recognised none of
+# them. Two vocabularies for one question, disagreeing: the same shape
+# merge_master.py documents finding five times.
+#
+# The row that found it: BLV (CH) «GETROCKNETE FEIGEN», Lidl Schweiz,
+# 02.12.2026, recallswiss portal ids 1202 and 1203, archived with a
+# RejectionReason of exactly "network" while holding a URL on
+# recallswiss.admin.ch — the authority's own host. Barred for ever.
+#
+# ANCHORED ON PURPOSE. The token must BE the verdict — at the start, or
+# after a ":" or "|" separator, and followed by the end or a separator — so
+# ordinary prose that happens to contain the word ("sold through a network
+# of distributors — out of scope") is still a content verdict and still
+# reviewer 1's to make.
+_TRANSPORT_VERDICT = re.compile(
+    r"(?:^|[:|]\s*)(?:rejected\s*:\s*)?"
+    r"(?:network|http[_ ]?error|timeout|connection\s+(?:error|reset|refused)"
+    r"|fetch\s+failed|read\s+timed\s+out)"
+    r"\s*(?:$|[|;,.])",
+    re.I)
+
 _NOT_FOUND_REASON = re.compile(
     r"no\s+(official|specific)?\s*(regulator|recall|agency)?\s*"
     r"(page|url|link|source)?\s*(was\s+)?(found|findable|located|"
@@ -449,6 +478,78 @@ _IN_SCOPE_HAZARD_REASON = re.compile(
     re.I)
 
 
+# ── A TRANSPORT FAILURE IS NOT A VERDICT (morning fix 2026-12-06) ───────
+#
+# _NOT_FOUND_REASON above catches the ways a reviewer SAYS it could not
+# find the page. It does not catch the ways a reviewer records that the
+# fetch itself failed, because those are not sentences — they are the
+# client's one-word failure, written straight into the rejection column.
+#
+# THE ROWS THAT FOUND IT. Switzerland's FSVO register published two
+# separate recalls on 02.12.2026, recallswiss notices 1202 and 1203, both
+# "Lidl Schweiz ruft das Produkt <<GETROCKNETE FEIGEN>> wegen
+# ueberschrittenem Hoechstwert von Mykotoxinen zurueck" — dried figs,
+# mycotoxins over the maximum level, in scope by rule R6 and confirmed as
+# two distinct entries on the BLV register page. Both reached
+# Weekly_Rejected on 2026-12-06 with
+#
+#     RejectionReason  network
+#     Notes            REJECTED: network | listing (deterministic parse);
+#                      FSVO title: "..."  || unknown: Arrived already
+#                      marked rejected; confirmer did not re-review
+#
+# — the whole verdict is the word "network", written while the row held a
+# URL on admin.ch. Nothing in this module matched it, so the re-promotion
+# guard in merge_master barred both recalls permanently.
+#
+# pipeline/claude_check._is_gone_for_good has had the reasoning right
+# since 2026-09: "A timeout, a reset, a TLS failure or a 5xx is evidence
+# about the network or the server's health, never about the recall." Only
+# a response that PROVES the resource is gone (404/410) is evidence about
+# the URL. The word list below is that function's, so the two gates cannot
+# drift apart on what counts as transport.
+#
+# Exactly as narrow as the two refusals beside it: this only ever applies
+# to a row whose URL is on the authority's own domain, and merge_master
+# still requires the row to pass the FULL publish gate before it re-enters.
+# A content verdict that happens to mention a network ("rejected: the
+# notice is a labelling change, fetched over a flaky connection") is not
+# matched, because the clause requires the transport word to be
+# essentially the whole verdict.
+_TRANSPORT_REASON = re.compile(
+    r"^\W*(?:[\w./-]{1,24}\s*:\s*)?(?:"
+    r"network|timeout|timed\s*out|connection(?:\s+(?:reset|refused|"
+    r"error|aborted))?|ssl|tls|certificate|curl_cffi|max\s+retries|"
+    r"read\s+error|http[\s_]?error|http\s*5\d\d|fetch\s+failed|"
+    r"unreachable"
+    r")\W*$", re.I)
+
+
+#: THE VERDICT IS THE FIRST SEGMENT (2026-12-06, and 2026-10-04 before it).
+#: merge_master.load_rejected_urls hands every re-promotion exception
+#:
+#:     f"{by}: {why} | {notes}"
+#:
+#: so the value these guards search is the verdict column WITH the row's
+#: whole Notes field stapled to it. tests/test_a_guard_reads_the_whole_
+#: reason.py records what that cost the other four exceptions. Here it
+#: means an anchored whole-string test cannot see the verdict at all: the
+#: two Swiss rows arrive as
+#:
+#:     "unknown: network | REJECTED: network | listing (deterministic
+#:      parse); FSVO title: \"...\" || unknown: Arrived already marked
+#:      rejected; confirmer did not re-review"
+#:
+#: Only the FIRST segment is read, because only the first segment is the
+#: verdict column. Reading any segment would let a transport word sitting
+#: in a row's Notes unbar a rejection that was made on the content, which
+#: is the one thing this guard must never do.
+def transport_refusal(reason: str) -> bool:
+    """Is the VERDICT on this row a transport failure, not a judgement?"""
+    first = str(reason or "").split("|", 1)[0].strip()
+    return bool(_TRANSPORT_REASON.search(first))
+
+
 def reject_refusal(row: Dict[str, Any], reason: str) -> str:
     """"" if reviewer 1 may reject on this reason, else why it may not.
 
@@ -468,13 +569,22 @@ def reject_refusal(row: Dict[str, Any], reason: str) -> str:
     if not why:
         return ""
     in_scope_hazard = bool(_IN_SCOPE_HAZARD_REASON.search(why))
-    if not in_scope_hazard and not _NOT_FOUND_REASON.search(why):
+    transport = transport_refusal(why)
+    if not in_scope_hazard and not transport \
+            and not _NOT_FOUND_REASON.search(why):
         return ""          # a content verdict; not this guard's business
     url = str(row.get("URL") or "").strip()
     if not url:
         return ""          # nothing on the row to contradict the model
     if not host_is_authority(url):
         return ""          # a news or unknown host proves nothing
+    if transport:
+        return (f"the whole verdict on this row is {why[:60]!r} — a "
+                f"transport failure, which is evidence about the network or "
+                f"the server's health and never about the recall. The notice "
+                f"is on the authority's own domain ({url}). Only a response "
+                f"that proves the resource is gone (404/410) says anything "
+                f"about the URL.")
     if in_scope_hazard:
         return (f"'{why[:90]}' names a hazard class this register PUBLISHES "
                 f"— foreign material, mould, pest, heavy metals and chemical "
