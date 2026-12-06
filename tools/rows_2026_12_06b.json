@@ -1,0 +1,44 @@
+[
+  {
+    "Date": "2026-12-04",
+    "Source": "BVL (DE)",
+    "Company": "Zentrale Handelsgesellschaft mbH",
+    "Brand": "Jeden Tag",
+    "Product": "Grated Irish Cheddar, 200 g, best before 21.02.2027",
+    "Pathogen": "Foreign material (metal)",
+    "Reason": "Foreign bodies (possible metal pieces); sold in Baden-Württemberg, Lower Saxony, Rhineland-Palatinate and Schleswig-Holstein",
+    "Class": "Alert",
+    "Country": "Germany",
+    "Outbreak": 0,
+    "URL": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/12_Dezember/261204_03_BW_Irischer_Cheddar_gerieben_200_Gramm/261204_03_BW_Irischer_Cheddar_gerieben_200_Gramm.html",
+    "Notes": "Added by the daily-global review 2026-12-06 (found but rejected: four news-only copies in Weekly_Rejected as 'no official BVL/AGES/FAVV-AFSCA/NVWA press-release URL', the regulator's own Meldung never looked up). Read on the lebensmittelwarnung.de Meldung (Meldungserstellung Baden-Württemberg), Erstveröffentlichung 04.12.2026: \"Jeden Tag\" Irischer Cheddar gerieben 200 Gramm; Hersteller/Inverkehrbringer Zentrale Handelsgesellschaft mbH, Hans-Martin-Schleyer-Str. 2, 77656 Offenburg; MHD 21.02.2027; no lot given; Grund der Warnung \"Fremdkörper\" (possible metal, per the daily-global read of the full text); Länder Baden-Württemberg, Niedersachsen, Rheinland-Pfalz, Schleswig-Holstein. [original product: \"Jeden Tag\" Irischer Cheddar gerieben 200 Gramm] [original reason: Fremdkörper]"
+  },
+  {
+    "Date": "2026-12-04",
+    "Source": "BVL (DE)",
+    "Company": "BLM Produktions und Vertriebsgesellschaft mbH & Co. KG",
+    "Brand": "Orto Mio",
+    "Product": "Extra virgin olive oil, 750 ml glass bottle, lot LRE05-1 6292, best before 19.06.2027, bottled 19.10.2026; sold at Penny",
+    "Pathogen": "Foreign material (glass)",
+    "Reason": "Possible glass foreign bodies; sold at Penny in all 16 German federal states",
+    "Class": "Alert",
+    "Country": "Germany",
+    "Outbreak": 0,
+    "URL": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/12_Dezember/261204_02_NI_Natives_Oliven%C3%B6l_extra_Orto_Mio/261204_02_NI_Natives_Oliven%C3%B6l_extra_Orto_Mio.html",
+    "Notes": "Added by the daily-global review 2026-12-06 (found but rejected: five news-only copies in Weekly_Rejected as 'no official ... press-release URL', the regulator's own Meldung never looked up). Read on the lebensmittelwarnung.de Meldung (Meldungserstellung Niedersachsen), first published 04.12.2026: Natives Olivenöl extra \"Orto Mio\", 750 ml glass bottle; BLM Produktions und Vertriebsgesellschaft mbH & Co. KG, Neue Straße 21, 21244 Buchholz; Charge LRE05-1 6292; MHD 19.06.2027; Abfülldatum 19.10.2026; possible glass foreign bodies; all 16 Länder; Penny Märkte. A news copy dates it 3 December; the regulator's date governs. [original product: Natives Olivenöl extra Orto Mio] [original reason: Mögliche Glasfremdkörper]"
+  },
+  {
+    "Date": "2026-12-04",
+    "Source": "MAPAQ QC",
+    "Company": "Multiservices casse-croûte Saut-Mathurine",
+    "Brand": "—",
+    "Product": "Haitian spice mix (\"ÉPICE HAÏTIENNE\"), single units in a clear plastic container, sold refrigerated only at the firm (6342 rue Sherbrooke Est, Montréal) up to 1 December 2026; label carried no keep-refrigerated statement or shelf-life information",
+    "Pathogen": "Clostridium botulinum",
+    "Reason": "Not prepared or packaged so as to ensure its safety; the product could support the growth of Clostridium botulinum. The operator is recalling it (Class 1). No illness reported",
+    "Class": "Recall",
+    "Country": "Canada",
+    "Outbreak": 0,
+    "URL": "https://www.quebec.ca/nouvelles/actualites/details/mise-en-garde-a-la-population-innocuite-non-assuree-du-melange-depices-haitiennes-prepare-et-vendu-par-lentreprise-multiservices-casse-croute-saut-mathurine-73368",
+    "Notes": "Added by the daily-global review 2026-12-06 (found but rejected in Weekly_Rejected as 'No matching hazard category' although the notice names the organism). READ ON THE AUTHORITY PAGE TODAY: quebec.ca \"Mise en garde à la population\", 4 December 2026, 18:02, MAPAQ with the Division de l'inspection des aliments de la Ville de Montréal; firm Multiservices casse-croûte Saut-Mathurine, 6342 rue Sherbrooke Est, Montréal; \"ÉPICE HAÏTIENNE\", sold by the unit in a clear plastic container, refrigerated, until 1 December 2026; hazard \"ce produit pourrait favoriser la prolifération de la bactérie Clostridium botulinum\"; no case reported to MAPAQ; recall class 1, reference 5856. [original product: ÉPICE HAÏTIENNE]"
+  }
+]

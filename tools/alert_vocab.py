@@ -246,6 +246,28 @@ PATHOGEN: dict[str, list[str]] = {
                                         "rodenticide", "residue",
                                         "chlorpyrifos", "klorpirifos",
                                         "acetamiprid", "procymidone",
+                                        # 2026-12-05: Mattilsynet's VIET SAN
+                                        # Dried Whole Chilli recall of
+                                        # 02.12.2026 names three actives —
+                                        # "ethion, fipronil (sum),
+                                        # tolfenpyrad" — and only
+                                        # "tolfenpyrad" had a word. The row
+                                        # reached Pending with the
+                                        # half-translated Pathogen "Plant
+                                        # vernemidler exceeding limit" and
+                                        # promote_gate_passing refused it as
+                                        # unreachable. Renaming the Pathogen
+                                        # to the register's own convention
+                                        # reaches it through "pesticide",
+                                        # but the two actives beside
+                                        # tolfenpyrad would still be mute if
+                                        # a regulator ever prints one on its
+                                        # own, exactly as Mattilsynet
+                                        # printed "Chlorpyrifos exceeding
+                                        # limit" with no parenthetical on
+                                        # 2026-11-23. Both are now in the
+                                        # register, so both are producible.
+                                        "ethion", "fipronil",
                                         "tolfenpyrad"],  # 6
     "Industrial chemical contaminant": ["pfoa", "pfas", "dioxin",
                                         # 2026-11-30: RappelConso 24199,
