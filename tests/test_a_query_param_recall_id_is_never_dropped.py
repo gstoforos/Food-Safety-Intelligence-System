@@ -56,6 +56,11 @@ from pipeline.merge_master import _normalize_url_for_dedup  # noqa: E402
 INTENTIONAL = (
     # One Swiss federal release, served per language and per department host.
     re.compile(r"^admin\.ch/newnsb/"),
+    # 2026-12-06. CDC MMWR reports carry the report number in the PATH
+    # (mm7547a2); "?s_cid=OS_..._w" is CDC's social-share campaign tag,
+    # presentation only. Two rows on one report collapsing to one key is
+    # correct. Red on main from 2026-12-06 until this entry.
+    re.compile(r"^cdc\.gov/mmwr/volumes/"),
     # FSANZ republishes an amended alert at a new "updated-DDMMYY-" slug.
     re.compile(r"^foodstandards\.gov\.au/food-recalls/recall-alert/"),
     # 2026-10-06. data.food.gov.uk/food-alerts/id.html is the FSA linked-data
