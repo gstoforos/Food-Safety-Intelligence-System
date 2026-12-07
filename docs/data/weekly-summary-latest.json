@@ -10,19 +10,19 @@
   "week_end_display": "6 Dec 2026",
   "span_days": 7,
   "bridge_edition": false,
-  "generated_utc": "2026-12-07T02:12:03.755007+00:00",
+  "generated_utc": "2026-12-07T04:27:09.757283+00:00",
   "prev_total": 83,
   "prev_span_days": 7,
   "delta_per_day_pct": null,
   "stats": {
-    "total": 86,
-    "tier1": 48,
+    "total": 87,
+    "tier1": 49,
     "outbreaks": 0,
-    "delta": 3,
-    "delta_pct": 4
+    "delta": 4,
+    "delta_pct": 5
   },
   "leading_pathogen": {
-    "name": "Clostridium botulinum",
+    "name": "Listeria monocytogenes",
     "cases": 15,
     "pct": 17
   },
@@ -86,17 +86,17 @@
     },
     {
       "rank": 5,
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "pathogen": "Listeria monocytogenes",
       "pathogen_raw": "Listeria monocytogenes",
       "tier": 1,
       "outbreak": false,
-      "company": "Woelke Holsteinische Wurstmacherei GmbH",
-      "brand": "—",
-      "product": "Pfefferbeisser sausage, 50 g and 250 g, self-service and counter goods; lot 23043, identification mark DE EV 1364 EG; best before 01.12.2026, 02.12.2026, 03.12.2026 (50 g REWE), 04.12.2026 and 08.12.2026 (250 g CITTI), 04.12.2026 and 11.12.2026 (50 g and 250 g Tegut)",
-      "country": "Germany",
-      "source": "BVL (DE)",
-      "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/12_Dezember/261203_01_SH_Pfefferbeisser/261203_01_SH_Pfefferbeisser_Meldung.html"
+      "company": "Novacab S.A.P.I de C.V.",
+      "brand": "Suspiros Cakes",
+      "product": "Multiple cake products",
+      "country": "United States",
+      "source": "FDA",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/novacab-sapi-de-cv-recalls-multiple-cake-products-because-possible-health-risk"
     }
   ],
   "country_count": 19

@@ -42734,5 +42734,21 @@
   "Outbreak": 0,
   "URL": "https://webgate.ec.europa.eu/rasff-window/screen/notification/814459",
   "Notes": "[RASFF #2026.0012 verified from screenshot 2026-05-01: notified 2 JAN 2026 by France, last update 22 JAN 2026; France (n), Spain (d)(op)(ffup)(ffa), United Kingdom (o)(op)(ffa), INFOSAN (ffa); product type Food, product category Bivalve molluscs and products thereof; notification basis Border control - consignment released; CORRECTED date 2026-01-05 → 2026-01-02; CORRECTED origin Unknown → UK; SCOPE FLAG: biotoxins typically excluded by locked _pathogen_scope.py — kept matching prior precedent] [week-fix 2026-07-25: report_week W01->W02; Thursday-to-Thursday rule — week runs 2026-01-02 Fri -> 2026-01-08 Thu, labelled by ISO week of the closing Thursday]"
+ },
+ {
+  "Date": "2026-12-04",
+  "Source": "FDA",
+  "Company": "Novacab S.A.P.I de C.V.",
+  "Brand": "Suspiros Cakes",
+  "Product": "Multiple cake products",
+  "Pathogen": "Listeria monocytogenes",
+  "Reason": "Potential to be contaminated with Listeria monocytogenes",
+  "Class": "Recall",
+  "Country": "United States",
+  "Region": "North America",
+  "Tier": 1,
+  "Outbreak": 0,
+  "URL": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/novacab-sapi-de-cv-recalls-multiple-cake-products-because-possible-health-risk",
+  "Notes": "FDA HTML fallback — claude-check needs to enrich Date+Pathogen [url-guard 2026-12-05: reviewer 1 tried to reject this row as 'could not confirm official recall: Unable to find the official regulator URL through the search query'; refused — the official URL is on the row. Left in Pending for a later run.] [url-agent 2026-12-06: pending_enrichment→pending_gap_v2 URL confirmed] [review-agent 2026-12-06: pending_gap_v2 → pending_gap_v3 (Qwen verified; awaiting reviewer 3 confirmation)] [date-normalised Pending: 'December 04, 2026' -> 2026-12-04] [re-promotion allowed 2026-09-30: was archived as 'unknown: Confirmer: row was at pending_gap_v2 (not reviewed by reviewer 2) and Date is empty | REJECTED: Confirmer: row was at pending_gap_v2 (not reviewed by r', which _url_guard reads as a statement about REACHABILITY and not about whether the notice exists — the URL is on the regulator's own domain. The row now passes every publish-gate rule] [tier-guard: Listeria monocytogenes is always Tier 1; [promote 2026-12-07: status 'nan'->'pending' — passes every publish-gate rule] [re-promotion allowed 2026-09-30: was archived as 'unknown: Confirmer: row was at pending_gap_v2 (not reviewed by reviewer 2) and Date is empty | REJECTED: Confirmer: row was at pending_gap_v2 (not reviewed by r', which _url_guard reads as a statement about REACHABILITY and not about whether the notice exists — the URL is on the regulator's own domain. The row now passes every publish-gate rule]"
  }
 ]
