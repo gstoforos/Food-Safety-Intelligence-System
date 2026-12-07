@@ -10,21 +10,21 @@
   "week_end_display": "6 Dec 2026",
   "span_days": 7,
   "bridge_edition": false,
-  "generated_utc": "2026-12-07T16:27:09.295415+00:00",
+  "generated_utc": "2026-12-07T20:18:44.826881+00:00",
   "prev_total": 83,
   "prev_span_days": 7,
   "delta_per_day_pct": null,
   "stats": {
-    "total": 87,
-    "tier1": 49,
+    "total": 93,
+    "tier1": 54,
     "outbreaks": 0,
-    "delta": 4,
-    "delta_pct": 5
+    "delta": 10,
+    "delta_pct": 12
   },
   "leading_pathogen": {
-    "name": "Listeria monocytogenes",
-    "cases": 15,
-    "pct": 17
+    "name": "Clostridium botulinum",
+    "cases": 20,
+    "pct": 22
   },
   "ai_lead_paragraph": "",
   "top_threats": [
