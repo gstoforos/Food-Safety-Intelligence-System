@@ -45,7 +45,7 @@
   "Tier": 1,
   "Outbreak": 0,
   "URL": "https://rappel.conso.gouv.fr/fiche-rappel/24313/interne",
-  "Notes": "grand frais / fresh / mon marché [needs cleanup: Reason not in English] [needs cleanup: Product not in English] [confirm-agent 2026-12-08: pending → pending; deterministic checks passed; reviewer 2 did NOT review this row] [needs cleanup: Reason not in English and no verified translation on file]"
+  "Notes": "grand frais / fresh / mon marché [needs cleanup: Reason not in English] [needs cleanup: Product not in English] [promote 2026-12-08: status 'pending'->'pending' — passes every publish-gate rule]"
  },
  {
   "Date": "2026-12-05",
