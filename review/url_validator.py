@@ -101,6 +101,14 @@ GENERIC_URL_PATTERNS = [
     # FDA landings
     r"/safety/recalls-market-withdrawals-safety-alerts/?$",
     r"/safety/recalls/?$",
+    # FDA IMPORT ALERTS ARE NOT RECALL NOTICES. An import-alert page is a
+    # standing Detention-Without-Physical-Examination instruction (a Red
+    # List of firms), revised in place, naming no recalled product and no
+    # lot. Mirror of pipeline/_url_filters.py (morning fix 2026-12-08),
+    # which carries the measurement; held in step by
+    # tests/test_morning_fix_2026_12_08.py.
+    r"accessdata\.fda\.gov/cms_ia/",
+    r"accessdata\.fda\.gov/scripts/ires/?$",
     # USDA FSIS landings
     r"/recalls-alerts/?$",
     r"/recalls-public-health-alerts/?$",
