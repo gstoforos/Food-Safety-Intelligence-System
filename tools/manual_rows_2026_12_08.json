@@ -1,0 +1,58 @@
+[
+  {
+    "Date": "2026-12-07",
+    "Source": "RappelConso (FR)",
+    "Company": "Le Patissier Normand",
+    "Brand": "Le Patissier Normand",
+    "Product": "Raspberry and white chocolate crisp dessert, 6 pieces, 600 g tray (croustillant framboise chocolat blanc 6p 600g); GTIN 3334660554731, lot 33526, use-by between 01/12/2026 and 07/12/2026",
+    "Pathogen": "Listeria monocytogenes",
+    "Reason": "Presence of Listeria monocytogenes.",
+    "Class": "Voluntary",
+    "Country": "France",
+    "Outbreak": 0,
+    "URL": "https://rappel.conso.gouv.fr/fiche-rappel/24289/Interne",
+    "Notes": "[morning fix pass 2026-12-08: MISSING from all five sheets — searched by '24289', 'framboise', 'patissier', 'croustillant' and the URL before queueing; the only 'framboise' hits were older rows (24065, 24024, 22695, a MAPAQ and a BLV row), none of them this fiche. Found on the rappel.conso all-categories listing during this morning's sweep of the newest fiche numbers (the Dec 7 batch: 24289, 24291, 24292, 24297, 24302, 24304, 24305, 24309, 24313, 24317) and READ ON THE FICHE ITSELF today at https://rappel.conso.gouv.fr/fiche-rappel/24289/Interne. Printed on that page: 'Fiche réf. 2026-12-0062 • Version 1', date '07/12/2026', Catégorie 'Alimentation', Sous-catégorie 'Céréales et produits de boulangerie', H1 'croustillant framboise chocolat blanc 6p', 'Nom de la marque du produit: le patissier normand', 'Origine de la fiche: LE PATISSIER NORMAND le patissier normand', 'Noms des modèles ou références: croustillant framboise chocolat blanc 6p 600g', GTIN '3334660554731', Lot '33526', 'Date limite de consommation entre le 01/12/2026 et le 07/12/2026', Conditionnements '1 barquette 600g', commercialisation 'Du 01/12/2026 au 07/12/2026', Motif 'Presence de listéria monocytogenes', Risques 'Listeria monocytogenes (agent responsable de la listériose)', Nature juridique 'Volontaire (sans arrêté préfectoral)', Zone 'Régions : Île-de-France', Distributeurs 'enseigne U', 'Produit à conserver au réfrigérateur'. The fiche prints the firm and the brand in lower case; Company and Brand are the same name in the register's usual capitalisation. Nothing is added to Product beyond the fiche's own reference line, GTIN, lot and use-by. No illness is reported on the fiche and none is invented.] [original product: croustillant framboise chocolat blanc 6p 600g] [original Reason (fr): \"Presence de listéria monocytogenes\"]"
+  },
+  {
+    "Date": "2026-12-07",
+    "Source": "RappelConso (FR)",
+    "Company": "Bien Etre Chamonix",
+    "Brand": "Unbranded",
+    "Product": "Loose muscimol gummies, 5 mg (gummies muscimol en vrac - 5 mg), all lots",
+    "Pathogen": "Amanita muscaria toxin (muscimol)",
+    "Reason": "Presence of muscimol. The notice records the risk as psychoactive effects and the recall was imposed by prefectoral order.",
+    "Class": "Mandatory",
+    "Country": "France",
+    "Outbreak": 0,
+    "URL": "https://rappel.conso.gouv.fr/fiche-rappel/24302/Interne",
+    "Notes": "[morning fix pass 2026-12-08: MISSING from all five sheets — searched by '24302', 'muscimol', 'gummies' and the URL before queueing; the only muscimol hits were the register's own precedents, EFET (GR) 2026-04-01 'Psillys legal psychedelic mushroom infused gummies (zelodon-type, muscimol-containing)', Pathogen 'Amanita muscaria toxin (muscimol)', Tier 2, and MSP (UY) 2026-04-01 'Mushroom toxins (Amanita-class)' — which establish that a psychoactive mushroom toxin in a food is in AFTS scope (R6 names undeclared drugs and unapproved substances, and the register has published nine Delta-9-THC gummy recalls on the same reasoning). READ ON THE FICHE ITSELF today at https://rappel.conso.gouv.fr/fiche-rappel/24302/Interne. Printed on that page: 'Fiche réf. 2026-12-0075 • Version 1', date '07/12/2026', Catégorie 'Alimentation', Sous-catégorie 'Autres', H1 'gummies muscimol en vrac', 'Nom de la marque du produit: sans marque', 'Origine de la fiche: BIEN ETRE CHAMONIX Bien etre Chx', 'Noms des modèles ou références: gummies muscimol en vrac - 5 mg', Lot 'Tous les lots', Motif 'présence de muscimol', Risques 'Autre risque' with description 'effets psychoactifs', Nature juridique 'Imposé par arrêté préfectoral', Zone 'HAUTE-SAVOIE (74)', Distributeurs 'High society'. NO GTIN and NO Conditionnements are printed and none is invented; the fiche prints no quantitative muscimol result, so none is recorded. Brand is the register's 'Unbranded' for the fiche's 'sans marque'. Pathogen is the register's existing wording for this hazard, reachable by the subscriber alert term 'Mushroom / plant toxins' (tools/alert_vocab.py lists 'amanita' and 'muscimol').] [original product: gummies muscimol en vrac - 5 mg] [original Reason (fr): \"présence de muscimol\"]"
+  },
+  {
+    "Date": "2026-12-07",
+    "Source": "RappelConso (FR)",
+    "Company": "Le Fumoir de la Guib'",
+    "Brand": "Le Fumoir de la Guib'",
+    "Product": "Ocean pot with smoked flavors (Marmite océane aux saveurs fumées), canned (conserve), 750 g; GTIN 2000000440101; lots 1 16 04 25, 1 29 04 25, 1 23 05 25, 2 29 08 25, 1 04 09 25; use-by between 16/04/2028 and 04/09/2028",
+    "Pathogen": "Inadequate sterilization (microbiological hazard)",
+    "Reason": "No validated sterilization schedule for this shelf-stable canned product. The notice states the products were manufactured or kept under conditions that do not guarantee food safety and that the product is to be destroyed.",
+    "Class": "Voluntary",
+    "Country": "France",
+    "Outbreak": 0,
+    "URL": "https://rappel.conso.gouv.fr/fiche-rappel/24291/Interne",
+    "Notes": "[morning fix pass 2026-12-08: MISSING from all five sheets — searched by '24291', 'Fumoir', 'Marmite', 'axoa' and the URL before queueing; the only 'Fumoir' hit was an unrelated MAPAQ row of 2026-11-06. READ ON THE FICHE ITSELF today at https://rappel.conso.gouv.fr/fiche-rappel/24291/Interne. Printed on that page: 'Fiche réf. 2026-12-0064 • Version 1', date '07/12/2026', Catégorie 'Alimentation', Sous-catégorie 'Soupes, sauces et condiments', H1 'Conserve', 'Nom de la marque: Le Fumoir de la Guib\\'', 'Origine de la fiche: LE FUMOIR DE LA GUIB\\'', 'Noms des modèles ou références: Marmite océane aux saveurs fumées', GTIN '2000000440101', Lot '1 16 04 25 / 1 29 04 25 / 1 23 05 25 / 2 29 08 25 / 1 04 09 25', 'Date limite de consommation entre le 16/04/2028 et le 04/09/2028', Conditionnements '750 grs', commercialisation 'Du 19/04/2025 au 17/03/2026', Motif 'Absence validation de barème', Risques 'Défaut de fabrication, défaut d'étanchéité (ex: micro fuites, thermoscellage défectueux) ou anomalies de conditionnement', the risk description that the products were made or kept in conditions that do not guarantee food safety and may present a danger with the instruction to destroy the product, Nature juridique 'Volontaire (sans arrêté préfectoral)', Zone 'Normandie, Nouvelle-Aquitaine, Pays-de-la-Loire', Distributeurs 'Magasins et Marchés'. SCOPE AND PATHOGEN: the hazard here is an unvalidated thermal process (bareme) on a shelf-stable appertised product with a 2028 use-by, which is the same motif the register has published eight times in the last two weeks (fiches 24249, 24261, 24262, 24264, 24266, 24267, 24269, 24272). Those fiches named 'Clostridium botulinum (agent responsable du botulisme)' in their own Risques field and carry that Pathogen. THIS FICHE NAMES NO ORGANISM, so none is written: the Pathogen is the register's existing 'Inadequate sterilization (microbiological hazard)' (CFS (HK) 2026-03-09, UCC Ueshima Coffee), which is reachable by the subscriber alert term 'Process deviation (sterilisation / pasteurisation)'. The row is NOT treated as a packaging/quality recall despite the Risques wording, because the Motif is the absence of a validated scheduled process, which is a process-control failure. Tier is left to the register's own computation.] [original product: Marmite océane aux saveurs fumées] [original Reason (fr): \"Absence validation de barème\"]"
+  },
+  {
+    "Date": "2026-12-07",
+    "Source": "RappelConso (FR)",
+    "Company": "Le Fumoir de la Guib'",
+    "Brand": "Le Fumoir de la Guib'",
+    "Product": "Salmon and tuna axoa (Axoa de saumon et thon), canned (conserve), 750 g; GTIN 2000000500010; lots 1 19 03 26 and 2 19 03 26; use-by 19/03/2029",
+    "Pathogen": "Inadequate sterilization (microbiological hazard)",
+    "Reason": "No validated sterilization schedule for this shelf-stable canned product. The notice states the products were manufactured or kept under conditions that do not guarantee food safety and that the product is to be destroyed.",
+    "Class": "Voluntary",
+    "Country": "France",
+    "Outbreak": 0,
+    "URL": "https://rappel.conso.gouv.fr/fiche-rappel/24292/Interne",
+    "Notes": "[morning fix pass 2026-12-08: MISSING from all five sheets — searched by '24292', 'Fumoir', 'axoa', 'Marmite' and the URL before queueing. READ ON THE FICHE ITSELF today at https://rappel.conso.gouv.fr/fiche-rappel/24292/Interne. Printed on that page: 'Fiche réf. 2026-12-0065 • Version 1', date '07/12/2026', Catégorie 'Alimentation', Sous-catégorie 'Soupes, sauces et condiments', H1 'Conserve', 'Nom de la marque: Le Fumoir de la Guib\\'', 'Origine de la fiche: LE FUMOIR DE LA GUIB\\' Le Fumoir de la Guib\\'', 'Noms des modèles ou références: Axoa de saumon et thon', GTIN '2000000500010', Lot '1 19 03 26 / 2 19 03 26', 'Date limite de consommation 19/03/2029', Conditionnements '750 grs', commercialisation 'Du 06/07/2026 au 16/11/2026', Motif 'Absence validation de barème', Risques 'Défaut de fabrication, défaut d'étanchéité (ex: micro fuites, thermoscellage défectueux) ou anomalies de conditionnement', Nature juridique 'Volontaire (sans arrêté préfectoral)', Zone 'Nouvelle-Aquitaine, Pays-de-la-Loire', Distributeurs 'Marchés'. This is a SEPARATE fiche from 24291, with its own reference, its own GTIN, its own lots, its own use-by and a different product; it is queued as its own row and not as an extension of 24291. Same scope and Pathogen reasoning as 24291: the fiche names no organism, so the register's 'Inadequate sterilization (microbiological hazard)' is used and no pathogen is invented. 'Axoa' is a Basque dish name and is kept as written.] [original product: Axoa de saumon et thon] [original Reason (fr): \"Absence validation de barème\"]"
+  }
+]

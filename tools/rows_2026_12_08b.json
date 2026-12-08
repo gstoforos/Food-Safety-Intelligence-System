@@ -1,0 +1,20 @@
+[
+  {
+    "Date": "2026-12-08", "Source": "CAA (JP)", "Company": "Fuji-Izu Agricultural Cooperative", "Brand": "—",
+    "Product": "Mikuriya soba (buckwheat noodles), sold online at JA Town, at Farmers Gotemba and at the JA Fuji Izu soba shop",
+    "Pathogen": "Mold",
+    "Reason": "Mold contamination (refund / recall)",
+    "Class": "Recall", "Country": "Japan", "Outbreak": 0,
+    "URL": "https://www.recall.caa.go.jp/result/detail.php?rcl=00000036253&screenkbn=01",
+    "Notes": "Added by the daily-global review 2026-12-08 (MISSING: absent from all five sheets). READ ON THE CAA DETAIL PAGE AT THE URL ON THIS ROW on 2026-12-08: heading firm 「富士伊豆農協」 (same cooperative as the published rcl 36235 row, spelled as there); 商品名 「みくりやそば」; sold 「ネット販売JAタウン、ファーマーズ御殿場、JAふじ伊豆 そば処で販売」; reason 「カビの混入」; 対応開始日 2026年12月01日; 返金／回収. Date is the listing's keisaibi 2026/12/08 as read by the daily-global run on the CAA listing (the detail page prints none). No volume, lot or best-before on the notice; none claimed. [original product: みくりやそば] [original reason: カビの混入]"
+  },
+  {
+    "Date": "2026-12-08", "Source": "CAA (JP)", "Company": "JA Aichi Mikawa Agricultural Cooperative", "Brand": "—",
+    "Product": "Turnips (grower Sayoko Yamamoto), sold at the Fujikawajuku roadside station",
+    "Pathogen": "Pesticide residues (etofenprox)",
+    "Reason": "Etofenprox detected at 0.13 ppm against the standard of 0.01 ppm (refund / recall)",
+    "Class": "Recall", "Country": "Japan", "Outbreak": 0,
+    "URL": "https://www.recall.caa.go.jp/result/detail.php?rcl=00000036255&screenkbn=01",
+    "Notes": "Added by the daily-global review 2026-12-08 (MISSING: absent from all five sheets). READ ON THE CAA DETAIL PAGE AT THE URL ON THIS ROW on 2026-12-08: 商品名 「かぶ」, 生産者 山本小夜子; sold 「道の駅藤川宿で販売」; reason 「農薬エトフェンプロックスを0.13ppm検出（基準値：0.01ppm）」; 対応開始日 2026年12月04日; 返金／回収. Firm 「あいち三河農協」 from the CAA listing heading as read by the daily-global run (the detail page has no firm field), written in Latin script as the cooperative's own name JA Aichi Mikawa. Date is the listing's keisaibi 2026/12/08. No volume or lot on the notice; none claimed. [original product: かぶ] [original reason: 農薬エトフェンプロックスを0.13ppm検出（基準値：0.01ppm）]"
+  }
+]
