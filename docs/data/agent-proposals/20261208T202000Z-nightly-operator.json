@@ -1,0 +1,125 @@
+{
+  "schema": 1,
+  "agent": "nightly-operator",
+  "generated_utc": "20261208T202000Z",
+  "proposals": [
+    {
+      "action": "promote",
+      "target": {
+        "url": "https://rappel.conso.gouv.fr/fiche-rappel/24309/interne"
+      },
+      "agent": "nightly-operator",
+      "confidence": 0.95,
+      "changes": {
+        "Company": "Metro",
+        "Brand": "Unbranded",
+        "Product": "Medium live cockles (coque moyenne pêche vivante), lot F6335116, use-by 09/12/2026",
+        "Reason": "E. coli count above 230 per 100 g.",
+        "Notes": "Distributor: Metro; no brand on the notice. RappelConso fiche ref. 2026-12-0081, version 1."
+      },
+      "reason": "Nightly operator 2026-12-08: fiche read at source; Product/Reason put into English, placeholder '/' Company replaced by the distributor the fiche names.",
+      "evidence": [
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24309/interne",
+          "quote": "Dénombrement E. coli >230/100g",
+          "retrieved_utc": "2026-12-08T20:20:00Z"
+        }
+      ]
+    },
+    {
+      "action": "promote",
+      "target": {
+        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/raw-shrooms-recalls-rest-blend-gummies-due-possible-health-risk"
+      },
+      "agent": "nightly-operator",
+      "confidence": 0.9,
+      "changes": {
+        "Date": "2026-12-03",
+        "Company": "Raw Shrooms",
+        "Brand": "Raw Shrooms",
+        "Product": "Rest Blend Gummies (all bottles matching the packaging description)",
+        "Pathogen": "Amanita muscaria toxin (muscimol)",
+        "Reason": "Product contains Amanita muscaria, which FDA has not authorized for use in conventional food; consumption may cause poisoning (muscimol, ibotenic acid, muscarine). No illnesses reported.",
+        "Notes": "FDA press release; company announcement and FDA publish date December 03, 2026. Distributed through wholesale accounts in 2023; FDA identified the product at a retailer in Oregon in 2026."
+      },
+      "reason": "Nightly operator 2026-12-08: Date and hazard read on the FDA notice; earlier rejection was only for empty Date/Pathogen, now filled. Same hazard label as the published RappelConso 24302 muscimol row.",
+      "evidence": [
+        {
+          "kind": "regulator_page",
+          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/raw-shrooms-recalls-rest-blend-gummies-due-possible-health-risk",
+          "quote": "Contain Amanita muscaria",
+          "retrieved_utc": "2026-12-08T20:20:00Z"
+        }
+      ]
+    },
+    {
+      "action": "promote",
+      "target": {
+        "url": "https://rappel.conso.gouv.fr/fiche-rappel/24239/interne"
+      },
+      "agent": "nightly-operator",
+      "confidence": 0.8,
+      "changes": {
+        "Date": "2026-12-03",
+        "Product": "Wagyu beef preparations stored at ambient temperature: wagyu and vegetable casserole, wagyu bolognese sauce, wagyu citrus rillettes, wagyu and cep terrine (Marmites de Wagyu et Légumes / Wagyu sauce bolognaise / Rillettes de Wagyu agrumes / Terrines de Wagyu Cèpes); all lots, use-by 01/06/2023 to 30/06/2029",
+        "Pathogen": "Unspecified microbiological contamination",
+        "Reason": "The producer was contacted by the veterinary services about a food-safety risk on its products; the notice records the risk as other biological contaminants and names no agent.",
+        "Notes": "Sold at Le Kiosque Christophe Hay, Blois and Orléans. RappelConso fiche ref. 2026-12-0013, version 2."
+      },
+      "reason": "Nightly operator 2026-12-08: fiche read at source; earlier rejection was only for an empty Pathogen. The fiche names no agent, so the register's existing 'unspecified' label is used rather than a guessed organism.",
+      "evidence": [
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24239/interne",
+          "quote": "Autres contaminants biologiques",
+          "retrieved_utc": "2026-12-08T20:20:00Z"
+        }
+      ]
+    },
+    {
+      "action": "enrich",
+      "target": {
+        "url": "https://rappel.conso.gouv.fr/fiche-rappel/24314/interne"
+      },
+      "agent": "nightly-operator",
+      "confidence": 0.95,
+      "changes": {
+        "Product": "Belle Époque ballotine / turkey ballotine (ballotine belle époque / de dinde), GTIN 0207648000000, sold 17/11/2026 to 03/12/2026",
+        "Reason": "Presence of Listeria monocytogenes.",
+        "Notes": "e.leclerc océane [offline-enrich 2026-12-08: Pathogen '' -> 'Listeria monocytogenes', read from this row's own hazard text; no fetch, no model] [promote 2026-12-08: status 'pending_enrichment'->'pending' — passes every publish-gate rule] [tier-guard: Listeria monocytogenes is always Tier 1; forced from Tier 3]"
+      },
+      "reason": "Nightly operator 2026-12-08: published with French Reason and Product; put into English from the fiche.",
+      "evidence": [
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24314/interne",
+          "quote": "Présence Listeria monocytogenes",
+          "retrieved_utc": "2026-12-08T20:20:00Z"
+        }
+      ]
+    },
+    {
+      "action": "enrich",
+      "target": {
+        "url": "https://rappel.conso.gouv.fr/fiche-rappel/24297/interne"
+      },
+      "agent": "nightly-operator",
+      "confidence": 0.95,
+      "changes": {
+        "Product": "Cockles 3 kg, sold at the service counter (Coques 3 KG, en vente assistée), lot 27/11/2026",
+        "Reason": "Presence of Escherichia coli.",
+        "Notes": "Stores concerned are listed in the attachment to the notice. [promote 2026-12-07: status 'pending'->'pending' — passes every publish-gate rule] [tier-guard: Escherichia coli (generic) is always Tier 1; forced from Tier 2]"
+      },
+      "reason": "Nightly operator 2026-12-08: published with a French Product and French Notes; put into English from the fiche.",
+      "evidence": [
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24297/interne",
+          "quote": "Présence de Escherichia coli",
+          "retrieved_utc": "2026-12-08T20:20:00Z"
+        }
+      ]
+    }
+  ]
+}
