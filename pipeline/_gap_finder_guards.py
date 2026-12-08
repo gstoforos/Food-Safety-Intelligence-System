@@ -186,6 +186,11 @@ _GENERIC_URL_RES = (
     re.compile(r"/(?:sezione|sezioni|secci[oó]n|seccion|se[cç][aã]o|"
                r"rubrique|kategorie|kategoria|kategorija|categoria|category)"
                r"/[^/?#]+/?$", re.I),
+    # FDA IMPORT ALERTS ARE NOT RECALL NOTICES. Mirror of
+    # pipeline/_url_filters.py (morning fix 2026-12-08), which carries the
+    # measurement; held in step by tests/test_morning_fix_2026_12_08.py.
+    re.compile(r"accessdata\.fda\.gov/cms_ia/", re.I),
+    re.compile(r"accessdata\.fda\.gov/scripts/ires/?$", re.I),
     re.compile(r"/recalls/?$", re.I),
     re.compile(r"/food-alerts/?$", re.I),
     re.compile(r"/news-and-alerts/?$", re.I),

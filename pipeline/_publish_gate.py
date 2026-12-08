@@ -967,6 +967,63 @@ HAZARD_CLASS_KEYWORDS = {
         # only: a bare "temperature" appears in storage advice on every notice.
         "temperature abuse", "cold-chain deviation", "cold chain deviation",
         "cold-chain failure", "cold chain failure",
+        # ── PROCESS DEVIATION, ruled in by measurement 2026-12-08 ──────
+        #
+        # A thermal process that was not validated or not delivered is
+        # the same kind of thing as uninspected product and a cold-chain
+        # failure: a CONDITION under which a hazard may have grown, named
+        # without a measured organism. The register has published it
+        # twice — CFS (HK) 2026-03-09, UCC Ueshima Coffee, Pathogen
+        # "Inadequate sterilization (microbiological hazard)", and FDA
+        # 2026-02-25, Saputo USA cottage cheese, "Possible incomplete
+        # pasteurization (process deviation)" — and tools/alert_vocab.py
+        # has offered subscribers the alert term "Process deviation
+        # (sterilisation / pasteurisation)" since it was written.
+        #
+        # classify_hazard() returned the EMPTY SET for both of those
+        # Pathogen values, so _pathogen_scope.is_in_afts_scope() was
+        # False and merge_master.validate_pending_row refused the row:
+        #
+        #   Pending gate REJECT: pathogen_out_of_scope: 'Inadequate
+        #   sterilization (microbiological hazard)'
+        #
+        # measured on the two RappelConso fiches of 07/12/2026 queued
+        # this morning (24291, 24292, Le Fumoir de la Guib', "Absence
+        # validation de bareme" on 750 g canned products with 2028/2029
+        # use-by dates). A subscriber could subscribe to a hazard class
+        # the Pending gate would not let into the register, and the only
+        # reason the register holds any such row is that the earlier ones
+        # arrived with a Tier-1 organism in Pathogen as well.
+        #
+        # DELIBERATELY NARROW, and measured over all 2,890 live rows of
+        # Recalls + Pending + Weekly_Review: these words change the
+        # classification of exactly the two rows named above (both
+        # fields gain the class, so no contradiction) and nothing else.
+        # "sterilisation schedule was not validated" IS NOT HERE, and
+        # must not be added: four published Clostridium botulinum rows of
+        # 2026-06-04 carry that sentence as their Reason, their Pathogen
+        # classifies "biological", and the phrase would have given their
+        # Reason "uninspected" alone — four fresh rule-7 contradictions
+        # ("Pathogen contradicts Reason") on correct published rows.
+        # A bare "sterilisation" or "pasteurised" is likewise excluded:
+        # both appear on ordinary notices ("unpasteurised milk cheese").
+        "inadequate sterilization", "inadequate sterilisation",
+        "insufficient sterilization", "insufficient sterilisation",
+        "incomplete sterilization", "incomplete sterilisation",
+        "unvalidated sterilization", "unvalidated sterilisation",
+        "inadequate pasteurization", "inadequate pasteurisation",
+        "incomplete pasteurization", "incomplete pasteurisation",
+        "fully pasteurized", "fully pasteurised",
+        "process deviation", "commercial sterility",
+        "insufficient heat treatment", "inadequate heat treatment",
+        "insufficient thermal process", "inadequate thermal process",
+        # The French forms the source of both new rows prints.
+        "absence validation de barème",
+        "absence de validation de barème",
+        "validation de barème", "barème non validé",
+        "barème de stérilisation",
+        "stérilisation insuffisante", "pasteurisation insuffisante",
+        "traitement thermique insuffisant",
     ),
 }
 

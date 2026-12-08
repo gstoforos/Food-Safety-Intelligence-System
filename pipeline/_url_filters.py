@@ -274,6 +274,35 @@ GENERIC_URL_PATTERNS = (
     r"/news-and-alerts/food-alerts/?$",      # FSAI alerts root
     r"/safety/recalls-market-withdrawals-safety-alerts/?$",  # FDA root
     r"/animal-veterinary/news-events/outbreaks-and-advisories/?$",  # FDA pet root
+    # ── FDA IMPORT ALERTS ARE NOT RECALL NOTICES (morning fix 2026-12-08) ─
+    #
+    # An FDA Import Alert page (accessdata.fda.gov/cms_ia/importalert_<n>.html)
+    # is a standing "Detention Without Physical Examination" instruction to
+    # FDA field staff: a Red List of firms and countries, revised in place,
+    # with no recalled product, no lot and no single recall event. It is a
+    # listing page in exactly the sense this module means, and until today
+    # nothing in the repo said so.
+    #
+    # THE ROW THAT FOUND THIS. A Pending row carried
+    # https://www.accessdata.fda.gov/cms_ia/importalert_1185.html with
+    # Company "Import", Product "16-138" (the alert number), Pathogen
+    # "Listeria monocytogenes" and Tier 1. The page was read on 2026-12-08:
+    # its heading is "Import Alert 16-138", type DWPE, published 09/02/2026,
+    # products "Various seafood products", and it names NO Listeria at all —
+    # the hazard on the row was not on the page. Reviewer 1 had already
+    # rejected the same URL once ("The URL is for a general import alert on
+    # seafood products"); that wording matches no terminal marker in
+    # merge_master._TERMINAL_REJECTION_MARKERS, so the archived verdict was
+    # retryable and a gap finder queued the identical URL again. Refusing the
+    # shape here stops it at every caller instead of re-litigating the
+    # verdict: is_generic_url() is read by the gap finders and by
+    # merge_master.validate_pending_row.
+    #
+    # Deliberately narrow: the cms_ia path (import alerts and their index)
+    # and the bare IRES search root only. An IRES deep link that carries a
+    # query identifies one enforcement report and is left alone.
+    r"accessdata\.fda\.gov/cms_ia/",             # FDA import alerts (DWPE)
+    r"accessdata\.fda\.gov/scripts/ires/?$",     # FDA IRES search root
     # CFIA recalls landing page (any locale path or bare host)
     r"recalls-rappels\.canada\.ca/(?:fr|en)/?$",
     r"recalls-rappels\.canada\.ca/?$",

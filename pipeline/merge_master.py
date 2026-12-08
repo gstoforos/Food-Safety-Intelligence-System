@@ -895,6 +895,14 @@ _GENERIC_URL_PATTERNS = (
     r"/news-and-alerts/food-alerts/?$",       # FSAI alerts root
     r"/safety/recalls-market-withdrawals-safety-alerts/?$",  # FDA root
     r"/animal-veterinary/news-events/outbreaks-and-advisories/?$",  # FDA pet root
+    # FDA IMPORT ALERTS ARE NOT RECALL NOTICES. An import-alert page is a
+    # standing Detention-Without-Physical-Examination instruction (a Red
+    # List of firms), revised in place, naming no recalled product and no
+    # lot. Mirror of pipeline/_url_filters.py (morning fix 2026-12-08),
+    # which carries the measurement; held in step by
+    # tests/test_morning_fix_2026_12_08.py.
+    r"accessdata\.fda\.gov/cms_ia/",             # FDA import alerts (DWPE)
+    r"accessdata\.fda\.gov/scripts/ires/?$",     # FDA IRES search root
     # CFIA recalls landing page (any locale path or bare host). The CFIA
     # scraper finds specific recall slugs at recalls-rappels.canada.ca/<lang>/<slug>;
     # the bare /fr or /en URL is the listing page itself, never a recall.
@@ -1574,6 +1582,12 @@ _NON_MICROBIAL_IN_SCOPE_HAZARDS = (
     # biological-but-not-a-pathogen, and inspection
     "mould", "mold", "rodent", "pest infestation", "insect",
     "uninspected", "without the benefit of inspection",
+    # 2026-12-08: a process deviation is in scope and is NOT a microbe, so
+    # reviewer 1's "not a microbial pathogen" refusal of one must not be
+    # terminal — the same reversal the THC rows needed on 2026-10-29.
+    "inadequate sterilization", "inadequate sterilisation",
+    "incomplete pasteurization", "incomplete pasteurisation",
+    "process deviation",
 )
 
 

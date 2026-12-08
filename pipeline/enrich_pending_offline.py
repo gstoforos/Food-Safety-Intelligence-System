@@ -131,6 +131,49 @@ RULES: Tuple[Tuple[str, str], ...] = (
     (r"pesticid|\bmrl\b|maximum residue (?:limit|level)|"
      r"plant protection (?:product|chemical|agent|substance)s?|"
      r"plantevernmid",                           "Pesticide residues"),
+    # ── GAP FOUND 2026-12-08: THE SUBSTANCE NAME, WITHOUT THE WORD ──────
+    #
+    # The exact mirror image of the 2026-12-06 mycotoxin gap recorded
+    # below: there the specific substances were listed and the generic word
+    # was missing; here the generic word "pesticid" was listed and the
+    # SUBSTANCE NAMES were not. A notice that names only the active
+    # substance therefore matched nothing.
+    #
+    # THE TWO ROWS THAT FOUND IT, both BLV (CH) of 07.12.2026, both with
+    # Pathogen empty and the publish gate refusing them for it, and both
+    # stating their hazard in their own Notes:
+    #   recallswiss (TRS Toor Dal) — FSVO title "Oeffentliche Warnung:
+    #     Chlorpyrifos in Toor Dal der Marke TRS"
+    #   recallswiss 1210 (ALDI SUISSE, Happy Harvest Express) — "wegen
+    #     Rueckstaenden von Chlorpyrifos zurueck"
+    # pipeline/_publish_gate.classify_hazard() reads both titles as
+    # {"chemical"} — the gate knows the hazard, the enricher did not, and
+    # reported "no hazard term in the row's own text" for a row that names
+    # its substance twice.
+    #
+    # The canonical values are the register's own spellings: it already
+    # publishes "Chlorpyrifos (pesticide residue) and unauthorized dye
+    # E 122", "Acetamiprid (pesticide residue)", "Diazinon (pesticide
+    # residue)", "Procymidone (pesticide residue)", "Tolfenpyrad
+    # (pesticide residue)", "Abamectin (pesticide residue)",
+    # "Tetraconazole (pesticide residue)" and "Pesticide residues (ethion,
+    # fipronil, tolfenpyrad) exceeding limit". Every name in this block is
+    # one the register has carried, plus the Turkish/Nordic spelling
+    # "klorpirifos" that RappelConso's own 2026 row uses. These are
+    # distinctive active-substance names: none is a word that can appear in
+    # a food description. Each fills the SUBSTANCE, never a quantity and
+    # never "exceeding limit", because no number is on these rows.
+    (r"chlorpyrifos|klorpirifos|klorpyrifos",    "Chlorpyrifos (pesticide residue)"),
+    (r"acetamiprid",                             "Acetamiprid (pesticide residue)"),
+    (r"\bfipronil\b",                            "Fipronil (pesticide residue)"),
+    (r"tolfenpyrad",                             "Tolfenpyrad (pesticide residue)"),
+    (r"procymidone",                             "Procymidone (pesticide residue)"),
+    (r"\bdiazinon\b",                            "Diazinon (pesticide residue)"),
+    (r"abamectin",                               "Abamectin (pesticide residue)"),
+    (r"tetraconazole",                           "Tetraconazole (pesticide residue)"),
+    (r"methamidophos",                           "Methamidophos (pesticide residue)"),
+    (r"\bacephate\b",                            "Acephate (pesticide residue)"),
+    (r"\bethion\b",                              "Ethion (pesticide residue)"),
     (r"\blead\b|\bplomb\b",                      "Lead (heavy metal)"),
     (r"\bcadmium\b",                             "Cadmium (heavy metal)"),
     (r"\bmercur|\bmercure\b",                    "Mercury (heavy metal)"),
