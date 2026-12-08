@@ -3,13 +3,13 @@
     {
       "date": "2026-12-07",
       "url": "daily/2026-12-07.html",
-      "total": 3,
-      "tier1": 2,
+      "total": 8,
+      "tier1": 3,
       "outbreak": 0,
       "by_region": {
-        "Europe": 3
+        "Europe": 8
       },
-      "generated": "2026-12-08T08:12:51Z"
+      "generated": "2026-12-08T12:44:08Z"
     },
     {
       "date": "2026-12-06",
