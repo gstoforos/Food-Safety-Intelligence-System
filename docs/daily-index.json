@@ -1,15 +1,29 @@
 {
   "entries": [
     {
-      "date": "2026-12-07",
-      "url": "daily/2026-12-07.html",
-      "total": 8,
-      "tier1": 3,
+      "date": "2026-12-08",
+      "url": "daily/2026-12-08.html",
+      "total": 3,
+      "tier1": 1,
       "outbreak": 0,
       "by_region": {
-        "Europe": 8
+        "Asia": 2,
+        "Europe": 1
       },
-      "generated": "2026-12-08T12:44:08Z"
+      "generated": "2026-12-09T08:12:43Z"
+    },
+    {
+      "date": "2026-12-07",
+      "url": "daily/2026-12-07.html",
+      "total": 18,
+      "tier1": 10,
+      "outbreak": 0,
+      "by_region": {
+        "Europe": 15,
+        "Asia": 2,
+        "Latin America": 1
+      },
+      "generated": "2026-12-09T08:12:45Z"
     },
     {
       "date": "2026-12-06",
@@ -18,7 +32,7 @@
       "tier1": 0,
       "outbreak": 0,
       "by_region": {},
-      "generated": "2026-12-08T08:12:54Z"
+      "generated": "2026-12-09T08:12:46Z"
     },
     {
       "date": "2026-12-05",
@@ -29,7 +43,7 @@
       "by_region": {
         "North America": 1
       },
-      "generated": "2026-12-08T08:12:56Z"
+      "generated": "2026-12-09T08:12:48Z"
     },
     {
       "date": "2026-12-04",
@@ -42,7 +56,7 @@
         "Asia": 3,
         "North America": 2
       },
-      "generated": "2026-12-08T08:12:58Z"
+      "generated": "2026-12-09T08:12:50Z"
     },
     {
       "date": "2026-12-03",
@@ -55,7 +69,7 @@
         "Asia": 3,
         "North America": 1
       },
-      "generated": "2026-12-08T08:13:01Z"
+      "generated": "2026-12-09T08:12:52Z"
     },
     {
       "date": "2026-12-02",
@@ -69,20 +83,7 @@
         "North America": 3,
         "Oceania": 1
       },
-      "generated": "2026-12-08T08:13:03Z"
-    },
-    {
-      "date": "2026-12-01",
-      "url": "daily/2026-12-01.html",
-      "total": 7,
-      "tier1": 4,
-      "outbreak": 0,
-      "by_region": {
-        "Asia": 1,
-        "Europe": 5,
-        "North America": 1
-      },
-      "generated": "2026-12-08T08:13:05Z"
+      "generated": "2026-12-09T08:12:53Z"
     }
   ]
 }
