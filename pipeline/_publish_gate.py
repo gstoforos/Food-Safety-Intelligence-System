@@ -771,6 +771,72 @@ HAZARD_CLASS_KEYWORDS = {
         # tests/test_a_named_pesticide_is_reachable.py.
         "chlorpyrifos", "chlorpyriphos", "klorpirifos",
         "acetamiprid", "procymidone", "tolfenpyrad",
+        # ── AN UNAPPROVED NOVEL FOOD (morning fix 2026-12-09) ────────────
+        #
+        # The block above covers an unapproved ADDITIVE and the generic
+        # "unapproved substance". A NOVEL FOOD is neither word: it is a
+        # substance that may not be placed on the EU market at all until
+        # EFSA has assessed it (Regulation (EU) 2015/2283), so a regulator
+        # recalling one writes "novel food", never "additive".
+        #
+        # MEASURED 2026-12-09. Ruokavirasto's own notice of 03.12.2026,
+        # "Hyväksymätöntä uuselintarviketta ravintolisissä", recalls all
+        # batches of THERA Nordic Oy's Rezcue and Healia supplements
+        # because they contain sinkkikarnosiini (zinc carnosine), an
+        # unapproved novel food whose safety as a food has not been
+        # assessed. classify_hazard() returned the EMPTY SET for the
+        # headline and for that sentence, in Finnish and in English alike
+        # — the same shape as the 2026-11-29 L-carnitine note one block
+        # up, one hazard class over.
+        #
+        # Two-word forms only, as everywhere else in this class: a bare
+        # "novel" is an ordinary adjective and a bare "uusi" is the
+        # Finnish word for "new".
+        "novel food", "novel-food", "unapproved novel food",
+        "unauthorised novel food", "unauthorized novel food",
+        "uuselintarvike", "uuselintarviketta", "uuselintarvikkeita",
+        "hyvaksymaton uuselintarvike", "hyväksymätön uuselintarvike",
+        "nouvel aliment", "neuartiges lebensmittel",
+        "nuovo alimento", "nuevo alimento",
+        "ny mat", "nymat",
+        # ── A COLORING AGENT THE LABEL DOES NOT STATE (morning fix
+        #    2026-12-09) ────────────────────────────────────────────────
+        #
+        # The additive block above reaches a colour only through the word
+        # "unauthorised"/"non-permitted". A regulator that names the
+        # substance without that adjective — "表示にない着色料の検出", a
+        # coloring agent not on the label — reached THIS class not at all,
+        # and the only class it did reach was "allergen", through the
+        # generic needle "not declared on the label". An undeclared
+        # colorant is not an allergen, and allergen-only is out of AFTS
+        # scope, so the hazard was classified into the one category that
+        # removes the row.
+        #
+        # MEASURED 2026-12-09. CAA (JP) rcl=00000036262, DOCE MANIA
+        # "清涼飲料 XAROPE DE GROSELHA", 回収理由 "清涼飲料水製造業の許可が
+        # ないにも関わらずシロップを作成して販売、表示にない着色料の検出、
+        # 原料原産地名欠落": the row was refused at the publish gate as
+        # "Pathogen 'Uninspected product (hazard not assessed)' contradicts
+        # Reason (['uninspected'] vs ['allergen'])" — the contradiction was
+        # the classifier's, not the notice's. The register has published
+        # this hazard since 2026-11-12 ("non-permitted colour", CFIA) and
+        # holds "Chlorpyrifos (pesticide residue) and unauthorized dye
+        # E 122", so it is the 2026-11-23 chlorpyrifos asymmetry again:
+        # the parenthetical substance is the whole thread.
+        #
+        # TWO-WORD FORMS ONLY, and the one-word needle is a Japanese
+        # compound. tests/test_an_additive_over_a_limit_is_in_scope.py
+        # ::test_a_bare_additive_word_is_not_a_token forbids a bare
+        # "colorant", "colour", "color" or "dye" here, and it is right to:
+        # an ingredient statement naming a colorant is not a recall, and
+        # half the register's Reason column describes the colour of a
+        # product. The first attempt at this block carried bare "colorant",
+        # "colourant" and "farbstoff" and that test caught all three.
+        # Only words a notice actually printed: the CAA's own "着色料" and
+        # the English forms the register's existing colour rows use.
+        "coloring agent", "colouring agent",
+        "color additive", "colour additive",
+        "着色料",
     ),
     "mycotoxin": (
         "aflatoxin", "ochratoxin", "patulin", "fumonisin",
