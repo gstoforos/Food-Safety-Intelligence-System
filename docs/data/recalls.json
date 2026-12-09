@@ -320,6 +320,22 @@
   "Notes": "[RASFF #2026.10866; classification: alert notification; category: poultry meat and poultry meat products; notifId=891611] [promote 2026-12-08: status 'pending'->'pending' — passes every publish-gate rule]"
  },
  {
+  "Date": "2026-12-07",
+  "Source": "RASFF (EU)",
+  "Company": "Origin: Brazil | Notifying: Ireland",
+  "Brand": "—",
+  "Product": "Detection of Listeria monocytogenes in a batch of cooked whole roast chicken fillets",
+  "Pathogen": "Listeria monocytogenes",
+  "Reason": "Detection of Listeria monocytogenes in a batch of cooked whole roast chicken fillets; risk: potentially serious; category: poultry meat and poultry meat products",
+  "Class": "Information",
+  "Country": "Brazil",
+  "Region": "Latin America",
+  "Tier": 1,
+  "Outbreak": 0,
+  "URL": "https://webgate.ec.europa.eu/rasff-window/screen/notification/891740",
+  "Notes": "[RASFF #2026.10869; classification: information notification for attention; category: poultry meat and poultry meat products; notifId=891740] [reviewer-1 holds: verify-and-tag-only; reviewer 3 publishes]"
+ },
+ {
   "Date": "2026-12-05",
   "Source": "CFIA",
   "Company": "Le Fromage au Village Inc.",
@@ -43070,21 +43086,5 @@
   "Outbreak": 0,
   "URL": "https://webgate.ec.europa.eu/rasff-window/screen/notification/814459",
   "Notes": "[RASFF #2026.0012 verified from screenshot 2026-05-01: notified 2 JAN 2026 by France, last update 22 JAN 2026; France (n), Spain (d)(op)(ffup)(ffa), United Kingdom (o)(op)(ffa), INFOSAN (ffa); product type Food, product category Bivalve molluscs and products thereof; notification basis Border control - consignment released; CORRECTED date 2026-01-05 → 2026-01-02; CORRECTED origin Unknown → UK; SCOPE FLAG: biotoxins typically excluded by locked _pathogen_scope.py — kept matching prior precedent] [week-fix 2026-07-25: report_week W01->W02; Thursday-to-Thursday rule — week runs 2026-01-02 Fri -> 2026-01-08 Thu, labelled by ISO week of the closing Thursday]"
- },
- {
-  "Date": "2026-12-07",
-  "Source": "RASFF (EU)",
-  "Company": "Origin: Brazil | Notifying: Ireland",
-  "Brand": "—",
-  "Product": "Detection of Listeria monocytogenes in a batch of cooked whole roast chicken fillets",
-  "Pathogen": "Listeria monocytogenes",
-  "Reason": "Detection of Listeria monocytogenes in a batch of cooked whole roast chicken fillets; risk: potentially serious; category: poultry meat and poultry meat products",
-  "Class": "Information",
-  "Country": "Brazil",
-  "Region": "Latin America",
-  "Tier": 1,
-  "Outbreak": 0,
-  "URL": "https://webgate.ec.europa.eu/rasff-window/screen/notification/891740",
-  "Notes": "[RASFF #2026.10869; classification: information notification for attention; category: poultry meat and poultry meat products; notifId=891740] [reviewer-1 holds: verify-and-tag-only; reviewer 3 publishes] [promote 2026-12-09: status 'nan'->'pending' — passes every publish-gate rule]"
  }
 ]
