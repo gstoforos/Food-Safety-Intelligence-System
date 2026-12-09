@@ -701,7 +701,7 @@ def enrich_candidate(cand: dict, cfg: CountryConfig,
     if not authority_url:
         try:
             authority_url = resolve_authority_url_via_search(
-                cand.get("title", ""), cfg, verbose=verbose
+                cand.get("title", ""), cfg, verbose=verbose, body=body
             )
         except Exception as e:
             if verbose:

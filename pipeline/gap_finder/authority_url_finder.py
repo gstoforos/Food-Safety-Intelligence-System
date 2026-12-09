@@ -338,7 +338,8 @@ def _keywords(text: str) -> set[str]:
 
 
 def resolve_authority_url_via_search(news_title: str, cfg: CountryConfig,
-                                     verbose: bool = False) -> str:
+                                     verbose: bool = False,
+                                     body: str = "") -> str:
     """Find the authority's canonical recall URL from its recall-index page.
 
     Fetches cfg.authority_index_url (curl_cffi), parses item links, and
@@ -435,13 +436,32 @@ def resolve_authority_url_via_search(news_title: str, cfg: CountryConfig,
     def _stems(words: set[str]) -> set[str]:
         return {w[:5] for w in words if len(w) >= 4}
 
-    want_kw = _keywords(news_title)
+    # ── The article body, not only its headline (2026-12-08) ────────────
+    # The title alone failed in both directions on one recall. EFET 5433,
+    # WOWCHI MOCHI SALTED CARAMEL, 7 Dec 2026, was reported by three outlets:
+    #   Skai     "ΕΦΕΤ: Ανάκληση προϊόντος «WOWCHI MOCHI SALTED CARAMEL»"
+    #   ProtoThema "Ανακαλούνται παγωτά mochi ... μεταλλικού ξένου σώματος"
+    #   News247  "ΕΦΕΤ: Ανάκληση παρτίδων mochi λόγω μεταλλικού ξένου σώματος"
+    # and Kathimerini "Ανακαλείται παγωμένο επιδόρπιο λόγω ... μεταλλικού
+    # σώματος". The two mochi-only headlines share one stem with the item
+    # slug and were rejected as news-only; the Kathimerini headline shares
+    # one long word, "επιδόρπιο", with an OLDER item (5425, ARLA PROTEIN
+    # PUDDING, "epidorpion") and the single-strong-keyword rescue accepted
+    # that — a wrong recall. Every one of those articles names the product
+    # in its first paragraph. So when the body is available its opening is
+    # read too, and a match must then share at least TWO stems: the body
+    # supplies the second stem for a true match, and a lone generic noun no
+    # longer carries one. Without a body the original rule stands.
+    lead = (body or "")[:900]
+    want_kw = _keywords(news_title) | _keywords(lead)
     want = _stems(want_kw)
     if not want:
         return ""
     # Distinctive long keywords (>=6 chars, usually a brand/company/product)
     # — a single one of these overlapping is strong enough to accept.
     want_strong = {w[:5] for w in want_kw if len(w) >= 7}
+    if lead.strip():
+        want_strong = set()          # body read: two shared stems required
 
     best_url, best_score, best_strong = "", 0, False
     for u, atext in items:
