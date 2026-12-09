@@ -29,6 +29,10 @@ NETHERLANDS = CountryConfig(
     authority_short="NVWA",
     authority_full="Nederlandse Voedsel- en Warenautoriteit",
     authority_domain="nvwa.nl",
+    # 2026-12-09. Index for the Tier-2 resolver: the NVWA page of latest safety warnings, each linking /actueel/nieuws/<date>/veiligheidswaarschuwing-<product> (only the newest few; consumer products and food share it).
+    # Without one, every recall the news reported without hyperlinking the
+    # notice was rejected as "news-only" (see Germany, 2026-12-08).
+    authority_index_url="https://www.nvwa.nl/onderwerpen/veiligheidswaarschuwingen",
     authority_item_url_regex=r"(nieuws|waarschuwing|terugroep|onderwerpen)",
 
     rss_sources=[

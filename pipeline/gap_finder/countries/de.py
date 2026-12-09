@@ -29,6 +29,14 @@ GERMANY = CountryConfig(
     authority_short="BVL",
     authority_full="Bundesamt für Verbraucherschutz und Lebensmittelsicherheit",
     authority_domain="lebensmittelwarnung.de",
+    # 2026-12-08. The site root IS the newest-first list of Meldungen, each
+    # linked with the product as its anchor text ("Pfefferbeisser 50 und 250
+    # Gramm", "Natives Olivenöl extra Orto Mio"). Without an index the Tier-2
+    # resolver never ran for Germany, so every recall a news outlet reported
+    # without hyperlinking the Meldung was rejected as news-only: Woelke
+    # Pfefferbeisser (Listeria, 7 rows), Orto Mio olive oil (glass, 5 rows),
+    # Jeden Tag cheddar (metal, 4 rows) in the first week of December alone.
+    authority_index_url="https://www.lebensmittelwarnung.de/",
     # REWRITTEN 2026-09-24 against the 18 real BVL URLs in the register.
     #
     # It read r"(warnung|meldung|rueckruf|lebensmittel)" — a word match on

@@ -28,8 +28,38 @@ SPAIN = CountryConfig(
     authority_short="AESAN",
     authority_full="Agencia Española de Seguridad Alimentaria y Nutrición",
     authority_domain="aesan.gob.es",
-    # AESAN alert URLs: /alertas_alimentarias/2026_NN.htm
-    authority_item_url_regex=r"(alertas_alimentarias|aecosan)",
+    # REWRITTEN 2026-12-09 (morning fix pass), same defect as fi.py and at.py
+    # found in the same sweep. It read
+    #
+    #     r"(alertas_alimentarias|aecosan)"
+    #
+    # which is the LEGACY AECOSAN path. Every AESAN alert published today
+    # lives at the short modern path, with the alert number in it:
+    #
+    #     https://www.aesan.gob.es/alertas/2026_88
+    #     https://www.aesan.gob.es/en/alertas/2026_81     (English mirror)
+    #
+    # Neither spelling contains "alertas_alimentarias" or "aecosan", so the
+    # item regex refused the authority's own per-alert page and the gate
+    # archived the row as "no-authority-url … (news-only discovery)".
+    #
+    # MEASURED on 2026-12-09: ELEVEN of the 28 AESAN rows in Recalls carry a
+    # /alertas/<year>_<n> URL that the old regex rejects — the largest count
+    # of any country in the sweep. The newest is 2026_88 (25.11.2026).
+    #
+    # The alternative requires the numeric alert id, so no AESAN listing or
+    # section index can match it.
+    authority_item_url_regex=r"(alertas/\d{4}_\d+|alertas_alimentarias|aecosan)",
+    # The legacy AECOSAN LISTING is on the authority domain and still matches
+    # the "alertas_alimentarias" alternative above, so name it as the index:
+    # url_is_index() then refuses it before the item regex is consulted, the
+    # same guard at.py and gr.py already rely on. Without this the register's
+    # own alert listing passes as if it were a single alert — the defect
+    # it.py's 2026-09-26 note measured for the Ministero della Salute.
+    authority_index_url=(
+        "https://www.aesan.gob.es/AECOSAN/web/seguridad_alimentaria/"
+        "alertas_alimentarias/"
+    ),
 
     # ── News sources ────────────────────────────────────────────────────────
     # Focus on consumer-rights orgs (high recall density) + major dailies.

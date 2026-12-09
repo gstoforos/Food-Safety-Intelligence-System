@@ -22,7 +22,26 @@ AUSTRIA = CountryConfig(
     authority_short="AGES",
     authority_full="Agentur für Gesundheit und Ernährungssicherheit",
     authority_domain="ages.at",
-    authority_item_url_regex=r"produktwarnungen|produktrueckrufe|rueckruf",
+    # EXTENDED 2026-12-09 (morning fix pass), same defect as fi.py and es.py.
+    # The three German terms match ages.at's German tree only. AGES also
+    # publishes each product warning in English, at
+    #
+    #     /en/human/product-warnings-product-recalls_produkt/<slug>
+    #
+    # which contains none of them — hyphens and English words where the
+    # German path has "produktwarnungen-produktrueckrufe". So an AGES recall
+    # discovered on its English page was refused at the authority-URL gate.
+    # MEASURED: the Villafrut table-grape row of 29.10.2026, already in
+    # Recalls, carries exactly that URL and the old regex rejects it.
+    #
+    # The English alternative requires a slug after "_produkt/", so the
+    # English LISTING (/en/human/product-warnings-product-recalls, no
+    # "_produkt/" segment) still does not match — the German listing is
+    # refused by authority_index_url below, which has no English twin.
+    authority_item_url_regex=(
+        r"produktwarnungen|produktrueckrufe|rueckruf"
+        r"|product-warnings-product-recalls_produkt/[^/]+"
+    ),
     # AGES recall list (verified 2026-06): lists food product warnings/recalls
     # with per-item Details pages. Tier-2 fetches this and matches by keyword.
     authority_index_url="https://www.ages.at/mensch/produktwarnungen-produktrueckrufe",

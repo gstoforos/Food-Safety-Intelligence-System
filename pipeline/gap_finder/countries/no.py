@@ -26,6 +26,10 @@ NORWAY = CountryConfig(
     authority_short="Mattilsynet",
     authority_full="Mattilsynet (Norwegian Food Safety Authority)",
     authority_domain="mattilsynet.no",
+    # 2026-12-09. Index for the Tier-2 resolver: Mattilsynet's recall list — newest first, each linking /tilbakekallinger/<slug> titled with firm, product and hazard ("Strandamør kveil ... tilbakekalles på grunn av mugg").
+    # Without one, every recall the news reported without hyperlinking the
+    # notice was rejected as "news-only" (see Germany, 2026-12-08).
+    authority_index_url="https://www.mattilsynet.no/tilbakekallinger",
     authority_item_url_regex=r"(tilbakekall|tilbaketrekk|nyheter|press)",
 
     rss_sources=[

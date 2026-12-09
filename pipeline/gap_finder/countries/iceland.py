@@ -32,6 +32,11 @@ ICELAND = CountryConfig(
     authority_short="MAST",
     authority_full="Matvælastofnun (Icelandic Food and Veterinary Authority)",
     authority_domain="mast.is",
+    # 2026-12-09. Index for the Tier-2 resolver: MAST's news archive, newest
+    # first. Recalls are posted there as ordinary news items whose title names
+    # product and hazard ("Aðskotahlutur í orkustykki" — foreign body in an
+    # energy bar); non-recall news on the same page shares no product words.
+    authority_index_url="https://www.mast.is/is/um-mast/frettir/frettir",
     authority_item_url_regex=r"(innkall|frettir|tilkynn|matvaeli)",
 
     rss_sources=[

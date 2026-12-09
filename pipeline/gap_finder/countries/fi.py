@@ -31,7 +31,47 @@ FINLAND = CountryConfig(
     authority_short="Ruokavirasto",
     authority_full="Ruokavirasto (Finnish Food Authority)",
     authority_domain="ruokavirasto.fi",
-    authority_item_url_regex=r"(takaisinveto|varoitus|tiedote|uutiset)",
+    # 2026-12-09. Index for the Tier-2 resolver: Ruokavirasto's consumer recall list — newest first, each linking its own takaisinvedot-2023-/<slug>/ page titled with product and hazard ("Pakastetussa chilissä kadmiumylitys").
+    # Without one, every recall the news reported without hyperlinking the
+    # notice was rejected as "news-only" (see Germany, 2026-12-08).
+    authority_index_url="https://www.ruokavirasto.fi/henkiloasiakkaat/tietoa-elintarvikkeista/takaisinvedot/",
+    # REWRITTEN 2026-12-09 (morning fix pass) against the Ruokavirasto URLs
+    # already in the register. It read
+    #
+    #     r"(takaisinveto|varoitus|tiedote|uutiset)"
+    #
+    # and Ruokavirasto publishes every per-recall page under the PLURAL
+    # index segment "takaisinvedot-2023-":
+    #
+    #     /elintarvikkeet/ohjeita-kuluttajille/takaisinvedot-2023-/<slug>/
+    #
+    # "takaisinvedot" does not contain "takaisinveto" — Finnish inflects the
+    # stem, takaisinvedo-t against takaisinvet-o — so the item regex refused
+    # the authority's OWN recall page. Every such URL whose slug did not
+    # happen to repeat the singular word was rejected at the authority-URL
+    # gate as "no-authority-url: … (news-only discovery)" while the official
+    # Ruokavirasto URL sat in the row's own URL column.
+    #
+    # MEASURED on 2026-12-09: two rows in Weekly_Rejected, both with a
+    # ruokavirasto.fi/takaisinvedot-2023-/ URL on them —
+    #   * 03.12.2026 "Hyväksymätöntä uuselintarviketta ravintolisissä"
+    #     (THERA Nordic Oy, zinc carnosine, an unapproved novel food),
+    #     rejected 05.12 and never published anywhere;
+    #   * 25.11.2026 "K-Supermarket Tapiolan kalapihveissä nitriittisuolaa",
+    #     re-rejected 09.12 although the daily-global review had already
+    #     published the same recall from the same URL on 26.11 — which is
+    #     what tests/test_a_recall_is_not_both_published_and_rejected.py
+    #     reported this morning.
+    # Of the four Ruokavirasto rows in Recalls, only two are reachable by the
+    # old regex, and both only because their slug repeats "takaisinveto".
+    #
+    # The first alternative requires a SLUG after the index segment, so the
+    # bare listing .../takaisinvedot-2023-/ still does not match (fi has no
+    # authority_index_url, so url_is_index cannot refuse it for us).
+    authority_item_url_regex=(
+        r"(takaisinvedot[^/]*/[^/]+"
+        r"|takaisinveto|varoitus|tiedote|uutiset)"
+    ),
 
     rss_sources=[
         # Major Finnish news outlets

@@ -24,6 +24,10 @@ SWITZERLAND = CountryConfig(
     authority_short="BLV",
     authority_full="Bundesamt für Lebensmittelsicherheit und Veterinärwesen",
     authority_domain="blv.admin.ch",
+    # 2026-12-09. Index for the Tier-2 resolver: the BLV page of public warnings and recalls — newest first; each public warning links its own /de/newnsb/<id> page with the product and hazard as anchor text ("Öffentliche Warnung: Listerien in Rauchlachsprodukten, verkauft bei Manor").
+    # Without one, every recall the news reported without hyperlinking the
+    # notice was rejected as "news-only" (see Germany, 2026-12-08).
+    authority_index_url="https://www.blv.admin.ch/de/oeffentliche-warnungen-und-rueckrufe-lebensmittel",
     # REWRITTEN 2026-09-23 against the 14 real BLV URLs in the register.
     #
     # It read r"(warnung|rappel|richiamo|news|aktuell)" — a word match on
