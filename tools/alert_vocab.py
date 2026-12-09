@@ -401,6 +401,31 @@ PATHOGEN: dict[str, list[str]] = {
                                    "karnitin-l-tartrat",
                                    "carnitine-l-tartrate"],         # 1
 
+    # --- novel foods -----------------------------------------------------
+    # Added 2026-12-09 (morning fix pass), with the hazard itself.
+    #
+    # Ruokavirasto's notice of 03.12.2026, "Hyväksymätöntä uuselintarviketta
+    # ravintolisissä", recalls all batches of THERA Nordic Oy's Rezcue and
+    # Healia supplements for sinkkikarnosiini (zinc carnosine): an
+    # UNAPPROVED NOVEL FOOD under Regulation (EU) 2015/2283, which may not
+    # be placed on the market until EFSA has assessed it.
+    #
+    # Not an additive, so no word in the block above reaches it: a novel
+    # food is a food, or a food ingredient, with no history of consumption
+    # in the EU before 15 May 1997 — the regulator writes "novel food" and
+    # never "additive". The row published today carries Pathogen
+    # "Unapproved novel food (zinc carnosine)", and before this term it
+    # matched nothing a subscriber is offered, which is what
+    # test_every_row_matches_at_least_one_pathogen_term exists to catch.
+    #
+    # Two-word forms only, like every other entry in this half of the map:
+    # a bare "novel" is an ordinary adjective. "uuselintarvike" and its
+    # partitive/plural inflections are single Finnish compounds and carry
+    # their own context.
+    "Unapproved novel food": ["novel food", "novel-food",
+                              "uuselintarvike", "uuselintarviketta",
+                              "uuselintarvikkeita"],                # 1
+
     # --- physical / other -----------------------------------------------
     "Foreign material / physical hazard": ["foreign material", "foreign body",
                                            # 2026-10-29: FSANZ (AU) Bomberry
