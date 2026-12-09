@@ -1,0 +1,30 @@
+[
+  {
+    "Date": "2026-12-07",
+    "Source": "RappelConso (FR)",
+    "Company": "Metro",
+    "Brand": "Unbranded",
+    "Product": "Medium live cockles (coque moyenne pêche vivante), lot F6335116, use-by 09/12/2026",
+    "Pathogen": "Escherichia coli (generic)",
+    "Reason": "E. coli count above 230 per 100 g.",
+    "Class": "Voluntary",
+    "Country": "France",
+    "Outbreak": 0,
+    "URL": "https://rappel.conso.gouv.fr/fiche-rappel/24309/interne",
+    "Notes": "Added by the nightly operator 2026-12-09. Real shellfish recall absent from Recalls and Pending; held only in Weekly_Rejected stamped NO_REASON_RECORDED by the confirm agent. Read tonight on the fiche: ref. 2026-12-0081 v1, product 'COQUE MOYENNE PÊCHE VIVIANTE', distributor 'METRO', lot 'F6335116', DLC 09/12/2026, motif 'Dénombrement E. coli >230/100g', risque 'Escherichia coli', published 07/12/2026. No brand on the fiche ('/'). [original product: COQUE MOYENNE PÊCHE VIVIANTE] [original reason: Dénombrement E. coli >230/100g]"
+  },
+  {
+    "Date": "2026-12-04",
+    "Source": "RappelConso (FR)",
+    "Company": "E.Leclerc",
+    "Brand": "Unbranded",
+    "Product": "Beef meat and offal (skirt, hanger steak, tongue, flank, fillet) sold at the butcher counter; lots R4204437, 64500257, R4205174, R4205120, R4205118",
+    "Pathogen": "PFOA / PFAS",
+    "Reason": "Suspected contamination; the notice records the risk as other chemical contaminants, PFAS.",
+    "Class": "Voluntary",
+    "Country": "France",
+    "Outbreak": 0,
+    "URL": "https://rappel.conso.gouv.fr/fiche-rappel/24300/Interne",
+    "Notes": "Added by the nightly operator 2026-12-09. MISSING from all five sheets (searched by fiche number 24300). Read tonight on the fiche: ref. 2026-12-0073, 'Viandes et abats de bœuf ( hampes, onglets, langues, bavettes, filets) au rayon boucherie', 'sans marque', distributor 'Rayon boucherie E.Leclerc', lots 'R4204437; 64500257; R4205174; R4205120; R4205118', motif 'Suspicion de contaminants', risque 'Autres contaminants chimiques', 'Description complémentaire du risque: PFAS', sold since 07/11/2026, France entière, published 04/12/2026. No measured value is given and none is claimed. [original reason: Suspicion de contaminants]"
+  }
+]

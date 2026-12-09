@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "agent": "nightly-operator",
+  "generated_utc": "20261209T201500Z",
+  "proposals": [
+    {
+      "action": "promote",
+      "target": {
+        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/raw-shrooms-recalls-rest-blend-gummies-due-possible-health-risk"
+      },
+      "agent": "nightly-operator",
+      "confidence": 0.9,
+      "changes": {
+        "Date": "2026-12-03",
+        "Company": "Raw Shrooms",
+        "Brand": "Raw Shrooms",
+        "Product": "Rest Blend Gummies (all bottles matching the packaging description)",
+        "Pathogen": "Amanita muscaria toxin (muscimol)",
+        "Reason": "Product contains Amanita muscaria, which FDA has not authorized for use in conventional food; consumption may cause poisoning (muscimol, ibotenic acid, muscarine). No illnesses reported.",
+        "Notes": "FDA press release; company announcement and FDA publish date December 03, 2026. Distributed through wholesale accounts in 2023; FDA identified the product at a retailer in Oregon in 2026."
+      },
+      "reason": "Nightly operator 2026-12-09 (re-read tonight; replays unmerged PR #69): Date and hazard read on the FDA notice; earlier rejection was only for empty Date/Pathogen, now filled. Same hazard label as the published RappelConso 24302 muscimol row.",
+      "evidence": [
+        {
+          "kind": "regulator_page",
+          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/raw-shrooms-recalls-rest-blend-gummies-due-possible-health-risk",
+          "quote": "because they contain Amanita muscaria",
+          "retrieved_utc": "2026-12-09T20:15:00Z"
+        }
+      ]
+    },
+    {
+      "action": "promote",
+      "target": {
+        "url": "https://rappel.conso.gouv.fr/fiche-rappel/24239/interne"
+      },
+      "agent": "nightly-operator",
+      "confidence": 0.8,
+      "changes": {
+        "Date": "2026-12-03",
+        "Product": "Wagyu beef preparations stored at ambient temperature: wagyu and vegetable casserole, wagyu bolognese sauce, wagyu citrus rillettes, wagyu and cep terrine (Marmites de Wagyu et Légumes / Wagyu sauce bolognaise / Rillettes de Wagyu agrumes / Terrines de Wagyu Cèpes); all lots, use-by 01/06/2023 to 30/06/2029",
+        "Pathogen": "Unspecified microbiological contamination",
+        "Reason": "The producer was contacted by the veterinary services about a food-safety risk on its products; the notice records the risk as other biological contaminants and names no agent.",
+        "Notes": "Sold at Le Kiosque Christophe Hay, Blois and Orléans. RappelConso fiche ref. 2026-12-0013, version 2."
+      },
+      "reason": "Nightly operator 2026-12-09 (re-read tonight; replays unmerged PR #69): fiche read at source; earlier rejection was only for an empty Pathogen. The fiche names no agent, so the register's existing 'unspecified' label is used rather than a guessed organism.",
+      "evidence": [
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24239/interne",
+          "quote": "Autres contaminants biologiques",
+          "retrieved_utc": "2026-12-09T20:15:00Z"
+        }
+      ]
+    },
+    {
+      "action": "promote",
+      "target": {
+        "url": "https://rappel.conso.gouv.fr/fiche-rappel/24309/interne"
+      },
+      "agent": "nightly-operator",
+      "confidence": 0.95,
+      "changes": {},
+      "reason": "Nightly operator 2026-12-09: fiche re-read tonight; real E. coli shellfish recall that the confirm agent archived with NO_REASON_RECORDED. Re-queued through add_manual_row with English fields.",
+      "evidence": [
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24309/interne",
+          "quote": "Dénombrement E. coli >230/100g",
+          "retrieved_utc": "2026-12-09T20:15:00Z"
+        }
+      ]
+    },
+    {
+      "action": "promote",
+      "target": {
+        "url": "https://rappel.conso.gouv.fr/fiche-rappel/24300/Interne"
+      },
+      "agent": "nightly-operator",
+      "confidence": 0.9,
+      "changes": {},
+      "reason": "Nightly operator 2026-12-09: fiche read tonight; E.Leclerc butcher-counter beef and offal, PFAS, missing from all five sheets. Queued through add_manual_row.",
+      "evidence": [
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24300/Interne",
+          "quote": "Description complémentaire du risque: PFAS",
+          "retrieved_utc": "2026-12-09T20:15:00Z"
+        }
+      ]
+    }
+  ]
+}
