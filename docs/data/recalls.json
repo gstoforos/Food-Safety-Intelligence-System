@@ -18,6 +18,22 @@
  {
   "Date": "2026-12-09",
   "Source": "RappelConso (FR)",
+  "Company": "E.Leclerc Océane",
+  "Brand": "Unbranded",
+  "Product": "ballotine belle époque / de dinde",
+  "Pathogen": "Listeria monocytogenes",
+  "Reason": "Présence Listeria monocytogenes",
+  "Class": "Voluntary",
+  "Country": "France",
+  "Region": "Europe",
+  "Tier": 1,
+  "Outbreak": 0,
+  "URL": "https://rappel.conso.gouv.fr/fiche-rappel/24321/interne",
+  "Notes": "e.leclerc océane [needs cleanup: Reason not in English] [needs cleanup: Product not in English] [url-guard 2026-12-10: reviewer 1 tried to reject this row as 'No official recall page found for the given product and hazard'; refused — the official URL is on the row. Left in Pending for a later run.] [offline-enrich 2026-12-10: Pathogen '' -> 'Listeria monocytogenes', read from this row's own hazard text; no fetch, no model] [promote 2026-12-10: status 'pending_enrichment'->'pending' — passes every publish-gate rule] [tier-guard: Listeria monocytogenes is always Tier 1; forced from Tier 3]"
+ },
+ {
+  "Date": "2026-12-09",
+  "Source": "RappelConso (FR)",
   "Company": "Le Batistou",
   "Brand": "Le Batistou",
   "Product": "ministou à la fourme d'ambert",
@@ -29,7 +45,7 @@
   "Tier": 1,
   "Outbreak": 0,
   "URL": "https://rappel.conso.gouv.fr/fiche-rappel/24319/interne",
-  "Notes": "système u- netto / intermarché - auchan - monoprix - leclerc - boucherie andre - delhaize - dantesse [needs cleanup: Product not in English] [reviewer-1 holds: verify-and-tag-only; reviewer 3 publishes]"
+  "Notes": "système u- netto / intermarché - auchan - monoprix - leclerc - boucherie andre - delhaize - dantesse [needs cleanup: Product not in English] [reviewer-1 holds: verify-and-tag-only; reviewer 3 publishes] [promote 2026-12-10: status 'nan'->'pending' — passes every publish-gate rule]"
  },
  {
   "Date": "2026-12-09",
@@ -45,7 +61,7 @@
   "Tier": 1,
   "Outbreak": 0,
   "URL": "https://rappel.conso.gouv.fr/fiche-rappel/24326/interne",
-  "Notes": "gms et crémiers [needs cleanup: Product not in English] [reviewer-1 holds: verify-and-tag-only; reviewer 3 publishes]"
+  "Notes": "gms et crémiers [needs cleanup: Product not in English] [reviewer-1 holds: verify-and-tag-only; reviewer 3 publishes] [promote 2026-12-10: status 'nan'->'pending' — passes every publish-gate rule]"
  },
  {
   "Date": "2026-12-09",
@@ -61,7 +77,7 @@
   "Tier": 1,
   "Outbreak": 0,
   "URL": "https://rappel.conso.gouv.fr/fiche-rappel/24324/interne",
-  "Notes": "auchan - carrefour - intermarché - leclerc [needs cleanup: Reason not in English] [reviewer-1 holds: verify-and-tag-only; reviewer 3 publishes]"
+  "Notes": "auchan - carrefour - intermarché - leclerc [needs cleanup: Reason not in English] [reviewer-1 holds: verify-and-tag-only; reviewer 3 publishes] [promote 2026-12-10: status 'nan'->'pending' — passes every publish-gate rule]"
  },
  {
   "Date": "2026-12-09",
@@ -77,7 +93,7 @@
   "Tier": 1,
   "Outbreak": 0,
   "URL": "https://rappel.conso.gouv.fr/fiche-rappel/24265/interne",
-  "Notes": "uniquement l'hypermarché auchan olivet [needs cleanup: Reason not in English] [needs cleanup: Product not in English] [reviewer-1 holds: verify-and-tag-only; reviewer 3 publishes]"
+  "Notes": "uniquement l'hypermarché auchan olivet [needs cleanup: Reason not in English] [needs cleanup: Product not in English] [reviewer-1 holds: verify-and-tag-only; reviewer 3 publishes] [promote 2026-12-10: status 'nan'->'pending' — passes every publish-gate rule]"
  },
  {
   "Date": "2026-12-08",
