@@ -1,0 +1,682 @@
+{
+  "schema": 1,
+  "agent": "outbreak-intel",
+  "generated_utc": "20261210T074944Z",
+  "proposals": [
+    {
+      "action": "link_event",
+      "target": {
+        "url": "https://www.cdc.gov/salmonella/outbreaks/shell-eggs-07-26/index.html"
+      },
+      "changes": {
+        "candidate_event": "https://www.foodsafetynews.com/2026/12/supplement-testing-finds-no-salmonella-after-outbreak"
+      },
+      "reason": "Candidate relation to the reported outbreak, on retrieval only: pathogen genus salmonella; country named in the article; serotype salmonella enteritidis. NOT an assertion that this row belongs to that outbreak — the curator requires regulator evidence before any link is written.",
+      "evidence": [
+        {
+          "kind": "news_article",
+          "url": "https://www.foodsafetynews.com/2026/12/supplement-testing-finds-no-salmonella-after-outbreak",
+          "quote": "Testing of products from a category involved in a UK Salmonella outbreak in 2025 has found most brands were free from contamination.",
+          "retrieved_utc": "2026-12-10T07:45:50+00:00"
+        },
+        {
+          "kind": "corpus_row",
+          "url": "https://www.cdc.gov/salmonella/outbreaks/shell-eggs-07-26/index.html",
+          "quote": "2026-09-03 CDC Shell eggs — white and brown cage-free (more than 1.5 million dozen recalled)",
+          "retrieved_utc": "2026-12-10T07:45:50+00:00"
+        }
+      ],
+      "confidence": 0.75,
+      "agent": "outbreak-intel",
+      "proposal_id": "10424667e3af2586"
+    },
+    {
+      "action": "link_event",
+      "target": {
+        "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/876501"
+      },
+      "changes": {
+        "candidate_event": "https://www.foodsafetynews.com/2026/12/supplement-testing-finds-no-salmonella-after-outbreak"
+      },
+      "reason": "Candidate relation to the reported outbreak, on retrieval only: pathogen genus salmonella; country named in the article; serotype salmonella enteritidis. NOT an assertion that this row belongs to that outbreak — the curator requires regulator evidence before any link is written.",
+      "evidence": [
+        {
+          "kind": "news_article",
+          "url": "https://www.foodsafetynews.com/2026/12/supplement-testing-finds-no-salmonella-after-outbreak",
+          "quote": "Testing of products from a category involved in a UK Salmonella outbreak in 2025 has found most brands were free from contamination.",
+          "retrieved_utc": "2026-12-10T07:45:50+00:00"
+        },
+        {
+          "kind": "corpus_row",
+          "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/876501",
+          "quote": "2026-09-30 RASFF (EU) Salmonella Enteritidis in fresh turkey meat from Poland",
+          "retrieved_utc": "2026-12-10T07:45:50+00:00"
+        }
+      ],
+      "confidence": 0.75,
+      "agent": "outbreak-intel",
+      "proposal_id": "57fc0f85c4fd9a97"
+    },
+    {
+      "action": "link_event",
+      "target": {
+        "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/877497"
+      },
+      "changes": {
+        "candidate_event": "https://www.foodsafetynews.com/2026/12/supplement-testing-finds-no-salmonella-after-outbreak"
+      },
+      "reason": "Candidate relation to the reported outbreak, on retrieval only: pathogen genus salmonella; country named in the article; serotype salmonella enteritidis. NOT an assertion that this row belongs to that outbreak — the curator requires regulator evidence before any link is written.",
+      "evidence": [
+        {
+          "kind": "news_article",
+          "url": "https://www.foodsafetynews.com/2026/12/supplement-testing-finds-no-salmonella-after-outbreak",
+          "quote": "Testing of products from a category involved in a UK Salmonella outbreak in 2025 has found most brands were free from contamination.",
+          "retrieved_utc": "2026-12-10T07:45:50+00:00"
+        },
+        {
+          "kind": "corpus_row",
+          "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/877497",
+          "quote": "2026-10-08 RASFF (EU) Salmonella enteritidis in eggs from Spain",
+          "retrieved_utc": "2026-12-10T07:45:50+00:00"
+        }
+      ],
+      "confidence": 0.75,
+      "agent": "outbreak-intel",
+      "proposal_id": "14e8da8389388e2e"
+    },
+    {
+      "action": "link_event",
+      "target": {
+        "url": "https://www.aesan.gob.es/actualidad/actualidad-noticias/Informaci-n-sobre-la-sospecha-de-casos-de-salmonelosis-asociados-a-huevos"
+      },
+      "changes": {
+        "candidate_event": "https://www.foodsafetynews.com/2026/12/supplement-testing-finds-no-salmonella-after-outbreak"
+      },
+      "reason": "Candidate relation to the reported outbreak, on retrieval only: pathogen genus salmonella; country named in the article; serotype salmonella enteritidis. NOT an assertion that this row belongs to that outbreak — the curator requires regulator evidence before any link is written.",
+      "evidence": [
+        {
+          "kind": "news_article",
+          "url": "https://www.foodsafetynews.com/2026/12/supplement-testing-finds-no-salmonella-after-outbreak",
+          "quote": "Testing of products from a category involved in a UK Salmonella outbreak in 2025 has found most brands were free from contamination.",
+          "retrieved_utc": "2026-12-10T07:45:50+00:00"
+        },
+        {
+          "kind": "corpus_row",
+          "url": "https://www.aesan.gob.es/actualidad/actualidad-noticias/Informaci-n-sobre-la-sospecha-de-casos-de-salmonelosis-asociados-a-huevos",
+          "quote": "2026-10-16 AESAN (ES) Eggs from several lots of one hen farm in Aragon (affected sheds); distributed in Spain, F",
+          "retrieved_utc": "2026-12-10T07:45:50+00:00"
+        }
+      ],
+      "confidence": 0.75,
+      "agent": "outbreak-intel",
+      "proposal_id": "11b59126baaa48b3"
+    },
+    {
+      "action": "link_event",
+      "target": {
+        "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/885125"
+      },
+      "changes": {
+        "candidate_event": "https://www.foodsafetynews.com/2026/12/supplement-testing-finds-no-salmonella-after-outbreak"
+      },
+      "reason": "Candidate relation to the reported outbreak, on retrieval only: pathogen genus salmonella; country named in the article; serotype salmonella enteritidis. NOT an assertion that this row belongs to that outbreak — the curator requires regulator evidence before any link is written.",
+      "evidence": [
+        {
+          "kind": "news_article",
+          "url": "https://www.foodsafetynews.com/2026/12/supplement-testing-finds-no-salmonella-after-outbreak",
+          "quote": "Testing of products from a category involved in a UK Salmonella outbreak in 2025 has found most brands were free from contamination.",
+          "retrieved_utc": "2026-12-10T07:45:50+00:00"
+        },
+        {
+          "kind": "corpus_row",
+          "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/885125",
+          "quote": "2026-11-16 RASFF (EU) Eggs from Germany potentially positive for Salmonella Enteritidis",
+          "retrieved_utc": "2026-12-10T07:45:50+00:00"
+        }
+      ],
+      "confidence": 0.75,
+      "agent": "outbreak-intel",
+      "proposal_id": "4d0255bdc719f6c9"
+    },
+    {
+      "action": "link_event",
+      "target": {
+        "url": "https://www.aesan.gob.es/alertas/2026_87"
+      },
+      "changes": {
+        "candidate_event": "https://www.foodsafetynews.com/2026/12/supplement-testing-finds-no-salmonella-after-outbreak"
+      },
+      "reason": "Candidate relation to the reported outbreak, on retrieval only: pathogen genus salmonella; country named in the article; serotype salmonella enteritidis. NOT an assertion that this row belongs to that outbreak — the curator requires regulator evidence before any link is written.",
+      "evidence": [
+        {
+          "kind": "news_article",
+          "url": "https://www.foodsafetynews.com/2026/12/supplement-testing-finds-no-salmonella-after-outbreak",
+          "quote": "Testing of products from a category involved in a UK Salmonella outbreak in 2025 has found most brands were free from contamination.",
+          "retrieved_utc": "2026-12-10T07:45:50+00:00"
+        },
+        {
+          "kind": "corpus_row",
+          "url": "https://www.aesan.gob.es/alertas/2026_87",
+          "quote": "2026-11-20 AESAN (ES) Fresh eggs from free-range hens",
+          "retrieved_utc": "2026-12-10T07:45:50+00:00"
+        }
+      ],
+      "confidence": 0.75,
+      "agent": "outbreak-intel",
+      "proposal_id": "21a66c5dee18f48b"
+    },
+    {
+      "action": "link_event",
+      "target": {
+        "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/879680"
+      },
+      "changes": {
+        "candidate_event": "https://www.foodsafetynews.com/2026/12/supplement-testing-finds-no-salmonella-after-outbreak"
+      },
+      "reason": "Candidate relation to the reported outbreak, on retrieval only: pathogen genus salmonella; country named in the article; food terms supplement. NOT an assertion that this row belongs to that outbreak — the curator requires regulator evidence before any link is written.",
+      "evidence": [
+        {
+          "kind": "news_article",
+          "url": "https://www.foodsafetynews.com/2026/12/supplement-testing-finds-no-salmonella-after-outbreak",
+          "quote": "Testing of products from a category involved in a UK Salmonella outbreak in 2025 has found most brands were free from contamination.",
+          "retrieved_utc": "2026-12-10T07:45:50+00:00"
+        },
+        {
+          "kind": "corpus_row",
+          "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/879680",
+          "quote": "2026-10-15 RASFF (EU) Salmonella spp. in food supplement from Germany",
+          "retrieved_utc": "2026-12-10T07:45:50+00:00"
+        }
+      ],
+      "confidence": 0.75,
+      "agent": "outbreak-intel",
+      "proposal_id": "c0dc74f508ca9556"
+    },
+    {
+      "action": "link_event",
+      "target": {
+        "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/865552"
+      },
+      "changes": {
+        "candidate_event": "https://www.foodsafetynews.com/2026/12/supplement-testing-finds-no-salmonella-after-outbreak"
+      },
+      "reason": "Candidate relation to the reported outbreak, on retrieval only: pathogen genus salmonella; serotype salmonella enteritidis. NOT an assertion that this row belongs to that outbreak — the curator requires regulator evidence before any link is written.",
+      "evidence": [
+        {
+          "kind": "news_article",
+          "url": "https://www.foodsafetynews.com/2026/12/supplement-testing-finds-no-salmonella-after-outbreak",
+          "quote": "Testing of products from a category involved in a UK Salmonella outbreak in 2025 has found most brands were free from contamination.",
+          "retrieved_utc": "2026-12-10T07:45:50+00:00"
+        },
+        {
+          "kind": "corpus_row",
+          "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/865552",
+          "quote": "2026-08-12 RASFF (EU) Salmonella Enteritidis in eggs from Belgium",
+          "retrieved_utc": "2026-12-10T07:45:50+00:00"
+        }
+      ],
+      "confidence": 0.75,
+      "agent": "outbreak-intel",
+      "proposal_id": "f6a60165eda1feec"
+    },
+    {
+      "action": "link_event",
+      "target": {
+        "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/865997"
+      },
+      "changes": {
+        "candidate_event": "https://www.foodsafetynews.com/2026/12/supplement-testing-finds-no-salmonella-after-outbreak"
+      },
+      "reason": "Candidate relation to the reported outbreak, on retrieval only: pathogen genus salmonella; serotype salmonella enteritidis. NOT an assertion that this row belongs to that outbreak — the curator requires regulator evidence before any link is written.",
+      "evidence": [
+        {
+          "kind": "news_article",
+          "url": "https://www.foodsafetynews.com/2026/12/supplement-testing-finds-no-salmonella-after-outbreak",
+          "quote": "Testing of products from a category involved in a UK Salmonella outbreak in 2025 has found most brands were free from contamination.",
+          "retrieved_utc": "2026-12-10T07:45:50+00:00"
+        },
+        {
+          "kind": "corpus_row",
+          "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/865997",
+          "quote": "2026-08-13 RASFF (EU) Salmonella Enteritidis detected (5 out of 5 samples) in boneless, skinless chicken thighs.",
+          "retrieved_utc": "2026-12-10T07:45:50+00:00"
+        }
+      ],
+      "confidence": 0.75,
+      "agent": "outbreak-intel",
+      "proposal_id": "77d8a1dc067890bc"
+    },
+    {
+      "action": "link_event",
+      "target": {
+        "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/865359"
+      },
+      "changes": {
+        "candidate_event": "https://www.foodsafetynews.com/2026/12/supplement-testing-finds-no-salmonella-after-outbreak"
+      },
+      "reason": "Candidate relation to the reported outbreak, on retrieval only: pathogen genus salmonella; serotype salmonella enteritidis. NOT an assertion that this row belongs to that outbreak — the curator requires regulator evidence before any link is written.",
+      "evidence": [
+        {
+          "kind": "news_article",
+          "url": "https://www.foodsafetynews.com/2026/12/supplement-testing-finds-no-salmonella-after-outbreak",
+          "quote": "Testing of products from a category involved in a UK Salmonella outbreak in 2025 has found most brands were free from contamination.",
+          "retrieved_utc": "2026-12-10T07:45:50+00:00"
+        },
+        {
+          "kind": "corpus_row",
+          "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/865359",
+          "quote": "2026-08-14 RASFF (EU) Salmonella enteritidis in gallina busto/Salmonella Enteritidis in frozen whole hens",
+          "retrieved_utc": "2026-12-10T07:45:50+00:00"
+        }
+      ],
+      "confidence": 0.75,
+      "agent": "outbreak-intel",
+      "proposal_id": "dde6d81c23497539"
+    },
+    {
+      "action": "link_event",
+      "target": {
+        "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/865136"
+      },
+      "changes": {
+        "candidate_event": "https://www.foodsafetynews.com/2026/12/supplement-testing-finds-no-salmonella-after-outbreak"
+      },
+      "reason": "Candidate relation to the reported outbreak, on retrieval only: pathogen genus salmonella; serotype salmonella enteritidis. NOT an assertion that this row belongs to that outbreak — the curator requires regulator evidence before any link is written.",
+      "evidence": [
+        {
+          "kind": "news_article",
+          "url": "https://www.foodsafetynews.com/2026/12/supplement-testing-finds-no-salmonella-after-outbreak",
+          "quote": "Testing of products from a category involved in a UK Salmonella outbreak in 2025 has found most brands were free from contamination.",
+          "retrieved_utc": "2026-12-10T07:45:50+00:00"
+        },
+        {
+          "kind": "corpus_row",
+          "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/865136",
+          "quote": "2026-08-18 RASFF (EU) Stwierdzenie obecności Salmonella Enteritidis w filecie  z piersi kurczaka,  pochodzącego ",
+          "retrieved_utc": "2026-12-10T07:45:50+00:00"
+        }
+      ],
+      "confidence": 0.75,
+      "agent": "outbreak-intel",
+      "proposal_id": "d41f315e930483d7"
+    },
+    {
+      "action": "link_event",
+      "target": {
+        "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/867387"
+      },
+      "changes": {
+        "candidate_event": "https://www.foodsafetynews.com/2026/12/supplement-testing-finds-no-salmonella-after-outbreak"
+      },
+      "reason": "Candidate relation to the reported outbreak, on retrieval only: pathogen genus salmonella; serotype salmonella enteritidis. NOT an assertion that this row belongs to that outbreak — the curator requires regulator evidence before any link is written.",
+      "evidence": [
+        {
+          "kind": "news_article",
+          "url": "https://www.foodsafetynews.com/2026/12/supplement-testing-finds-no-salmonella-after-outbreak",
+          "quote": "Testing of products from a category involved in a UK Salmonella outbreak in 2025 has found most brands were free from contamination.",
+          "retrieved_utc": "2026-12-10T07:45:50+00:00"
+        },
+        {
+          "kind": "corpus_row",
+          "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/867387",
+          "quote": "2026-08-20 RASFF (EU) Salmonella Enteritidis in eggs",
+          "retrieved_utc": "2026-12-10T07:45:50+00:00"
+        }
+      ],
+      "confidence": 0.75,
+      "agent": "outbreak-intel",
+      "proposal_id": "401cb4aed19a8ef8"
+    },
+    {
+      "action": "link_event",
+      "target": {
+        "url": "https://rappel.conso.gouv.fr/fiche-rappel/23359/Interne"
+      },
+      "changes": {
+        "candidate_event": "https://www.foodsafetynews.com/2026/12/supplement-testing-finds-no-salmonella-after-outbreak"
+      },
+      "reason": "Candidate relation to the reported outbreak, on retrieval only: pathogen genus salmonella; serotype salmonella enteritidis. NOT an assertion that this row belongs to that outbreak — the curator requires regulator evidence before any link is written.",
+      "evidence": [
+        {
+          "kind": "news_article",
+          "url": "https://www.foodsafetynews.com/2026/12/supplement-testing-finds-no-salmonella-after-outbreak",
+          "quote": "Testing of products from a category involved in a UK Salmonella outbreak in 2025 has found most brands were free from contamination.",
+          "retrieved_utc": "2026-12-10T07:45:50+00:00"
+        },
+        {
+          "kind": "corpus_row",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/23359/Interne",
+          "quote": "2026-08-28 RappelConso (FR) Pumpkin seeds",
+          "retrieved_utc": "2026-12-10T07:45:50+00:00"
+        }
+      ],
+      "confidence": 0.75,
+      "agent": "outbreak-intel",
+      "proposal_id": "ef975d840a105f5c"
+    },
+    {
+      "action": "link_event",
+      "target": {
+        "url": "https://rappel.conso.gouv.fr/fiche-rappel/23360/Interne"
+      },
+      "changes": {
+        "candidate_event": "https://www.foodsafetynews.com/2026/12/supplement-testing-finds-no-salmonella-after-outbreak"
+      },
+      "reason": "Candidate relation to the reported outbreak, on retrieval only: pathogen genus salmonella; serotype salmonella enteritidis. NOT an assertion that this row belongs to that outbreak — the curator requires regulator evidence before any link is written.",
+      "evidence": [
+        {
+          "kind": "news_article",
+          "url": "https://www.foodsafetynews.com/2026/12/supplement-testing-finds-no-salmonella-after-outbreak",
+          "quote": "Testing of products from a category involved in a UK Salmonella outbreak in 2025 has found most brands were free from contamination.",
+          "retrieved_utc": "2026-12-10T07:45:50+00:00"
+        },
+        {
+          "kind": "corpus_row",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/23360/Interne",
+          "quote": "2026-08-28 RappelConso (FR) Mixes containing pumpkin seeds; mélange sportif; mélange babylone; mélange spécial salade ",
+          "retrieved_utc": "2026-12-10T07:45:50+00:00"
+        }
+      ],
+      "confidence": 0.75,
+      "agent": "outbreak-intel",
+      "proposal_id": "a917adeb503327e8"
+    },
+    {
+      "action": "link_event",
+      "target": {
+        "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/869642"
+      },
+      "changes": {
+        "candidate_event": "https://www.foodsafetynews.com/2026/12/supplement-testing-finds-no-salmonella-after-outbreak"
+      },
+      "reason": "Candidate relation to the reported outbreak, on retrieval only: pathogen genus salmonella; serotype salmonella enteritidis. NOT an assertion that this row belongs to that outbreak — the curator requires regulator evidence before any link is written.",
+      "evidence": [
+        {
+          "kind": "news_article",
+          "url": "https://www.foodsafetynews.com/2026/12/supplement-testing-finds-no-salmonella-after-outbreak",
+          "quote": "Testing of products from a category involved in a UK Salmonella outbreak in 2025 has found most brands were free from contamination.",
+          "retrieved_utc": "2026-12-10T07:45:50+00:00"
+        },
+        {
+          "kind": "corpus_row",
+          "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/869642",
+          "quote": "2026-08-28 RASFF (EU) Salmonella enteritidis and infantis in chicken meat originating in Romania",
+          "retrieved_utc": "2026-12-10T07:45:50+00:00"
+        }
+      ],
+      "confidence": 0.75,
+      "agent": "outbreak-intel",
+      "proposal_id": "d0744ee68a8f1b9f"
+    },
+    {
+      "action": "link_event",
+      "target": {
+        "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/870022"
+      },
+      "changes": {
+        "candidate_event": "https://www.foodsafetynews.com/2026/12/supplement-testing-finds-no-salmonella-after-outbreak"
+      },
+      "reason": "Candidate relation to the reported outbreak, on retrieval only: pathogen genus salmonella; serotype salmonella enteritidis. NOT an assertion that this row belongs to that outbreak — the curator requires regulator evidence before any link is written.",
+      "evidence": [
+        {
+          "kind": "news_article",
+          "url": "https://www.foodsafetynews.com/2026/12/supplement-testing-finds-no-salmonella-after-outbreak",
+          "quote": "Testing of products from a category involved in a UK Salmonella outbreak in 2025 has found most brands were free from contamination.",
+          "retrieved_utc": "2026-12-10T07:45:50+00:00"
+        },
+        {
+          "kind": "corpus_row",
+          "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/870022",
+          "quote": "2026-09-01 RASFF (EU) Presence of Salmonella enteritidis in pumpkin seeds from France",
+          "retrieved_utc": "2026-12-10T07:45:50+00:00"
+        }
+      ],
+      "confidence": 0.75,
+      "agent": "outbreak-intel",
+      "proposal_id": "78d9bf94d020aa56"
+    },
+    {
+      "action": "link_event",
+      "target": {
+        "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/872669"
+      },
+      "changes": {
+        "candidate_event": "https://www.foodsafetynews.com/2026/12/supplement-testing-finds-no-salmonella-after-outbreak"
+      },
+      "reason": "Candidate relation to the reported outbreak, on retrieval only: pathogen genus salmonella; serotype salmonella enteritidis. NOT an assertion that this row belongs to that outbreak — the curator requires regulator evidence before any link is written.",
+      "evidence": [
+        {
+          "kind": "news_article",
+          "url": "https://www.foodsafetynews.com/2026/12/supplement-testing-finds-no-salmonella-after-outbreak",
+          "quote": "Testing of products from a category involved in a UK Salmonella outbreak in 2025 has found most brands were free from contamination.",
+          "retrieved_utc": "2026-12-10T07:45:50+00:00"
+        },
+        {
+          "kind": "corpus_row",
+          "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/872669",
+          "quote": "2026-09-14 RASFF (EU) Salmonella Enteritidis in frozen duck from Poland",
+          "retrieved_utc": "2026-12-10T07:45:50+00:00"
+        }
+      ],
+      "confidence": 0.75,
+      "agent": "outbreak-intel",
+      "proposal_id": "ded6584bc21a3084"
+    },
+    {
+      "action": "link_event",
+      "target": {
+        "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/872569"
+      },
+      "changes": {
+        "candidate_event": "https://www.foodsafetynews.com/2026/12/supplement-testing-finds-no-salmonella-after-outbreak"
+      },
+      "reason": "Candidate relation to the reported outbreak, on retrieval only: pathogen genus salmonella; serotype salmonella enteritidis. NOT an assertion that this row belongs to that outbreak — the curator requires regulator evidence before any link is written.",
+      "evidence": [
+        {
+          "kind": "news_article",
+          "url": "https://www.foodsafetynews.com/2026/12/supplement-testing-finds-no-salmonella-after-outbreak",
+          "quote": "Testing of products from a category involved in a UK Salmonella outbreak in 2025 has found most brands were free from contamination.",
+          "retrieved_utc": "2026-12-10T07:45:50+00:00"
+        },
+        {
+          "kind": "corpus_row",
+          "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/872569",
+          "quote": "2026-09-15 RASFF (EU) riscontro salmonella typhimurium, enteritidis  e salmonella spp in carne di pollame origin",
+          "retrieved_utc": "2026-12-10T07:45:50+00:00"
+        }
+      ],
+      "confidence": 0.75,
+      "agent": "outbreak-intel",
+      "proposal_id": "ceb37b12c558cf5b"
+    },
+    {
+      "action": "link_event",
+      "target": {
+        "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/875990"
+      },
+      "changes": {
+        "candidate_event": "https://www.foodsafetynews.com/2026/12/supplement-testing-finds-no-salmonella-after-outbreak"
+      },
+      "reason": "Candidate relation to the reported outbreak, on retrieval only: pathogen genus salmonella; serotype salmonella enteritidis. NOT an assertion that this row belongs to that outbreak — the curator requires regulator evidence before any link is written.",
+      "evidence": [
+        {
+          "kind": "news_article",
+          "url": "https://www.foodsafetynews.com/2026/12/supplement-testing-finds-no-salmonella-after-outbreak",
+          "quote": "Testing of products from a category involved in a UK Salmonella outbreak in 2025 has found most brands were free from contamination.",
+          "retrieved_utc": "2026-12-10T07:45:50+00:00"
+        },
+        {
+          "kind": "corpus_row",
+          "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/875990",
+          "quote": "2026-09-28 RASFF (EU) Salmonella Enteritidis and Salmonella Infantis in frozen chicken thighs",
+          "retrieved_utc": "2026-12-10T07:45:50+00:00"
+        }
+      ],
+      "confidence": 0.75,
+      "agent": "outbreak-intel",
+      "proposal_id": "5c5995398b0222cd"
+    },
+    {
+      "action": "link_event",
+      "target": {
+        "url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-fafa-03-2026"
+      },
+      "changes": {
+        "candidate_event": "https://www.foodsafetynews.com/2026/12/supplement-testing-finds-no-salmonella-after-outbreak"
+      },
+      "reason": "Candidate relation to the reported outbreak, on retrieval only: pathogen genus salmonella; serotype salmonella enteritidis. NOT an assertion that this row belongs to that outbreak — the curator requires regulator evidence before any link is written.",
+      "evidence": [
+        {
+          "kind": "news_article",
+          "url": "https://www.foodsafetynews.com/2026/12/supplement-testing-finds-no-salmonella-after-outbreak",
+          "quote": "Testing of products from a category involved in a UK Salmonella outbreak in 2025 has found most brands were free from contamination.",
+          "retrieved_utc": "2026-12-10T07:45:50+00:00"
+        },
+        {
+          "kind": "corpus_row",
+          "url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-fafa-03-2026",
+          "quote": "2026-10-10 FSA (UK) Raw shell-on eggs from Ukraine (Yasensvit Ltd, Kyiv), product code 3UA1012066",
+          "retrieved_utc": "2026-12-10T07:45:50+00:00"
+        }
+      ],
+      "confidence": 0.75,
+      "agent": "outbreak-intel",
+      "proposal_id": "7ff1eb6a66efb0e9"
+    },
+    {
+      "action": "link_event",
+      "target": {
+        "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/879047"
+      },
+      "changes": {
+        "candidate_event": "https://www.foodsafetynews.com/2026/12/supplement-testing-finds-no-salmonella-after-outbreak"
+      },
+      "reason": "Candidate relation to the reported outbreak, on retrieval only: pathogen genus salmonella; serotype salmonella enteritidis. NOT an assertion that this row belongs to that outbreak — the curator requires regulator evidence before any link is written.",
+      "evidence": [
+        {
+          "kind": "news_article",
+          "url": "https://www.foodsafetynews.com/2026/12/supplement-testing-finds-no-salmonella-after-outbreak",
+          "quote": "Testing of products from a category involved in a UK Salmonella outbreak in 2025 has found most brands were free from contamination.",
+          "retrieved_utc": "2026-12-10T07:45:50+00:00"
+        },
+        {
+          "kind": "corpus_row",
+          "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/879047",
+          "quote": "2026-10-12 RASFF (EU) Salmonella Enteritidis in frozen chicken gyros from Greece",
+          "retrieved_utc": "2026-12-10T07:45:50+00:00"
+        }
+      ],
+      "confidence": 0.75,
+      "agent": "outbreak-intel",
+      "proposal_id": "7473d108ea03c3fa"
+    },
+    {
+      "action": "link_event",
+      "target": {
+        "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/879407"
+      },
+      "changes": {
+        "candidate_event": "https://www.foodsafetynews.com/2026/12/supplement-testing-finds-no-salmonella-after-outbreak"
+      },
+      "reason": "Candidate relation to the reported outbreak, on retrieval only: pathogen genus salmonella; serotype salmonella enteritidis. NOT an assertion that this row belongs to that outbreak — the curator requires regulator evidence before any link is written.",
+      "evidence": [
+        {
+          "kind": "news_article",
+          "url": "https://www.foodsafetynews.com/2026/12/supplement-testing-finds-no-salmonella-after-outbreak",
+          "quote": "Testing of products from a category involved in a UK Salmonella outbreak in 2025 has found most brands were free from contamination.",
+          "retrieved_utc": "2026-12-10T07:45:50+00:00"
+        },
+        {
+          "kind": "corpus_row",
+          "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/879407",
+          "quote": "2026-10-13 RASFF (EU) Suspicion of salmonella Enteritidis in eggs",
+          "retrieved_utc": "2026-12-10T07:45:50+00:00"
+        }
+      ],
+      "confidence": 0.75,
+      "agent": "outbreak-intel",
+      "proposal_id": "c8b93fb7b0c14b1e"
+    },
+    {
+      "action": "link_event",
+      "target": {
+        "url": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/MODELLO%20DI%20RICHIAMO_LATTERIA%20CHIURO_UOVA_1793288078.pdf"
+      },
+      "changes": {
+        "candidate_event": "https://www.foodsafetynews.com/2026/12/supplement-testing-finds-no-salmonella-after-outbreak"
+      },
+      "reason": "Candidate relation to the reported outbreak, on retrieval only: pathogen genus salmonella; serotype salmonella enteritidis. NOT an assertion that this row belongs to that outbreak — the curator requires regulator evidence before any link is written.",
+      "evidence": [
+        {
+          "kind": "news_article",
+          "url": "https://www.foodsafetynews.com/2026/12/supplement-testing-finds-no-salmonella-after-outbreak",
+          "quote": "Testing of products from a category involved in a UK Salmonella outbreak in 2025 has found most brands were free from contamination.",
+          "retrieved_utc": "2026-12-10T07:45:50+00:00"
+        },
+        {
+          "kind": "corpus_row",
+          "url": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/MODELLO%20DI%20RICHIAMO_LATTERIA%20CHIURO_UOVA_1793288078.pdf",
+          "quote": "2026-10-30 Ministero della Salute (IT) Eggs",
+          "retrieved_utc": "2026-12-10T07:45:50+00:00"
+        }
+      ],
+      "confidence": 0.75,
+      "agent": "outbreak-intel",
+      "proposal_id": "b1e21a45a8a2f5b3"
+    },
+    {
+      "action": "link_event",
+      "target": {
+        "url": "https://rappel.conso.gouv.fr/fiche-rappel/24040/interne"
+      },
+      "changes": {
+        "candidate_event": "https://www.foodsafetynews.com/2026/12/supplement-testing-finds-no-salmonella-after-outbreak"
+      },
+      "reason": "Candidate relation to the reported outbreak, on retrieval only: pathogen genus salmonella; serotype salmonella enteritidis. NOT an assertion that this row belongs to that outbreak — the curator requires regulator evidence before any link is written.",
+      "evidence": [
+        {
+          "kind": "news_article",
+          "url": "https://www.foodsafetynews.com/2026/12/supplement-testing-finds-no-salmonella-after-outbreak",
+          "quote": "Testing of products from a category involved in a UK Salmonella outbreak in 2025 has found most brands were free from contamination.",
+          "retrieved_utc": "2026-12-10T07:45:50+00:00"
+        },
+        {
+          "kind": "corpus_row",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24040/interne",
+          "quote": "2026-11-06 RappelConso (FR) Label Rouge eggs in boxes of 6 and 12, and free-range eggs sold loose in trays of 30",
+          "retrieved_utc": "2026-12-10T07:45:50+00:00"
+        }
+      ],
+      "confidence": 0.75,
+      "agent": "outbreak-intel",
+      "proposal_id": "5d75a2ff47a36a44"
+    },
+    {
+      "action": "link_event",
+      "target": {
+        "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/887343"
+      },
+      "changes": {
+        "candidate_event": "https://www.foodsafetynews.com/2026/12/supplement-testing-finds-no-salmonella-after-outbreak"
+      },
+      "reason": "Candidate relation to the reported outbreak, on retrieval only: pathogen genus salmonella; serotype salmonella enteritidis. NOT an assertion that this row belongs to that outbreak — the curator requires regulator evidence before any link is written.",
+      "evidence": [
+        {
+          "kind": "news_article",
+          "url": "https://www.foodsafetynews.com/2026/12/supplement-testing-finds-no-salmonella-after-outbreak",
+          "quote": "Testing of products from a category involved in a UK Salmonella outbreak in 2025 has found most brands were free from contamination.",
+          "retrieved_utc": "2026-12-10T07:45:50+00:00"
+        },
+        {
+          "kind": "corpus_row",
+          "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/887343",
+          "quote": "2026-11-17 RASFF (EU) Salmonella Enteritidis in chicken from Poland, via the Netherlands",
+          "retrieved_utc": "2026-12-10T07:45:50+00:00"
+        }
+      ],
+      "confidence": 0.75,
+      "agent": "outbreak-intel",
+      "proposal_id": "175186baeaed52be"
+    }
+  ]
+}
