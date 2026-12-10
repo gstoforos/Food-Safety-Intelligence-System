@@ -136,3 +136,22 @@ def test_more_countries_resolve_a_news_headline_to_the_notice(module, name, inde
     cfg = _cfg(module, name)
     assert cfg.authority_index_url, module
     assert want in _resolve(title, cfg, index), (module, title)
+
+
+# ── 2026-12-10: Denmark, whose recall list is only readable as RSS ──────────
+DK_RSS = """<?xml version="1.0"?><rss><channel>
+<item><title>Tilbagekald: Risiko for biller i grødris</title>
+<link>https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/dec/biller-i-groedris</link>
+<pubDate>Wed, 09 Dec 2026 10:52:06 GMT</pubDate></item>
+<item><title>Tilbagekald - Risiko for mykotoksiner i frikadellemix</title>
+<link>https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/dec/tilbagekald-risiko-for-mykotoksiner-i-frikadellemix</link>
+<pubDate>Tue, 01 Dec 2026 10:12:45 GMT</pubDate></item>
+</channel></rss>"""
+
+
+def test_denmark_reads_its_rss_index_and_finds_the_pama_notice():
+    import pipeline.gap_finder.countries.dk as m
+    dk = next(v for v in vars(m).values() if type(v).__name__ == "CountryConfig")
+    assert "DynamicRss" in dk.authority_index_url
+    got = _resolve("Tilbagekalder grødris: Der kan være biller i Pama grødris", dk, DK_RSS)
+    assert got.endswith("/2026/dec/biller-i-groedris")
