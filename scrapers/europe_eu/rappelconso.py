@@ -182,10 +182,30 @@ def _is_no_brand(s: str) -> bool:
 _DE_OR_DELIDED = r"(?:de\s+|d['\u2019]\s*)"
 _PAR_OR_PARELIDED = r"(?:par\s+|p['\u2019]\s*)"
 
+# Audit 2026-12-10. RappelConso writes the hazard with a DEFINITE ARTICLE
+# as often as without one — "présence de la Salmonella spp.", "présence du
+# Listeria" — and the capture group starts after the elision helper above,
+# so the article was carried into the English output ("Presence of la
+# Salmonella spp."). Optional, and ordered longest-first so "de la" is
+# consumed whole rather than leaving "la" behind.
+_ART_OPT = (r"(?:de\s+la\s+|de\s+l['\u2019]\s*|de\s+)?"
+            r"(?:la\s+|le\s+|les\s+|l['\u2019]\s*|du\s+|des\s+)?")
+
 _REASON_FR_TEMPLATES: Tuple[Tuple[str, str], ...] = (
     # Order matters: more specific patterns ("présence possible de",
     # "présence éventuelle de", "présence avérée de") must come BEFORE
     # the generic "présence de" — first match wins.
+    # AUDIT 2026-12-10 — fiche 24265 (Auchan le Poissonnier, moules de
+    # bouchot, published 09/12/2026) states its motif as "Suite à la
+    # présence de la Salmonella spp. (agent responsable de la
+    # salmonellose)". Every pattern in this table is anchored at ^, and
+    # none of them knew the "Suite à la ..." lead-in, so the whole motif
+    # reached Recalls in French and failed
+    # tests/test_reason_is_not_wholly_foreign.py. First in the table
+    # because it is the most specific head.
+    (r"(?i)^\s*suite\s+[àa]\s+la\s+pr[ée]sence\s+(?!of\s)"
+     + _ART_OPT + r"(.+?)\s*\.?\s*$",
+        r"Following the presence of \1"),
     (r"(?i)^\s*pr[ée]sence\s+possible\s+" + _DE_OR_DELIDED + r"(.+?)\s*\.?\s*$",
         r"Possible presence of \1"),
     (r"(?i)^\s*pr[ée]sence\s+[ée]ventuelle\s+" + _DE_OR_DELIDED + r"(.+?)\s*\.?\s*$",
@@ -194,7 +214,19 @@ _REASON_FR_TEMPLATES: Tuple[Tuple[str, str], ...] = (
         r"Confirmed presence of \1"),
     (r"(?i)^\s*risque\s+de\s+pr[ée]sence\s+" + _DE_OR_DELIDED + r"(.+?)\s*\.?\s*$",
         r"Risk of \1 presence"),
-    (r"(?i)^\s*pr[ée]sence\s+" + _DE_OR_DELIDED + r"(.+?)\s*\.?\s*$",
+    # AUDIT 2026-12-10: `de`/`d'` is OPTIONAL after présence, exactly as it
+    # already is after détection/découverte below. RappelConso fiche 24321
+    # (E.Leclerc Océane, Tier 1 Listeria) states its motif as the bare
+    # "Présence Listeria monocytogenes" — no "de" — so this pattern never
+    # matched and the row published in French. Same shape, same fix, three
+    # months after the détection half of it was found.
+    #
+    # The `(?!of\s)` guard is what makes the optional `de` safe: "(?i)
+    # pr[ée]sence" also matches the ENGLISH "Presence", so without it an
+    # already-translated motif would re-match and emit "Presence of of
+    # Listeria monocytogenes". The lookahead makes this pattern idempotent
+    # on its own output — the same reasoning written up for détection.
+    (r"(?i)^\s*pr[ée]sence\s+(?!of\s)" + _ART_OPT + r"(.+?)\s*\.?\s*$",
         r"Presence of \1"),
     (r"(?i)^\s*contamination\s+possible\s+" + _PAR_OR_PARELIDED + r"(.+?)\s*\.?\s*$",
         r"Possible contamination with \1"),
@@ -236,6 +268,22 @@ _REASON_FR_TEMPLATES: Tuple[Tuple[str, str], ...] = (
     (r"(?i)^\s*r[ée]sultats?\s+d['’]\s*autocontr[ôo]les?\s+"
      r"non\s*-?\s*conformes?\s*\.?\s*$",
         "Non-conforming own-check results"),
+    # AUDIT 2026-12-10 — PATHOGEN-FIRST MOTIF. Fiche 24324 (Cochonnailles
+    # du Haut Bois, choucroute garnie, published 09/12/2026) states
+    # "Listeria monocytogenes détectée - < 10 ufc / g": the organism leads
+    # and the verb follows it. Every other entry in this table is anchored
+    # on a French head word, so none could reach it.
+    #
+    # LAST IN THE TABLE, deliberately. Its head is `(.+?)` — a wildcard —
+    # and first match wins, so any head-anchored wording above must get
+    # its turn before this one does.
+    #
+    # Only the FRENCH participle: "d[ée]tect[ée]e?s?\b" cannot match the
+    # English "detected" (after "detecte" the next character is "d", so
+    # the \b fails), which keeps the rule idempotent on its own output.
+    # Pinned in tests/test_morning_fix_2026_12_10.py.
+    (r"(?i)^\s*(.+?)\s+d[ée]tect[ée]es?\b\s*(.*?)\s*\.?\s*$",
+        r"\1 detected \2"),
 )
 
 # Bare pathogen names that the French data leaves lower-case and/or in
@@ -293,6 +341,26 @@ _REASON_FR_TAIL_PHRASES: Tuple[Tuple[str, str], ...] = (
         " during an own-check"),
     (r"(?i)\s+par\s+le\s+fabricant\b", " by the manufacturer"),
     (r"(?i)\s+par\s+le\s+fournisseur\b", " by the supplier"),
+    # AUDIT 2026-12-10. Two tails that survived head translation on the
+    # fiches of 09/12/2026. Both are fixed DGCCRF wording naming no lot,
+    # firm or measured value, so rewriting them invents nothing.
+    #
+    # The disease gloss RappelConso appends to the organism — "(agent
+    # responsable de la salmonellose)" on fiche 24265. Written out per
+    # disease rather than as a wildcard, so an unknown disease name is
+    # left in French and shows up in the next language test rather than
+    # being silently half-translated.
+    (r"(?i)\(\s*agents?\s+responsables?\s+de\s+la\s+salmonellose\s*\)",
+        "(the agent responsible for salmonellosis)"),
+    (r"(?i)\(\s*agents?\s+responsables?\s+de\s+la\s+list[ée]riose\s*\)",
+        "(the agent responsible for listeriosis)"),
+    (r"(?i)\(\s*agents?\s+responsables?\s+de\s+la\s+botulisme\s*\)",
+        "(the agent responsible for botulism)"),
+    # "ufc" is the French abbreviation for colony-forming units and it
+    # reaches Reason inside a measured result ("< 10 ufc / g", fiche
+    # 24324). A unit symbol, not a translation judgement.
+    (r"(?i)\bufc\s*/\s*(g|ml|l)\b", r"CFU/\1"),
+    (r"(?i)\bufc\b", "CFU"),
 )
 
 
