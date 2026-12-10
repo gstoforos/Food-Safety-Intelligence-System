@@ -52,7 +52,13 @@ HUNGARY = CountryConfig(
     # /hirek/termekvisszahivas-<slug>. The /hirek/ index itself is excluded
     # because the alternation requires the "termekvisszahivas-" slug prefix.
     authority_domains_extra=["nkfh.gov.hu"],
-    authority_item_url_regex=r"^(?:https?://[^/]+)?/(?:-/|hirek/termekvisszahivas-)",
+    # 2026-12-10: NÉBIH's per-recall pages are now /l/termekvisszahivas/<id>
+    # (e.g. /l/termekvisszahivas/2883761991, Bialetti coffee, ochratoxin A,
+    # 9 Dec). The regex knew only the older /-/<slug> form, so the resolver
+    # refused every current notice — three recalls of 9 December alone. The
+    # index /termekvisszahivas stays excluded: the alternative requires the
+    # "/l/" prefix and a numeric id.
+    authority_item_url_regex=r"^(?:https?://[^/]+)?/(?:-/|hirek/termekvisszahivas-|l/termekvisszahivas/\d+)",
     authority_index_url="https://portal.nebih.gov.hu/termekvisszahivas",
 
     rss_sources=[

@@ -28,6 +28,11 @@ DENMARK = CountryConfig(
     authority_short="Fødevarestyrelsen",
     authority_full="Fødevarestyrelsen (Danish Veterinary and Food Administration)",
     authority_domain="foedevarestyrelsen.dk",
+    # 2026-12-10. Index for the Tier-2 resolver: the RSS feed behind the
+    # "Tilbagekaldte produkter" list (the HTML list is rendered by JavaScript
+    # and carries no item links). Each <item> holds the notice title — product
+    # and hazard ("Tilbagekald: Risiko for biller i grødris") — and its link.
+    authority_index_url="https://foedevarestyrelsen.dk/handlers/DynamicRss.ashx?id=8c2cdc12-6a58-43d1-8b4e-97aa96dedd0c",
     authority_item_url_regex=r"(tilbagekald|advarsel|nyheder|press)",
 
     rss_sources=[
