@@ -337,6 +337,29 @@ def _keywords(text: str) -> set[str]:
     return out
 
 
+_RSS_ITEM_RE = re.compile(r"<item\b.*?</item>", re.S | re.I)
+_RSS_TITLE_RE = re.compile(r"<title>\s*(?:<!\[CDATA\[)?(.*?)(?:\]\]>)?\s*</title>", re.S | re.I)
+_RSS_LINK_RE = re.compile(r"<link>\s*(?:<!\[CDATA\[)?(.*?)(?:\]\]>)?\s*</link>", re.S | re.I)
+
+
+def _rss_items(text: str) -> list[tuple[str, str]]:
+    """(link, title) pairs from an RSS feed used as an authority index.
+
+    2026-12-10. Fødevarestyrelsen renders its recall list with JavaScript —
+    the HTML page carries no item links — but publishes the same list as an
+    RSS feed whose <item>s hold <title> and <link>. The Pama grødris recall
+    (beetles, 9 Dec) was rejected as news-only because Denmark had no index
+    the resolver could read. An RSS index is read the same way as an HTML
+    one: the title is the anchor text.
+    """
+    out: list[tuple[str, str]] = []
+    for item in _RSS_ITEM_RE.findall(text or ""):
+        lm, tm = _RSS_LINK_RE.search(item), _RSS_TITLE_RE.search(item)
+        if lm:
+            out.append((lm.group(1).strip(), (tm.group(1).strip() if tm else "")))
+    return out
+
+
 def resolve_authority_url_via_search(news_title: str, cfg: CountryConfig,
                                      verbose: bool = False,
                                      body: str = "") -> str:
@@ -398,7 +421,7 @@ def resolve_authority_url_via_search(news_title: str, cfg: CountryConfig,
     # not a hardcoded www. prefix — some hosts (e.g. oalert.pl) serve without
     # www and "www." + host fails to fetch, breaking the follow-through.
     base_url = _resolved or index_url
-    for href, atext in _all_links_with_text(html):
+    for href, atext in list(_all_links_with_text(html)) + _rss_items(html):
         u = href
         if u.startswith("//"):
             u = "https:" + u
