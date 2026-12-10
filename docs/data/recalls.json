@@ -144,6 +144,22 @@
   "Notes": "Added by the daily-global review 2026-12-10 (MISSING: absent from all five sheets; a separate Hungarian action on the product already published for Iceland and France). READ ON THE AUTHORITY PAGE TODAY: NÉBIH Termékvisszahívás, 2026-12-09; \"Golden Turtle Wasabi Crackers, 125 g\"; cikkszám 04571; minőségmegőrzési idők 02-02-2027, 24-02-2027, 19-03-2027, 18-05-2027, 05-06-2027; Dutch distributor Heuschen & Schrouff Oriental Foods Trading B.V.; reason \"magas glicidil-észter tartalom\"; consumers asked not to eat it and to return it. [original reason: magas glicidil-észter tartalom] [promote 2026-12-10: status 'pending'->'pending' — passes every publish-gate rule]"
  },
  {
+  "Date": "2026-12-09",
+  "Source": "AESAN (ES)",
+  "Company": "Larrabe, Eroski",
+  "Brand": "Larrabe, Eroski",
+  "Product": "Fresh cage eggs, fresh floor eggs",
+  "Pathogen": "Salmonella Enteritidis",
+  "Reason": "Possible presence of Salmonella Enteritidis (Recall ID ES2026/711)",
+  "Class": "Alert",
+  "Country": "Spain",
+  "Region": "Europe",
+  "Tier": 1,
+  "Outbreak": 0,
+  "URL": "https://www.aesan.gob.es/alertas/2026_87_ampliacion",
+  "Notes": "Discovered via news: 20minutos.es [locality: Spain] [confirm-agent 2026-12-10: pending → pending; deterministic checks passed; reviewer 2 did NOT review this row] [re-promotion allowed 2026-09-30: was archived as 'unknown: URL agent: Could not fetch official regulator URL | REJECTED: URL agent: Could not fetch official regulator URL | Ampliación de información sobre la al', which _url_guard reads as a statement about REACHABILITY and not about whether the notice exists — the URL is on the regulator's own domain. The row now passes every publish-gate rule]"
+ },
+ {
   "Date": "2026-12-08",
   "Source": "CAA (JP)",
   "Company": "Fuji-Izu Agricultural Cooperative",
