@@ -256,6 +256,22 @@
   "Notes": "[RASFF #2026.10960; classification: information notification for follow-up; category: meat and meat products (other than poultry); notifId=892024] [promote 2026-12-10: status 'pending'->'pending' — passes every publish-gate rule]"
  },
  {
+  "Date": "2026-12-09",
+  "Source": "BVL (DE)",
+  "Company": "Firma Lebkuchen-Schmidt GmbH & Co. KG",
+  "Brand": "Lebkuchen-Schmidt",
+  "Product": "Fine Chocolate Lebkuchen, Fine Chocolate Lebkuchen Bruch",
+  "Pathogen": "Plastic part",
+  "Reason": "Possible presence of a small blue plastic part from a dough scraper in the product",
+  "Class": "Recall",
+  "Country": "Germany",
+  "Region": "Europe",
+  "Tier": 3,
+  "Outbreak": 0,
+  "URL": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/12_Dezember/261209_04_BY_Lebkuchen/261209_04_BY_Lebkuchen.html",
+  "Notes": "Discovered via news: produktwarnung.eu [reason-cleanup: the extractor's own empty-identifier template text was stripped from Reason — it names no identifier and would have been published verbatim. Same class of defect as the 'Recall ID 842632' prompt example named in publish-gate rule 2] [re-promotion allowed 2026-09-27: was archived as 'gap_finder/de/rules.py: llm-extraction-failed: Llama timeout or circuit-open; title-only fallback could not produce clean fields. Not a content verdict — re-ext'; that defect is repaired and the row now passes every publish-gate rule] [reviewer-1 holds: verify-and-tag-only; reviewer 3 publishes] [re-promotion allowed 2026-09-27: was archived as 'gap_finder/de/rules.py: llm-extraction-failed: Llama timeout or circuit-open; title-only fallback could not produce clean fields. Not a content verdict — re-ext'; that defect is repaired and the row now passes every publish-gate rule]"
+ },
+ {
   "Date": "2026-12-08",
   "Source": "CAA (JP)",
   "Company": "Fuji-Izu Agricultural Cooperative",
