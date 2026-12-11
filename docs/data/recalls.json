@@ -16,6 +16,38 @@
   "Notes": "source_id=CAA-00000036271 [via official-feed collector] [needs cleanup: Product not in English] [needs cleanup: Company/Brand not in English] [url-guard 2026-12-10: reviewer 1 tried to reject this row as 'No official regulator URL found for this recall'; refused — the official URL is on the row. Left in Pending for a later run.] [confirm-agent 2026-12-10: pending_gap → pending; deterministic checks passed; reviewer 2 did NOT review this row]"
  },
  {
+  "Date": "2026-12-10",
+  "Source": "FDA",
+  "Company": "Nuwati Herbals",
+  "Brand": "Nuwati Herbals",
+  "Product": "Toxaway Teas Net Wt. 6oz (170g) Toxaway Teas Net Wt. 3oz (85g)",
+  "Pathogen": "Salmonella",
+  "Reason": "Potential to be contaminated with Salmonella",
+  "Class": "Recall",
+  "Country": "United States",
+  "Region": "North America",
+  "Tier": 1,
+  "Outbreak": 0,
+  "URL": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/nuwati-herbals-recalls-toxaway-tea-because-possible-health-risk",
+  "Notes": "FDA listing HTML (Layer 1) [reviewer-1 holds: verify-and-tag-only; reviewer 3 publishes]"
+ },
+ {
+  "Date": "2026-12-10",
+  "Source": "FDA",
+  "Company": "Iyasa Holistics, LLC.",
+  "Brand": "Iyasa Holistics",
+  "Product": "Organic Neem Leaf Powder",
+  "Pathogen": "Salmonella",
+  "Reason": "Potential to be contaminated with Salmonella",
+  "Class": "Recall",
+  "Country": "United States",
+  "Region": "North America",
+  "Tier": 1,
+  "Outbreak": 0,
+  "URL": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/iyasa-holistics-llc-recalls-8-oz-organic-neem-leaf-powder-lot-no-25247-due-possible-salmonella",
+  "Notes": "FDA listing HTML (Layer 1) [reviewer-1 holds: verify-and-tag-only; reviewer 3 publishes]"
+ },
+ {
   "Date": "2026-12-09",
   "Source": "CAA (JP)",
   "Company": "Ibuki Welfare Association",
