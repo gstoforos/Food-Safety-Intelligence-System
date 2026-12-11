@@ -1,6 +1,6 @@
 {
   "week_end": "2026-12-13",
-  "generated_utc": "2026-12-11T14:26:54+00:00",
+  "generated_utc": "2026-12-11T21:04:46+00:00",
   "row_count": 458,
   "tier1_count": 15,
   "outbreak_count": 2,
@@ -3332,8 +3332,8 @@
       "LastChecked": "",
       "Week_Added": "2026-12-13",
       "RejectedBy": "gap_finder/de/rules.py",
-      "RejectionReason": "llm-extraction-failed: Llama timeout or circuit-open; title-only fallback could not produce clean fields. Not a content verdict — re-extract when the box is up.",
-      "Reviewed": "N"
+      "RejectionReason": "[SUPERSEDED 2026-12-11 — this archive row records NO reason for refusing the recall (its Notes say only where it was discovered), and the same URL is PUBLISHED in Recalls. Silence is not a verdict: the Recalls copy is what the register says. Kept as the audit trail of the original refusal.] llm-extraction-failed: Llama timeout or circuit-open; title-only fallback could not produce clean fields. Not a content verdict — re-extract when the box is up.",
+      "Reviewed": "SUPERSEDED"
     },
     {
       "Date": "2026-12-09",
@@ -5333,8 +5333,8 @@
       "LastChecked": "",
       "Week_Added": "2026-12-13",
       "RejectedBy": "gap_finder/dk/rules.py",
-      "RejectionReason": "unknown: No matching hazard category — defer to manual review.",
-      "Reviewed": "N"
+      "RejectionReason": "[SUPERSEDED 2026-12-11 — this archive row records NO reason for refusing the recall (its Notes say only where it was discovered), and the same URL is PUBLISHED in Recalls. Silence is not a verdict: the Recalls copy is what the register says. Kept as the audit trail of the original refusal.] unknown: No matching hazard category — defer to manual review.",
+      "Reviewed": "SUPERSEDED"
     },
     {
       "Date": "2026-12-08",
@@ -7610,8 +7610,8 @@
       "LastChecked": "",
       "Week_Added": "2026-12-13",
       "RejectedBy": "gap_finder/de/rules.py",
-      "RejectionReason": "llm-extraction-failed: Llama timeout or circuit-open; title-only fallback could not produce clean fields. Not a content verdict — re-extract when the box is up.",
-      "Reviewed": "N"
+      "RejectionReason": "[SUPERSEDED 2026-12-11 — this archive row records NO reason for refusing the recall (its Notes say only where it was discovered), and the same URL is PUBLISHED in Recalls. Silence is not a verdict: the Recalls copy is what the register says. Kept as the audit trail of the original refusal.] llm-extraction-failed: Llama timeout or circuit-open; title-only fallback could not produce clean fields. Not a content verdict — re-extract when the box is up.",
+      "Reviewed": "SUPERSEDED"
     },
     {
       "Date": "2026-12-05",
@@ -8185,8 +8185,8 @@
       "LastChecked": "",
       "Week_Added": "2026-12-13",
       "RejectedBy": "gap_finder/de/rules.py",
-      "RejectionReason": "llm-extraction-failed: Llama timeout or circuit-open; title-only fallback could not produce clean fields. Not a content verdict — re-extract when the box is up.",
-      "Reviewed": "N"
+      "RejectionReason": "[SUPERSEDED 2026-12-11 — this archive row records NO reason for refusing the recall (its Notes say only where it was discovered), and the same URL is PUBLISHED in Recalls. Silence is not a verdict: the Recalls copy is what the register says. Kept as the audit trail of the original refusal.] llm-extraction-failed: Llama timeout or circuit-open; title-only fallback could not produce clean fields. Not a content verdict — re-extract when the box is up.",
+      "Reviewed": "SUPERSEDED"
     },
     {
       "Date": "2026-12-04",
@@ -8898,8 +8898,8 @@
       "LastChecked": "",
       "Week_Added": "2026-12-13",
       "RejectedBy": "gap_finder/de/rules.py",
-      "RejectionReason": "llm-extraction-failed: Llama timeout or circuit-open; title-only fallback could not produce clean fields. Not a content verdict — re-extract when the box is up.",
-      "Reviewed": "N"
+      "RejectionReason": "[SUPERSEDED 2026-12-11 — this archive row records NO reason for refusing the recall (its Notes say only where it was discovered), and the same URL is PUBLISHED in Recalls. Silence is not a verdict: the Recalls copy is what the register says. Kept as the audit trail of the original refusal.] llm-extraction-failed: Llama timeout or circuit-open; title-only fallback could not produce clean fields. Not a content verdict — re-extract when the box is up.",
+      "Reviewed": "SUPERSEDED"
     },
     {
       "Date": "2026-12-02",
@@ -9266,8 +9266,8 @@
       "LastChecked": "",
       "Week_Added": "2026-12-13",
       "RejectedBy": "gap_finder/de/rules.py",
-      "RejectionReason": "llm-extraction-failed: Llama timeout or circuit-open; title-only fallback could not produce clean fields. Not a content verdict — re-extract when the box is up.",
-      "Reviewed": "N"
+      "RejectionReason": "[SUPERSEDED 2026-12-11 — this archive row records NO reason for refusing the recall (its Notes say only where it was discovered), and the same URL is PUBLISHED in Recalls. Silence is not a verdict: the Recalls copy is what the register says. Kept as the audit trail of the original refusal.] llm-extraction-failed: Llama timeout or circuit-open; title-only fallback could not produce clean fields. Not a content verdict — re-extract when the box is up.",
+      "Reviewed": "SUPERSEDED"
     },
     {
       "Date": "2026-12-02",
