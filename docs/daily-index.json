@@ -1,16 +1,28 @@
 {
   "entries": [
     {
-      "date": "2026-12-09",
-      "url": "daily/2026-12-09.html",
-      "total": 6,
-      "tier1": 5,
+      "date": "2026-12-10",
+      "url": "daily/2026-12-10.html",
+      "total": 3,
+      "tier1": 2,
       "outbreak": 0,
       "by_region": {
         "Asia": 1,
-        "Europe": 5
+        "North America": 2
       },
-      "generated": "2026-12-10T08:12:49Z"
+      "generated": "2026-12-11T08:12:59Z"
+    },
+    {
+      "date": "2026-12-09",
+      "url": "daily/2026-12-09.html",
+      "total": 13,
+      "tier1": 8,
+      "outbreak": 0,
+      "by_region": {
+        "Asia": 1,
+        "Europe": 12
+      },
+      "generated": "2026-12-11T08:13:02Z"
     },
     {
       "date": "2026-12-08",
@@ -22,7 +34,7 @@
         "Asia": 2,
         "Europe": 3
       },
-      "generated": "2026-12-10T08:12:51Z"
+      "generated": "2026-12-11T08:13:04Z"
     },
     {
       "date": "2026-12-07",
@@ -36,7 +48,7 @@
         "Latin America": 1,
         "Unknown": 1
       },
-      "generated": "2026-12-10T08:12:53Z"
+      "generated": "2026-12-11T08:13:07Z"
     },
     {
       "date": "2026-12-06",
@@ -45,7 +57,7 @@
       "tier1": 0,
       "outbreak": 0,
       "by_region": {},
-      "generated": "2026-12-10T08:12:55Z"
+      "generated": "2026-12-11T08:13:09Z"
     },
     {
       "date": "2026-12-05",
@@ -56,7 +68,7 @@
       "by_region": {
         "North America": 1
       },
-      "generated": "2026-12-10T08:12:58Z"
+      "generated": "2026-12-11T08:13:12Z"
     },
     {
       "date": "2026-12-04",
@@ -69,20 +81,7 @@
         "Asia": 3,
         "North America": 2
       },
-      "generated": "2026-12-10T08:12:59Z"
-    },
-    {
-      "date": "2026-12-03",
-      "url": "daily/2026-12-03.html",
-      "total": 16,
-      "tier1": 10,
-      "outbreak": 0,
-      "by_region": {
-        "Europe": 12,
-        "Asia": 3,
-        "North America": 1
-      },
-      "generated": "2026-12-10T08:13:02Z"
+      "generated": "2026-12-11T08:13:14Z"
     }
   ]
 }
