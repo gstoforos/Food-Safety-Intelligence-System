@@ -1,0 +1,86 @@
+[
+  {
+    "proposal_id": "7b885a3964bf53ee",
+    "action": "enrich",
+    "applied": true,
+    "refusals": [],
+    "detail": "Recalls row 3"
+  },
+  {
+    "proposal_id": "605566c7c270ea7e",
+    "action": "enrich",
+    "applied": true,
+    "refusals": [],
+    "detail": "Recalls row 4"
+  },
+  {
+    "proposal_id": "8d644dd822302d37",
+    "action": "enrich",
+    "applied": true,
+    "refusals": [],
+    "detail": "Recalls row 2734"
+  },
+  {
+    "proposal_id": "ad38fd633413a2f8",
+    "action": "enrich",
+    "applied": true,
+    "refusals": [],
+    "detail": "Recalls row 2735"
+  },
+  {
+    "proposal_id": "dc28d5e5af3656b9",
+    "action": "enrich",
+    "applied": true,
+    "refusals": [],
+    "detail": "Recalls row 2736"
+  },
+  {
+    "proposal_id": "88b89b4a45b571cc",
+    "action": "enrich",
+    "applied": true,
+    "refusals": [],
+    "detail": "Recalls row 2737"
+  },
+  {
+    "proposal_id": "bb90a923c6a558d3",
+    "action": "enrich",
+    "applied": true,
+    "refusals": [],
+    "detail": "Recalls row 5"
+  },
+  {
+    "proposal_id": "3c82d3d06cc256b3",
+    "action": "enrich",
+    "applied": true,
+    "refusals": [],
+    "detail": "Recalls row 2739"
+  },
+  {
+    "proposal_id": "d2ff2903143170ef",
+    "action": "enrich",
+    "applied": true,
+    "refusals": [],
+    "detail": "Recalls row 2742"
+  },
+  {
+    "proposal_id": "f232664bcdb719bb",
+    "action": "promote",
+    "applied": true,
+    "refusals": [],
+    "detail": "Pending row 22"
+  },
+  {
+    "proposal_id": "f4ada2fdae2e6cdd",
+    "action": "promote",
+    "applied": true,
+    "refusals": [],
+    "detail": "Pending row 18"
+  },
+  {
+    "proposal_id": "f54f9df4faf7178f",
+    "action": "promote",
+    "applied": true,
+    "refusals": [],
+    "detail": "Pending row 7"
+  }
+]

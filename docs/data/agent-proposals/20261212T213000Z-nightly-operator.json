@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "agent": "nightly-operator",
+ "generated_utc": "20261212T213000Z",
+ "proposals": [
+  {
+   "action": "enrich",
+   "target": {
+    "url": "https://rappel.conso.gouv.fr/fiche-rappel/24388/interne"
+   },
+   "changes": {
+    "Product": "Auchan Spanish-style chorizo tortilla, 500 g"
+   },
+   "reason": "Product still read as Spanish (range name 'La Cocina en España'); range name kept in Notes as [original product].",
+   "evidence": [
+    {
+     "kind": "regulator_page",
+     "url": "https://rappel.conso.gouv.fr/fiche-rappel/24388/interne",
+     "quote": "AUCHAN LA COCINA EN ESPANA TORTILLA CHORIZO 500G",
+     "retrieved_utc": "2026-12-12T21:30:00Z"
+    }
+   ],
+   "confidence": 0.9,
+   "agent": "nightly-operator"
+  }
+ ]
+}
