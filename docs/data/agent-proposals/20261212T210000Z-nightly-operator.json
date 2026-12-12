@@ -1,0 +1,169 @@
+{
+ "schema": 1,
+ "agent": "nightly-operator",
+ "generated_utc": "2026-12-12T21:00:00Z",
+ "proposals": [
+  {
+   "action": "enrich",
+   "target": {
+    "url": "https://rappel.conso.gouv.fr/fiche-rappel/24389/interne"
+   },
+   "changes": {
+    "Notes": "tous les supermarchés lidl en france [original Reason (fr): Une analyse a mis en évidence la présence de Clostridium botulinum (agent responsable du botulisme)] [promote 2026-12-12: status 'pending'->'pending' — passes every publish-gate rule] [agent nightly-operator proposal 8d644dd822302d37 applied 2026-12-12: Reason was French; Product held only the flavour variants, the fiche names the product 'Tortilla'.]"
+   },
+   "reason": "English-output cleanup: Product/Company translated where still foreign; stale [needs cleanup] stamps replaced by the original regulator wording, kept for search and audit.",
+   "evidence": [
+    {
+     "kind": "regulator_page",
+     "url": "https://rappel.conso.gouv.fr/fiche-rappel/24389/interne",
+     "quote": "Une analyse a mis en évidence la présence de Clostridium botulinum (agent responsable du botulisme)",
+     "retrieved_utc": "2026-12-12T21:00:00Z"
+    }
+   ],
+   "confidence": 0.9,
+   "agent": "nightly-operator"
+  },
+  {
+   "action": "enrich",
+   "target": {
+    "url": "https://rappel.conso.gouv.fr/fiche-rappel/24376/interne"
+   },
+   "changes": {
+    "Product": "Minced turkey for cooking (haché à cuisiner à la dinde), 350 g tray",
+    "Notes": "auchan, e.leclerc, intermarché, système u [original product: hache a cuisiner a la dinde, barquette 350g] [promote 2026-12-11: status 'pending'->'pending' — passes every publish-gate rule]"
+   },
+   "reason": "English-output cleanup: Product/Company translated where still foreign; stale [needs cleanup] stamps replaced by the original regulator wording, kept for search and audit.",
+   "evidence": [
+    {
+     "kind": "regulator_page",
+     "url": "https://rappel.conso.gouv.fr/fiche-rappel/24376/interne",
+     "quote": "HACHE A CUISINER A LA DINDE, barquette 350g",
+     "retrieved_utc": "2026-12-12T21:00:00Z"
+    }
+   ],
+   "confidence": 0.9,
+   "agent": "nightly-operator"
+  },
+  {
+   "action": "enrich",
+   "target": {
+    "url": "https://rappel.conso.gouv.fr/fiche-rappel/24388/interne"
+   },
+   "changes": {
+    "Product": "Auchan La Cocina en España chorizo tortilla, 500 g",
+    "Notes": "auchan [original Reason (fr): Suspicion de présence de Clostridium botulinum] [original product: auchan la cocina en espana tortilla chorizo 500g] [reviewer-1 holds: verify-and-tag-only; reviewer 3 publishes] [agent nightly-operator proposal 7b885a3964bf53ee applied 2026-12-12: Reason was French on an English field; translated from the fiche motif.]"
+   },
+   "reason": "English-output cleanup: Product/Company translated where still foreign; stale [needs cleanup] stamps replaced by the original regulator wording, kept for search and audit.",
+   "evidence": [
+    {
+     "kind": "regulator_page",
+     "url": "https://rappel.conso.gouv.fr/fiche-rappel/24388/interne",
+     "quote": "AUCHAN LA COCINA EN ESPANA TORTILLA CHORIZO 500G",
+     "retrieved_utc": "2026-12-12T21:00:00Z"
+    }
+   ],
+   "confidence": 0.9,
+   "agent": "nightly-operator"
+  },
+  {
+   "action": "enrich",
+   "target": {
+    "url": "https://rappel.conso.gouv.fr/fiche-rappel/24383/interne"
+   },
+   "changes": {
+    "Notes": "le fourgon (ventes consignées avec livraison à domicile) [original Reason (fr): Suspicion de présence de morceaux de verre] [original product: nouilles aux œufs lustucru en bocal verre réemployé] [url-guard 2026-12-12: reviewer 1 tried to reject this row as 'Hazard is a foreign body (glass) and not a microbial pathogen'; refused — the official URL is on the row. Left in Pending for a later run.] [confirm-agent self-repair: Pathogen was empty and the hazard is named in the row's own text — filled 'Foreign material (glass)' (matched 'verre'). No other field touched; nothing read from outside the row.] [url-guard 2026-12-12: reviewer 1 tried to reject this row as 'No official regulator page found for the specific recall' for the 2nd time; refused AND escalated — the URL is on the authority's own domain and is a specific page, not a listing. URL confirmed deterministically; Pathogen left empty because this path did not enrich.] [confirm-agent 2026-12-12: pending_gap_v2 → pending; deterministic checks passed; reviewer 2 did NOT review this row] [nee [agent nightly-operator proposal 605566c7c270ea7e applied 2026-12-12: Reason was French; translated from the fiche motif.]"
+   },
+   "reason": "English-output cleanup: Product/Company translated where still foreign; stale [needs cleanup] stamps replaced by the original regulator wording, kept for search and audit.",
+   "evidence": [
+    {
+     "kind": "regulator_page",
+     "url": "https://rappel.conso.gouv.fr/fiche-rappel/24383/interne",
+     "quote": "suspicion de présence de morceaux de verre",
+     "retrieved_utc": "2026-12-12T21:00:00Z"
+    }
+   ],
+   "confidence": 0.9,
+   "agent": "nightly-operator"
+  },
+  {
+   "action": "enrich",
+   "target": {
+    "url": "https://recalls-rappels.canada.ca/en/alert-recall/coalho-cheese-cut-no-skewers-and-dadinho-coalho-cheese-recalled-due-staphylococcus"
+   },
+   "changes": {
+    "Notes": "Rappel de Fromage coalho - coupé, sans brochettes et Fromage Coalho Dadinho en raison de la bactérie Staphylococcus aureus | SGC RAS\n\n# Rappel de Fromage coalho - coupé, sans brochettes et Fromage Coalho Dadinho en raison de la bactérie Staphylococcus aureus \n\nDernière mise à jour 2026-12-11 \n\n## Ré  [via Exa gap-finder, deterministic extract] [original product: coupé, sans brochettes et Fromage Coalho Dadinho en raison de la bactérie Staphylococcus aureus] [url-agent 2026-12-12: pending_gap→pending_gap_v1 URL confirmed] [confirm-agent 2026-12-12: pending_gap_v1 → pending; deterministic checks passed; reviewer 2 did NOT review this row] [agent nightly-operator proposal bb90a923c6a558d3 applied 2026-12-12: Company held a headline fragment ('Fromage coalho') and Product a truncated French headline; switched to the English edition of the same CFIA notice, which names the recalling firm.]"
+   },
+   "reason": "English-output cleanup: Product/Company translated where still foreign; stale [needs cleanup] stamps replaced by the original regulator wording, kept for search and audit.",
+   "evidence": [
+    {
+     "kind": "regulator_page",
+     "url": "https://recalls-rappels.canada.ca/en/alert-recall/coalho-cheese-cut-no-skewers-and-dadinho-coalho-cheese-recalled-due-staphylococcus",
+     "quote": "Coalho Cheese - Cut, No Skewers and Dadinho Coalho Cheese",
+     "retrieved_utc": "2026-12-12T21:00:00Z"
+    }
+   ],
+   "confidence": 0.9,
+   "agent": "nightly-operator"
+  },
+  {
+   "action": "enrich",
+   "target": {
+    "url": "https://rappel.conso.gouv.fr/fiche-rappel/24377/interne"
+   },
+   "changes": {
+    "Notes": "le fourgon; chronodrive [original Reason (fr): Suspicion de présence de morceaux de verre.] [confirm-agent self-repair: Pathogen was empty and the hazard is named in the row's own text — filled 'Foreign material (glass)' (matched 'verre'). No other field touched; nothing read from outside the row.] [url-guard 2026-12-12: reviewer 1 tried to reject this row as 'No official regulator page found for the recall'; refused — the official URL is on the row. Left in Pending for a later run.] [promote 2026-12-12: status 'pending_enrichment'->'pending' — passes every publish-gate rule] [agent nightly-operator proposal ad38fd633413a2f8 applied 2026-12-12: Reason was French; translated.]"
+   },
+   "reason": "English-output cleanup: Product/Company translated where still foreign; stale [needs cleanup] stamps replaced by the original regulator wording, kept for search and audit.",
+   "evidence": [
+    {
+     "kind": "regulator_page",
+     "url": "https://rappel.conso.gouv.fr/fiche-rappel/24377/interne",
+     "quote": "Suspicion de présence de morceaux de verre.",
+     "retrieved_utc": "2026-12-12T21:00:00Z"
+    }
+   ],
+   "confidence": 0.9,
+   "agent": "nightly-operator"
+  },
+  {
+   "action": "enrich",
+   "target": {
+    "url": "https://rappel.conso.gouv.fr/fiche-rappel/24378/interne"
+   },
+   "changes": {
+    "Notes": "le fourgon; chronodrive [original Reason (fr): Suspicion de présence de morceaux de verre] [original product: muesli croustillant au chocolat - 400g - le fourgon; céréales fourrées au chocolat - 240g - le fourgon; ; ;] [confirm-agent self-repair: Pathogen was empty and the hazard is named in the row's own text — filled 'Foreign material (glass)' (matched 'verre'). No other field touched; nothing read from outside the row.] [url-guard 2026-12-12: reviewer 1 tried to reject this row as 'No official regulator URL found for this recall'; refused — the official URL is on the row. Left in Pending for a later run.] [promote 2026-12-12: status 'pending_enrichment'->'pending' — passes every publish-gate rule] [agent nightly-operator proposal dc28d5e5af3656b9 applied 2026-12-12: Reason was French; Product carried trailing '; ; ;' scraper residue.]"
+   },
+   "reason": "English-output cleanup: Product/Company translated where still foreign; stale [needs cleanup] stamps replaced by the original regulator wording, kept for search and audit.",
+   "evidence": [
+    {
+     "kind": "regulator_page",
+     "url": "https://rappel.conso.gouv.fr/fiche-rappel/24378/interne",
+     "quote": "Suspicion de présence de morceaux de verre",
+     "retrieved_utc": "2026-12-12T21:00:00Z"
+    }
+   ],
+   "confidence": 0.9,
+   "agent": "nightly-operator"
+  },
+  {
+   "action": "enrich",
+   "target": {
+    "url": "https://rappel.conso.gouv.fr/fiche-rappel/24379/interne"
+   },
+   "changes": {
+    "Notes": "le fourgon; chronodrive [original Reason (fr): Suspicion de présence de morceaux de verre] [original product: pâtes alphabet - le fourgon - 250g] [confirm-agent self-repair: Pathogen was empty and the hazard is named in the row's own text — filled 'Foreign material (glass)' (matched 'verre'). No other field touched; nothing read from outside the row.] [promote 2026-12-12: status 'pending_enrichment'->'pending' — passes every publish-gate rule] [agent nightly-operator proposal 88b89b4a45b571cc applied 2026-12-12: Reason was French; translated.]"
+   },
+   "reason": "English-output cleanup: Product/Company translated where still foreign; stale [needs cleanup] stamps replaced by the original regulator wording, kept for search and audit.",
+   "evidence": [
+    {
+     "kind": "regulator_page",
+     "url": "https://rappel.conso.gouv.fr/fiche-rappel/24379/interne",
+     "quote": "Suspicion de présence de morceaux de verre",
+     "retrieved_utc": "2026-12-12T21:00:00Z"
+    }
+   ],
+   "confidence": 0.9,
+   "agent": "nightly-operator"
+  }
+ ]
+}

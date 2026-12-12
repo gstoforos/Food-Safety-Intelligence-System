@@ -695,7 +695,7 @@ COUNTRY: list[str] = [
     # notice, Salmonella in food products, dated 2026-11-19. Moldova's
     # collector is new enough that no offered word had caught up.
     "Moldova",
-    "Morocco", "Nepal", "Netherlands", "New Zealand",
+    "Morocco", "Mozambique", "Nepal", "Netherlands", "New Zealand",
     "Nicaragua", "Nigeria", "Norway", "Pakistan", "Panama", "Peru",
     "Philippines", "Poland", "Portugal", "Romania",
     # Russia entered the register on 2026-10-02 (RASFF 876273, Salmonella
