@@ -32,6 +32,38 @@
   "Notes": "auchan [needs cleanup: Reason not in English] [needs cleanup: Product not in English] [reviewer-1 holds: verify-and-tag-only; reviewer 3 publishes]"
  },
  {
+  "Date": "2026-12-11",
+  "Source": "RappelConso (FR)",
+  "Company": "Lustucru",
+  "Brand": "Lustucru",
+  "Product": "nouilles aux œufs lustucru en bocal verre réemployé",
+  "Pathogen": "Foreign material (glass)",
+  "Reason": "Suspicion de présence de morceaux de verre",
+  "Class": "Mandatory",
+  "Country": "France",
+  "Region": "Europe",
+  "Tier": 3,
+  "Outbreak": 0,
+  "URL": "https://rappel.conso.gouv.fr/fiche-rappel/24383/interne",
+  "Notes": "le fourgon (ventes consignées avec livraison à domicile) [needs cleanup: Reason not in English] [needs cleanup: Product not in English] [url-guard 2026-12-12: reviewer 1 tried to reject this row as 'Hazard is a foreign body (glass) and not a microbial pathogen'; refused — the official URL is on the row. Left in Pending for a later run.] [confirm-agent self-repair: Pathogen was empty and the hazard is named in the row's own text — filled 'Foreign material (glass)' (matched 'verre'). No other field touched; nothing read from outside the row.] [url-guard 2026-12-12: reviewer 1 tried to reject this row as 'No official regulator page found for the specific recall' for the 2nd time; refused AND escalated — the URL is on the authority's own domain and is a specific page, not a listing. URL confirmed deterministically; Pathogen left empty because this path did not enrich.] [confirm-agent 2026-12-12: pending_gap_v2 → pending; deterministic checks passed; reviewer 2 did NOT review this row] [nee"
+ },
+ {
+  "Date": "2026-12-11",
+  "Source": "CFIA",
+  "Company": "Fromage coalho",
+  "Brand": "Fromage coalho",
+  "Product": "coupé, sans brochettes et Fromage Coalho Dadinho en raison de la bactérie Staphylococcus aureus",
+  "Pathogen": "Staphylococcus enterotoxin",
+  "Reason": "Staphylococcus aureus",
+  "Class": "Recall",
+  "Country": "Canada",
+  "Region": "North America",
+  "Tier": 2,
+  "Outbreak": 0,
+  "URL": "https://recalls-rappels.canada.ca/fr/avis-rappel/rappel-fromage-coalho-coupe-sans-brochettes-et-fromage-coalho-dadinho-en-raison",
+  "Notes": "Rappel de Fromage coalho - coupé, sans brochettes et Fromage Coalho Dadinho en raison de la bactérie Staphylococcus aureus | SGC RAS\n\n# Rappel de Fromage coalho - coupé, sans brochettes et Fromage Coalho Dadinho en raison de la bactérie Staphylococcus aureus \n\nDernière mise à jour 2026-12-11 \n\n## Ré  [via Exa gap-finder, deterministic extract] [needs cleanup: Product not in English] [url-agent 2026-12-12: pending_gap→pending_gap_v1 URL confirmed] [confirm-agent 2026-12-12: pending_gap_v1 → pending; deterministic checks passed; reviewer 2 did NOT review this row]"
+ },
+ {
   "Date": "2026-12-10",
   "Source": "CAA (JP)",
   "Company": "ロピア（五所川原店）",
