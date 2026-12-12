@@ -1,28 +1,40 @@
 {
   "entries": [
     {
-      "date": "2026-12-10",
-      "url": "daily/2026-12-10.html",
-      "total": 3,
+      "date": "2026-12-11",
+      "url": "daily/2026-12-11.html",
+      "total": 2,
       "tier1": 2,
       "outbreak": 0,
       "by_region": {
-        "Asia": 1,
-        "North America": 2
+        "Europe": 2
       },
-      "generated": "2026-12-11T08:12:59Z"
+      "generated": "2026-12-12T08:12:26Z"
+    },
+    {
+      "date": "2026-12-10",
+      "url": "daily/2026-12-10.html",
+      "total": 7,
+      "tier1": 4,
+      "outbreak": 0,
+      "by_region": {
+        "Asia": 1,
+        "North America": 2,
+        "Europe": 4
+      },
+      "generated": "2026-12-12T08:12:28Z"
     },
     {
       "date": "2026-12-09",
       "url": "daily/2026-12-09.html",
-      "total": 13,
+      "total": 14,
       "tier1": 8,
       "outbreak": 0,
       "by_region": {
         "Asia": 1,
-        "Europe": 12
+        "Europe": 13
       },
-      "generated": "2026-12-11T08:13:02Z"
+      "generated": "2026-12-12T08:12:30Z"
     },
     {
       "date": "2026-12-08",
@@ -34,7 +46,7 @@
         "Asia": 2,
         "Europe": 3
       },
-      "generated": "2026-12-11T08:13:04Z"
+      "generated": "2026-12-12T08:12:32Z"
     },
     {
       "date": "2026-12-07",
@@ -48,7 +60,7 @@
         "Latin America": 1,
         "Unknown": 1
       },
-      "generated": "2026-12-11T08:13:07Z"
+      "generated": "2026-12-12T08:12:34Z"
     },
     {
       "date": "2026-12-06",
@@ -57,7 +69,7 @@
       "tier1": 0,
       "outbreak": 0,
       "by_region": {},
-      "generated": "2026-12-11T08:13:09Z"
+      "generated": "2026-12-12T08:12:36Z"
     },
     {
       "date": "2026-12-05",
@@ -68,20 +80,7 @@
       "by_region": {
         "North America": 1
       },
-      "generated": "2026-12-11T08:13:12Z"
-    },
-    {
-      "date": "2026-12-04",
-      "url": "daily/2026-12-04.html",
-      "total": 33,
-      "tier1": 24,
-      "outbreak": 0,
-      "by_region": {
-        "Europe": 28,
-        "Asia": 3,
-        "North America": 2
-      },
-      "generated": "2026-12-11T08:13:14Z"
+      "generated": "2026-12-12T08:12:38Z"
     }
   ]
 }
