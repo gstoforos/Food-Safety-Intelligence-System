@@ -695,6 +695,14 @@ COUNTRY: list[str] = [
     # notice, Salmonella in food products, dated 2026-11-19. Moldova's
     # collector is new enough that no offered word had caught up.
     "Moldova",
+    # Mozambique entered the register on 2026-12-11 — RASFF notification,
+    # Salmonella spp. in black sesame seed of Mozambican origin, notified by
+    # Poland and published to Recalls the same day. No offered word reached
+    # it, so a subscriber watching that origin would not have been alerted.
+    # Found by test_alert_vocab.py::test_every_register_country_is_offered,
+    # the same gap this test caught for Russia (2026-10-02), Iceland
+    # (2026-10-14), Albania (2026-10-26) and Moldova (2026-11-21).
+    "Mozambique",
     "Morocco", "Nepal", "Netherlands", "New Zealand",
     "Nicaragua", "Nigeria", "Norway", "Pakistan", "Panama", "Peru",
     "Philippines", "Poland", "Portugal", "Romania",

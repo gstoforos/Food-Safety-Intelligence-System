@@ -1,0 +1,11 @@
+[
+  {
+    "Date": "2026-12-12", "Source": "CFIA", "Company": "Ducato Foods Inc.", "Brand": "La Leyenda",
+    "Product": "Sheep Cheese with Espelette Pepper, 150 g, UPC 8 436025 986760, lot 2612238, best before 2027/JL/18",
+    "Pathogen": "Listeria monocytogenes",
+    "Reason": "La Leyenda brand Sheep Cheese with Espelette Pepper recalled due to possible Listeria monocytogenes contamination; triggered by a recall in another country. Distributed in Alberta, Ontario and Quebec. No illnesses reported",
+    "Class": "Class 1", "Country": "Canada", "Outbreak": 0,
+    "URL": "https://recalls-rappels.canada.ca/en/alert-recall/leyenda-brand-sheep-cheese-espelette-pepper-recalled-due-listeria-monocytogenes",
+    "Notes": "Added by the daily-global review 2026-12-13 (MISSING: absent from all five sheets; the Canadian leg of the event already published as RappelConso 24326 and RASFF 892587). Read on the CFIA notice RA-83110 (CFIA ID 17707): recall and original published date 2026-12-12; \"possible Listeria monocytogenes contamination\"; Food - Microbial contamination - Listeria; Recall class 1; recalling firm Ducato Foods Inc.; distribution Alberta, Ontario, Quebec; La Leyenda Sheep Cheese with Espelette Pepper, 150 g, UPC 8 436025 986760, Lot 2612238, Best Before 2027/JL/18; \"This recall was triggered by a recall in another country.\"; \"There have been no reported illnesses associated with the consumption of this product.\" No volume on the notice."
+  }
+]
