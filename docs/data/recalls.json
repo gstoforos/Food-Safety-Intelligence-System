@@ -336,6 +336,22 @@
   "Notes": "[RASFF #2026.11026; classification: information notification for attention; category: prepared dishes and snacks; notifId=892417] [reviewer-1 holds: verify-and-tag-only; reviewer 3 publishes]"
  },
  {
+  "Date": "2026-12-10",
+  "Source": "CFIA",
+  "Company": "Le Fromage au Village Inc.",
+  "Brand": "Le Fromage au Village Inc., FreshFun Fantastic, Fromagerie Taïga",
+  "Product": "Cheese Products",
+  "Pathogen": "Listeria monocytogenes",
+  "Reason": "Food - Microbial contamination - Listeria",
+  "Class": "Recall",
+  "Country": "Canada",
+  "Region": "North America",
+  "Tier": 1,
+  "Outbreak": 0,
+  "URL": "https://recalls-rappels.canada.ca/en/alert-recall/fromage-au-village-brand-freshfun-fantastic-brand-and-fromagerie-taiga-brand-cheese-0?wbdisable=true",
+  "Notes": "source_id=https://recalls-rappels.canada.ca/en/alert-recall/fromage-au-village-brand-freshfun-fantastic-brand-and-fromagerie-taiga-brand-cheese-0 [via official-feed collector] [url-agent 2026-12-12: pending_gap→pending_gap_v1 URL confirmed] [url-agent 2026-12-12: pending_gap_v1→pending_gap_v2 URL confirmed] [review-agent 2026-12-13: pending_gap_v2 → pending_gap_v3 (Qwen verified; awaiting reviewer 3 confirmation)] [reviewer-1 holds: verify-and-tag-only; reviewer 3 publishes]"
+ },
+ {
   "Date": "2026-12-09",
   "Source": "CAA (JP)",
   "Company": "Ibuki Welfare Association",
