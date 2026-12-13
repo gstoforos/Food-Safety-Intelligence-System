@@ -550,6 +550,111 @@ def transport_refusal(reason: str) -> bool:
     return bool(_TRANSPORT_REASON.search(first))
 
 
+# ── A NOT-FOUND CLAIM IS ONLY A VERDICT WHERE THE VERDICT IS WRITTEN
+#    (morning fix 2026-12-13) ──────────────────────────────────────────────
+#
+# transport_refusal above already reads ONLY the first segment, and its own
+# header says why: merge_master.load_rejected_urls hands these guards
+#
+#     f"{by}: {why} | {notes}"
+#
+# so the value they search is the verdict column with the row's whole Notes
+# stapled to it, and "Reading any segment would let a transport word sitting
+# in a row's Notes unbar a rejection that was made on the content, which is
+# the one thing this guard must never do."
+#
+# _NOT_FOUND_REASON was still searching the WHOLE folded string, so the
+# identical defect was live one function away.
+#
+# THE ROW THAT FOUND IT. RappelConso fiche 24321, E.Leclerc Océane,
+# "ballotine belle époque / de dinde", Listeria monocytogenes, Tier 1. It is
+# "Fiche réf. 2026-12-0086 • Version 2" of the recall published under fiche
+# 24314, and the morning pass of 2026-12-10 removed it and archived it:
+#
+#     RejectedBy      morning fix pass 2026-12-10
+#     RejectReason    duplicate: Fiche réf. 2026-12-0086 Version 2 of a
+#                     recall already PUBLISHED in Recalls under fiche 24314
+#     Notes           … [url-guard 2026-12-10: reviewer 1 tried to reject
+#                     this row as 'No official recall page found for the
+#                     given product and hazard'; refused — the official URL
+#                     is on the row.] …
+#
+# On 2026-12-11 it was published again. The verdict segment is a DUPLICATE
+# verdict with no not-found phrase in it; the not-found phrase is in Notes,
+# where it is a REFUSED reviewer claim that this module itself overruled and
+# recorded. Searching the folded string found that quotation, reject_refusal
+# reported a reachability refusal, and merge_master's second exception
+# re-promoted a known duplicate over an operator's removal. The register
+# published one recall twice and W50 counted it twice.
+#
+# merge_master's duplicate veto could not help: it matches the single token
+# "duplicate_of_published_recall", and an operator writes "duplicate:".
+# Widening THAT would cost four legitimately published rows, all survivors
+# of language-copy duplicates whose archive reasons also say "duplicate"
+# (AESAN 2026_81, 2026_75, 2026_74 and FSAI 2026-10-20). The defect is not
+# the veto's vocabulary; it is that the verdict was never read.
+#
+# MEASURED over all 6,674 archive rows of the 2026-12-13 workbook: the
+# verdict changes for 144 rows, and for 15 of those the row also passes the
+# full publish gate, so only those 15 can change behaviour. Of the 15:
+#   * 5 re-promote through the SUPERSEDED exception regardless, which reads
+#     the whole folded string and is untouched — they lose nothing, and
+#     _repromote_kind now names the reason correctly;
+#   * 8 are content verdicts that are currently re-promotable and must not
+#     be: fiche 24321 above; two RappelConso rows archived
+#     "cold_chain_no_pathogen_named" by an operator; a second RappelConso
+#     "duplicate address for one recall"; an FSAI "RESOLVED … DUPLICATE";
+#     a Ministero "REMOVED FROM Recalls — this is the REVOCATION of a
+#     recall"; a CAA (JP) provenance verdict; and Lebensmittelwarnung
+#     "fabricated_citation", whose own note records that the stored URL
+#     "returns 404 and its slug was assembled" — a fabricated citation was
+#     one new Pending row away from re-entering the register;
+#   * 2 are rows whose verdict column holds only a dated stamp, so their
+#     re-promotion path narrows: FSA (UK) Summit Foods PRIN-40-2026 and FSA
+#     (UK) Greencore "three pasta products". Neither is published, neither
+#     is re-promoting, and both are defective in other ways (one carries an
+#     FSA boilerplate page as its Product). The 2026-09-01 Notes fold exists
+#     because the reason COLUMN is often uninformative, so where the verdict
+#     segment carries no verdict at all the whole string is still read —
+#     that is the `_verdict_is_bare` branch below, and it is what keeps
+#     those two from being the cost of this fix.
+#: Words that are part of a who/when stamp and never a verdict on their own.
+_STAMP_ONLY_WORDS = frozenset({
+    "operator", "review", "reviewed", "pass", "morning", "fix", "unknown",
+    "guard", "agent", "repromotion", "url", "the", "and", "for", "row",
+})
+
+
+def _verdict_is_bare(first: str) -> bool:
+    """Does the verdict segment carry no verdict, only a `who/when` stamp?
+
+    load_rejected_urls writes "{by}: {why}", and `by` never contains a
+    colon, so everything after the FIRST colon is the reason column. The
+    2026-09-01 audit found that column is frequently uninformative — 73
+    Rejected rows read "unknown", others hold only "operator review
+    2026-08-14" — and folded Notes in so the guards could still see the
+    verdict. So where the column holds nothing but a stamp, the whole
+    folded string is still searched; where it holds a verdict, only the
+    verdict is read.
+    """
+    s = str(first or "")
+    why = s.split(":", 1)[1] if ":" in s else s
+    why = re.sub(r"\d{4}-\d{2}-\d{2}|\d{1,2}[./]\d{1,2}[./]\d{2,4}", " ", why)
+    words = re.findall(r"[A-Za-z_][\w_]{2,}", why)
+    return not [w for w in words if w.lower() not in _STAMP_ONLY_WORDS]
+
+
+def _not_found_verdict(reason: str) -> bool:
+    """Is the VERDICT on this row a not-found claim, not a judgement?"""
+    whole = str(reason or "")
+    first = whole.split("|", 1)[0].strip()
+    if _NOT_FOUND_REASON.search(first):
+        return True
+    if _verdict_is_bare(first):
+        return bool(_NOT_FOUND_REASON.search(whole))
+    return False
+
+
 def reject_refusal(row: Dict[str, Any], reason: str) -> str:
     """"" if reviewer 1 may reject on this reason, else why it may not.
 
@@ -571,7 +676,7 @@ def reject_refusal(row: Dict[str, Any], reason: str) -> str:
     in_scope_hazard = bool(_IN_SCOPE_HAZARD_REASON.search(why))
     transport = transport_refusal(why)
     if not in_scope_hazard and not transport \
-            and not _NOT_FOUND_REASON.search(why):
+            and not _not_found_verdict(why):
         return ""          # a content verdict; not this guard's business
     url = str(row.get("URL") or "").strip()
     if not url:

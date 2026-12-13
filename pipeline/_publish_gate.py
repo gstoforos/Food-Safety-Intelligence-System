@@ -509,6 +509,18 @@ HAZARD_CLASS_KEYWORDS = {
         "plastic piece", "glass piece", "rubber piece", "wood piece",
         "plastic particle", "glass particle", "metal particle",
         "plastic shard", "pieces of rubber", "pieces of wood",
+        # "plastic part" / "plastic parts" (morning fix 2026-12-13). BVL
+        # (DE) published Lebkuchen-Schmidt "Fine Chocolate Lebkuchen" on
+        # 2026-12-09, Pathogen exactly "Plastic part", Reason "Possible
+        # presence of a small blue plastic part from a dough scraper in the
+        # product". Every qualified plastic token beside this one — piece,
+        # particle, shard, fragment, "pieces of plastic", "hard plastic" —
+        # missed the regulator's own word, so classify_hazard returned no
+        # class, pipeline/agents/curator.check_scope refused the hazard of a
+        # PUBLISHED row, and the curator could not have corrected a typo on
+        # it. Qualified exactly like its neighbours, so "sold in plastic
+        # tubs" is still not a physical hazard.
+        "plastic part", "plastic parts",
     ),
     "chemical": (
         "chemical contaminant", "chemical residue", "pesticide", "fungicide",
@@ -1753,6 +1765,111 @@ _NON_FOOD_APPLIANCE_MARKERS = (
     "bicycle helmet", "passenger car", "bath toy", "puzzle mat",
     "plush toy", "soft toy",
 )
+
+#: A MOTOR VEHICLE IS NOT A FOOD EITHER (morning fix 2026-12-13).
+#:
+#: THE ROW THAT FOUND IT. Published in Recalls, and promoted the same night:
+#:
+#:     Date      2026-12-12
+#:     Source    NCC (ZA)
+#:     Company   Honda Motor Southern Africa (Pty) Ltd
+#:     Product   Honda Accord and Civic vehicles
+#:     Pathogen  Foreign material (metal)
+#:     Reason    Passenger-side airbag inflator propellant can degrade …
+#:               the inflator to rupture … metal fragments may pass through
+#:               the airbag cushion material and enter the vehicle cabin
+#:     URL       https://thencc.org.za/product-safety-recalls-3180-honda-
+#:               accord-and-civic-vehicles/
+#:
+#: A Takata-type airbag recall, in a food recall register, on the dashboard
+#: at advfood.tech/fsis-recalls.
+#:
+#: WHY EVERY RULE WAS VACUOUS. _NON_FOOD_APPLIANCE_MARKERS above is the
+#: DURABLE GOODS list and it holds "passenger car" — the wording South
+#: Africa's NCC does not use. Nothing in it reaches "vehicles", "airbag" or
+#: "inflator". _NON_FOOD_PRODUCT_MARKERS is COSMETICS and
+#: _NON_FOOD_HOUSEHOLD_PRODUCT_MARKERS is CLEANING CHEMICALS, so both were
+#: vacuous as they were on the shaver and the enzyme cleaner before this.
+#:
+#: And rule 1 — the EMPTY-Pathogen rule that the 2026-10-04 note beside
+#: _non_food_drug_blockers credits with having "stopped the car, the bath
+#: toy and the lamp oil" — could not help either, because the confirm
+#: agent's own self-repair had filled it:
+#:
+#:     [confirm-agent self-repair: Pathogen was empty and the hazard is
+#:      named in the row's own text — filled 'Foreign material (metal)'
+#:      (matched 'metal')]
+#:
+#: The word it matched is the "metal fragments" of a rupturing airbag
+#: inflator. So the one guard that has always caught vehicles was disarmed
+#: by a repair step acting on the same sentence, and a non-food row needs a
+#: rule that reads what the thing IS, not whether a hazard word is present.
+#:
+#: WHAT THE RULE MAY NOT COST, AND THE MEASUREMENT. Over all five sheets of
+#: the 2026-12-13 workbook (Recalls 2742, Pending 16, Weekly_Review 260,
+#: Weekly_Rejected 2008, Rejected 4666):
+#:   * "airbag", "air bag" and "inflator" match the Honda row and its
+#:     Weekly_Review copy and NO other live row. In the archives they agree
+#:     with verdicts already on the record — two RappelConso BMW airbag
+#:     rows, an NCC VW Amarok airbag recall and an SFA (SG) Honda/Toyota
+#:     Takata row, all already refused as non-food.
+#:   * "propellant" is NOT used: a food aerosol has a propellant.
+#:   * the bare nouns "car" and "van" are NOT used. "van" is Dutch for "of"
+#:     and matches 14 published NVWA and AFSCA food rows ("Geitenkefir van
+#:     De Bonte Weide"); "car" matched a NAFDAC row and Spanish prose.
+#:   * "vehicle"/"vehicles" needs the EPIDEMIOLOGICAL sense excluded: the
+#:     published AGES (AT) row of 2026-05-11 reads "Instant noodle meal
+#:     (multi-country outbreak vehicle, UK…)", where the vehicle IS the
+#:     food. _VEHICLE_SENSE_OK below is that exclusion, and with it the
+#:     token matches the Honda row and nothing else live.
+#: Read from Product and the URL slug for what the thing is, and from
+#: Reason as well for the airbag words, which no food recall contains.
+_NON_FOOD_VEHICLE_MARKERS_ANY = (
+    "airbag", "air bag", "inflator",
+)
+_NON_FOOD_VEHICLE_MARKERS_PRODUCT = (
+    "vehicle", "vehicles", "motor vehicle", "motorcycle", "moped",
+    "seat belt", "seatbelt", "steering wheel", "brake pad",
+    "windscreen", "windshield",
+)
+#: The word before "vehicle" when a FOOD is the vehicle of an outbreak.
+_VEHICLE_SENSE_OK = ("outbreak", "transmission", "infection", "food",
+                     "suspected", "likely", "probable")
+
+
+def _non_food_vehicle_blockers(row: Dict[str, Any]) -> List[str]:
+    """The thing recalled is a motor vehicle or a vehicle part.
+
+    Reads Product and the URL slug for what the thing is, and Reason too
+    for the airbag vocabulary. No network, no model.
+    """
+    product_url = (str(row.get("Product") or "").lower() + " "
+                   + str(row.get("URL") or "").lower().replace("-", " "))
+    everywhere = product_url + " " + str(row.get("Reason") or "").lower()
+    for t in _NON_FOOD_VEHICLE_MARKERS_ANY:
+        if _word_in(everywhere, t):
+            return [
+                f"the row's own text names an airbag component ({t!r}) — a "
+                f"vehicle airbag recall is not a food recall, however the "
+                f"consumer-protection authority files it, and this is a food "
+                f"recall register"]
+    for t in _NON_FOOD_VEHICLE_MARKERS_PRODUCT:
+        if not _word_in(product_url, t):
+            continue
+        if t in ("vehicle", "vehicles"):
+            # "outbreak vehicle" is epidemiology: there the FOOD is the
+            # vehicle and the row is in scope. See _VEHICLE_SENSE_OK.
+            import re as _re
+            if _re.search(r"(?:%s)\s+vehicle" % "|".join(_VEHICLE_SENSE_OK),
+                          product_url):
+                continue
+        return [
+            f"the row's own Product or URL names a motor vehicle or a "
+            f"vehicle part ({t!r}) — a car is not a food, however the "
+            f"consumer-protection authority files it, and this is a food "
+            f"recall register. If a food was recalled because of something "
+            f"found in a vehicle, that belongs in Reason, not in Product"]
+    return []
 _ENVIRONMENTAL_ONLY_HAZARD_MARKERS = (
     "environmental hazard", "environmental risk", "environmental danger",
     "groundwater", "ground water", "soil and groundwater",
@@ -2839,6 +2956,9 @@ def publish_blockers(row: Dict[str, Any]) -> List[str]:
     #      2026-08-01 passenger car and bath toy, was vacuous here. See the
     #      measurement note above _NON_FOOD_APPLIANCE_MARKERS.
     problems.extend(_non_food_appliance_blockers(row))
+    #      A MOTOR VEHICLE IS NOT A FOOD (2026-12-13). The Honda airbag
+    #      recall that found it is named above _NON_FOOD_VEHICLE_MARKERS_ANY.
+    problems.extend(_non_food_vehicle_blockers(row))
 
     # 10b-ii. A CLEANING PRODUCT IS NOT A FOOD EITHER (2026-11-22).
     #      The durable-goods list above and the cosmetics list beside it

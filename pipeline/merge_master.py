@@ -1325,6 +1325,19 @@ def validate_pending_row(
         if _ds:
             return False, f"firm_name_is_a_dated_sentence: {_ds[0]}"
 
+    # ── A MOTOR VEHICLE (2026-12-13) ────────────────────────────────────
+    # Same doorway argument again, and the row that forced it is the NCC
+    # (ZA) Honda Accord/Civic airbag-inflator recall published on
+    # 2026-12-12. Imported, never copied.
+    try:
+        from pipeline._publish_gate import _non_food_vehicle_blockers
+    except ImportError:                                 # pragma: no cover
+        _non_food_vehicle_blockers = None
+    if _non_food_vehicle_blockers is not None:
+        _vh = _non_food_vehicle_blockers(row)
+        if _vh:
+            return False, f"non_food_vehicle: {_vh[0]}"
+
     # Extraction garbage
     company_lc = company.lower()
     brand_lc = str(row.get("Brand", "") or "").strip().lower()
@@ -3317,6 +3330,18 @@ def promote_approved(
                     "duplicate_of_published_recall",
                     str(clean.get("URL", ""))[:90])
                 _repromote_ok = False
+
+            # ── PLAIN "duplicate:" VERDICTS (outbreak check 2026-12-13) ────
+            # Morning-fix verdicts read "duplicate: …"; RappelConso 24321 was
+            # re-promoted past one on 2026-12-10. Reads the verdict only.
+            if _repromote_ok and _repromote_kind not in ("superseded",):
+                _verdict_head = _prior_reason.split(" | ", 1)[0].lower()
+                if re.search(r":\s*\[?\s*duplicate\b", _verdict_head):
+                    log.warning(
+                        "re-promotion VETOED %s — the archive verdict is a "
+                        "duplicate verdict (%s)",
+                        str(clean.get("URL", ""))[:90], _prior_reason[:90])
+                    _repromote_ok = False
 
             # ── REMOVAL-REVIEW VETO (2026-12-01) ────────────────────────────
             # The same principle, for the other verdict an operator writes:
