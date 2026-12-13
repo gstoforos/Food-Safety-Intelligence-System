@@ -1,0 +1,319 @@
+{
+ "schema": 1,
+ "agent": "nightly-operator",
+ "generated_utc": "2026-12-13T19:30:00Z",
+ "proposals": [
+  {
+   "action": "enrich",
+   "target": {
+    "url": "https://rappel.conso.gouv.fr/fiche-rappel/24389/interne"
+   },
+   "changes": {
+    "Product": "Tortilla (plain and onion flavours)",
+    "Reason": "Analysis detected the presence of Clostridium botulinum (causative agent of botulism)"
+   },
+   "reason": "Reason was French; Product held only the flavour variants. Fiche 2026-12-0157 v1 names the product 'Tortilla', references Saveur Nature / Saveur Oignons.",
+   "evidence": [
+    {
+     "kind": "regulator_page",
+     "url": "https://rappel.conso.gouv.fr/fiche-rappel/24389/interne",
+     "quote": "Une analyse a mis en évidence la présence de Clostridium botulinum (agent responsable du botulisme)",
+     "retrieved_utc": "2026-12-13T19:30:00Z"
+    }
+   ],
+   "confidence": 0.95,
+   "agent": "nightly-operator"
+  },
+  {
+   "action": "enrich",
+   "target": {
+    "url": "https://rappel.conso.gouv.fr/fiche-rappel/24388/interne"
+   },
+   "changes": {
+    "Product": "Auchan Spanish-style chorizo tortilla (La Cocina en España), 500 g",
+    "Reason": "Suspected presence of Clostridium botulinum"
+   },
+   "reason": "Reason was French; Product lower-cased Spanish range name.",
+   "evidence": [
+    {
+     "kind": "regulator_page",
+     "url": "https://rappel.conso.gouv.fr/fiche-rappel/24388/interne",
+     "quote": "suspicion de présence de Clostridium botulinum",
+     "retrieved_utc": "2026-12-13T19:30:00Z"
+    }
+   ],
+   "confidence": 0.95,
+   "agent": "nightly-operator"
+  },
+  {
+   "action": "enrich",
+   "target": {
+    "url": "https://rappel.conso.gouv.fr/fiche-rappel/24383/interne"
+   },
+   "changes": {
+    "Product": "Lustucru egg noodles (nouilles aux œufs) in reused glass jar",
+    "Reason": "Suspected presence of glass fragments"
+   },
+   "reason": "Reason and Product were French.",
+   "evidence": [
+    {
+     "kind": "regulator_page",
+     "url": "https://rappel.conso.gouv.fr/fiche-rappel/24383/interne",
+     "quote": "suspicion de présence de morceaux de verre",
+     "retrieved_utc": "2026-12-13T19:30:00Z"
+    }
+   ],
+   "confidence": 0.95,
+   "agent": "nightly-operator"
+  },
+  {
+   "action": "enrich",
+   "target": {
+    "url": "https://rappel.conso.gouv.fr/fiche-rappel/24377/interne"
+   },
+   "changes": {
+    "Product": "Raw cashew nuts (noix de cajou crues), 200 g",
+    "Reason": "Suspected presence of glass fragments"
+   },
+   "reason": "Reason and Product were French.",
+   "evidence": [
+    {
+     "kind": "regulator_page",
+     "url": "https://rappel.conso.gouv.fr/fiche-rappel/24377/interne",
+     "quote": "Suspicion de présence de morceaux de verre.",
+     "retrieved_utc": "2026-12-13T19:30:00Z"
+    }
+   ],
+   "confidence": 0.95,
+   "agent": "nightly-operator"
+  },
+  {
+   "action": "enrich",
+   "target": {
+    "url": "https://rappel.conso.gouv.fr/fiche-rappel/24378/interne"
+   },
+   "changes": {
+    "Product": "Crunchy chocolate muesli 400 g; chocolate-filled cereals 240 g (Le Fourgon)",
+    "Reason": "Suspected presence of glass fragments"
+   },
+   "reason": "Reason French; Product French with trailing '; ; ;' scraper residue.",
+   "evidence": [
+    {
+     "kind": "regulator_page",
+     "url": "https://rappel.conso.gouv.fr/fiche-rappel/24378/interne",
+     "quote": "Suspicion de présence de morceaux de verre",
+     "retrieved_utc": "2026-12-13T19:30:00Z"
+    }
+   ],
+   "confidence": 0.95,
+   "agent": "nightly-operator"
+  },
+  {
+   "action": "enrich",
+   "target": {
+    "url": "https://rappel.conso.gouv.fr/fiche-rappel/24379/interne"
+   },
+   "changes": {
+    "Product": "Alphabet pasta (pâtes alphabet), 250 g",
+    "Reason": "Suspected presence of glass fragments"
+   },
+   "reason": "Reason and Product were French.",
+   "evidence": [
+    {
+     "kind": "regulator_page",
+     "url": "https://rappel.conso.gouv.fr/fiche-rappel/24379/interne",
+     "quote": "Suspicion de présence de morceaux de verre",
+     "retrieved_utc": "2026-12-13T19:30:00Z"
+    }
+   ],
+   "confidence": 0.95,
+   "agent": "nightly-operator"
+  },
+  {
+   "action": "enrich",
+   "target": {
+    "url": "https://rappel.conso.gouv.fr/fiche-rappel/24376/interne"
+   },
+   "changes": {
+    "Product": "Turkey mince for cooking (haché à cuisiner à la dinde), 350 g tray"
+   },
+   "reason": "Product was French.",
+   "evidence": [
+    {
+     "kind": "regulator_page",
+     "url": "https://rappel.conso.gouv.fr/fiche-rappel/24376/interne",
+     "quote": "HACHE A CUISINER A LA DINDE, barquette 350g",
+     "retrieved_utc": "2026-12-13T19:30:00Z"
+    }
+   ],
+   "confidence": 0.95,
+   "agent": "nightly-operator"
+  },
+  {
+   "action": "enrich",
+   "target": {
+    "url": "https://recalls-rappels.canada.ca/fr/avis-rappel/rappel-fromage-coalho-coupe-sans-brochettes-et-fromage-coalho-dadinho-en-raison"
+   },
+   "changes": {
+    "URL": "https://recalls-rappels.canada.ca/en/alert-recall/coalho-cheese-cut-no-skewers-and-dadinho-coalho-cheese-recalled-due-staphylococcus",
+    "Company": "FD Wow Food Inc.",
+    "Brand": "—",
+    "Product": "Coalho Cheese - Cut, No Skewers; Dadinho Coalho Cheese (variable size, codes 2027JA27 and 1027.4)",
+    "Reason": "Coalho Cheese - Cut, No Skewers and Dadinho Coalho Cheese recalled due to Staphylococcus aureus; distributed to hotels, restaurants and institutions in British Columbia",
+    "Class": "Class 2"
+   },
+   "reason": "Company held the French headline fragment 'Fromage coalho' and Product a truncated French headline; moved to the English edition of the same CFIA notice.",
+   "evidence": [
+    {
+     "kind": "regulator_page",
+     "url": "https://recalls-rappels.canada.ca/en/alert-recall/coalho-cheese-cut-no-skewers-and-dadinho-coalho-cheese-recalled-due-staphylococcus",
+     "quote": "Coalho Cheese - Cut, No Skewers and Dadinho Coalho Cheese recalled due to Staphylococcus aureus",
+     "retrieved_utc": "2026-12-13T19:30:00Z"
+    }
+   ],
+   "confidence": 0.95,
+   "agent": "nightly-operator"
+  },
+  {
+   "action": "enrich",
+   "target": {
+    "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/892637"
+   },
+   "changes": {
+    "Product": "Detection of the presence of Salmonella spp. in black sesame seeds from Mozambique",
+    "Reason": "Detection of the presence of Salmonella spp. in black sesame seeds from Mozambique; risk: serious; category: nuts, nut products and seeds"
+   },
+   "reason": "Product and Reason carried the Polish subject joined to the English by '///'; kept the English subject.",
+   "evidence": [
+    {
+     "kind": "regulator_api",
+     "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/view/id/892637/",
+     "quote": "Detection of the presence of Salmonella spp. in black sesame seeds from Mozambique",
+     "retrieved_utc": "2026-12-13T19:30:00Z"
+    }
+   ],
+   "confidence": 0.95,
+   "agent": "nightly-operator"
+  },
+  {
+   "action": "enrich",
+   "target": {
+    "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/892843"
+   },
+   "changes": {
+    "Product": "Ochratoxin A in rice from India",
+    "Reason": "Ochratoxin A in rice from India (5.7 µg/kg vs max 3 µg/kg); risk: serious; category: cereals and bakery products"
+   },
+   "reason": "'Ochratoxine' is the French spelling in an English field.",
+   "evidence": [
+    {
+     "kind": "regulator_api",
+     "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/view/id/892843/",
+     "quote": "ochratoxin A  - mycotoxins",
+     "retrieved_utc": "2026-12-13T19:30:00Z"
+    }
+   ],
+   "confidence": 0.95,
+   "agent": "nightly-operator"
+  },
+  {
+   "action": "promote",
+   "target": {
+    "url": "https://recalls-rappels.canada.ca/en/alert-recall/leyenda-brand-sheep-cheese-espelette-pepper-recalled-due-listeria-monocytogenes"
+   },
+   "changes": {
+    "Company": "Ducato Foods Inc.",
+    "Brand": "La Leyenda",
+    "Product": "Sheep Cheese with Espelette Pepper, 150 g, UPC 8 436025 986760, lot 2612238, best before 2027/JL/18",
+    "Reason": "La Leyenda brand Sheep Cheese with Espelette Pepper recalled due to Listeria monocytogenes; Class 1; distributed in Alberta, Ontario and Quebec; no reported illnesses; triggered by a recall in another country",
+    "Class": "Class 1",
+    "Notes": "CFIA notice published 2026-12-12; Canadian leg of the Spanish sheep cheese recall (RASFF 892587 / RappelConso 24326). [operator 2026-12-13: Product held 'Last updated 2026-12-12' and Reason claimed an outbreak; the notice says 'There have been no reported illnesses associated with the consumption of this product.']"
+   },
+   "reason": "Product held page debris and Reason claimed an outbreak the notice does not report.",
+   "evidence": [
+    {
+     "kind": "regulator_page",
+     "url": "https://recalls-rappels.canada.ca/en/alert-recall/leyenda-brand-sheep-cheese-espelette-pepper-recalled-due-listeria-monocytogenes",
+     "quote": "There have been no reported illnesses associated with the consumption of this product.",
+     "retrieved_utc": "2026-12-13T19:30:00Z"
+    }
+   ],
+   "confidence": 0.95,
+   "agent": "nightly-operator"
+  },
+  {
+   "action": "promote",
+   "target": {
+    "url": "https://rappel.conso.gouv.fr/fiche-rappel/24309/interne"
+   },
+   "changes": {
+    "Company": "METRO",
+    "Brand": "—",
+    "Product": "Live medium cockles (coque moyenne pêche vivante), lot F6335116, use-by 09/12/2026",
+    "Reason": "E. coli count above 230 per 100 g",
+    "Notes": "Distributor METRO; fiche 2026-12-0081 v1, 07/12/2026."
+   },
+   "reason": "Company/Brand held '/'; Reason French. Prior rejection was for that debris, now fixed.",
+   "evidence": [
+    {
+     "kind": "regulator_page",
+     "url": "https://rappel.conso.gouv.fr/fiche-rappel/24309/interne",
+     "quote": "Dénombrement E. coli >230/100g",
+     "retrieved_utc": "2026-12-13T19:30:00Z"
+    }
+   ],
+   "confidence": 0.95,
+   "agent": "nightly-operator"
+  },
+  {
+   "action": "promote",
+   "target": {
+    "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/raw-shrooms-recalls-rest-blend-gummies-due-possible-health-risk"
+   },
+   "changes": {
+    "Date": "2026-12-03",
+    "Company": "The Raw Shrooms, LLC",
+    "Brand": "Raw Shrooms",
+    "Product": "Rest Blend Gummies (5-count bottles)",
+    "Pathogen": "Amanita muscaria (muscimol, ibotenic acid)",
+    "Reason": "Contain Amanita muscaria (muscimol, ibotenic acid and muscarine); no illnesses reported"
+   },
+   "reason": "Pathogen and Date were empty (HTML fallback); prior rejection was for the empty Pathogen.",
+   "evidence": [
+    {
+     "kind": "regulator_page",
+     "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/raw-shrooms-recalls-rest-blend-gummies-due-possible-health-risk",
+     "quote": "Amanita muscaria, also known as fly agaric, contains muscimol, ibotenic acid and muscarine",
+     "retrieved_utc": "2026-12-13T19:30:00Z"
+    }
+   ],
+   "confidence": 0.95,
+   "agent": "nightly-operator"
+  },
+  {
+   "action": "promote",
+   "target": {
+    "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/hanscomb-marra-inc-dba-san-francisco-herb-company-recalls-yellow-dock-root-because-possible-health"
+   },
+   "changes": {
+    "Date": "2026-12-11",
+    "Company": "Hanscomb & Marra, Inc. (San Francisco Herb Company)",
+    "Brand": "San Francisco Herb Company",
+    "Product": "Yellow Dock Root (Rumex crispus), 1 lb (454 g), item 396, lot 180",
+    "Pathogen": "Salmonella",
+    "Reason": "Potential to be contaminated with Salmonella; no illnesses reported"
+   },
+   "reason": "Pathogen and Date were empty (HTML fallback).",
+   "evidence": [
+    {
+     "kind": "regulator_page",
+     "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/hanscomb-marra-inc-dba-san-francisco-herb-company-recalls-yellow-dock-root-because-possible-health",
+     "quote": "Potential to be contaminated with Salmonella",
+     "retrieved_utc": "2026-12-13T19:30:00Z"
+    }
+   ],
+   "confidence": 0.95,
+   "agent": "nightly-operator"
+  }
+ ]
+}
