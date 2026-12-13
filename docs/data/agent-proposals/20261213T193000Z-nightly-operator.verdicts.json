@@ -1,0 +1,100 @@
+[
+  {
+    "proposal_id": "8d644dd822302d37",
+    "action": "enrich",
+    "applied": true,
+    "refusals": [],
+    "detail": "Recalls row 2"
+  },
+  {
+    "proposal_id": "8f2bcf24a07bb453",
+    "action": "enrich",
+    "applied": true,
+    "refusals": [],
+    "detail": "Recalls row 4"
+  },
+  {
+    "proposal_id": "605566c7c270ea7e",
+    "action": "enrich",
+    "applied": true,
+    "refusals": [],
+    "detail": "Recalls row 5"
+  },
+  {
+    "proposal_id": "099fbef7a9da6119",
+    "action": "enrich",
+    "applied": true,
+    "refusals": [],
+    "detail": "Recalls row 7"
+  },
+  {
+    "proposal_id": "e4b9bd96ba49a80f",
+    "action": "enrich",
+    "applied": true,
+    "refusals": [],
+    "detail": "Recalls row 8"
+  },
+  {
+    "proposal_id": "88b89b4a45b571cc",
+    "action": "enrich",
+    "applied": true,
+    "refusals": [],
+    "detail": "Recalls row 9"
+  },
+  {
+    "proposal_id": "c10a69fb8bf6b81e",
+    "action": "enrich",
+    "applied": true,
+    "refusals": [],
+    "detail": "Recalls row 3"
+  },
+  {
+    "proposal_id": "c3b365cb37dbb172",
+    "action": "enrich",
+    "applied": true,
+    "refusals": [],
+    "detail": "Recalls row 6"
+  },
+  {
+    "proposal_id": "3c82d3d06cc256b3",
+    "action": "enrich",
+    "applied": true,
+    "refusals": [],
+    "detail": "Recalls row 11"
+  },
+  {
+    "proposal_id": "f6152793fa64b803",
+    "action": "enrich",
+    "applied": true,
+    "refusals": [],
+    "detail": "Recalls row 14"
+  },
+  {
+    "proposal_id": "32698a45dfe147f3",
+    "action": "promote",
+    "applied": true,
+    "refusals": [],
+    "detail": "Pending row 2"
+  },
+  {
+    "proposal_id": "d21698b1d815b965",
+    "action": "promote",
+    "applied": true,
+    "refusals": [],
+    "detail": "Pending row 3"
+  },
+  {
+    "proposal_id": "da85debcdca446d5",
+    "action": "promote",
+    "applied": true,
+    "refusals": [],
+    "detail": "Pending row 5"
+  },
+  {
+    "proposal_id": "ed574bbd32cf4921",
+    "action": "promote",
+    "applied": true,
+    "refusals": [],
+    "detail": "Pending row 7"
+  }
+]

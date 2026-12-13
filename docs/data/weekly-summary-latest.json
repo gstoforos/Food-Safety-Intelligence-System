@@ -10,21 +10,21 @@
   "week_end_display": "13 Dec 2026",
   "span_days": 7,
   "bridge_edition": false,
-  "generated_utc": "2026-12-13T16:26:56.316652+00:00",
+  "generated_utc": "2026-12-13T20:19:32.175382+00:00",
   "prev_total": 97,
   "prev_span_days": 7,
   "delta_per_day_pct": null,
   "stats": {
-    "total": 61,
-    "tier1": 31,
+    "total": 58,
+    "tier1": 29,
     "outbreaks": 0,
-    "delta": -36,
-    "delta_pct": -37
+    "delta": -39,
+    "delta_pct": -40
   },
   "leading_pathogen": {
-    "name": "Listeria monocytogenes",
-    "cases": 13,
-    "pct": 21
+    "name": "Salmonella spp.",
+    "cases": 11,
+    "pct": 19
   },
   "ai_lead_paragraph": "",
   "top_threats": [
@@ -37,7 +37,7 @@
       "outbreak": false,
       "company": "Toque du Chef",
       "brand": "Toque du Chef",
-      "product": "saveur nature; saveur oignons",
+      "product": "Tortilla (plain and onion flavours)",
       "country": "France",
       "source": "RappelConso (FR)",
       "url": "https://rappel.conso.gouv.fr/fiche-rappel/24389/interne"
@@ -51,7 +51,7 @@
       "outbreak": false,
       "company": "Auchan",
       "brand": "Auchan",
-      "product": "auchan la cocina en espana tortilla chorizo 500g",
+      "product": "Auchan Spanish-style chorizo tortilla (La Cocina en España), 500 g",
       "country": "France",
       "source": "RappelConso (FR)",
       "url": "https://rappel.conso.gouv.fr/fiche-rappel/24388/interne"
@@ -86,18 +86,18 @@
     },
     {
       "rank": 5,
-      "date": "2026-12-10",
+      "date": "2026-12-08",
       "pathogen": "Listeria monocytogenes",
       "pathogen_raw": "Listeria monocytogenes",
       "tier": 1,
       "outbreak": false,
-      "company": "Le Fromage au Village Inc.",
-      "brand": "Le Fromage au Village Inc., FreshFun Fantastic, Fromagerie Taïga",
-      "product": "Cheese Products",
-      "country": "Canada",
-      "source": "CFIA",
-      "url": "https://recalls-rappels.canada.ca/en/alert-recall/fromage-au-village-brand-freshfun-fantastic-brand-and-fromagerie-taiga-brand-cheese-0?wbdisable=true"
+      "company": "Origin: Ukraine | Notifying: Ireland",
+      "brand": "—",
+      "product": "Detection of Listeria monocytogenes in Pulled Cooked Chicken Breast",
+      "country": "Ukraine",
+      "source": "RASFF (EU)",
+      "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/891774"
     }
   ],
-  "country_count": 25
+  "country_count": 24
 }
