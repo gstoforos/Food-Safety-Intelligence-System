@@ -10,7 +10,7 @@
   "week_end_display": "13 Dec 2026",
   "span_days": 7,
   "bridge_edition": false,
-  "generated_utc": "2026-12-13T20:19:32.175382+00:00",
+  "generated_utc": "2026-12-13T20:22:11.088676+00:00",
   "prev_total": 97,
   "prev_span_days": 7,
   "delta_per_day_pct": null,
@@ -51,7 +51,7 @@
       "outbreak": false,
       "company": "Auchan",
       "brand": "Auchan",
-      "product": "Auchan Spanish-style chorizo tortilla (La Cocina en España), 500 g",
+      "product": "Auchan Spanish-style chorizo tortilla, 500 g",
       "country": "France",
       "source": "RappelConso (FR)",
       "url": "https://rappel.conso.gouv.fr/fiche-rappel/24388/interne"

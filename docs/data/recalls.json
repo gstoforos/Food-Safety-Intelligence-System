@@ -13,7 +13,7 @@
   "Tier": 1,
   "Outbreak": 0,
   "URL": "https://rappel.conso.gouv.fr/fiche-rappel/24389/interne",
-  "Notes": "tous les supermarchés lidl en france [needs cleanup: Reason not in English] [promote 2026-12-12: status 'pending'->'pending' — passes every publish-gate rule] [agent nightly-operator proposal 8d644dd822302d37 applied 2026-12-13: Reason was French; Product held only the flavour variants. Fiche 2026-12-0157 v1 names the product 'Tortilla', references Saveur Nature / Saveur Oignons.]"
+  "Notes": "tous les supermarchés lidl en france [promote 2026-12-12: status 'pending'->'pending' — passes every publish-gate rule] [agent nightly-operator proposal 8d644dd822302d37 applied 2026-12-13: Reason was French; Product held only the flavour variants. Fiche 2026-12-0157 v1 names the product 'Tortilla', references Saveur Nature / Saveur Oignons.] [agent nightly-operator proposal 6bf3dc65f874975d applied 2026-12-13: Removed stale [needs cleanup] stamps: the Product/Reason they flagged were translated in this run.]"
  },
  {
   "Date": "2026-12-11",
@@ -29,14 +29,14 @@
   "Tier": 1,
   "Outbreak": 0,
   "URL": "https://rappel.conso.gouv.fr/fiche-rappel/24376/interne",
-  "Notes": "auchan, e.leclerc, intermarché, système u [needs cleanup: Product not in English] [promote 2026-12-11: status 'pending'->'pending' — passes every publish-gate rule] [agent nightly-operator proposal c10a69fb8bf6b81e applied 2026-12-13: Product was French.]"
+  "Notes": "auchan, e.leclerc, intermarché, système u [promote 2026-12-11: status 'pending'->'pending' — passes every publish-gate rule] [agent nightly-operator proposal c10a69fb8bf6b81e applied 2026-12-13: Product was French.] [agent nightly-operator proposal abe5a797cac71b57 applied 2026-12-13: Removed stale [needs cleanup] stamps: the Product/Reason they flagged were translated in this run.]"
  },
  {
   "Date": "2026-12-11",
   "Source": "RappelConso (FR)",
   "Company": "Auchan",
   "Brand": "Auchan",
-  "Product": "Auchan Spanish-style chorizo tortilla (La Cocina en España), 500 g",
+  "Product": "Auchan Spanish-style chorizo tortilla, 500 g",
   "Pathogen": "Clostridium botulinum",
   "Reason": "Suspected presence of Clostridium botulinum",
   "Class": "Voluntary",
@@ -45,7 +45,7 @@
   "Tier": 1,
   "Outbreak": 0,
   "URL": "https://rappel.conso.gouv.fr/fiche-rappel/24388/interne",
-  "Notes": "auchan [needs cleanup: Reason not in English] [needs cleanup: Product not in English] [reviewer-1 holds: verify-and-tag-only; reviewer 3 publishes] [agent nightly-operator proposal 8f2bcf24a07bb453 applied 2026-12-13: Reason was French; Product lower-cased Spanish range name.]"
+  "Notes": "auchan [reviewer-1 holds: verify-and-tag-only; reviewer 3 publishes] [agent nightly-operator proposal 8f2bcf24a07bb453 applied 2026-12-13: Reason was French; Product lower-cased Spanish range name.] [original product: AUCHAN LA COCINA EN ESPANA TORTILLA CHORIZO 500G] [agent nightly-operator proposal e3c478e0e68528c5 applied 2026-12-13: Removed stale [needs cleanup] stamps: the Product/Reason they flagged were translated in this run. Product still carried the Spanish range name.]"
  },
  {
   "Date": "2026-12-11",
@@ -61,7 +61,7 @@
   "Tier": 3,
   "Outbreak": 0,
   "URL": "https://rappel.conso.gouv.fr/fiche-rappel/24383/interne",
-  "Notes": "le fourgon (ventes consignées avec livraison à domicile) [needs cleanup: Reason not in English] [needs cleanup: Product not in English] [url-guard 2026-12-12: reviewer 1 tried to reject this row as 'Hazard is a foreign body (glass) and not a microbial pathogen'; refused — the official URL is on the row. Left in Pending for a later run.] [confirm-agent self-repair: Pathogen was empty and the hazard is named in the row's own text — filled 'Foreign material (glass)' (matched 'verre'). No other field touched; nothing read from outside the row.] [url-guard 2026-12-12: reviewer 1 tried to reject this row as 'No official regulator page found for the specific recall' for the 2nd time; refused AND escalated — the URL is on the authority's own domain and is a specific page, not a listing. URL confirmed deterministically; Pathogen left empty because this path did not enrich.] [confirm-agent 2026-12-12: pending_gap_v2 → pending; deterministic checks passed; reviewer 2 did NOT review this row] [nee [agent nightly-operator proposal 605566c7c270ea7e applied 2026-12-13: Reason and Product were French.]"
+  "Notes": "le fourgon (ventes consignées avec livraison à domicile) [url-guard 2026-12-12: reviewer 1 tried to reject this row as 'Hazard is a foreign body (glass) and not a microbial pathogen'; refused — the official URL is on the row. Left in Pending for a later run.] [confirm-agent self-repair: Pathogen was empty and the hazard is named in the row's own text — filled 'Foreign material (glass)' (matched 'verre'). No other field touched; nothing read from outside the row.] [url-guard 2026-12-12: reviewer 1 tried to reject this row as 'No official regulator page found for the specific recall' for the 2nd time; refused AND escalated — the URL is on the authority's own domain and is a specific page, not a listing. URL confirmed deterministically; Pathogen left empty because this path did not enrich.] [confirm-agent 2026-12-12: pending_gap_v2 → pending; deterministic checks passed; reviewer 2 did NOT review this row] [nee [agent nightly-operator proposal 605566c7c270ea7e applied 2026-12-13: Reason and Product were French.] [agent nightly-operator proposal 5b34fb23907d7c52 applied 2026-12-13: Removed stale [needs cleanup] stamps: the Product/Reason they flagged were translated in this run.]"
  },
  {
   "Date": "2026-12-11",
@@ -77,7 +77,7 @@
   "Tier": 2,
   "Outbreak": 0,
   "URL": "https://recalls-rappels.canada.ca/en/alert-recall/coalho-cheese-cut-no-skewers-and-dadinho-coalho-cheese-recalled-due-staphylococcus",
-  "Notes": "Rappel de Fromage coalho - coupé, sans brochettes et Fromage Coalho Dadinho en raison de la bactérie Staphylococcus aureus | SGC RAS\n\n# Rappel de Fromage coalho - coupé, sans brochettes et Fromage Coalho Dadinho en raison de la bactérie Staphylococcus aureus \n\nDernière mise à jour 2026-12-11 \n\n## Ré  [via Exa gap-finder, deterministic extract] [needs cleanup: Product not in English] [url-agent 2026-12-12: pending_gap→pending_gap_v1 URL confirmed] [confirm-agent 2026-12-12: pending_gap_v1 → pending; deterministic checks passed; reviewer 2 did NOT review this row] [agent nightly-operator proposal c3b365cb37dbb172 applied 2026-12-13: Company held the French headline fragment 'Fromage coalho' and Product a truncated French headline; moved to the English edition of the same CFIA notice.]"
+  "Notes": "CFIA notice, English edition; recalling firm FD Wow Food Inc.; recall date 2026-12-08, published 2026-12-11; originally scraped from the French edition. [via Exa gap-finder, deterministic extract] [url-agent 2026-12-12: pending_gap→pending_gap_v1 URL confirmed] [confirm-agent 2026-12-12: pending_gap_v1 → pending; deterministic checks passed; reviewer 2 did NOT review this row] [agent nightly-operator proposal c3b365cb37dbb172 applied 2026-12-13: Company held the French headline fragment 'Fromage coalho' and Product a truncated French headline; moved to the English edition of the same CFIA notice.] [agent nightly-operator proposal f20cc6647e065ddd applied 2026-12-13: Removed stale [needs cleanup] stamps: the Product/Reason they flagged were translated in this run. Notes held a pasted French page dump.]"
  },
  {
   "Date": "2026-12-11",
@@ -93,7 +93,7 @@
   "Tier": 3,
   "Outbreak": 0,
   "URL": "https://rappel.conso.gouv.fr/fiche-rappel/24377/interne",
-  "Notes": "le fourgon; chronodrive [needs cleanup: Reason not in English] [confirm-agent self-repair: Pathogen was empty and the hazard is named in the row's own text — filled 'Foreign material (glass)' (matched 'verre'). No other field touched; nothing read from outside the row.] [url-guard 2026-12-12: reviewer 1 tried to reject this row as 'No official regulator page found for the recall'; refused — the official URL is on the row. Left in Pending for a later run.] [promote 2026-12-12: status 'pending_enrichment'->'pending' — passes every publish-gate rule] [agent nightly-operator proposal 099fbef7a9da6119 applied 2026-12-13: Reason and Product were French.]"
+  "Notes": "le fourgon; chronodrive [confirm-agent self-repair: Pathogen was empty and the hazard is named in the row's own text — filled 'Foreign material (glass)' (matched 'verre'). No other field touched; nothing read from outside the row.] [url-guard 2026-12-12: reviewer 1 tried to reject this row as 'No official regulator page found for the recall'; refused — the official URL is on the row. Left in Pending for a later run.] [promote 2026-12-12: status 'pending_enrichment'->'pending' — passes every publish-gate rule] [agent nightly-operator proposal 099fbef7a9da6119 applied 2026-12-13: Reason and Product were French.] [agent nightly-operator proposal cdb16f3257056c29 applied 2026-12-13: Removed stale [needs cleanup] stamps: the Product/Reason they flagged were translated in this run.]"
  },
  {
   "Date": "2026-12-11",
@@ -109,7 +109,7 @@
   "Tier": 3,
   "Outbreak": 0,
   "URL": "https://rappel.conso.gouv.fr/fiche-rappel/24378/interne",
-  "Notes": "le fourgon; chronodrive [needs cleanup: Reason not in English] [needs cleanup: Product not in English] [confirm-agent self-repair: Pathogen was empty and the hazard is named in the row's own text — filled 'Foreign material (glass)' (matched 'verre'). No other field touched; nothing read from outside the row.] [url-guard 2026-12-12: reviewer 1 tried to reject this row as 'No official regulator URL found for this recall'; refused — the official URL is on the row. Left in Pending for a later run.] [promote 2026-12-12: status 'pending_enrichment'->'pending' — passes every publish-gate rule] [agent nightly-operator proposal e4b9bd96ba49a80f applied 2026-12-13: Reason French; Product French with trailing '; ; ;' scraper residue.]"
+  "Notes": "le fourgon; chronodrive [confirm-agent self-repair: Pathogen was empty and the hazard is named in the row's own text — filled 'Foreign material (glass)' (matched 'verre'). No other field touched; nothing read from outside the row.] [url-guard 2026-12-12: reviewer 1 tried to reject this row as 'No official regulator URL found for this recall'; refused — the official URL is on the row. Left in Pending for a later run.] [promote 2026-12-12: status 'pending_enrichment'->'pending' — passes every publish-gate rule] [agent nightly-operator proposal e4b9bd96ba49a80f applied 2026-12-13: Reason French; Product French with trailing '; ; ;' scraper residue.] [agent nightly-operator proposal dfe9332dbe9e3658 applied 2026-12-13: Removed stale [needs cleanup] stamps: the Product/Reason they flagged were translated in this run.]"
  },
  {
   "Date": "2026-12-11",
@@ -125,7 +125,7 @@
   "Tier": 3,
   "Outbreak": 0,
   "URL": "https://rappel.conso.gouv.fr/fiche-rappel/24379/interne",
-  "Notes": "le fourgon; chronodrive [needs cleanup: Reason not in English] [needs cleanup: Product not in English] [confirm-agent self-repair: Pathogen was empty and the hazard is named in the row's own text — filled 'Foreign material (glass)' (matched 'verre'). No other field touched; nothing read from outside the row.] [promote 2026-12-12: status 'pending_enrichment'->'pending' — passes every publish-gate rule] [agent nightly-operator proposal 88b89b4a45b571cc applied 2026-12-13: Reason and Product were French.]"
+  "Notes": "le fourgon; chronodrive [confirm-agent self-repair: Pathogen was empty and the hazard is named in the row's own text — filled 'Foreign material (glass)' (matched 'verre'). No other field touched; nothing read from outside the row.] [promote 2026-12-12: status 'pending_enrichment'->'pending' — passes every publish-gate rule] [agent nightly-operator proposal 88b89b4a45b571cc applied 2026-12-13: Reason and Product were French.] [agent nightly-operator proposal 1b0fc9b7e6a10e44 applied 2026-12-13: Removed stale [needs cleanup] stamps: the Product/Reason they flagged were translated in this run.]"
  },
  {
   "Date": "2026-12-11",
