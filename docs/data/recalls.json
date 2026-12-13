@@ -16,6 +16,22 @@
   "Notes": "tous les supermarchés lidl en france [needs cleanup: Reason not in English] [promote 2026-12-12: status 'pending'->'pending' — passes every publish-gate rule]"
  },
  {
+  "Date": "2026-12-12",
+  "Source": "NCC (ZA)",
+  "Company": "Honda Motor Southern Africa (Pty) Ltd",
+  "Brand": "",
+  "Product": "Honda Accord and Civic vehicles",
+  "Pathogen": "Foreign material (metal)",
+  "Reason": "Passenger-side airbag inflator propellant can degrade with repeated exposure to high-humidity environments and large temperature variations, resulting in increased internal pressure. If an affected airbag deploys, the increased internal pressure may cause the inflator to rupture and deploy abnormally. If the inflator ruptures, metal fragments may pass through the airbag cushion material and enter the vehicle cabin, possibly causing serious injury or fatality to vehicle occupants.",
+  "Class": "Recall",
+  "Country": "South Africa",
+  "Region": "Africa",
+  "Tier": 3,
+  "Outbreak": 0,
+  "URL": "https://thencc.org.za/product-safety-recalls-3180-honda-accord-and-civic-vehicles/",
+  "Notes": "Discovered via news: thencc.org.za [review-agent 2026-12-12: reviewed and approved at status 'pending'; fields verified against the source, status left unchanged] [confirm-agent self-repair: Pathogen was empty and the hazard is named in the row's own text — filled 'Foreign material (metal)' (matched 'metal'). No other field touched; nothing read from outside the row.] [confirm-agent 2026-12-13: pending → pending; deterministic checks passed; reviewer 2 did NOT review this row]"
+ },
+ {
   "Date": "2026-12-11",
   "Source": "RappelConso (FR)",
   "Company": "Maitre Coq",
