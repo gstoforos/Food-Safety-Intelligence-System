@@ -10,16 +10,16 @@
   "week_end_display": "13 Dec 2026",
   "span_days": 7,
   "bridge_edition": false,
-  "generated_utc": "2026-12-13T16:26:56.316652+00:00",
-  "prev_total": 97,
+  "generated_utc": "2026-12-13T21:45:23.987594+00:00",
+  "prev_total": 98,
   "prev_span_days": 7,
   "delta_per_day_pct": null,
   "stats": {
     "total": 61,
-    "tier1": 31,
+    "tier1": 32,
     "outbreaks": 0,
-    "delta": -36,
-    "delta_pct": -37
+    "delta": -37,
+    "delta_pct": -38
   },
   "leading_pathogen": {
     "name": "Listeria monocytogenes",
@@ -37,7 +37,7 @@
       "outbreak": false,
       "company": "Toque du Chef",
       "brand": "Toque du Chef",
-      "product": "saveur nature; saveur oignons",
+      "product": "Tortillas, references \"Saveur Nature\" and \"Saveur Oignons\", GTIN 4335619209497 and 4335619209480, all lots",
       "country": "France",
       "source": "RappelConso (FR)",
       "url": "https://rappel.conso.gouv.fr/fiche-rappel/24389/interne"
@@ -51,13 +51,27 @@
       "outbreak": false,
       "company": "Auchan",
       "brand": "Auchan",
-      "product": "auchan la cocina en espana tortilla chorizo 500g",
+      "product": "Spanish-style potato tortilla with chorizo (Auchan La Cocina en España), 500 g, GTIN 3596710529575, lot 01171",
       "country": "France",
       "source": "RappelConso (FR)",
       "url": "https://rappel.conso.gouv.fr/fiche-rappel/24388/interne"
     },
     {
       "rank": 3,
+      "date": "2026-12-12",
+      "pathogen": "Listeria monocytogenes",
+      "pathogen_raw": "Listeria monocytogenes",
+      "tier": 1,
+      "outbreak": false,
+      "company": "Ducato Foods Inc.",
+      "brand": "La Leyenda",
+      "product": "Sheep Cheese with Espelette Pepper, 150 g, UPC 8 436025 986760, lot 2612238, best before 2027/JL/18",
+      "country": "Canada",
+      "source": "CFIA",
+      "url": "https://recalls-rappels.canada.ca/en/alert-recall/leyenda-brand-sheep-cheese-espelette-pepper-recalled-due-listeria-monocytogenes"
+    },
+    {
+      "rank": 4,
       "date": "2026-12-11",
       "pathogen": "Listeria monocytogenes",
       "pathogen_raw": "Listeria monocytogenes",
@@ -71,7 +85,7 @@
       "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/892587"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "date": "2026-12-10",
       "pathogen": "Listeria monocytogenes",
       "pathogen_raw": "Listeria monocytogenes",
@@ -83,21 +97,7 @@
       "country": "Belgium",
       "source": "RASFF (EU)",
       "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/892417"
-    },
-    {
-      "rank": 5,
-      "date": "2026-12-10",
-      "pathogen": "Listeria monocytogenes",
-      "pathogen_raw": "Listeria monocytogenes",
-      "tier": 1,
-      "outbreak": false,
-      "company": "Le Fromage au Village Inc.",
-      "brand": "Le Fromage au Village Inc., FreshFun Fantastic, Fromagerie Taïga",
-      "product": "Cheese Products",
-      "country": "Canada",
-      "source": "CFIA",
-      "url": "https://recalls-rappels.canada.ca/en/alert-recall/fromage-au-village-brand-freshfun-fantastic-brand-and-fromagerie-taiga-brand-cheese-0?wbdisable=true"
     }
   ],
-  "country_count": 25
+  "country_count": 24
 }
