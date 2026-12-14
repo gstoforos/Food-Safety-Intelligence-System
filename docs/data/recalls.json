@@ -576,6 +576,22 @@
   "Notes": "Discovered via news: produktwarnung.eu [reason-cleanup: the extractor's own empty-identifier template text was stripped from Reason — it names no identifier and would have been published verbatim. Same class of defect as the 'Recall ID 842632' prompt example named in publish-gate rule 2] [re-promotion allowed 2026-09-27: was archived as 'gap_finder/de/rules.py: llm-extraction-failed: Llama timeout or circuit-open; title-only fallback could not produce clean fields. Not a content verdict — re-ext'; that defect is repaired and the row now passes every publish-gate rule] [reviewer-1 holds: verify-and-tag-only; reviewer 3 publishes] [re-promotion allowed 2026-09-27: was archived as 'gap_finder/de/rules.py: llm-extraction-failed: Llama timeout or circuit-open; title-only fallback could not produce clean fields. Not a content verdict — re-ext'; that defect is repaired and the row now passes every publish-gate rule]"
  },
  {
+  "Date": "2026-12-09",
+  "Source": "RappelConso (FR)",
+  "Company": "E.Leclerc Océane",
+  "Brand": "Unbranded",
+  "Product": "ballotine belle époque / de dinde",
+  "Pathogen": "Listeria monocytogenes",
+  "Reason": "Presence of Listeria monocytogenes",
+  "Class": "Voluntary",
+  "Country": "France",
+  "Region": "Europe",
+  "Tier": 1,
+  "Outbreak": 0,
+  "URL": "https://rappel.conso.gouv.fr/fiche-rappel/24321/interne",
+  "Notes": "e.leclerc océane [needs cleanup: Product not in English] [offline-enrich 2026-12-14: Pathogen '' -> 'Listeria monocytogenes', read from this row's own hazard text; no fetch, no model] [promote 2026-12-14: status 'pending_enrichment'->'pending' — passes every publish-gate rule] [re-promotion allowed 2026-10-11: the archive row carrying 'morning fix pass 2026-12-10: duplicate: Fiche réf. 2026-12-0086 Version 2 of a recall already PUBLISHED in Recalls under fiche 24314 (Version 1, 08/12/2026) | [' is explicitly marked SUPERSEDED, and the row passes every publish-gate rule] [tier-guard: Listeria monocytogenes is always Tier 1; forced from Tier 3]"
+ },
+ {
   "Date": "2026-12-08",
   "Source": "CAA (JP)",
   "Company": "Fuji-Izu Agricultural Cooperative",
