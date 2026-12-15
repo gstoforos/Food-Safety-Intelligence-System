@@ -1,5 +1,21 @@
 [
  {
+  "Date": "2026-12-15",
+  "Source": "HAH (HR)",
+  "Company": "MIJUKIĆ-PROM, d.d.",
+  "Brand": "Mijukić-Prom",
+  "Product": "Home-cured bacon 300 g, slice",
+  "Pathogen": "Staphylococcus aureus",
+  "Reason": "The product is not in compliance with Regulation (EC) No 178/2002 of the European Parliament and of the Council of 28 January 2002 laying down the general principles and requirements for food law, establishing the European Food Safety Authority and laying down specific provisions for certain foodstuffs",
+  "Class": "Recall",
+  "Country": "Croatia",
+  "Region": "Europe",
+  "Tier": 2,
+  "Outbreak": 0,
+  "URL": "https://www.hapih.hr/opoziv-proizvoda-domaca-slanina-300-g-narezak/",
+  "Notes": "Discovered via news: index.hr [reviewer-1 holds: verify-and-tag-only; reviewer 3 publishes]"
+ },
+ {
   "Date": "2026-12-14",
   "Source": "Mattilsynet",
   "Company": "Oluf Lorentzen AS",
@@ -142,6 +158,38 @@
   "Outbreak": 0,
   "URL": "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-57-2026",
   "Notes": "source_id=FSA-PRIN-57-2026 [via official-feed collector] [offline-enrich 2026-12-15: Pathogen 'Metal' -> 'Foreign material (metal)', the register's own label for this hazard; no fetch, no model] [original Pathogen: Metal] [promote 2026-12-15: status 'pending_gap'->'pending' — passes every publish-gate rule]"
+ },
+ {
+  "Date": "2026-12-14",
+  "Source": "RappelConso (FR)",
+  "Company": "Consommateur",
+  "Brand": "Consommateur",
+  "Product": "Détail POISSON A SOUPE ROUGE 3KG MED RIGAILL",
+  "Pathogen": "Listeria monocytogenes",
+  "Reason": "Listeria monocytogenes",
+  "Class": "Recall",
+  "Country": "France",
+  "Region": "Europe",
+  "Tier": 1,
+  "Outbreak": 0,
+  "URL": "https://rappel.conso.gouv.fr/fiche-rappel/24392/Interne",
+  "Notes": "Rappel Consommateur - Détail POISSON A SOUPE ROUGE 3KG MED RIGAILL\n\n \n\n# POISSON A SOUPE ROUGE 3KG MED\n\n Fiche réf. 2026-12-0160 • Version 1 \n\n Origine de la fiche : RIGAILL JC RIGAILL MAREE \n\n Nature juridique du rappel : Volontaire (sans arrêté préfectoral) \n\n Informations transmises par le profes  [via Exa daily search, deterministic extract]  [via Exa daily search, deterministic extract] [needs cleanup: Product not in English] [url-agent 2026-12-15: pending_gap→pending_gap_v1 URL confirmed] [confirm-agent 2026-12-15: pending_gap_v1 → pending; deterministic checks passed; reviewer 2 did NOT review this row]"
+ },
+ {
+  "Date": "2026-12-14",
+  "Source": "Ministero della Salute (IT)",
+  "Company": "Zangani Mauro & Figli Snc",
+  "Brand": "",
+  "Product": "maize flour",
+  "Pathogen": "Fumonisine (mycotoxin)",
+  "Reason": "Presence of fumonisine (mycotoxin)",
+  "Class": "Recall",
+  "Country": "Italy",
+  "Region": "Europe",
+  "Tier": 2,
+  "Outbreak": 0,
+  "URL": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/Cartello%20richiamo%20ZANGANI_1796994499.pdf",
+  "Notes": "Discovered via news: ilfattoalimentare.it [locality: Lucca (province of Massa-Carrara, Italy)] [reason-cleanup: the extractor's own empty-identifier template text was stripped from Reason — it names no identifier and would have been published verbatim. Same class of defect as the 'Recall ID 842632' prompt example named in publish-gate rule 2] [reviewer-1 holds: verify-and-tag-only; reviewer 3 publishes]"
  },
  {
   "Date": "2026-12-12",
