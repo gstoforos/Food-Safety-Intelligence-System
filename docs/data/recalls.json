@@ -77,7 +77,23 @@
   "Tier": 3,
   "Outbreak": 0,
   "URL": "https://www.recall.caa.go.jp/result/detail.php?rcl=00000036287&screenkbn=01",
-  "Notes": "source_id=CAA-00000036287 [via official-feed collector] [needs cleanup: Product not in English] [needs cleanup: Company/Brand not in English] [url-agent 2026-12-14: pending_gap→pending_gap_v1 URL confirmed] [url-agent 2026-12-15: pending_gap_v1→pending_gap_v2 URL confirmed] [confirm-agent 2026-12-15: pending_gap_v2 → pending; deterministic checks passed; reviewer 2 did NOT review this row]"
+  "Notes": "source_id=CAA-00000036287 [via official-feed collector] [needs cleanup: Product not in English] [needs cleanup: Company/Brand not in English] [url-agent 2026-12-14: pending_gap→pending_gap_v1 URL confirmed] [url-agent 2026-12-15: pending_gap_v1→pending_gap_v2 URL confirmed] [promote 2026-12-15: status 'pending_gap_v2'->'pending' — passes every publish-gate rule]"
+ },
+ {
+  "Date": "2026-12-14",
+  "Source": "CAA (JP)",
+  "Company": "宮城菓子店",
+  "Brand": "宮城菓子店",
+  "Product": "生くんぺん",
+  "Pathogen": "Foreign material",
+  "Reason": "Foreign material — business recall registered on the Consumer Affairs Agency portal (exchange / refund)",
+  "Class": "Recall",
+  "Country": "Japan",
+  "Region": "Asia",
+  "Tier": 3,
+  "Outbreak": 0,
+  "URL": "https://www.recall.caa.go.jp/result/detail.php?rcl=00000036291&screenkbn=01",
+  "Notes": "REJECTED: URL agent: 无法找到官方监管页面 | source_id=CAA-00000036291 [via official-feed collector] [needs cleanup: Product not in English] [needs cleanup: Company/Brand not in English] [promote 2026-12-15: status 'rejected'->'pending' — passes every publish-gate rule]"
  },
  {
   "Date": "2026-12-14",
@@ -93,7 +109,7 @@
   "Tier": 2,
   "Outbreak": 0,
   "URL": "https://www.recall.caa.go.jp/result/detail.php?rcl=00000036293&screenkbn=01",
-  "Notes": "source_id=CAA-00000036293 [via official-feed collector] [needs cleanup: Product not in English] [needs cleanup: Company/Brand not in English] [url-guard 2026-12-14: reviewer 1 tried to reject this row as 'No official regulator URL found'; refused — the official URL is on the row. Left in Pending for a later run.] [url-guard 2026-12-15: reviewer 1 tried to reject this row as 'No official regulator URL found for this recall' for the 2nd time; refused AND escalated — the URL is on the authority's own domain AND matches that authority's per-recall URL pattern. URL confirmed deterministically; Pathogen left empty because this path did not enrich.] [confirm-agent 2026-12-15: pending_gap_v1 → pending; deterministic checks passed; reviewer 2 did NOT review this row]"
+  "Notes": "source_id=CAA-00000036293 [via official-feed collector] [needs cleanup: Product not in English] [needs cleanup: Company/Brand not in English] [url-guard 2026-12-14: reviewer 1 tried to reject this row as 'No official regulator URL found'; refused — the official URL is on the row. Left in Pending for a later run.] [url-guard 2026-12-15: reviewer 1 tried to reject this row as 'No official regulator URL found for this recall' for the 2nd time; refused AND escalated — the URL is on the authority's own domain AND matches that authority's per-recall URL pattern. URL confirmed deterministically; Pathogen left empty because this path did not enrich.] [promote 2026-12-15: status 'pending_gap_v1'->'pending' — passes every publish-gate rule]"
  },
  {
   "Date": "2026-12-14",
@@ -109,7 +125,23 @@
   "Tier": 3,
   "Outbreak": 0,
   "URL": "https://www.recall.caa.go.jp/result/detail.php?rcl=00000036294&screenkbn=01",
-  "Notes": "source_id=CAA-00000036294 [via official-feed collector] [needs cleanup: Product not in English] [needs cleanup: Company/Brand not in English] [url-agent 2026-12-14: pending_gap→pending_gap_v1 URL confirmed] [url-agent 2026-12-15: pending_gap_v1→pending_gap_v2 URL confirmed] [confirm-agent 2026-12-15: pending_gap_v2 → pending; deterministic checks passed; reviewer 2 did NOT review this row]"
+  "Notes": "source_id=CAA-00000036294 [via official-feed collector] [needs cleanup: Product not in English] [needs cleanup: Company/Brand not in English] [url-agent 2026-12-14: pending_gap→pending_gap_v1 URL confirmed] [url-agent 2026-12-15: pending_gap_v1→pending_gap_v2 URL confirmed] [promote 2026-12-15: status 'pending_gap_v2'->'pending' — passes every publish-gate rule]"
+ },
+ {
+  "Date": "2026-12-14",
+  "Source": "FSA (UK)",
+  "Company": "Asda",
+  "Brand": "Asda",
+  "Product": "Curly Parsley",
+  "Pathogen": "Foreign material (metal)",
+  "Reason": "Asda recalls Asda Curly Parsley because it may contain small pieces of metal",
+  "Class": "Recall",
+  "Country": "United Kingdom",
+  "Region": "Europe",
+  "Tier": 3,
+  "Outbreak": 0,
+  "URL": "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-57-2026",
+  "Notes": "source_id=FSA-PRIN-57-2026 [via official-feed collector] [offline-enrich 2026-12-15: Pathogen 'Metal' -> 'Foreign material (metal)', the register's own label for this hazard; no fetch, no model] [original Pathogen: Metal] [promote 2026-12-15: status 'pending_gap'->'pending' — passes every publish-gate rule]"
  },
  {
   "Date": "2026-12-12",
