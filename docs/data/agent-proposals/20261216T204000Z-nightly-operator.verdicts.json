@@ -1,0 +1,30 @@
+[
+  {
+    "proposal_id": "4171f567792daf17",
+    "action": "enrich",
+    "applied": true,
+    "refusals": [],
+    "detail": "Recalls row 22"
+  },
+  {
+    "proposal_id": "a2b060ac56e158f4",
+    "action": "enrich",
+    "applied": true,
+    "refusals": [],
+    "detail": "Recalls row 23"
+  },
+  {
+    "proposal_id": "05437db07b229cb6",
+    "action": "enrich",
+    "applied": true,
+    "refusals": [],
+    "detail": "Recalls row 30"
+  },
+  {
+    "proposal_id": "932640a9c5a07841",
+    "action": "promote",
+    "applied": true,
+    "refusals": [],
+    "detail": "Pending row 5"
+  }
+]
