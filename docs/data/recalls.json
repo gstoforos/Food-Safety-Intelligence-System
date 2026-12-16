@@ -1,5 +1,53 @@
 [
  {
+  "Date": "2026-12-16",
+  "Source": "CAA (JP)",
+  "Company": "双日食料",
+  "Brand": "双日食料",
+  "Product": "Taste-T とれたてスイートコーンカットスイートコーン、4PTaste-T とれたてスイートコーン 1本入",
+  "Pathogen": "Foreign material (metal)",
+  "Reason": "Foreign material (metal) — business recall registered on the Consumer Affairs Agency portal (recall)",
+  "Class": "Recall",
+  "Country": "Japan",
+  "Region": "Asia",
+  "Tier": 3,
+  "Outbreak": 0,
+  "URL": "https://www.recall.caa.go.jp/result/detail.php?rcl=00000036300&screenkbn=01",
+  "Notes": "source_id=CAA-00000036300 [via official-feed collector] [url-guard 2026-12-16: reviewer 1 tried to reject this row as 'No official regulator page found for the specific recall'; refused — the official URL is on the row. Left in Pending for a later run.] [needs cleanup: Product not in English] [needs cleanup: Company/Brand not in English] [confirm-agent 2026-12-16: pending_gap → pending; deterministic checks passed; reviewer 2 did NOT review this row]"
+ },
+ {
+  "Date": "2026-12-16",
+  "Source": "CAA (JP)",
+  "Company": "ヤスサキ",
+  "Brand": "ヤスサキ",
+  "Product": "国産 上乾ちりめん 80g",
+  "Pathogen": "Foreign material (suspected juvenile pufferfish)",
+  "Reason": "Foreign material (suspected juvenile pufferfish) — business recall registered on the Consumer Affairs Agency portal (refund / recall)",
+  "Class": "Recall",
+  "Country": "Japan",
+  "Region": "Asia",
+  "Tier": 3,
+  "Outbreak": 0,
+  "URL": "https://www.recall.caa.go.jp/result/detail.php?rcl=00000036302&screenkbn=01",
+  "Notes": "source_id=CAA-00000036302 [via official-feed collector] [url-agent 2026-12-16: pending_gap→pending_gap_v1 URL confirmed] [needs cleanup: Product not in English] [needs cleanup: Company/Brand not in English] [confirm-agent 2026-12-16: pending_gap_v1 → pending; deterministic checks passed; reviewer 2 did NOT review this row]"
+ },
+ {
+  "Date": "2026-12-16",
+  "Source": "CAA (JP)",
+  "Company": "日本食品",
+  "Brand": "日本食品",
+  "Product": "博多の薫りあらびきウィンナー216g、577g",
+  "Pathogen": "Foreign material (plastic)",
+  "Reason": "Foreign material (plastic) — business recall registered on the Consumer Affairs Agency portal (refund / recall)",
+  "Class": "Recall",
+  "Country": "Japan",
+  "Region": "Asia",
+  "Tier": 3,
+  "Outbreak": 0,
+  "URL": "https://www.recall.caa.go.jp/result/detail.php?rcl=00000036303&screenkbn=01",
+  "Notes": "source_id=CAA-00000036303 [via official-feed collector] [url-guard 2026-12-16: reviewer 1 tried to reject this row as 'No official regulator URL found for this recall'; refused — the official URL is on the row. Left in Pending for a later run.] [needs cleanup: Product not in English] [needs cleanup: Company/Brand not in English] [confirm-agent 2026-12-16: pending_gap → pending; deterministic checks passed; reviewer 2 did NOT review this row]"
+ },
+ {
   "Date": "2026-12-15",
   "Source": "HAH (HR)",
   "Company": "MIJUKIĆ-PROM, d.d.",
@@ -62,6 +110,22 @@
   "Outbreak": 0,
   "URL": "https://www.ages.at/mensch/produktwarnungen-produktrueckrufe/produkt/happy-harvest-express-bulgur-quinoa",
   "Notes": "Discovered via news: produktwarnung.eu [locality: Switzerland (Aldi Schweiz's sales area)] [confirm-agent 2026-12-16: pending → pending; deterministic checks passed; reviewer 2 did NOT review this row]"
+ },
+ {
+  "Date": "2026-12-15",
+  "Source": "RASFF (EU)",
+  "Company": "Origin: Slovakia | Notifying: Czechia",
+  "Brand": "—",
+  "Product": "Listeria monocytogenes in bacon from Slovakia.",
+  "Pathogen": "Listeria monocytogenes",
+  "Reason": "Listeria monocytogenes in bacon from Slovakia.; risk: serious; category: meat and meat products (other than poultry)",
+  "Class": "Alert",
+  "Country": "Slovakia",
+  "Region": "Europe",
+  "Tier": 1,
+  "Outbreak": 0,
+  "URL": "https://webgate.ec.europa.eu/rasff-window/screen/notification/893400",
+  "Notes": "[RASFF #2026.11163; classification: alert notification; category: meat and meat products (other than poultry); notifId=893400] [promote 2026-12-16: status 'pending'->'pending' — passes every publish-gate rule]"
  },
  {
   "Date": "2026-12-14",
@@ -44302,21 +44366,5 @@
   "Outbreak": 0,
   "URL": "https://webgate.ec.europa.eu/rasff-window/screen/notification/814459",
   "Notes": "[RASFF #2026.0012 verified from screenshot 2026-05-01: notified 2 JAN 2026 by France, last update 22 JAN 2026; France (n), Spain (d)(op)(ffup)(ffa), United Kingdom (o)(op)(ffa), INFOSAN (ffa); product type Food, product category Bivalve molluscs and products thereof; notification basis Border control - consignment released; CORRECTED date 2026-01-05 → 2026-01-02; CORRECTED origin Unknown → UK; SCOPE FLAG: biotoxins typically excluded by locked _pathogen_scope.py — kept matching prior precedent] [week-fix 2026-07-25: report_week W01->W02; Thursday-to-Thursday rule — week runs 2026-01-02 Fri -> 2026-01-08 Thu, labelled by ISO week of the closing Thursday]"
- },
- {
-  "Date": "2026-12-15",
-  "Source": "RASFF (EU)",
-  "Company": "Origin: Slovakia | Notifying: Czechia",
-  "Brand": "—",
-  "Product": "Listeria monocytogenes in bacon from Slovakia.",
-  "Pathogen": "Listeria monocytogenes",
-  "Reason": "Listeria monocytogenes in bacon from Slovakia.; risk: serious; category: meat and meat products (other than poultry)",
-  "Class": "Alert",
-  "Country": "Slovakia",
-  "Region": "Europe",
-  "Tier": 1,
-  "Outbreak": 0,
-  "URL": "https://webgate.ec.europa.eu/rasff-window/screen/notification/893400",
-  "Notes": "[RASFF #2026.11163; classification: alert notification; category: meat and meat products (other than poultry); notifId=893400] [promote 2026-12-16: status 'pending'->'pending' — passes every publish-gate rule]"
  }
 ]
