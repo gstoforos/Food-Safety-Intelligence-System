@@ -1,0 +1,102 @@
+{
+ "schema": 1,
+ "agent": "nightly-operator",
+ "generated_utc": "2026-12-16T20:40:00Z",
+ "proposals": [
+  {
+   "action": "enrich",
+   "target": {
+    "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/892937"
+   },
+   "changes": {
+    "Company": "Origin: Ukraine | Notifying: Hungary",
+    "Brand": "—",
+    "Reason": "Salmonella Infantis in chilled chicken breast from Ukraine; risk: not serious; classification: information notification for attention",
+    "Class": "Information",
+    "Country": "Ukraine"
+   },
+   "reason": "Company/Brand held 'Notification 2026.11099'; Reason claimed an outbreak the notification does not report; Class was Recall. RASFF API: information notification for attention, risk not serious, Hungary notifying, Ukraine origin, no human cases.",
+   "evidence": [
+    {
+     "kind": "regulator_api",
+     "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/view/id/892937/",
+     "quote": "Salmonella Infantis in chilled chicken breast from Ukraine — information notification for attention — not serious — Salmonella Infantis positive 5x25g",
+     "retrieved_utc": "2026-12-16T20:30:00Z"
+    }
+   ],
+   "confidence": 0.95,
+   "agent": "nightly-operator"
+  },
+  {
+   "action": "enrich",
+   "target": {
+    "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/892879"
+   },
+   "changes": {
+    "Company": "Origin: Poland | Notifying: Italy",
+    "Brand": "—",
+    "Reason": "Salmonella infantis in fresh chicken leg quarter from Poland; risk: not serious; classification: information notification for attention",
+    "Class": "Information",
+    "Country": "Poland"
+   },
+   "reason": "Company/Brand held 'Notification 2026.11090'; Reason claimed an outbreak the notification does not report; Class was Recall. RASFF API: information notification for attention, risk not serious, Italy notifying, Poland origin.",
+   "evidence": [
+    {
+     "kind": "regulator_api",
+     "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/view/id/892879/",
+     "quote": "Salmonella infantis in fresh chicken leg quater from Poland — information notification for attention — not serious",
+     "retrieved_utc": "2026-12-16T20:30:00Z"
+    }
+   ],
+   "confidence": 0.95,
+   "agent": "nightly-operator"
+  },
+  {
+   "action": "enrich",
+   "target": {
+    "url": "https://recalls-rappels.canada.ca/fr/avis-rappel/rappel-fromage-coalho-coupe-sans-brochettes-et-fromage-coalho-dadinho-en-raison"
+   },
+   "changes": {
+    "URL": "https://recalls-rappels.canada.ca/en/alert-recall/coalho-cheese-cut-no-skewers-and-dadinho-coalho-cheese-recalled-due-staphylococcus"
+   },
+   "reason": "Published row pointed at the French edition of CFIA notice; switch to the English edition of the same notice (same firm, products, date, class).",
+   "evidence": [
+    {
+     "kind": "regulator_page",
+     "url": "https://recalls-rappels.canada.ca/en/alert-recall/coalho-cheese-cut-no-skewers-and-dadinho-coalho-cheese-recalled-due-staphylococcus",
+     "quote": "Coalho Cheese - Cut, No Skewers and Dadinho Coalho Cheese recalled due to Staphylococcus aureus ... FD Wow Food Inc. ... Class 2 ... British Columbia",
+     "retrieved_utc": "2026-12-16T20:30:00Z"
+    }
+   ],
+   "confidence": 0.9,
+   "agent": "nightly-operator"
+  },
+  {
+   "action": "promote",
+   "target": {
+    "url": "https://recalls-rappels.canada.ca/en/alert-recall/various-brands-walnuts-recalled-due-shell-fragments"
+   },
+   "changes": {
+    "Company": "Loblaws Inc.; Sunco Foods Inc.",
+    "Brand": "no name; Sunco Foods; Nature's Nuts; Sutter Foods",
+    "Product": "Walnuts: no name Chopped Walnuts (100 g, 400 g); Sunco Walnut Mixed Crumbs (2.27 kg); Nature's Nuts Walnut Crumbs (100 g); Sutter Foods California Walnuts Light Small Pieces (30 lb)",
+    "Pathogen": "Foreign material (shell fragments)",
+    "Reason": "Walnuts recalled due to shell fragments (extraneous material)",
+    "Class": "Class 2",
+    "Region": "North America",
+    "Date": "2026-12-09"
+   },
+   "reason": "CFIA notice published 2026-12-09 (recall date 2026-11-19), Class 2, extraneous material. Earlier Rejected copy carried no reason and no Pathogen; not in Recalls (the 2026-09-15 no name chopped walnuts row is a separate earlier notice with its own URL).",
+   "evidence": [
+    {
+     "kind": "regulator_page",
+     "url": "https://recalls-rappels.canada.ca/en/alert-recall/various-brands-walnuts-recalled-due-shell-fragments",
+     "quote": "Various brands of walnuts recalled due to shell fragments ... Class 2 ... Food - Extraneous Material ... Loblaws Inc. ... Sunco Foods Inc. ... Original published date: 2026-12-09",
+     "retrieved_utc": "2026-12-16T20:35:00Z"
+    }
+   ],
+   "confidence": 0.9,
+   "agent": "nightly-operator"
+  }
+ ]
+}

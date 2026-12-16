@@ -10,21 +10,21 @@
   "week_end_display": "13 Dec 2026",
   "span_days": 7,
   "bridge_edition": false,
-  "generated_utc": "2026-12-16T16:27:32.032974+00:00",
+  "generated_utc": "2026-12-16T20:27:25.670781+00:00",
   "prev_total": 98,
   "prev_span_days": 7,
   "delta_per_day_pct": null,
   "stats": {
-    "total": 63,
-    "tier1": 33,
+    "total": 61,
+    "tier1": 32,
     "outbreaks": 0,
-    "delta": -35,
-    "delta_pct": -36
+    "delta": -37,
+    "delta_pct": -38
   },
   "leading_pathogen": {
     "name": "Listeria monocytogenes",
-    "cases": 14,
-    "pct": 22
+    "cases": 13,
+    "pct": 21
   },
   "ai_lead_paragraph": "",
   "top_threats": [
