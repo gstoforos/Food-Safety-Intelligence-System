@@ -733,7 +733,7 @@ var PATHOGEN_VOCAB = {
   "Mycotoxins (other)": ["mycotoxin", "fumonisin", "citrinin", "ergot"],
   "Histamine / scombrotoxin": ["histamine", "scombrotox"],
   "Marine / shellfish biotoxins": ["marine biotoxin", "biotoxin", "shellfish toxin", "paralytic shellfish", "lipophilic", "okadaic", "domoic", "saxitoxin", "tetrodotoxin", "ciguatoxin", "ciguatera", "phytoplankton"],
-  "Mushroom / plant toxins": ["mushroom toxin", "amanita", "muscimol", "muscaria", "hydrocyanic", "cyanogenic", "solanine", "tropane", "glycoalkaloid", "glycoalcalo", "glykoalkaloid", "chaconine", "oleander", "cardiac glycoside"],
+  "Mushroom / plant toxins": ["mushroom toxin", "amanita", "muscimol", "muscaria", "hydrocyanic", "cyanogenic", "solanine", "tropane", "glycoalkaloid", "glycoalcalo", "glykoalkaloid", "chaconine", "oleander", "cardiac glycoside", "abrus", "abrin"],
   "Heavy metals": ["heavy metal", "cadmium", "kadmium", "lead (", "mercury", "arsenic", "molybdenum", "thallium"],
   "Pesticide / veterinary residues": ["pesticide", "veterinary medicine", "veterinary chemical", "veterinary drug", "doxycycline", "penicillin", "nitrofurazone", "chloramphenicol", "rodenticide", "residue", "chlorpyrifos", "klorpirifos", "acetamiprid", "procymidone", "ethion", "fipronil", "tolfenpyrad"],
   "Industrial chemical contaminant": ["pfoa", "pfas", "dioxin", "chlorate", "ethylene oxide", "mineral oil", "moah", "mosh", "acrylamide", "melamine", "chemical hazard", "bisphenol", "glycidyl", "glycidyle", "glycidylique", "pah", "polycyclic aromatic", "polysykliske aromatiske", "benzo", "benzopyrene"],
