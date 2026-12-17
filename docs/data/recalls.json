@@ -64,6 +64,22 @@
   "Notes": "Discovered via news: produktwarnung.eu [locality: Hesse, Thuringia] [reason-cleanup: the extractor's own empty-identifier template text was stripped from Reason — it names no identifier and would have been published verbatim. Same class of defect as the 'Recall ID 842632' prompt example named in publish-gate rule 2] [confirm-agent 2026-12-17: pending → pending; deterministic checks passed; reviewer 2 did NOT review this row]"
  },
  {
+  "Date": "2026-12-16",
+  "Source": "Livsmedelsverket (SE)",
+  "Company": "RIFY och NK Ost vitost",
+  "Brand": "RIFY och NK Ost vitost",
+  "Product": "risk för salmonella",
+  "Pathogen": "Salmonella",
+  "Reason": "Salmonella",
+  "Class": "Recall",
+  "Country": "Sweden",
+  "Region": "Europe",
+  "Tier": 1,
+  "Outbreak": 0,
+  "URL": "https://www.livsmedelsverket.se/om-oss/press/aterkallanden/rify-och-nk-ost-vitostar-aterkallas---risk-for-salmonella/",
+  "Notes": "RIFY och NK Ost vitost återkallas - risk för salmonella\n\n# RIFY och NK Ost vitost återkallas - risk för salmonella\n\n Lyssna \n\n 2026-12-16 \n\nVitost av märket RIFY och NK Ost återkallas som en försiktighetsåtgärd eftersom det finns risk för förekomst av salmonella. Återkallandet gäller ost med bäst fö  [via Exa daily search, deterministic extract]  [via Exa daily search, deterministic extract] [url-agent 2026-12-17: pending_gap→pending_gap_v1 URL confirmed] [confirm-agent 2026-12-17: pending_gap_v1 → pending; deterministic checks passed; reviewer 2 did NOT review this row]"
+ },
+ {
   "Date": "2026-12-15",
   "Source": "HAH (HR)",
   "Company": "MIJUKIĆ-PROM, d.d.",
@@ -174,6 +190,22 @@
   "Outbreak": 0,
   "URL": "https://webgate.ec.europa.eu/rasff-window/screen/notification/893429",
   "Notes": "[RASFF #2026.11171; classification: alert notification; category: cereals and bakery products; notifId=893429] [reviewer-1 holds: verify-and-tag-only; reviewer 3 publishes]"
+ },
+ {
+  "Date": "2026-12-15",
+  "Source": "RASFF (EU)",
+  "Company": "Notification 2026.11161",
+  "Brand": "Notification 2026.11161",
+  "Product": "Salmonella Infantis in carne di pollo congelata origine Polonia///Salmonella Infantis in frozen chicken meat from Poland",
+  "Pathogen": "Salmonella",
+  "Reason": "Salmonella — outbreak",
+  "Class": "Recall",
+  "Country": "European Union",
+  "Region": "Europe",
+  "Tier": 1,
+  "Outbreak": 1,
+  "URL": "https://webgate.ec.europa.eu/rasff-window/screen/notification/892902",
+  "Notes": "Notification 2026.11161 - Salmonella Infantis in carne di pollo congelata origine Polonia///Salmonella Infantis in frozen chicken meat from Poland\n\n# Notification 2026.11161 Salmonella Infantis in carne di pollo congelata origine Polonia///Salmonella Infantis in frozen chicken meat from Poland \n\n No  [via Exa daily search, deterministic extract]  [via Exa daily search, deterministic extract] [url-guard 2026-12-17: reviewer 1 tried to reject this row as 'could not confirm official recall: Unable to find the official regulator URL through the search query'; refused — the official URL is on the row. Left in Pending for a later run.] [confirm-agent 2026-12-17: pending_gap → pending; deterministic checks passed; reviewer 2 did NOT review this row]"
  },
  {
   "Date": "2026-12-14",
@@ -478,6 +510,22 @@
   "Outbreak": 0,
   "URL": "https://webgate.ec.europa.eu/rasff-window/screen/notification/893220",
   "Notes": "[RASFF #2026.11130; classification: alert notification; category: poultry meat and poultry meat products; notifId=893220] [reviewer-1 holds: verify-and-tag-only; reviewer 3 publishes]"
+ },
+ {
+  "Date": "2026-12-14",
+  "Source": "RASFF (EU)",
+  "Company": "Notification 2026.11128",
+  "Brand": "Notification 2026.11128",
+  "Product": "Salmonella Stanley and DDT in feed supplement from Switzerland",
+  "Pathogen": "Salmonella",
+  "Reason": "Salmonella — outbreak",
+  "Class": "Recall",
+  "Country": "European Union",
+  "Region": "Europe",
+  "Tier": 1,
+  "Outbreak": 1,
+  "URL": "https://webgate.ec.europa.eu/rasff-window/screen/notification/892924",
+  "Notes": "Notification 2026.11128 - Salmonella Stanley and DDT in feed supplement from Switzerland\n\n# Notification 2026.11128 Salmonella Stanley and DDT in feed supplement from Switzerland \n\n Notified 14 DEC 2026 by \n\n Germany \n\n | Last update: 14 DEC 2026 \n\n EC validated \n\n## Organisations\n\n Germany (n)(o)(d  [via Exa gap-finder, deterministic extract] [url-guard 2026-12-17: reviewer 1 tried to reject this row as 'No official regulator page found for the given product and hazard'; refused — the official URL is on the row. Left in Pending for a later run.] [confirm-agent 2026-12-17: pending_gap → pending; deterministic checks passed; reviewer 2 did NOT review this row]"
  },
  {
   "Date": "2026-12-12",
