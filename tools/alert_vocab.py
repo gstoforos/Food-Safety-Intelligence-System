@@ -184,7 +184,9 @@ PATHOGEN: dict[str, list[str]] = {
                                 # 2026-09-30: FDA Niwali tejocote, yellow
                                 # oleander — published, and reachable by no
                                 # alert term until now.
-                                "oleander", "cardiac glycoside"],   # 4
+                                "oleander", "cardiac glycoside",
+                                # 2026-12-17: AESAN 2026_90 duck pâté.
+                                "abrus", "abrin"],                  # 4
 
     # --- chemical -------------------------------------------------------
     # "kadmium" added 2026-10-27. Livsmedelsverket published "Kadmium
