@@ -944,6 +944,9 @@ HAZARD_CLASS_KEYWORDS = {
         "glykoalkaloid",                                         # DE
         "glicoalcaloid", "glicoalcaloidi",                       # ES-PT / IT
         "solanine", "solanin", "chaconine",
+        # 2026-12-17: AESAN 2026_90 (ES2026/747), Abrus precatorius seeds in
+        # duck pâté — abrin, a plant toxin, the sixth this class could not see.
+        "abrus", "abrin", "abrina", "rosary pea", "jequirity",
     ),
     # DELIBERATELY FRAMING-TOKEN ONLY. Bare food names ("milk", "nut",
     # "fish") must NOT appear here: RASFF Reason text routinely carries

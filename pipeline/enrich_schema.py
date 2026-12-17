@@ -152,6 +152,7 @@ _HAZARD_GROUP_RULES = (
     ("dimethylamylamine", "chemical"), ("dmaa", "chemical"),
     ("deoxynivalenol", "mycotoxin"), ("fumonisin", "mycotoxin"),
     ("cardiac glycoside", "biotoxin"), ("oleander", "biotoxin"),
+    ("abrin", "biotoxin"), ("abrus", "biotoxin"),
     ("aflatoxin", "mycotoxin"), ("ochratoxin", "mycotoxin"),
     ("mycotoxin", "mycotoxin"), ("zearalenone", "mycotoxin"),
     ("patulin", "mycotoxin"),

@@ -331,7 +331,34 @@ _FRENCH_FOOD_WORDS = frozenset("""
     râpé râpée râpés râpées rapé rapée
     barquette barquettes pistache pistaches protectrice protectrices
     bûchette bûchettes buchette buchettes cendré cendrée cendree
+    pommes consommation
 """.split())
+#
+# THE POTATO (morning fix pass 2026-12-17). Published 2026-12-14, fiche
+# 24385, Eco+, foreign material (metal):
+#
+#     Product 'pommes de terre de consommation - 5 kg - eco +'
+#     Reason  'Risk of corps étrangers métalliques dans le sachet presence'
+#
+# The row carried the REASON stamp and NO Product stamp, so the Product sat
+# wholly French on the dashboard for three days with every gate satisfied.
+# Not one word in it reached any list here: "eco" and the weight are
+# language-neutral, "de" is name-safe, and "pommes", "terre" and
+# "consommation" were in no list at all, so the food-word clause had nothing
+# to match and the two-hit function-word detector had nothing to count.
+# That is the fifth measurement of this same hole — "pâté" (2026-10-27),
+# "sandwich" (2026-11-24), "chantilly" (2026-11-26), "filet de hareng"
+# (2026-11-28) — and each time the missing piece was a food noun RappelConso
+# prints that English does not.
+#
+# MEASURED on all 2,776 published Products: "pommes" fires on this row and
+# nothing else, and so does "consommation". The SINGULAR "pomme" is left out
+# on purpose: it fires on four rows that are already correctly translated and
+# keep the French inside brackets ('Apple and pear juice (Jus de pomme poire
+# 1L)'), and although _unbracketed() lets those pass today, adding a word
+# whose only live hits are bracketed originals buys nothing and risks the
+# next such row. "terre" is left out for the same reason — it is a common
+# segment of French farm and estate brand names.
 #
 # THE PACKAGING AND THE ASH (morning fix pass 2026-12-04). Published
 # 2026-12-03, both from RappelConso, both Tier 1:

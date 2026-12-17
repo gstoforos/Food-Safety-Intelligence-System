@@ -1859,6 +1859,59 @@ def _is_human_rejection(desc: str) -> bool:
     return bool(_HUMAN_REJECTION_LABEL_RE.search(desc or ""))
 
 
+# ── WHAT COUNTS AS A RETIRED ARCHIVE VERDICT (morning fix 2026-12-17) ──────
+# This repo retires an archive verdict by opening a bracket with the word:
+#   "[SUPERSEDED 2026-10-11 — the defect named in this row's Notes …]"
+#   "[SUPERSEDED review 2026-11-30c — George approved this recall …]"
+# It also uses the same word as ORDINARY PROSE *inside* a dated note, where
+# it describes the RECALL, not the verdict:
+#   "[morning fix 2026-12-10: SUPERSEDED — duplicate, and the published
+#    copy wins. RappelConso re-issued fiche réf. 2026-12-0086 as Version 2
+#    under fiche number 24321; Version 1 is published under fiche 24314 …]"
+#
+# Both the terminal-rejection test and the re-promotion exception below read
+# the bare substring "superseded", so the second shape read as a retirement
+# of the very verdict it was written to record.
+#
+# THE ROWS THAT FOUND IT. The duplicate-verdict veto was added on 2026-12-13
+# for RappelConso fiche 24321 and carved out `_repromote_kind == "superseded"`.
+# The archive row for 24321 carries the prose shape above, so on 2026-12-14
+# the row was re-promoted straight past the one-day-old veto, and the morning
+# of 2026-12-17 found fiche réf. 2026-12-0086 published twice (24314 and
+# 24321) — the exact double count tests/test_morning_fix_2026_12_10.py and
+# tests/test_outbreak_check_2026_12_13.py were written to stop. The NCC (ZA)
+# Honda airbag recall came back into Pending by the same route on the same
+# day, one day after it was removed as not-a-food.
+#
+# MEASURED over both archive sheets on 2026-12-17: 206 archive rows contain
+# the word; 18 stop counting as retired under the dated-marker rule, and
+# every one of the 18 is a verdict about the REGISTER that must keep barring
+# its URL — twelve AESAN duplicate_language_copy rows (alerts 2026_72,
+# 2026_74 and 2026_75), one FDA duplicate_of_published_recall, one Salute row
+# whose own note reads "It is NOT superseded and NOT a duplicate", both
+# thencc.org.za vehicle rows, RappelConso 24321, and one Ruokavirasto row.
+# No legitimate retirement marker is stranded.
+# The marker also carries a DATE or a dated review id. AESAN's nine language
+# copies (2026-10-28) are stamped "[SUPERSEDED — duplicate_language_copy of
+# AESAN alert 2026_72 …]": bracket-initial, but a DUPLICATE VERDICT with no
+# date, and it must keep barring its URL. Every real retirement in both
+# archives dates itself — "[SUPERSEDED 2026-10-11 —", "[SUPERSEDED review
+# 2026-11-30c —", "[SUPERSEDED operator review 2026-11-19e —" — so the date
+# is what separates a decision from a description.
+_SUPERSEDED_MARKER_RE = re.compile(
+    r"\[\s*superseded\b(?:\s+[\w.-]+){0,2}\s+20\d\d-\d\d-\d\d", re.I)
+
+
+def _carries_superseded_marker(desc: str) -> bool:
+    """True only for this repo's retirement marker, not for the bare word.
+
+    The marker opens a bracket: ``[SUPERSEDED <date|review> — …]``. The word
+    appearing later inside a dated note is that note's prose about the
+    recall and retires nothing.
+    """
+    return bool(_SUPERSEDED_MARKER_RE.search(desc or ""))
+
+
 def _is_terminal_rejection(desc: str) -> bool:
     """True when a recorded rejection is a permanent property of the item.
 
@@ -1919,7 +1972,7 @@ def _is_terminal_rejection(desc: str) -> bool:
     # duplicate verdict is about the register, not about a repairable defect.
     if "duplicate_of_published_recall" in d.lower():
         return True
-    if "superseded" in d.lower():
+    if _carries_superseded_marker(d):
         return False
     # A "not a microbial pathogen" refusal of a hazard that IS in scope is a
     # scope error, not a permanent property of the item. Checked here, beside
@@ -3299,7 +3352,7 @@ def promote_approved(
             if not _repromote_ok:
                 try:
                     from pipeline._publish_gate import publish_blockers
-                    if ("superseded" in (_prior_reason or "").lower()
+                    if (_carries_superseded_marker(_prior_reason)
                             and not publish_blockers(clean)):
                         _repromote_ok = True
                         _repromote_kind = "superseded"
