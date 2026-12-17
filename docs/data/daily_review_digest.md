@@ -1,7 +1,7 @@
-# FSIS Daily Review — 2026-12-03 (Athens)
+# FSIS Daily Review — 2026-12-17 (Athens)
 
-Mode: **live** · generated 2026-12-03T10:47:19+02:00
-Recalls rows reviewed: **2618** · in-progress week (never published): **W49**
+Mode: **live** · generated 2026-12-17T14:01:21+02:00
+Recalls rows reviewed: **2776** · in-progress week (never published): **W51**
 
 ## 1. Integrity
 - Duplicate URL groups: **0**
@@ -89,8 +89,8 @@ Recalls rows reviewed: **2618** · in-progress week (never published): **W49**
   - id `29c0d765f326ca61` — Approve: ⟨token⟩ · Reject: ⟨token⟩  _(Phase 2 fills signed links)_
 
 ## 4. Reports flagged stale (rebuild → UPDATED masthead)
-- Weeklies: W06, W14, W26, W34, W36, W37, W40, W47
-- Monthlies: M04, M08, M09, M10, M11
+- Weeklies: W06, W26, W34, W36, W37, W40
+- Monthlies: M08, M09, M10, M11
 
 ## 5. Asset / deliverable integrity
 - **[unexpected_pdf_link]** M01: M01 has a pdf_url but is HTML-only by rule

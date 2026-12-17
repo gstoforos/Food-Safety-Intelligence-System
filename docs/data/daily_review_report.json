@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-03T10:47:19+02:00",
-  "date": "2026-12-03",
+  "generated": "2026-12-17T14:01:21+02:00",
+  "date": "2026-12-17",
   "mode": "live",
-  "in_progress_week": "W49",
+  "in_progress_week": "W51",
   "counts": {
-    "recalls_rows": 2618,
+    "recalls_rows": 2776,
     "duplicate_url_groups": 0,
     "shared_nonspecific_urls": 0,
     "blank_field_rows": 0,
@@ -480,16 +480,13 @@
   "stale_reports": {
     "weeklies": [
       "W06",
-      "W14",
       "W26",
       "W34",
       "W36",
       "W37",
-      "W40",
-      "W47"
+      "W40"
     ],
     "monthlies": [
-      "M04",
       "M08",
       "M09",
       "M10",
@@ -499,16 +496,12 @@
   "rebuilt": {
     "weeklies": [
       "W06",
-      "W14",
       "W26",
       "W34",
       "W36",
       "W37",
-      "W40",
-      "W47"
+      "W40"
     ],
-    "monthlies": [
-      "M04"
-    ]
+    "monthlies": []
   }
 }
