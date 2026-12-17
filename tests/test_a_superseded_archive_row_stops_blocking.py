@@ -87,7 +87,14 @@ def test_the_promotion_guard_reads_superseded_too():
     i = src.find("re-promotion BLOCKED")
     assert i > 0, "the re-promotion guard moved; find it and re-point this test"
     window = src[max(0, i - 9000):i]
-    assert '"superseded" in (_prior_reason or "").lower()' in window, (
+    # Was the literal substring test until 2026-12-17. The guard now asks
+    # _carries_superseded_marker(), which requires the repo's dated retirement
+    # marker instead of the bare word — the bare word also appears as PROSE
+    # inside dated duplicate verdicts, and reading it as a retirement is what
+    # re-promoted RappelConso 24321 on 2026-12-14 one day after the veto
+    # written for it. The INTENT this test holds is unchanged: the promotion
+    # guard must read a retired verdict, not only _is_terminal_rejection.
+    assert "_carries_superseded_marker(_prior_reason)" in window, (
         "promote_approved's re-promotion guard does not read SUPERSEDED. "
         "_is_terminal_rejection reading it only gets the row into Pending; "
         "without this the row is refused at promotion instead, which is the "
