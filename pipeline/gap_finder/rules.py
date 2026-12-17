@@ -506,6 +506,13 @@ NATURAL_TOXINS = {
     "atropine", "ατροπίνη", "ατροπινη", "atropina", "atropin",
     "scopolamine", "σκοπολαμίνη", "σκοπολαμινη",
     "scopolamina", "scopolamin", "hyoscine",
+    # 2026-12-17: Abrus precatorius (rosary pea / jequirity) seeds, whose
+    # toxin is abrin. AESAN alerta 2026_90 (ES2026/747, 16/12/2026), duck
+    # pâté and foie fondant of four brands, was archived by the Spanish gap
+    # finder as "No matching hazard category" because no list here knew the
+    # plant. "abrus" is the Latin genus every language prints.
+    "abrus", "abrin", "abrina", "rosary pea", "jequirity",
+    "regaliz americano", "ojo de cangrejo",
 }
 
 # REJECT — allergens (undeclared)
