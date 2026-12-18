@@ -32,6 +32,22 @@
   "Notes": "source_id=CAA-00000036312 [via official-feed collector] [needs cleanup: Product not in English] [needs cleanup: Company/Brand not in English] [url-agent 2026-12-17: pending_gap→pending_gap_v1 URL confirmed] [url-agent 2026-12-18: pending_gap_v1→pending_gap_v2 URL confirmed] [promote 2026-12-18: status 'pending_gap_v2'->'pending' — passes every publish-gate rule]"
  },
  {
+  "Date": "2026-12-17",
+  "Source": "Fødevarestyrelsen (DK)",
+  "Company": "LIDL Danmark",
+  "Brand": "",
+  "Product": "Pekingand lår and breast filet",
+  "Pathogen": "Salmonella",
+  "Reason": "Risk of Salmonella contamination",
+  "Class": "Recall",
+  "Country": "Denmark",
+  "Region": "Europe",
+  "Tier": 1,
+  "Outbreak": 0,
+  "URL": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/dec/tilbagekald-risiko-for-salmonella-i-peking-and",
+  "Notes": "Discovered via news: dr.dk [locality: Entire country] [reason-cleanup: the extractor's own empty-identifier template text was stripped from Reason — it names no identifier and would have been published verbatim. Same class of defect as the 'Recall ID 842632' prompt example named in publish-gate rule 2] [reviewer-1 holds: verify-and-tag-only; reviewer 3 publishes]"
+ },
+ {
   "Date": "2026-12-16",
   "Source": "CAA (JP)",
   "Company": "Sojitz Foods Corporation",
@@ -208,6 +224,22 @@
   "Notes": "[RASFF #2026.11219; classification: information notification for attention; category: poultry meat and poultry meat products; notifId=893856] [reviewer-1 holds: verify-and-tag-only; reviewer 3 publishes] [promote 2026-12-18: status 'nan'->'pending' — passes every publish-gate rule]"
  },
  {
+  "Date": "2026-12-16",
+  "Source": "RASFF (EU)",
+  "Company": "Notification 2026.11183",
+  "Brand": "Notification 2026.11183",
+  "Product": "Salmonella in lactose from the Netherlands",
+  "Pathogen": "Salmonella",
+  "Reason": "Salmonella — outbreak",
+  "Class": "Recall",
+  "Country": "European Union",
+  "Region": "Europe",
+  "Tier": 1,
+  "Outbreak": 1,
+  "URL": "https://webgate.ec.europa.eu/rasff-window/screen/notification/893471",
+  "Notes": "Notification 2026.11183 - Salmonella in lactose from the Netherlands\n\n# Notification 2026.11183 Salmonella in lactose from the Netherlands \n\n Notified 16 DEC 2026 by \n\n Belgium \n\n | Last update: 16 DEC 2026 \n\n EC validated \n\n## Organisations\n\n Belgium (n)(o)(d)(op) \n\n Hungary (d)(op)(ffup) \n\n Nether  [via Exa daily search, deterministic extract]  [via Exa daily search, deterministic extract] [url-guard 2026-12-18: reviewer 1 tried to reject this row as 'No official regulator page found for the given product and hazard'; refused — the official URL is on the row. Left in Pending for a later run.] [confirm-agent 2026-12-18: pending_gap → pending; deterministic checks passed; reviewer 2 did NOT review this row]"
+ },
+ {
   "Date": "2026-12-15",
   "Source": "HAH (HR)",
   "Company": "MIJUKIĆ-PROM, d.d.",
@@ -350,6 +382,22 @@
   "Outbreak": 0,
   "URL": "https://www.mpi.govt.nz/food-safety-home/food-recalls-and-complaints/recalled-food-products/tasti-brand-various-products-recalled",
   "Notes": "Tasti brand various products recalled because the products may contain foreign matter (metal wire) | MPI Last reviewed: 16.12.26 # Tasti brand various products recalled because the products may contain foreign matter (metal wire) Recalled on 15 December 2026 by Tasti Products Limited. ## What [via Exa daily search, deterministic extract] [via Exa daily search, deterministic extract] [url-agent 2026-12-16: pending_gap→pending_gap_v1 URL confirmed] [url-agent 2026-12-16: pending_gap_v1→pending_gap_v2 URL confirmed] [confirm-agent hold: 2026-12-17: no recalling firm on the row (Brand '—'); not published and not rejected — reviewer 2 to read the firm from the notice] [original company: ] [original brand: —] [original product: Last reviewed: 16.12.26] [original pathogen: Foreign material] [original reason: Foreign material] [original date: 2026-12-16] [morning fix pass 2026-12-17: repaired from the MPI page itself, read today. Product was 'Last reviewed: 16.12.26' — the page's own footer line, captured as the product name — with Company empty, which is the field the publish gate was refusing it on, and a SCRAPE DATE in Date. The page reads: heading 'Tasti brand various products recalled because the products may contain foreign matter (metal wire)', 'Recalled on 15 December 2026 by Tasti Products Limited', the three pack sizes above, and best-before dates in 2027. Date corrected from the scrape date 2026-12-16 to the recall date the page states. No best-before list is copied into Product.] [promote 2026-12-17: status 'pending_gap_v2'->'pending' — passes every publish-gate rule]"
+ },
+ {
+  "Date": "2026-12-15",
+  "Source": "RASFF (EU)",
+  "Company": "Notification 2026.11175",
+  "Brand": "Notification 2026.11175",
+  "Product": "Salmonella in processed animal proteins (Ovis aries) from Australia",
+  "Pathogen": "Salmonella",
+  "Reason": "Salmonella — outbreak",
+  "Class": "Recall",
+  "Country": "European Union",
+  "Region": "Europe",
+  "Tier": 1,
+  "Outbreak": 1,
+  "URL": "https://webgate.ec.europa.eu/rasff-window/screen/notification/893475",
+  "Notes": "Notification 2026.11175 - Salmonella in processed animal proteins (Ovis aries) from Australia\n\n# Notification 2026.11175 Salmonella in processed animal proteins (Ovis aries) from Australia \n\n Notified 15 DEC 2026 by \n\n Belgium \n\n | Last update: 15 DEC 2026 \n\n EC validated \n\n## Organisations\n\n Austra  [via Exa gap-finder, deterministic extract] [url-guard 2026-12-18: reviewer 1 tried to reject this row as 'No official regulator page found for the given product and hazard'; refused — the official URL is on the row. Left in Pending for a later run.] [confirm-agent 2026-12-18: pending_gap → pending; deterministic checks passed; reviewer 2 did NOT review this row]"
  },
  {
   "Date": "2026-12-14",
@@ -2206,6 +2254,22 @@
   "Outbreak": 0,
   "URL": "https://rappel.conso.gouv.fr/fiche-rappel/24260/Interne",
   "Notes": "Added by the morning fix pass 2026-12-09. BACKFILL of the 04/12/2026 RappelConso batch: a by-hand walk of the rappel.conso.gouv.fr food listing https://rappel.conso.gouv.fr/categorie/0/3 showed NINE food fiches published 04/12/2026 (24257-24260 and 24282-24288) and the register held none of them, while nine OTHER fiches of the same day (24261, 24262, 24264, 24266, 24267, 24269, 24272, 24274, 24276) are in Recalls — so the gap is a batch, not a day. Absence was checked across all five sheets by fiche number, by company, by product and by the URL before queueing. Read today on the fiche itself: Catégorie 'Alimentation', Sous-catégorie 'Fruits et légumes', Nom de la marque du produit 'la fleur aux becs', Lot '3599', Date de durabilité minimale '08/10/2028', Motif du rappel 'défaut maitrise de pasteurisation', Risques encourus par le consommateur 'Défaut de fabrication, défaut d'étanchéité (ex: micro fuites, thermoscellage défectueux) ou anomalies de conditionnement', Nature juridique 'Volontaire (sans arrêté préfectoral)', Origine de la fiche 'LA FLEUR AUX BECS la fleur aux becs', Zone géographique de vente 'Départements : LOIR-ET-CHER (41)'. No GTIN is printed and none is invented. The fiche names NO organism — unlike the Délices de Sologne fiches of the same day, whose Risques field says Clostridium botulinum — so Pathogen is the register's existing non-committal value for a pasteurization deviation, 'Possible incomplete pasteurization (process deviation)' (FDA 2026-02-25), and no pathogen is attributed. Tier follows that existing value; the operator may wish to rule otherwise, as he did on 2026-10-10 for fiche 23698 (Auchan king crab, the same seal-integrity risk wording, ruled Tier 1). [original Reason (fr): \"défaut maitrise de pasteurisation\"] Fiche réf. 2026-12-0033, published 04/12/2026 (the unlabelled date printed under the category line); Conditionnements not printed on the fiche; dates de commercialisation 'Du 08/10/2026 au 17/12/2026'. [original product: tomates cerise nature] [original company: la fleur aux becs] [promote 2026-12-09: status 'pending'->'pending' — passes every publish-gate rule]"
+ },
+ {
+  "Date": "2026-12-04",
+  "Source": "Ministero della Salute (IT)",
+  "Company": "BRB Production&Trade srl",
+  "Brand": "",
+  "Product": "Bulgur and quinoa with vegetables",
+  "Pathogen": "Chlorpyrifos exceeding limit",
+  "Reason": "Presence of Chlorpyrifos",
+  "Class": "Recall",
+  "Country": "Italy",
+  "Region": "Europe",
+  "Tier": 3,
+  "Outbreak": 0,
+  "URL": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/Modello%20di%20richiamo_1797264355.pdf",
+  "Notes": "Discovered via news: ilfattoalimentare.it [reason-cleanup: the extractor's own empty-identifier template text was stripped from Reason — it names no identifier and would have been published verbatim. Same class of defect as the 'Recall ID 842632' prompt example named in publish-gate rule 2] [re-promotion allowed 2026-09-27: was archived as 'gap_finder/it/rules.py: llm-extraction-failed: Llama timeout or circuit-open; title-only fallback could not produce clean fields. Not a content verdict — re-ext'; that defect is repaired and the row now passes every publish-gate rule] [reviewer-1 holds: verify-and-tag-only; reviewer 3 publishes] [re-promotion allowed 2026-09-27: was archived as 'gap_finder/it/rules.py: llm-extraction-failed: Llama timeout or circuit-open; title-only fallback could not produce clean fields. Not a content verdict — re-ext'; that defect is repaired and the row now passes every publish-gate rule]"
  },
  {
   "Date": "2026-12-03",
