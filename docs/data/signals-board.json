@@ -6,7 +6,7 @@
   "week_end": "2026-12-13",
   "corpus_week_total": 62,
   "strata_tested": 13,
-  "strata_suppressed_sparse": 921,
+  "strata_suppressed_sparse": 922,
   "candidates": 3,
   "fdr_m": 13,
   "after_fdr": 3,
@@ -20,7 +20,7 @@
   "min_absolute_count": 4,
   "advisory_only": true,
   "coverage_enforced": false,
-  "generated_utc": "2026-12-18T04:27:27+00:00",
+  "generated_utc": "2026-12-18T16:27:22+00:00",
   "coverage_register": "present",
   "coverage_window_start": "2026-06-08/2026-06-14",
   "within_coverage_window": true,
@@ -53,9 +53,9 @@
    "observed": 15,
    "baseline_mean": 10.0,
    "baseline_sd": 2.83,
-   "c1": 0.4,
+   "c1": 0.36,
    "c2": 1.77,
-   "c3": 6.46,
+   "c3": 6.82,
    "share_observed": 0.2419,
    "share_baseline": 0.1217,
    "p_value": 0.006523358789870814,
@@ -171,9 +171,9 @@
     13,
     11
    ],
-   "c1": 0.4,
+   "c1": 0.36,
    "c2": 1.77,
-   "c3": 6.46,
+   "c3": 6.82,
    "share_observed": 0.2419,
    "share_baseline": 0.1217,
    "p_share": 0.006523,
@@ -190,7 +190,7 @@
     13,
     11,
     19,
-    21,
+    22,
     15
    ],
    "status": "elevated",
@@ -5036,14 +5036,14 @@
    "week": "2026-11-30/2026-12-06",
    "week_start": "2026-11-30",
    "week_end": "2026-12-06",
-   "corpus_total": 99,
+   "corpus_total": 100,
    "alarms": [
     {
      "label": "Clostridium botulinum · global",
      "channel": "proportion",
      "observed": 20,
      "baseline_mean": 1.14,
-     "effect": 14.34,
+     "effect": 14.2,
      "p_value": 0.0,
      "fdr_pass": true,
      "fdr_status": "pass",
@@ -5054,8 +5054,8 @@
      "channel": "proportion",
      "observed": 10,
      "baseline_mean": 2.86,
-     "effect": 2.87,
-     "p_value": 0.002628,
+     "effect": 2.84,
+     "p_value": 0.00283,
      "fdr_pass": true,
      "fdr_status": "pass",
      "dominant_source": "CAA (JP)"
@@ -5063,10 +5063,10 @@
     {
      "label": "Tier 3 · Europe",
      "channel": "proportion",
-     "observed": 21,
+     "observed": 22,
      "baseline_mean": 9.86,
-     "effect": 1.75,
-     "p_value": 0.007409,
+     "effect": 1.81,
+     "p_value": 0.003953,
      "fdr_pass": true,
      "fdr_status": "pass",
      "dominant_source": "RappelConso (FR)"
@@ -5077,7 +5077,7 @@
      "observed": 5,
      "baseline_mean": 2.0,
      "effect": 2.5,
-     "p_value": 0.09845,
+     "p_value": 0.101648,
      "fdr_pass": false,
      "fdr_status": "not-applicable",
      "dominant_source": "RASFF (EU)"
@@ -5311,7 +5311,7 @@
    },
    {
     "week": "2026-11-30/2026-12-06",
-    "total": 99
+    "total": 100
    },
    {
     "week": "2026-12-07/2026-12-13",
