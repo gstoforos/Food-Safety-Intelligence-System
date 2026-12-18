@@ -16,6 +16,22 @@
   "Notes": "listing (deterministic parse); FSVO title: \"Gupta-Gastro-Line GmbH ruft das Produkt «Rajdhani Makki ka Atta (Maismehl) 1 kg» wegen zu hoher Aflatoxin Werten zurück\" [promote 2026-12-17: status 'pending'->'pending' — passes every publish-gate rule]"
  },
  {
+  "Date": "2026-12-17",
+  "Source": "CAA (JP)",
+  "Company": "ヤマサン食品工業",
+  "Brand": "ヤマサン食品工業",
+  "Product": "くらし良好 カットスイートコーン 4個",
+  "Pathogen": "Foreign material (metal)",
+  "Reason": "Foreign material (metal) — business recall registered on the Consumer Affairs Agency portal (refund / recall)",
+  "Class": "Recall",
+  "Country": "Japan",
+  "Region": "Asia",
+  "Tier": 3,
+  "Outbreak": 0,
+  "URL": "https://www.recall.caa.go.jp/result/detail.php?rcl=00000036312&screenkbn=01",
+  "Notes": "source_id=CAA-00000036312 [via official-feed collector] [needs cleanup: Product not in English] [needs cleanup: Company/Brand not in English] [url-agent 2026-12-17: pending_gap→pending_gap_v1 URL confirmed] [url-agent 2026-12-18: pending_gap_v1→pending_gap_v2 URL confirmed] [confirm-agent 2026-12-18: pending_gap_v2 → pending; deterministic checks passed; reviewer 2 did NOT review this row]"
+ },
+ {
   "Date": "2026-12-16",
   "Source": "CAA (JP)",
   "Company": "Sojitz Foods Corporation",
@@ -174,6 +190,22 @@
   "Outbreak": 0,
   "URL": "https://www.aesan.gob.es/alertas/2026_90",
   "Notes": "Added by the daily-global review 2026-12-17 (MISSING: absent from all five sheets). READ ON THE AUTHORITY PAGE TODAY (English edition https://www.aesan.gob.es/en/alertas/2026_90 — the Spanish URL on this row returned a client error from here; the daily-global run read it): AESAN alert ES2026/747, 16/12/2026; notified by Catalonia through SCIRI after the company's own self-monitoring; seeds of Abrus precatorius, highly toxic at very low doses, symptoms one to three days after ingestion, gastrointestinal effects and possible nervous-system effects; Mitjans duck pâté with four peppers (pre-cut, slices, tray) and foie fondant with apple and black butifarra (pre-cut, tray); Casa Forner and Ametller Origen duck pâté with four peppers; Establiments Andreu foie fondant with apple and black butifarra; all with best-before before March 2027; initial distribution Andalusia, Aragon, Asturias, Cantabria, Castile and León, Castile-La Mancha, Madrid, Valencian Community, Extremadura, Galicia, Balearic Islands, La Rioja, Navarre, Basque Country, Murcia; consumers should not eat them and should seek care if symptomatic. The notice names no manufacturer; none is claimed. No lot numbers on the notice. [promote 2026-12-17: status 'pending'->'pending' — passes every publish-gate rule] [re-promotion allowed 2026-09-27: was archived as \"gap_finder/es/rules.py: [SUPERSEDED review 2026-12-17b — the row was re-read on the regulator's own notice on 2026-12-17 and queued for publication] unknown: No\"; that defect is repaired and the row now passes every publish-gate rule]"
+ },
+ {
+  "Date": "2026-12-16",
+  "Source": "RASFF (EU)",
+  "Company": "Origin: Romania | Notifying: Italy",
+  "Brand": "—",
+  "Product": "Salmonella infantis in chilled chicken meat//Salmonella infantis in carne di pollo refrigerata",
+  "Pathogen": "Salmonella",
+  "Reason": "Salmonella infantis in chilled chicken meat//Salmonella infantis in carne di pollo refrigerata; risk: potentially serious; category: poultry meat and poultry meat products",
+  "Class": "Information",
+  "Country": "Romania",
+  "Region": "Europe",
+  "Tier": 1,
+  "Outbreak": 0,
+  "URL": "https://webgate.ec.europa.eu/rasff-window/screen/notification/893856",
+  "Notes": "[RASFF #2026.11219; classification: information notification for attention; category: poultry meat and poultry meat products; notifId=893856] [reviewer-1 holds: verify-and-tag-only; reviewer 3 publishes]"
  },
  {
   "Date": "2026-12-15",
@@ -44574,37 +44606,5 @@
   "Outbreak": 0,
   "URL": "https://webgate.ec.europa.eu/rasff-window/screen/notification/814459",
   "Notes": "[RASFF #2026.0012 verified from screenshot 2026-05-01: notified 2 JAN 2026 by France, last update 22 JAN 2026; France (n), Spain (d)(op)(ffup)(ffa), United Kingdom (o)(op)(ffa), INFOSAN (ffa); product type Food, product category Bivalve molluscs and products thereof; notification basis Border control - consignment released; CORRECTED date 2026-01-05 → 2026-01-02; CORRECTED origin Unknown → UK; SCOPE FLAG: biotoxins typically excluded by locked _pathogen_scope.py — kept matching prior precedent] [week-fix 2026-07-25: report_week W01->W02; Thursday-to-Thursday rule — week runs 2026-01-02 Fri -> 2026-01-08 Thu, labelled by ISO week of the closing Thursday]"
- },
- {
-  "Date": "2026-12-17",
-  "Source": "CAA (JP)",
-  "Company": "ヤマサン食品工業",
-  "Brand": "ヤマサン食品工業",
-  "Product": "くらし良好 カットスイートコーン 4個",
-  "Pathogen": "Foreign material (metal)",
-  "Reason": "Foreign material (metal) — business recall registered on the Consumer Affairs Agency portal (refund / recall)",
-  "Class": "Recall",
-  "Country": "Japan",
-  "Region": "Asia",
-  "Tier": 3,
-  "Outbreak": 0,
-  "URL": "https://www.recall.caa.go.jp/result/detail.php?rcl=00000036312&screenkbn=01",
-  "Notes": "source_id=CAA-00000036312 [via official-feed collector] [needs cleanup: Product not in English] [needs cleanup: Company/Brand not in English] [url-agent 2026-12-17: pending_gap→pending_gap_v1 URL confirmed] [url-agent 2026-12-18: pending_gap_v1→pending_gap_v2 URL confirmed] [promote 2026-12-18: status 'pending_gap_v2'->'pending' — passes every publish-gate rule]"
- },
- {
-  "Date": "2026-12-16",
-  "Source": "RASFF (EU)",
-  "Company": "Origin: Romania | Notifying: Italy",
-  "Brand": "—",
-  "Product": "Salmonella infantis in chilled chicken meat//Salmonella infantis in carne di pollo refrigerata",
-  "Pathogen": "Salmonella",
-  "Reason": "Salmonella infantis in chilled chicken meat//Salmonella infantis in carne di pollo refrigerata; risk: potentially serious; category: poultry meat and poultry meat products",
-  "Class": "Information",
-  "Country": "Romania",
-  "Region": "Europe",
-  "Tier": 1,
-  "Outbreak": 0,
-  "URL": "https://webgate.ec.europa.eu/rasff-window/screen/notification/893856",
-  "Notes": "[RASFF #2026.11219; classification: information notification for attention; category: poultry meat and poultry meat products; notifId=893856] [reviewer-1 holds: verify-and-tag-only; reviewer 3 publishes] [promote 2026-12-18: status 'nan'->'pending' — passes every publish-gate rule]"
  }
 ]
