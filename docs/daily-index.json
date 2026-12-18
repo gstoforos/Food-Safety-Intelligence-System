@@ -1,17 +1,29 @@
 {
   "entries": [
     {
+      "date": "2026-12-17",
+      "url": "daily/2026-12-17.html",
+      "total": 2,
+      "tier1": 0,
+      "outbreak": 0,
+      "by_region": {
+        "Europe": 1,
+        "Asia": 1
+      },
+      "generated": "2026-12-18T08:12:08Z"
+    },
+    {
       "date": "2026-12-16",
       "url": "daily/2026-12-16.html",
-      "total": 10,
-      "tier1": 2,
+      "total": 11,
+      "tier1": 3,
       "outbreak": 0,
       "by_region": {
         "Asia": 3,
-        "Europe": 6,
+        "Europe": 7,
         "North America": 1
       },
-      "generated": "2026-12-17T16:34:29Z"
+      "generated": "2026-12-18T08:12:10Z"
     },
     {
       "date": "2026-12-15",
@@ -24,7 +36,7 @@
         "Asia": 2,
         "Oceania": 1
       },
-      "generated": "2026-12-17T16:34:26Z"
+      "generated": "2026-12-18T08:12:12Z"
     },
     {
       "date": "2026-12-14",
@@ -36,7 +48,7 @@
         "Europe": 15,
         "Asia": 5
       },
-      "generated": "2026-12-17T16:34:25Z"
+      "generated": "2026-12-18T08:12:14Z"
     },
     {
       "date": "2026-12-13",
@@ -45,7 +57,7 @@
       "tier1": 0,
       "outbreak": 0,
       "by_region": {},
-      "generated": "2026-12-17T08:12:28Z"
+      "generated": "2026-12-18T08:12:16Z"
     },
     {
       "date": "2026-12-12",
@@ -57,7 +69,7 @@
         "Europe": 1,
         "North America": 1
       },
-      "generated": "2026-12-17T08:12:31Z"
+      "generated": "2026-12-18T08:12:18Z"
     },
     {
       "date": "2026-12-11",
@@ -71,20 +83,7 @@
         "Africa": 1,
         "Asia": 1
       },
-      "generated": "2026-12-17T16:34:23Z"
-    },
-    {
-      "date": "2026-12-10",
-      "url": "daily/2026-12-10.html",
-      "total": 8,
-      "tier1": 5,
-      "outbreak": 0,
-      "by_region": {
-        "Asia": 1,
-        "North America": 3,
-        "Europe": 4
-      },
-      "generated": "2026-12-17T08:12:36Z"
+      "generated": "2026-12-18T08:12:20Z"
     }
   ]
 }
