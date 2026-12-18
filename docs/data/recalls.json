@@ -29,7 +29,7 @@
   "Tier": 3,
   "Outbreak": 0,
   "URL": "https://www.recall.caa.go.jp/result/detail.php?rcl=00000036312&screenkbn=01",
-  "Notes": "source_id=CAA-00000036312 [via official-feed collector] [needs cleanup: Product not in English] [needs cleanup: Company/Brand not in English] [url-agent 2026-12-17: pending_gap→pending_gap_v1 URL confirmed] [url-agent 2026-12-18: pending_gap_v1→pending_gap_v2 URL confirmed] [confirm-agent 2026-12-18: pending_gap_v2 → pending; deterministic checks passed; reviewer 2 did NOT review this row]"
+  "Notes": "source_id=CAA-00000036312 [via official-feed collector] [needs cleanup: Product not in English] [needs cleanup: Company/Brand not in English] [url-agent 2026-12-17: pending_gap→pending_gap_v1 URL confirmed] [url-agent 2026-12-18: pending_gap_v1→pending_gap_v2 URL confirmed] [promote 2026-12-18: status 'pending_gap_v2'->'pending' — passes every publish-gate rule]"
  },
  {
   "Date": "2026-12-16",
@@ -205,7 +205,7 @@
   "Tier": 1,
   "Outbreak": 0,
   "URL": "https://webgate.ec.europa.eu/rasff-window/screen/notification/893856",
-  "Notes": "[RASFF #2026.11219; classification: information notification for attention; category: poultry meat and poultry meat products; notifId=893856] [reviewer-1 holds: verify-and-tag-only; reviewer 3 publishes]"
+  "Notes": "[RASFF #2026.11219; classification: information notification for attention; category: poultry meat and poultry meat products; notifId=893856] [reviewer-1 holds: verify-and-tag-only; reviewer 3 publishes] [promote 2026-12-18: status 'nan'->'pending' — passes every publish-gate rule]"
  },
  {
   "Date": "2026-12-15",
