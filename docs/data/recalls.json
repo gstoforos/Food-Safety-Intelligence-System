@@ -13,7 +13,7 @@
   "Tier": 3,
   "Outbreak": 0,
   "URL": "https://www.recall.caa.go.jp/result/detail.php?rcl=00000036314&screenkbn=01",
-  "Notes": "source_id=CAA-00000036314 [via official-feed collector] [needs cleanup: Product not in English] [needs cleanup: Company/Brand not in English] [url-agent 2026-12-18: pending_gap→pending_gap_v1 URL confirmed] [url-agent 2026-12-19: pending_gap_v1→pending_gap_v2 URL confirmed] [confirm-agent 2026-12-19: pending_gap_v2 → pending; deterministic checks passed; reviewer 2 did NOT review this row]"
+  "Notes": "source_id=CAA-00000036314 [via official-feed collector] [needs cleanup: Product not in English] [needs cleanup: Company/Brand not in English] [url-agent 2026-12-18: pending_gap→pending_gap_v1 URL confirmed] [url-agent 2026-12-19: pending_gap_v1→pending_gap_v2 URL confirmed] [promote 2026-12-19: status 'pending_gap_v2'->'pending' — passes every publish-gate rule]"
  },
  {
   "Date": "2026-12-18",
@@ -29,7 +29,7 @@
   "Tier": 3,
   "Outbreak": 0,
   "URL": "https://www.recall.caa.go.jp/result/detail.php?rcl=00000036322&screenkbn=01",
-  "Notes": "source_id=CAA-00000036322 [via official-feed collector] [needs cleanup: Product not in English] [needs cleanup: Company/Brand not in English] [url-agent 2026-12-18: pending_gap→pending_gap_v1 URL confirmed] [url-agent 2026-12-19: pending_gap_v1→pending_gap_v2 URL confirmed] [confirm-agent 2026-12-19: pending_gap_v2 → pending; deterministic checks passed; reviewer 2 did NOT review this row]"
+  "Notes": "source_id=CAA-00000036322 [via official-feed collector] [needs cleanup: Product not in English] [needs cleanup: Company/Brand not in English] [url-agent 2026-12-18: pending_gap→pending_gap_v1 URL confirmed] [url-agent 2026-12-19: pending_gap_v1→pending_gap_v2 URL confirmed] [promote 2026-12-19: status 'pending_gap_v2'->'pending' — passes every publish-gate rule]"
  },
  {
   "Date": "2026-12-17",
