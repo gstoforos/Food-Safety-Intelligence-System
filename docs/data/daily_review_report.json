@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-18T14:32:33+02:00",
-  "date": "2026-12-18",
+  "generated": "2026-12-19T14:59:32+02:00",
+  "date": "2026-12-19",
   "mode": "live",
   "in_progress_week": "W51",
   "counts": {
-    "recalls_rows": 2788,
+    "recalls_rows": 2796,
     "duplicate_url_groups": 0,
     "shared_nonspecific_urls": 0,
     "blank_field_rows": 0,

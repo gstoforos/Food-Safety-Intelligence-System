@@ -1,7 +1,7 @@
-# FSIS Daily Review — 2026-12-18 (Athens)
+# FSIS Daily Review — 2026-12-19 (Athens)
 
-Mode: **live** · generated 2026-12-18T14:32:33+02:00
-Recalls rows reviewed: **2788** · in-progress week (never published): **W51**
+Mode: **live** · generated 2026-12-19T14:59:32+02:00
+Recalls rows reviewed: **2796** · in-progress week (never published): **W51**
 
 ## 1. Integrity
 - Duplicate URL groups: **0**
