@@ -1,0 +1,199 @@
+{
+  "schema": 1,
+  "agent": "nightly-operator",
+  "generated_utc": "20261220T203000Z",
+  "proposals": [
+    {
+      "action": "enrich",
+      "target": {
+        "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/893754"
+      },
+      "changes": {
+        "Company": "Origin: Poland | Notifying: Poland",
+        "Brand": "—",
+        "Reason": "Listeria monocytogenes in 'Matjas-style' salted herring fillets in oil; risk: serious; category: fish and fish products",
+        "Class": "Alert",
+        "Country": "Poland"
+      },
+      "reason": "RASFF 893754 (2026.11242): Exa gap-finder wrote 'Notification 2026.11242' into Company/Brand and Class Recall; the notification is an alert notification, risk serious, origin and notifying Poland, distributed to Czechia and Slovakia; no human cases.",
+      "evidence": [
+        {
+          "kind": "regulator_api",
+          "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/view/id/893754/",
+          "quote": "Subject: \"Listeria monocytogenes in 'Matjas-style' salted herring fillets in oil\"; reference 2026.11242; classification \"alert notification\"; risk decision \"serious\"; product category \"fish and fish products\"; notifying Poland; origin Poland; distribution Czechia, Slovakia; no human cases mentioned",
+          "retrieved_utc": "2026-12-20T20:20:00Z"
+        }
+      ],
+      "confidence": 0.95,
+      "agent": "nightly-operator"
+    },
+    {
+      "action": "enrich",
+      "target": {
+        "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/893007"
+      },
+      "changes": {
+        "Company": "Origin: Italy | Notifying: Slovakia",
+        "Brand": "—",
+        "Reason": "Mould in edible chestnuts from Italy via Germany; risk: potentially serious; category: nuts, nut products and seeds",
+        "Class": "Information",
+        "Country": "Italy"
+      },
+      "reason": "RASFF 893007 (2026.11236): Exa gap-finder wrote 'Notification 2026.11236' into Company/Brand, bare 'Mold' into Reason and Class Recall; the notification is an information notification for attention, risk potentially serious, notified by Slovakia, origin Italy (Lidl Slovakia); no human cases.",
+      "evidence": [
+        {
+          "kind": "regulator_api",
+          "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/view/id/893007/",
+          "quote": "Subject: \"Mould in edible chestnuts from Italy via Germany\"; reference 2026.11236; classification \"information notification for attention\"; risk decision \"potentially serious\"; product category \"nuts, nut products and seeds\"; notifying Slovakia; origin Italy; \"Mould was detected inside edible chestnuts during sensory assessment after cutting the fruits.\"",
+          "retrieved_utc": "2026-12-20T20:20:00Z"
+        }
+      ],
+      "confidence": 0.9,
+      "agent": "nightly-operator"
+    },
+    {
+      "action": "enrich",
+      "target": {
+        "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/892902"
+      },
+      "changes": {
+        "Company": "Origin: Poland | Notifying: Italy",
+        "Brand": "—",
+        "Product": "Salmonella Infantis in frozen chicken meat from Poland",
+        "Reason": "Salmonella Infantis in frozen chicken meat from Poland; risk: not serious; category: poultry meat and poultry meat products",
+        "Class": "Information",
+        "Country": "Poland"
+      },
+      "reason": "Re-applied from operator PR #75 (unmerged; defect still on main 2026-12-20): RASFF 892902: Exa gap-finder wrote 'Notification NNNN' into Company/Brand, 'Salmonella — outbreak' into Reason and Class Recall; the notification is an information notification for follow-up, risk not serious, and reports no human cases.",
+      "evidence": [
+        {
+          "kind": "regulator_api",
+          "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/view/id/892902/",
+          "quote": "Subject: \"Salmonella Infantis in carne di pollo congelata origine Polonia///Salmonella Infantis in frozen chicken meat from Poland\"; classification \"information notification for follow-up\"; risk decision \"not serious\"; notifying Italy; origin Poland; no human cases mentioned",
+          "retrieved_utc": "2026-12-18T20:30:00Z"
+        }
+      ],
+      "confidence": 0.95,
+      "agent": "nightly-operator"
+    },
+    {
+      "action": "enrich",
+      "target": {
+        "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/892937"
+      },
+      "changes": {
+        "Company": "Origin: Ukraine | Notifying: Hungary",
+        "Brand": "—",
+        "Product": "Salmonella Infantis in chilled chicken breast from Ukraine",
+        "Reason": "Salmonella Infantis in chilled chicken breast from Ukraine; risk: not serious; category: poultry meat and poultry meat products",
+        "Class": "Information",
+        "Country": "Ukraine"
+      },
+      "reason": "Re-applied from operator PR #75 (unmerged; defect still on main 2026-12-20): RASFF 892937: Exa gap-finder wrote 'Notification NNNN' into Company/Brand, 'Salmonella — outbreak' into Reason and Class Recall; the notification is an information notification for attention, risk not serious, and reports no human cases.",
+      "evidence": [
+        {
+          "kind": "regulator_api",
+          "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/view/id/892937/",
+          "quote": "Subject: \"Salmonella Infantis in chilled chicken breast from Ukraine\"; classification \"information notification for attention\"; risk decision \"not serious\"; notifying Hungary; origin Ukraine; no human cases mentioned",
+          "retrieved_utc": "2026-12-18T20:30:00Z"
+        }
+      ],
+      "confidence": 0.95,
+      "agent": "nightly-operator"
+    },
+    {
+      "action": "enrich",
+      "target": {
+        "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/892879"
+      },
+      "changes": {
+        "Company": "Origin: Poland | Notifying: Italy",
+        "Brand": "—",
+        "Product": "Salmonella Infantis in fresh chicken leg quarters from Poland",
+        "Reason": "Salmonella Infantis in fresh chicken leg quarters from Poland; risk: not serious; category: poultry meat and poultry meat products",
+        "Class": "Information",
+        "Country": "Poland"
+      },
+      "reason": "Re-applied from operator PR #75 (unmerged; defect still on main 2026-12-20): RASFF 892879: Exa gap-finder wrote 'Notification NNNN' into Company/Brand, 'Salmonella — outbreak' into Reason and Class Recall; the notification is an information notification for attention, risk not serious, and reports no human cases.",
+      "evidence": [
+        {
+          "kind": "regulator_api",
+          "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/view/id/892879/",
+          "quote": "Subject: \"Salmonella infantis in fresh chicken leg quater from Poland\"; classification \"information notification for attention\"; risk decision \"not serious\"; notifying Italy; origin Poland; no human cases mentioned",
+          "retrieved_utc": "2026-12-18T20:30:00Z"
+        }
+      ],
+      "confidence": 0.95,
+      "agent": "nightly-operator"
+    },
+    {
+      "action": "enrich",
+      "target": {
+        "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/893856"
+      },
+      "changes": {
+        "Product": "Salmonella Infantis in chilled chicken meat from Romania",
+        "Reason": "Salmonella Infantis in chilled chicken meat from Romania; risk: potentially serious; category: poultry meat and poultry meat products"
+      },
+      "reason": "Re-applied from operator PR #75 (unmerged; defect still on main 2026-12-20): RASFF 893856: Product/Reason carried the Italian half of the bilingual subject; English part kept.",
+      "evidence": [
+        {
+          "kind": "regulator_api",
+          "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/view/id/893856/",
+          "quote": "Subject: \"Salmonella infantis in chilled chicken meat//Salmonella infantis in carne di pollo refrigerata\"; product \"carne di pollo refrigerata // chilled chicken breasts\"; risk decision \"potentially serious\"; origin Romania; notifying Italy",
+          "retrieved_utc": "2026-12-18T20:30:00Z"
+        }
+      ],
+      "confidence": 0.95,
+      "agent": "nightly-operator"
+    },
+    {
+      "action": "enrich",
+      "target": {
+        "url": "https://rappel.conso.gouv.fr/fiche-rappel/24392/Interne"
+      },
+      "changes": {
+        "Company": "RIGAILL JC RIGAILL MAREE",
+        "Brand": "RIGAILL",
+        "Reason": "Presence of Listeria monocytogenes"
+      },
+      "reason": "Re-applied from operator PR #75 (unmerged; defect still on main 2026-12-20): RappelConso 24392: Company/Brand held the page label 'Consommateur'; the fiche names the originator RIGAILL JC RIGAILL MAREE, brand RIGAILL.",
+      "evidence": [
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24392/Interne",
+          "quote": "Produit \"POISSON A SOUPE ROUGE 3KG MED\"; marque \"RIGAILL\"; origine de la fiche \"RIGAILL JC RIGAILL MAREE\"; risque \"Présence de listéria monocytogenes\"",
+          "retrieved_utc": "2026-12-18T20:30:00Z"
+        }
+      ],
+      "confidence": 0.95,
+      "agent": "nightly-operator"
+    },
+    {
+      "action": "promote",
+      "target": {
+        "url": "https://recalls-rappels.canada.ca/en/alert-recall/various-brands-walnuts-recalled-due-shell-fragments"
+      },
+      "changes": {
+        "Company": "Loblaws Inc.; Sunco Foods Inc.",
+        "Brand": "no name; Sunco Foods Inc.; Nature's Nuts; Sutter Foods",
+        "Product": "Chopped Walnuts 100 g and 400 g (no name); Walnut Mixed Crumbs 2.27 kg (Sunco Foods Inc.); Walnut Crumbs 100 g (Nature's Nuts); California Walnuts Light Small Pieces 30 lb (Sutter Foods)",
+        "Pathogen": "Foreign material (shell fragments)",
+        "Reason": "Shell fragments (extraneous material) in walnut products",
+        "Class": "Class 2",
+        "Date": "2026-12-09"
+      },
+      "reason": "Re-applied from operator PR #75 (unmerged; defect still on main 2026-12-20): CFIA walnuts: earlier Rejected verdict was 'Pathogen is empty' — no longer holds; the CFIA notice names the recalling firms, products, Class 2 and Extraneous Material hazard.",
+      "evidence": [
+        {
+          "kind": "regulator_page",
+          "url": "https://recalls-rappels.canada.ca/en/alert-recall/various-brands-walnuts-recalled-due-shell-fragments",
+          "quote": "\"Various brands of walnuts recalled due to shell fragments\"; original published 2026-12-09; \"Food - Extraneous Material\"; \"Class 2\"; recalling firms Loblaws Inc., Sunco Foods Inc.; brands \"no name\", \"Sunco Foods Inc.\", \"Nature's Nuts\", \"Sutter Foods\"",
+          "retrieved_utc": "2026-12-18T20:30:00Z"
+        }
+      ],
+      "confidence": 0.95,
+      "agent": "nightly-operator"
+    }
+  ]
+}
