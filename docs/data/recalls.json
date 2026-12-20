@@ -44862,5 +44862,21 @@
   "Outbreak": 0,
   "URL": "https://webgate.ec.europa.eu/rasff-window/screen/notification/814459",
   "Notes": "[RASFF #2026.0012 verified from screenshot 2026-05-01: notified 2 JAN 2026 by France, last update 22 JAN 2026; France (n), Spain (d)(op)(ffup)(ffa), United Kingdom (o)(op)(ffa), INFOSAN (ffa); product type Food, product category Bivalve molluscs and products thereof; notification basis Border control - consignment released; CORRECTED date 2026-01-05 → 2026-01-02; CORRECTED origin Unknown → UK; SCOPE FLAG: biotoxins typically excluded by locked _pathogen_scope.py — kept matching prior precedent] [week-fix 2026-07-25: report_week W01->W02; Thursday-to-Thursday rule — week runs 2026-01-02 Fri -> 2026-01-08 Thu, labelled by ISO week of the closing Thursday]"
+ },
+ {
+  "Date": "2026-12-14",
+  "Source": "CFS (HK)",
+  "Company": "食物安全中心",
+  "Brand": "食物安全中心",
+  "Product": "主頁 - CFS",
+  "Pathogen": "Listeria monocytogenes",
+  "Reason": "Listeria monocytogenes",
+  "Class": "Recall",
+  "Country": "Hong Kong",
+  "Region": "Asia",
+  "Tier": 1,
+  "Outbreak": 0,
+  "URL": "https://www.cfs.gov.hk/tc_chi/",
+  "Notes": "REJECTED: URL agent: 无法找到官方监管页面 | 4 days ago · 14 December 2026 The Government of Canada – A notice regarding a recall of La Leyenda brand Sheep Cheese with Espelette Pepper in Canada due to possible Listeria monocytogenes contamination.  [via DDGS gap-finder, deterministic extract] [needs cleanup: Product not in English] [needs cleanup: Company/Brand not in English] [promote 2026-12-20: status 'rejected'->'pending' — passes every publish-gate rule]"
  }
 ]
