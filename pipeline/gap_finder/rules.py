@@ -783,6 +783,14 @@ SYNTHETIC_CHEMICALS = {
     "chlorpyrifos", "χλωροπυριφός", "clorpirifos", "chlorpyriphos",
     "glyphosate", "γλυφοσάτη", "glifosato", "glyphosat",
     "carbofuran", "carbofurano",
+    # 2026-12-20: lebensmittelwarnung.de 14.12.2026 (Hessen), SCHANI Chilli
+    # Powder – Extra Hot, "Clothianidin und Thiamethoxam", unapproved
+    # insecticides — archived "No matching hazard category" because the
+    # notice says Insektizide, never Pestizide.
+    "insecticide", "insecticides", "insektizid", "insektizide",
+    "insetticida", "insetticidi", "insecticida", "insecticidas",
+    "insekticid", "insektycyd",
+    "clothianidin", "thiamethoxam", "tiametoxam", "tiamethoxam",
     "additive", "πρόσθετο", "προσθετο", "additivo", "additivi",
     "aditivo", "aditivos",
     "zusatzstoff", "zusatzstoffe",                              # German
