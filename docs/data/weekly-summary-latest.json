@@ -10,26 +10,40 @@
   "week_end_display": "20 Dec 2026",
   "span_days": 7,
   "bridge_edition": false,
-  "generated_utc": "2026-12-20T04:27:02.360282+00:00",
+  "generated_utc": "2026-12-20T16:27:07.048227+00:00",
   "prev_total": 62,
   "prev_span_days": 7,
   "delta_per_day_pct": null,
   "stats": {
-    "total": 58,
-    "tier1": 25,
-    "outbreaks": 6,
-    "delta": -4,
-    "delta_pct": -6
+    "total": 63,
+    "tier1": 27,
+    "outbreaks": 8,
+    "delta": 1,
+    "delta_pct": 2
   },
   "leading_pathogen": {
     "name": "Salmonella spp.",
     "cases": 16,
-    "pct": 28
+    "pct": 25
   },
   "ai_lead_paragraph": "",
   "top_threats": [
     {
       "rank": 1,
+      "date": "2026-12-17",
+      "pathogen": "Listeria monocytogenes",
+      "pathogen_raw": "Listeria monocytogenes",
+      "tier": 1,
+      "outbreak": true,
+      "company": "Notification 2026.11242",
+      "brand": "Notification 2026.11242",
+      "product": "Listeria monocytogenes in 'Matjas-style' salted herring fillets in oil",
+      "country": "European Union",
+      "source": "RASFF (EU)",
+      "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/893754"
+    },
+    {
+      "rank": 2,
       "date": "2026-12-16",
       "pathogen": "Salmonella",
       "pathogen_raw": "Salmonella",
@@ -41,20 +55,6 @@
       "country": "European Union",
       "source": "RASFF (EU)",
       "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/893471"
-    },
-    {
-      "rank": 2,
-      "date": "2026-12-15",
-      "pathogen": "Salmonella",
-      "pathogen_raw": "Salmonella",
-      "tier": 1,
-      "outbreak": true,
-      "company": "Notification 2026.11161",
-      "brand": "Notification 2026.11161",
-      "product": "Salmonella Infantis in carne di pollo congelata origine Polonia///Salmonella Infantis in frozen chicken meat from Poland",
-      "country": "European Union",
-      "source": "RASFF (EU)",
-      "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/892902"
     },
     {
       "rank": 3,
@@ -72,6 +72,20 @@
     },
     {
       "rank": 4,
+      "date": "2026-12-19",
+      "pathogen": "Listeria monocytogenes",
+      "pathogen_raw": "Listeria monocytogenes",
+      "tier": 1,
+      "outbreak": false,
+      "company": "Organicgirl",
+      "brand": "Organicgirl",
+      "product": "Baby Spring Mix",
+      "country": "United States",
+      "source": "FDA",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/organicgirl-recalls-limited-quantity-16-ounce-baby-spring-mix-due-possible-health-risk"
+    },
+    {
+      "rank": 5,
       "date": "2026-12-15",
       "pathogen": "Listeria monocytogenes",
       "pathogen_raw": "Listeria monocytogenes",
@@ -83,21 +97,7 @@
       "country": "Canada",
       "source": "MAPAQ QC",
       "url": "https://www.quebec.ca/nouvelles/actualites/details/mise-en-garde-a-la-population-presence-possible-de-listeria-monocytogenes-dans-divers-pates-et-terrines-prepares-et-vendus-par-lentreprise-charcuterie-charlevoisienne-73541"
-    },
-    {
-      "rank": 5,
-      "date": "2026-12-15",
-      "pathogen": "Listeria monocytogenes",
-      "pathogen_raw": "Listeria monocytogenes",
-      "tier": 1,
-      "outbreak": false,
-      "company": "Origin: Slovakia | Notifying: Czechia",
-      "brand": "—",
-      "product": "Listeria monocytogenes in bacon from Slovakia.",
-      "country": "Slovakia",
-      "source": "RASFF (EU)",
-      "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/893400"
     }
   ],
-  "country_count": 26
+  "country_count": 27
 }
