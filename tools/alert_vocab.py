@@ -207,8 +207,21 @@ PATHOGEN: dict[str, list[str]] = {
     # heavy metal and heavy metals are in AFTS scope, but no term in this
     # list reached it, so the row would have published unalertable. Found
     # before publication, not after.
+    # "lithium" / "litio" added 2026-12-20. The Ministero della Salute
+    # withdrew Biomed S.r.l. "SERENITY+ ENERGIA POSITIVA" lithium spray on
+    # 2026-12-09 — "presenza di una sostanza non autorizzata (litio) in
+    # integratori alimentari" — and the row reached the publish gate with
+    # Pathogen "Lithium exceeding limit", which NO term in this vocabulary
+    # matched. An unapproved substance over a limit is in AFTS scope, so the
+    # row would have published unalertable; the gate's reachability rule
+    # held it in Pending instead, which is the gate working and the
+    # vocabulary lagging. Lithium is an alkali metal and not, strictly, a
+    # heavy metal — but "Heavy metals" is this vocabulary's bucket for metal
+    # contaminants and it is the only term a subscriber can pick that would
+    # ever reach the row. Found before publication, not after.
     "Heavy metals": ["heavy metal", "cadmium", "kadmium", "lead (",
-                     "mercury", "arsenic", "molybdenum", "thallium"],  # 9
+                     "mercury", "arsenic", "molybdenum", "thallium",
+                     "lithium", "litio"],  # 11
     # "veterinary drug" and "doxycycline" added 2026-11-08. Hong Kong CFS
     # announced on 2026-11-06 that an imported frozen chicken leg sample
     # carried doxycycline at 180 ppb against a 100 ppb limit, and the
