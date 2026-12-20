@@ -1,6 +1,6 @@
 [
  {
-  "Date": "2026-12-19",
+  "Date": "2026-12-18",
   "Source": "AESAN (ES)",
   "Company": "El Corte Inglés",
   "Brand": "El Corte Inglés",
@@ -13,39 +13,39 @@
   "Tier": 2,
   "Outbreak": 0,
   "URL": "https://www.aesan.gob.es/alertas/2026_94_amp",
-  "Notes": "Discovered via news: 65ymas.com [locality: Castilla and León] [review-agent 2026-12-19: reviewed and approved at status 'pending'; fields verified against the source, status left unchanged] [promote 2026-12-19: status 'pending'->'pending' — passes every publish-gate rule]"
+  "Notes": "Discovered via news: 65ymas.com [locality: Castilla and León] [review-agent 2026-12-19: reviewed and approved at status 'pending'; fields verified against the source, status left unchanged] [promote 2026-12-19: status 'pending'->'pending' — passes every publish-gate rule] [review 2026-12-20: Date 2026-12-19 -> 2026-12-18, the date on AESAN's own page; 2026-12-19 was the discovering news item's date]"
  },
  {
   "Date": "2026-12-18",
   "Source": "CAA (JP)",
-  "Company": "埼玉養蜂",
-  "Brand": "埼玉養蜂",
-  "Product": "南十字星純粋はちみつ",
+  "Company": "Saitama Yoho",
+  "Brand": "Saitama Yoho",
+  "Product": "Minamijujisei pure honey",
   "Pathogen": "Foreign material",
-  "Reason": "Foreign material — business recall registered on the Consumer Affairs Agency portal (refund / recall)",
+  "Reason": "Possible contamination with foreign matter (iron filings) — business recall registered on the Consumer Affairs Agency portal (refund / recall)",
   "Class": "Recall",
   "Country": "Japan",
   "Region": "Asia",
   "Tier": 3,
   "Outbreak": 0,
   "URL": "https://www.recall.caa.go.jp/result/detail.php?rcl=00000036314&screenkbn=01",
-  "Notes": "source_id=CAA-00000036314 [via official-feed collector] [needs cleanup: Product not in English] [needs cleanup: Company/Brand not in English] [url-agent 2026-12-18: pending_gap→pending_gap_v1 URL confirmed] [url-agent 2026-12-19: pending_gap_v1→pending_gap_v2 URL confirmed] [promote 2026-12-19: status 'pending_gap_v2'->'pending' — passes every publish-gate rule]"
+  "Notes": "source_id=CAA-00000036314 [via official-feed collector] [url-agent 2026-12-18: pending_gap→pending_gap_v1 URL confirmed] [url-agent 2026-12-19: pending_gap_v1→pending_gap_v2 URL confirmed] [promote 2026-12-19: status 'pending_gap_v2'->'pending' — passes every publish-gate rule] [original company: 埼玉養蜂] [original brand: 埼玉養蜂] [original product: 南十字星純粋はちみつ] [original reason: Foreign material — business recall registered on the Consumer Affairs Agency portal (refund / recall)] [original reason (ja): \"異物（鉄粉）混入のおそれ\"] [morning fix 2026-12-20: Product and firm romanised/translated from the CAA notice read 2026-12-20; the page carries no English name for either, so the firm is romanised per the operator's 2026-10-01 rule. Reason completed from the notice's own 異物（鉄粉）混入のおそれ]"
  },
  {
   "Date": "2026-12-18",
   "Source": "CAA (JP)",
-  "Company": "カネシン",
-  "Brand": "カネシン",
-  "Product": "むきふぐ",
-  "Pathogen": "Foreign material (suspected juvenile pufferfish)",
-  "Reason": "Foreign material (suspected juvenile pufferfish) — business recall registered on the Consumer Affairs Agency portal (recall)",
+  "Company": "Kaneshin",
+  "Brand": "Kaneshin",
+  "Product": "Skinned pufferfish (mukifugu)",
+  "Pathogen": "Foreign material (toxic pufferfish fin)",
+  "Reason": "A fin — a toxic part of the fish — was found mixed into the product; business recall registered on the Consumer Affairs Agency portal (recall)",
   "Class": "Recall",
   "Country": "Japan",
   "Region": "Asia",
   "Tier": 3,
   "Outbreak": 0,
   "URL": "https://www.recall.caa.go.jp/result/detail.php?rcl=00000036322&screenkbn=01",
-  "Notes": "source_id=CAA-00000036322 [via official-feed collector] [needs cleanup: Product not in English] [needs cleanup: Company/Brand not in English] [url-agent 2026-12-18: pending_gap→pending_gap_v1 URL confirmed] [url-agent 2026-12-19: pending_gap_v1→pending_gap_v2 URL confirmed] [promote 2026-12-19: status 'pending_gap_v2'->'pending' — passes every publish-gate rule]"
+  "Notes": "source_id=CAA-00000036322 [via official-feed collector] [url-agent 2026-12-18: pending_gap→pending_gap_v1 URL confirmed] [url-agent 2026-12-19: pending_gap_v1→pending_gap_v2 URL confirmed] [promote 2026-12-19: status 'pending_gap_v2'->'pending' — passes every publish-gate rule] [original company: カネシン] [original brand: カネシン] [original product: むきふぐ] [original pathogen: Foreign material (suspected juvenile pufferfish)] [original reason: Foreign material (suspected juvenile pufferfish) — business recall registered on the Consumer Affairs Agency portal (recall)] [original reason (ja): \"有毒部位のひれの混入\"] [morning fix 2026-12-20: Product and firm romanised/translated from the CAA notice read 2026-12-20. The hazard said 'suspected juvenile pufferfish'; the notice says 有毒部位のひれの混入 — the toxic part, the fin. Corrected to what the notice says]"
  },
  {
   "Date": "2026-12-18",
@@ -134,30 +134,30 @@
   "Brand": "Notification 2026.11236",
   "Product": "Mould in edible chestnuts from Italy via Germany",
   "Pathogen": "Mold",
-  "Reason": "Mold — outbreak",
+  "Reason": "Mold",
   "Class": "Recall",
   "Country": "European Union",
   "Region": "Europe",
   "Tier": 2,
-  "Outbreak": 1,
+  "Outbreak": 0,
   "URL": "https://webgate.ec.europa.eu/rasff-window/screen/notification/893007",
-  "Notes": "Notification 2026.11236 - Mould in edible chestnuts from Italy via Germany\n\n# Notification 2026.11236 Mould in edible chestnuts from Italy via Germany \n\n Notified 17 DEC 2026 by \n\n Slovakia \n\n | Last update: 18 DEC 2026 \n\n EC validated \n\n## Organisations\n\n Denmark (ffa) \n\n Germany (op) \n\n Italy (o)(  [via Exa gap-finder, deterministic extract] [url-guard 2026-12-20: reviewer 1 tried to reject this row as 'No official regulator URL found'; refused — the official URL is on the row. Left in Pending for a later run.] [confirm-agent 2026-12-20: pending_gap → pending; deterministic checks passed; reviewer 2 did NOT review this row] [tier-guard 2026-10-03: mold is Tier 2 for every source (operator rule); set from Tier 1]"
+  "Notes": "Notification 2026.11236 - Mould in edible chestnuts from Italy via Germany\n\n# Notification 2026.11236 Mould in edible chestnuts from Italy via Germany \n\n Notified 17 DEC 2026 by \n\n Slovakia \n\n | Last update: 18 DEC 2026 \n\n EC validated \n\n## Organisations\n\n Denmark (ffa) \n\n Germany (op) \n\n Italy (o)(  [via Exa gap-finder, deterministic extract] [url-guard 2026-12-20: reviewer 1 tried to reject this row as 'No official regulator URL found'; refused — the official URL is on the row. Left in Pending for a later run.] [confirm-agent 2026-12-20: pending_gap → pending; deterministic checks passed; reviewer 2 did NOT review this row] [tier-guard 2026-10-03: mold is Tier 2 for every source (operator rule); set from Tier 1] [outbreak-check 2026-12-20: Outbreak 1 -> 0. The flag came from the search extractor's word match on the RASFF Window page, not from a case named on the notice; a flag is set only when the link is confirmed]"
  },
  {
-  "Date": "2026-12-18",
+  "Date": "2026-11-18",
   "Source": "Ruokavirasto (FI)",
   "Company": "SOK",
   "Brand": "Nuby",
-  "Product": "Infant formula",
+  "Product": "Nuby plastic first-feeding spoons, pack of 3 (food contact material)",
   "Pathogen": "Bisphenol A exceeding limit",
-  "Reason": "Bisphenol A (BPAF) found in the contact material of the product, exceeding the legal limit. The product does not meet the requirements for food contact materials.",
+  "Reason": "Bisphenol AF (BPAF) migrating from the spoon above the legal limit, found in German official sampling; the product does not meet the requirements for food contact materials. Also sold through the Lastentarvike chain.",
   "Class": "Recall",
   "Country": "Finland",
   "Region": "Europe",
   "Tier": 3,
   "Outbreak": 0,
   "URL": "https://www.ruokavirasto.fi/elintarvikkeet/ohjeita-kuluttajille/takaisinvedot-2023-/paivitys-18.11.2026-muovisessa-ensilusikassa-kontaktimateriaalivirhe",
-  "Notes": "Discovered via news: maaseuduntulevaisuus.fi [locality: Saksassa (Germany)] [reviewer-1 holds: verify-and-tag-only; reviewer 3 publishes]"
+  "Notes": "Discovered via news: maaseuduntulevaisuus.fi [locality: Saksassa (Germany)] [reviewer-1 holds: verify-and-tag-only; reviewer 3 publishes] [original date: 2026-12-18] [original product: Infant formula] [original reason: Bisphenol A (BPAF) found in the contact material of the product, exceeding the legal limit. The product does not meet the requirements for food contact materials.] [morning fix 2026-12-20: Product said 'Infant formula'. Ruokavirasto's notice, read 2026-12-20, recalls Nuby plastic first-feeding spoons ('ensilusikat'), sold in threes — a food contact article, not a food. Date said 2026-12-18; the notice is headed 'Paivitys 18.11.2026' and the page is dated 19 November 2026, the original notice 11.11.2026, so 2026-12-18 was 18.11 read as a December day. Same product issue as the published BVL (DE) row of 2026-11-12 (Rossmann / Nuby baby spoons, bisphenol AF), which is this register's precedent for publishing a food-contact-material recall]"
  },
  {
   "Date": "2026-12-17",
@@ -178,18 +178,18 @@
  {
   "Date": "2026-12-17",
   "Source": "CAA (JP)",
-  "Company": "ヤマサン食品工業",
-  "Brand": "ヤマサン食品工業",
-  "Product": "くらし良好 カットスイートコーン 4個",
+  "Company": "Yamasan Shokuhin Kogyo",
+  "Brand": "Yamasan Shokuhin Kogyo",
+  "Product": "Kurashi Ryoko cut sweet corn, 4 pieces",
   "Pathogen": "Foreign material (metal)",
-  "Reason": "Foreign material (metal) — business recall registered on the Consumer Affairs Agency portal (refund / recall)",
+  "Reason": "Possible contamination with metal foreign matter — business recall registered on the Consumer Affairs Agency portal (refund / recall)",
   "Class": "Recall",
   "Country": "Japan",
   "Region": "Asia",
   "Tier": 3,
   "Outbreak": 0,
   "URL": "https://www.recall.caa.go.jp/result/detail.php?rcl=00000036312&screenkbn=01",
-  "Notes": "source_id=CAA-00000036312 [via official-feed collector] [needs cleanup: Product not in English] [needs cleanup: Company/Brand not in English] [url-agent 2026-12-17: pending_gap→pending_gap_v1 URL confirmed] [url-agent 2026-12-18: pending_gap_v1→pending_gap_v2 URL confirmed] [promote 2026-12-18: status 'pending_gap_v2'->'pending' — passes every publish-gate rule]"
+  "Notes": "source_id=CAA-00000036312 [via official-feed collector] [url-agent 2026-12-17: pending_gap→pending_gap_v1 URL confirmed] [url-agent 2026-12-18: pending_gap_v1→pending_gap_v2 URL confirmed] [promote 2026-12-18: status 'pending_gap_v2'->'pending' — passes every publish-gate rule] [original company: ヤマサン食品工業] [original brand: ヤマサン食品工業] [original product: くらし良好 カットスイートコーン 4個] [original reason: Foreign material (metal) — business recall registered on the Consumer Affairs Agency portal (refund / recall)] [original reason (ja): \"異物（金属異物）混入のおそれ\"] [morning fix 2026-12-20: Product and firm romanised/translated from the CAA notice read 2026-12-20; the page carries no English name for either. Reason completed from the notice's own 異物（金属異物）混入のおそれ]"
  },
  {
   "Date": "2026-12-17",
@@ -246,14 +246,14 @@
   "Brand": "Notification 2026.11242",
   "Product": "Listeria monocytogenes in 'Matjas-style' salted herring fillets in oil",
   "Pathogen": "Listeria monocytogenes",
-  "Reason": "Listeria monocytogenes — outbreak",
+  "Reason": "Listeria monocytogenes",
   "Class": "Recall",
   "Country": "European Union",
   "Region": "Europe",
   "Tier": 1,
-  "Outbreak": 1,
+  "Outbreak": 0,
   "URL": "https://webgate.ec.europa.eu/rasff-window/screen/notification/893754",
-  "Notes": "Notification 2026.11242 - Listeria monocytogenes w filetach śledziowych a, la Matjas solonych w oleju/// Listeria monocytogenes in 'Matjas-style' salted herring fillets in oil\n\n# Notification 2026.11242 Listeria monocytogenes w filetach śledziowych a, la Matjas solonych w oleju/// Listeria monocytog  [via Exa gap-finder, deterministic extract] [url-guard 2026-12-20: reviewer 1 tried to reject this row as 'could not confirm official recall: Unable to find the official regulator URL through the search query'; refused — the official URL is on the row. Left in Pending for a later run.] [confirm-agent 2026-12-20: pending_gap → pending; deterministic checks passed; reviewer 2 did NOT review this row]"
+  "Notes": "Notification 2026.11242 - Listeria monocytogenes w filetach śledziowych a, la Matjas solonych w oleju/// Listeria monocytogenes in 'Matjas-style' salted herring fillets in oil\n\n# Notification 2026.11242 Listeria monocytogenes w filetach śledziowych a, la Matjas solonych w oleju/// Listeria monocytog  [via Exa gap-finder, deterministic extract] [url-guard 2026-12-20: reviewer 1 tried to reject this row as 'could not confirm official recall: Unable to find the official regulator URL through the search query'; refused — the official URL is on the row. Left in Pending for a later run.] [confirm-agent 2026-12-20: pending_gap → pending; deterministic checks passed; reviewer 2 did NOT review this row] [outbreak-check 2026-12-20: Outbreak 1 -> 0. The flag came from the search extractor's word match on the RASFF Window page, not from a case named on the notice; a flag is set only when the link is confirmed]"
  },
  {
   "Date": "2026-12-16",
@@ -438,20 +438,20 @@
   "Brand": "Notification 2026.11183",
   "Product": "Salmonella in lactose from the Netherlands",
   "Pathogen": "Salmonella",
-  "Reason": "Salmonella — outbreak",
+  "Reason": "Salmonella",
   "Class": "Recall",
   "Country": "European Union",
   "Region": "Europe",
   "Tier": 1,
-  "Outbreak": 1,
+  "Outbreak": 0,
   "URL": "https://webgate.ec.europa.eu/rasff-window/screen/notification/893471",
-  "Notes": "Notification 2026.11183 - Salmonella in lactose from the Netherlands\n\n# Notification 2026.11183 Salmonella in lactose from the Netherlands \n\n Notified 16 DEC 2026 by \n\n Belgium \n\n | Last update: 16 DEC 2026 \n\n EC validated \n\n## Organisations\n\n Belgium (n)(o)(d)(op) \n\n Hungary (d)(op)(ffup) \n\n Nether  [via Exa daily search, deterministic extract]  [via Exa daily search, deterministic extract] [url-guard 2026-12-18: reviewer 1 tried to reject this row as 'No official regulator page found for the given product and hazard'; refused — the official URL is on the row. Left in Pending for a later run.] [confirm-agent 2026-12-18: pending_gap → pending; deterministic checks passed; reviewer 2 did NOT review this row]"
+  "Notes": "Notification 2026.11183 - Salmonella in lactose from the Netherlands\n\n# Notification 2026.11183 Salmonella in lactose from the Netherlands \n\n Notified 16 DEC 2026 by \n\n Belgium \n\n | Last update: 16 DEC 2026 \n\n EC validated \n\n## Organisations\n\n Belgium (n)(o)(d)(op) \n\n Hungary (d)(op)(ffup) \n\n Nether  [via Exa daily search, deterministic extract]  [via Exa daily search, deterministic extract] [url-guard 2026-12-18: reviewer 1 tried to reject this row as 'No official regulator page found for the given product and hazard'; refused — the official URL is on the row. Left in Pending for a later run.] [confirm-agent 2026-12-18: pending_gap → pending; deterministic checks passed; reviewer 2 did NOT review this row] [outbreak-check 2026-12-20: Outbreak 1 -> 0. The flag came from the search extractor's word match on the RASFF Window page, not from a case named on the notice; a flag is set only when the link is confirmed]"
  },
  {
   "Date": "2026-12-16",
   "Source": "CFS (HK)",
   "Company": "Taxco International Trading Limited",
-  "Brand": "海味街",
+  "Brand": "Hoi Mei Kai",
   "Product": "Frozen coral clams",
   "Pathogen": "Inorganic arsenic",
   "Reason": "The product contains inorganic arsenic at a level of 0.94 milligrams per kilogram, which may cause cancer, skin lesions, cardiovascular disease, neurotoxicity and diabetes.",
@@ -461,7 +461,7 @@
   "Tier": 2,
   "Outbreak": 0,
   "URL": "https://www.cfs.gov.hk/english/whatsnew/whatsnew_fa/2026_638.html",
-  "Notes": "Discovered via news: info.gov.hk [needs cleanup: Company/Brand not in English] [review-agent 2026-12-19: reviewed and approved at status 'pending'; fields verified against the source, status left unchanged] [promote 2026-12-19: status 'pending'->'pending' — passes every publish-gate rule]"
+  "Notes": "Discovered via news: info.gov.hk [review-agent 2026-12-19: reviewed and approved at status 'pending'; fields verified against the source, status left unchanged] [promote 2026-12-19: status 'pending'->'pending' — passes every publish-gate rule] [original brand: 海味街] [morning fix 2026-12-20: Brand romanised from the CFS English notice read 2026-12-20, which states in as many words 'Name not available in English' for both the product and the brand, so no English name exists to copy]"
  },
  {
   "Date": "2026-12-15",
@@ -582,14 +582,14 @@
   "Brand": "Notification 2026.11161",
   "Product": "Salmonella Infantis in carne di pollo congelata origine Polonia///Salmonella Infantis in frozen chicken meat from Poland",
   "Pathogen": "Salmonella",
-  "Reason": "Salmonella — outbreak",
+  "Reason": "Salmonella",
   "Class": "Recall",
   "Country": "European Union",
   "Region": "Europe",
   "Tier": 1,
-  "Outbreak": 1,
+  "Outbreak": 0,
   "URL": "https://webgate.ec.europa.eu/rasff-window/screen/notification/892902",
-  "Notes": "Notification 2026.11161 - Salmonella Infantis in carne di pollo congelata origine Polonia///Salmonella Infantis in frozen chicken meat from Poland\n\n# Notification 2026.11161 Salmonella Infantis in carne di pollo congelata origine Polonia///Salmonella Infantis in frozen chicken meat from Poland \n\n No  [via Exa daily search, deterministic extract]  [via Exa daily search, deterministic extract] [url-guard 2026-12-17: reviewer 1 tried to reject this row as 'could not confirm official recall: Unable to find the official regulator URL through the search query'; refused — the official URL is on the row. Left in Pending for a later run.] [confirm-agent 2026-12-17: pending_gap → pending; deterministic checks passed; reviewer 2 did NOT review this row]"
+  "Notes": "Notification 2026.11161 - Salmonella Infantis in carne di pollo congelata origine Polonia///Salmonella Infantis in frozen chicken meat from Poland\n\n# Notification 2026.11161 Salmonella Infantis in carne di pollo congelata origine Polonia///Salmonella Infantis in frozen chicken meat from Poland \n\n No  [via Exa daily search, deterministic extract]  [via Exa daily search, deterministic extract] [url-guard 2026-12-17: reviewer 1 tried to reject this row as 'could not confirm official recall: Unable to find the official regulator URL through the search query'; refused — the official URL is on the row. Left in Pending for a later run.] [confirm-agent 2026-12-17: pending_gap → pending; deterministic checks passed; reviewer 2 did NOT review this row] [outbreak-check 2026-12-20: Outbreak 1 -> 0. The flag came from the search extractor's word match on the RASFF Window page, not from a case named on the notice; a flag is set only when the link is confirmed]"
  },
  {
   "Date": "2026-12-15",
@@ -614,14 +614,14 @@
   "Brand": "Notification 2026.11175",
   "Product": "Salmonella in processed animal proteins (Ovis aries) from Australia",
   "Pathogen": "Salmonella",
-  "Reason": "Salmonella — outbreak",
+  "Reason": "Salmonella",
   "Class": "Recall",
   "Country": "European Union",
   "Region": "Europe",
   "Tier": 1,
-  "Outbreak": 1,
+  "Outbreak": 0,
   "URL": "https://webgate.ec.europa.eu/rasff-window/screen/notification/893475",
-  "Notes": "Notification 2026.11175 - Salmonella in processed animal proteins (Ovis aries) from Australia\n\n# Notification 2026.11175 Salmonella in processed animal proteins (Ovis aries) from Australia \n\n Notified 15 DEC 2026 by \n\n Belgium \n\n | Last update: 15 DEC 2026 \n\n EC validated \n\n## Organisations\n\n Austra  [via Exa gap-finder, deterministic extract] [url-guard 2026-12-18: reviewer 1 tried to reject this row as 'No official regulator page found for the given product and hazard'; refused — the official URL is on the row. Left in Pending for a later run.] [confirm-agent 2026-12-18: pending_gap → pending; deterministic checks passed; reviewer 2 did NOT review this row]"
+  "Notes": "Notification 2026.11175 - Salmonella in processed animal proteins (Ovis aries) from Australia\n\n# Notification 2026.11175 Salmonella in processed animal proteins (Ovis aries) from Australia \n\n Notified 15 DEC 2026 by \n\n Belgium \n\n | Last update: 15 DEC 2026 \n\n EC validated \n\n## Organisations\n\n Austra  [via Exa gap-finder, deterministic extract] [url-guard 2026-12-18: reviewer 1 tried to reject this row as 'No official regulator page found for the given product and hazard'; refused — the official URL is on the row. Left in Pending for a later run.] [confirm-agent 2026-12-18: pending_gap → pending; deterministic checks passed; reviewer 2 did NOT review this row] [outbreak-check 2026-12-20: Outbreak 1 -> 0. The flag came from the search extractor's word match on the RASFF Window page, not from a case named on the notice; a flag is set only when the link is confirmed]"
  },
  {
   "Date": "2026-12-15",
@@ -902,14 +902,14 @@
   "Brand": "Notification 2026.11099",
   "Product": "Salmonella Infantis in chilled chicken breast from Ukraine",
   "Pathogen": "Salmonella",
-  "Reason": "Salmonella — outbreak",
+  "Reason": "Salmonella",
   "Class": "Recall",
   "Country": "European Union",
   "Region": "Europe",
   "Tier": 1,
-  "Outbreak": 1,
+  "Outbreak": 0,
   "URL": "https://webgate.ec.europa.eu/rasff-window/screen/notification/892937",
-  "Notes": "Notification 2026.11099 - Salmonella Infantis in chilled chicken breast from Ukraine\n\n# Notification 2026.11099 Salmonella Infantis in chilled chicken breast from Ukraine \n\n Notified 14 DEC 2026 by \n\n Hungary \n\n | Last update: 14 DEC 2026 \n\n EC validated \n\n## Organisations\n\n Hungary (n) \n\n Netherlan  [via Exa gap-finder, deterministic extract] [url-guard 2026-12-16: reviewer 1 tried to reject this row as 'No official regulator page found for the given product and hazard'; refused — the official URL is on the row. Left in Pending for a later run.] [confirm-agent 2026-12-16: pending_gap → pending; deterministic checks passed; reviewer 2 did NOT review this row]"
+  "Notes": "Notification 2026.11099 - Salmonella Infantis in chilled chicken breast from Ukraine\n\n# Notification 2026.11099 Salmonella Infantis in chilled chicken breast from Ukraine \n\n Notified 14 DEC 2026 by \n\n Hungary \n\n | Last update: 14 DEC 2026 \n\n EC validated \n\n## Organisations\n\n Hungary (n) \n\n Netherlan  [via Exa gap-finder, deterministic extract] [url-guard 2026-12-16: reviewer 1 tried to reject this row as 'No official regulator page found for the given product and hazard'; refused — the official URL is on the row. Left in Pending for a later run.] [confirm-agent 2026-12-16: pending_gap → pending; deterministic checks passed; reviewer 2 did NOT review this row] [outbreak-check 2026-12-20: Outbreak 1 -> 0. The flag came from the search extractor's word match on the RASFF Window page, not from a case named on the notice; a flag is set only when the link is confirmed]"
  },
  {
   "Date": "2026-12-14",
@@ -918,14 +918,14 @@
   "Brand": "Notification 2026.11090",
   "Product": "Salmonella infantis in fresh chicken leg quater from Poland",
   "Pathogen": "Salmonella",
-  "Reason": "Salmonella — outbreak",
+  "Reason": "Salmonella",
   "Class": "Recall",
   "Country": "European Union",
   "Region": "Europe",
   "Tier": 1,
-  "Outbreak": 1,
+  "Outbreak": 0,
   "URL": "https://webgate.ec.europa.eu/rasff-window/screen/notification/892879",
-  "Notes": "Notification 2026.11090 - Salmonella infantis in fresh chicken leg quater from Poland\n\n# Notification 2026.11090 Salmonella infantis in fresh chicken leg quater from Poland \n\n Notified 14 DEC 2026 by \n\n Italy \n\n | Last update: 14 DEC 2026 \n\n EC validated \n\n## Organisations\n\n Italy (n)(op) \n\n Poland   [via Exa gap-finder, deterministic extract] [url-guard 2026-12-16: reviewer 1 tried to reject this row as 'could not confirm official recall: Could not find the official regulator URL through the search query'; refused — the official URL is on the row. Left in Pending for a later run.] [confirm-agent 2026-12-16: pending_gap → pending; deterministic checks passed; reviewer 2 did NOT review this row]"
+  "Notes": "Notification 2026.11090 - Salmonella infantis in fresh chicken leg quater from Poland\n\n# Notification 2026.11090 Salmonella infantis in fresh chicken leg quater from Poland \n\n Notified 14 DEC 2026 by \n\n Italy \n\n | Last update: 14 DEC 2026 \n\n EC validated \n\n## Organisations\n\n Italy (n)(op) \n\n Poland   [via Exa gap-finder, deterministic extract] [url-guard 2026-12-16: reviewer 1 tried to reject this row as 'could not confirm official recall: Could not find the official regulator URL through the search query'; refused — the official URL is on the row. Left in Pending for a later run.] [confirm-agent 2026-12-16: pending_gap → pending; deterministic checks passed; reviewer 2 did NOT review this row] [outbreak-check 2026-12-20: Outbreak 1 -> 0. The flag came from the search extractor's word match on the RASFF Window page, not from a case named on the notice; a flag is set only when the link is confirmed]"
  },
  {
   "Date": "2026-12-14",
@@ -950,30 +950,14 @@
   "Brand": "Notification 2026.11128",
   "Product": "Salmonella Stanley and DDT in feed supplement from Switzerland",
   "Pathogen": "Salmonella",
-  "Reason": "Salmonella — outbreak",
+  "Reason": "Salmonella",
   "Class": "Recall",
   "Country": "European Union",
   "Region": "Europe",
   "Tier": 1,
-  "Outbreak": 1,
-  "URL": "https://webgate.ec.europa.eu/rasff-window/screen/notification/892924",
-  "Notes": "Notification 2026.11128 - Salmonella Stanley and DDT in feed supplement from Switzerland\n\n# Notification 2026.11128 Salmonella Stanley and DDT in feed supplement from Switzerland \n\n Notified 14 DEC 2026 by \n\n Germany \n\n | Last update: 14 DEC 2026 \n\n EC validated \n\n## Organisations\n\n Germany (n)(o)(d  [via Exa gap-finder, deterministic extract] [url-guard 2026-12-17: reviewer 1 tried to reject this row as 'No official regulator page found for the given product and hazard'; refused — the official URL is on the row. Left in Pending for a later run.] [confirm-agent 2026-12-17: pending_gap → pending; deterministic checks passed; reviewer 2 did NOT review this row]"
- },
- {
-  "Date": "2026-12-14",
-  "Source": "CFS (HK)",
-  "Company": "食物安全中心",
-  "Brand": "食物安全中心",
-  "Product": "主頁 - CFS",
-  "Pathogen": "Listeria monocytogenes",
-  "Reason": "Listeria monocytogenes",
-  "Class": "Recall",
-  "Country": "Hong Kong",
-  "Region": "Asia",
-  "Tier": 1,
   "Outbreak": 0,
-  "URL": "https://www.cfs.gov.hk/tc_chi/",
-  "Notes": "REJECTED: URL agent: 无法找到官方监管页面 | 4 days ago · 14 December 2026 The Government of Canada – A notice regarding a recall of La Leyenda brand Sheep Cheese with Espelette Pepper in Canada due to possible Listeria monocytogenes contamination.  [via DDGS gap-finder, deterministic extract] [needs cleanup: Product not in English] [needs cleanup: Company/Brand not in English] [promote 2026-12-20: status 'rejected'->'pending' — passes every publish-gate rule]"
+  "URL": "https://webgate.ec.europa.eu/rasff-window/screen/notification/892924",
+  "Notes": "Notification 2026.11128 - Salmonella Stanley and DDT in feed supplement from Switzerland\n\n# Notification 2026.11128 Salmonella Stanley and DDT in feed supplement from Switzerland \n\n Notified 14 DEC 2026 by \n\n Germany \n\n | Last update: 14 DEC 2026 \n\n EC validated \n\n## Organisations\n\n Germany (n)(o)(d  [via Exa gap-finder, deterministic extract] [url-guard 2026-12-17: reviewer 1 tried to reject this row as 'No official regulator page found for the given product and hazard'; refused — the official URL is on the row. Left in Pending for a later run.] [confirm-agent 2026-12-17: pending_gap → pending; deterministic checks passed; reviewer 2 did NOT review this row] [outbreak-check 2026-12-20: Outbreak 1 -> 0. The flag came from the search extractor's word match on the RASFF Window page, not from a case named on the notice; a flag is set only when the link is confirmed]"
  },
  {
   "Date": "2026-12-12",
@@ -44928,35 +44912,35 @@
   "Notes": "[RASFF #2026.0012 verified from screenshot 2026-05-01: notified 2 JAN 2026 by France, last update 22 JAN 2026; France (n), Spain (d)(op)(ffup)(ffa), United Kingdom (o)(op)(ffa), INFOSAN (ffa); product type Food, product category Bivalve molluscs and products thereof; notification basis Border control - consignment released; CORRECTED date 2026-01-05 → 2026-01-02; CORRECTED origin Unknown → UK; SCOPE FLAG: biotoxins typically excluded by locked _pathogen_scope.py — kept matching prior precedent] [week-fix 2026-07-25: report_week W01->W02; Thursday-to-Thursday rule — week runs 2026-01-02 Fri -> 2026-01-08 Thu, labelled by ISO week of the closing Thursday]"
  },
  {
-  "Date": "2026-12-19",
-  "Source": "FDA",
-  "Company": "Organicgirl",
-  "Brand": "Organicgirl",
-  "Product": "Baby Spring Mix",
-  "Pathogen": "Listeria monocytogenes",
-  "Reason": "Potential contamination with Listeria monocytogenes.",
-  "Class": "Recall",
-  "Country": "United States",
-  "Region": "North America",
-  "Tier": 1,
-  "Outbreak": 0,
-  "URL": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/organicgirl-recalls-limited-quantity-16-ounce-baby-spring-mix-due-possible-health-risk",
-  "Notes": "FDA listing HTML (Layer 1) [promote 2026-12-20: status 'pending'->'pending' — passes every publish-gate rule]"
- },
- {
   "Date": "2026-12-18",
   "Source": "FDA",
-  "Company": "Raley's",
-  "Brand": "Raley's",
-  "Product": "Fruit Cocktail in peach and pear juice from concentrate",
-  "Pathogen": "Lead (heavy metal)",
-  "Reason": "Elevated levels of lead detected in the product.",
+  "Company": "GoMacro",
+  "Brand": "—",
+  "Product": "Cherries + Berries MacroBar; Breakfast Variety Pack (select lots)",
+  "Pathogen": "Foreign material (cherry pits)",
+  "Reason": "Possible presence of cherry pits or pit fragments, which could pose a choking risk or cause a dental injury.",
   "Class": "Recall",
   "Country": "United States",
   "Region": "North America",
   "Tier": 3,
   "Outbreak": 0,
-  "URL": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/raleys-voluntarily-recalls-raleys-fruit-cocktail-peach-and-pear-juice-because-possible-health-risk",
-  "Notes": "FDA listing HTML (Layer 1) [offline-enrich 2026-12-20: Pathogen '' -> 'Lead (heavy metal)', read from this row's own hazard text; no fetch, no model] [promote 2026-12-20: status 'pending_enrichment'->'pending' — passes every publish-gate rule]"
+  "URL": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/gomacro-voluntarily-recalls-select-lots-cherries-berries-macrobar-and-breakfast-variety-pack-due",
+  "Notes": "FDA HTML fallback — claude-check needs to enrich Date+Pathogen [url-guard 2026-12-20: reviewer 1 tried to reject this row as 'could not confirm official recall: Unable to find the official regulator URL through the search query. The URL'; refused — the official URL is on the row. Left in Pending for a later run.] [original date: ] [original company: Gomacro] [original product: Gomacro Voluntarily Recalls Select Lots Cherries Berries Macrobar And Breakfast Variety Pack Due] [original pathogen: ] [original reason: Gomacro Voluntarily Recalls Select Lots Cherries Berries Macrobar And Breakfast Variety Pack Due] [morning fix 2026-12-20: Arrived 2026-12-19 as an unenriched FDA HTML-fallback title row (status pending_enrichment) whose Product was the headline cut at 'Due' and whose Pathogen and Date were empty — pipeline.enrich_pending_offline left it alone because no hazard term is in the row's own text. Date, product, hazard and reason read off FDA's own recall listing (stored copy retrieved 2026-12-19 11:54 UTC), where the entry is dated 12/18/2026] [promote 2026-12-20: status 'pending'->'pending' — passes every publish-gate rule]"
+ },
+ {
+  "Date": "2026-12-14",
+  "Source": "BVL (DE)",
+  "Company": "Global Foods Trading GmbH",
+  "Brand": "SCHANI",
+  "Product": "SCHANI Chilli Powder – Extra Hot, 100 g, 400 g and 1000 g; lots SCCHP250812-1, SCCHP250812-2, SCCHP250812-3; best before 31.08.2027",
+  "Pathogen": "Clothianidin and thiamethoxam (pesticide residue)",
+  "Reason": "Residues of clothianidin and thiamethoxam, insecticides not approved in the EU. Sold in 14 German states",
+  "Class": "Recall",
+  "Country": "Germany",
+  "Region": "Europe",
+  "Tier": 3,
+  "Outbreak": 0,
+  "URL": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/12_Dezember/261214_07_HE_Chillipulver/261214_07_HE_Chilipulver_Meldung.html",
+  "Notes": "Added by the daily-global review 2026-12-20 (FOUND BUT REJECTED: Weekly_Rejected, \"unknown: No matching hazard category — defer to manual review\"; the notice says Insektizide, a word no hazard list knew — fixed in the same build). Read on lebensmittelwarnung.de today: 14.12.2026, created by Hessen; \"SCHANI Chilli Powder - Extra Hot\", Lebensmittel; 100 Gramm, 400 Gramm und 1000 Gramm; Lose SCCHP250812-1, SCCHP250812-2 und SCCHP250812-3; Mindesthaltbarkeitsdatum 31.08.2027; Global Foods Trading GmbH, Nikola Tesla Straße 5, 64560 Riedstadt; Grund: \"Gesundheitsschädliche Substanz Rückstände und Kontaminanten\" — \"Clothianidin und Thiamethoxam\", nicht zugelassene Insektizide; Länder: Baden-Württemberg, Bayern, Berlin, Bremen, Hamburg, Hessen, Niedersachsen, Nordrhein-Westfalen, Rheinland-Pfalz, Saarland, Sachsen, Sachsen-Anhalt, Schleswig-Holstein, Thüringen. The AGES (AT), AFSCA (BE) and NVWA (NL) rejections of the same news item stand: no notice in those countries. [promote 2026-12-20: status 'pending'->'pending' — passes every publish-gate rule] [re-promotion allowed 2026-09-27: was archived as \"gap_finder/de/rules.py: [SUPERSEDED review 2026-12-20b — re-read on the regulator's own notice on 2026-12-20 and queued for publication]  | Discovered via news:\"; that defect is repaired and the row now passes every publish-gate rule]"
  }
 ]

@@ -4,60 +4,32 @@
   "dashboard_url": "https://www.advfood.tech/fsis-recalls",
   "week_num": 51,
   "year": 2026,
-  "week_start": "2026-12-14",
+  "week_start": "2026-11-18",
   "week_end": "2026-12-20",
-  "week_start_display": "14 Dec",
+  "week_start_display": "18 Nov",
   "week_end_display": "20 Dec 2026",
-  "span_days": 7,
-  "bridge_edition": false,
-  "generated_utc": "2026-12-20T16:27:07.048227+00:00",
+  "span_days": 33,
+  "bridge_edition": true,
+  "generated_utc": "2026-12-20T16:04:58.211486+00:00",
   "prev_total": 62,
   "prev_span_days": 7,
-  "delta_per_day_pct": null,
+  "delta_per_day_pct": -79,
   "stats": {
-    "total": 63,
-    "tier1": 27,
-    "outbreaks": 8,
-    "delta": 1,
-    "delta_pct": 2
+    "total": 62,
+    "tier1": 25,
+    "outbreaks": 0,
+    "delta": 0,
+    "delta_pct": 0
   },
   "leading_pathogen": {
     "name": "Salmonella spp.",
     "cases": 16,
-    "pct": 25
+    "pct": 26
   },
   "ai_lead_paragraph": "",
   "top_threats": [
     {
       "rank": 1,
-      "date": "2026-12-17",
-      "pathogen": "Listeria monocytogenes",
-      "pathogen_raw": "Listeria monocytogenes",
-      "tier": 1,
-      "outbreak": true,
-      "company": "Notification 2026.11242",
-      "brand": "Notification 2026.11242",
-      "product": "Listeria monocytogenes in 'Matjas-style' salted herring fillets in oil",
-      "country": "European Union",
-      "source": "RASFF (EU)",
-      "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/893754"
-    },
-    {
-      "rank": 2,
-      "date": "2026-12-16",
-      "pathogen": "Salmonella",
-      "pathogen_raw": "Salmonella",
-      "tier": 1,
-      "outbreak": true,
-      "company": "Notification 2026.11183",
-      "brand": "Notification 2026.11183",
-      "product": "Salmonella in lactose from the Netherlands",
-      "country": "European Union",
-      "source": "RASFF (EU)",
-      "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/893471"
-    },
-    {
-      "rank": 3,
       "date": "2026-12-14",
       "pathogen": "Clostridium botulinum",
       "pathogen_raw": "Clostridium botulinum",
@@ -71,21 +43,21 @@
       "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/892570"
     },
     {
-      "rank": 4,
-      "date": "2026-12-19",
+      "rank": 2,
+      "date": "2026-12-17",
       "pathogen": "Listeria monocytogenes",
       "pathogen_raw": "Listeria monocytogenes",
       "tier": 1,
       "outbreak": false,
-      "company": "Organicgirl",
-      "brand": "Organicgirl",
-      "product": "Baby Spring Mix",
-      "country": "United States",
-      "source": "FDA",
-      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/organicgirl-recalls-limited-quantity-16-ounce-baby-spring-mix-due-possible-health-risk"
+      "company": "Notification 2026.11242",
+      "brand": "Notification 2026.11242",
+      "product": "Listeria monocytogenes in 'Matjas-style' salted herring fillets in oil",
+      "country": "European Union",
+      "source": "RASFF (EU)",
+      "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/893754"
     },
     {
-      "rank": 5,
+      "rank": 3,
       "date": "2026-12-15",
       "pathogen": "Listeria monocytogenes",
       "pathogen_raw": "Listeria monocytogenes",
@@ -97,6 +69,34 @@
       "country": "Canada",
       "source": "MAPAQ QC",
       "url": "https://www.quebec.ca/nouvelles/actualites/details/mise-en-garde-a-la-population-presence-possible-de-listeria-monocytogenes-dans-divers-pates-et-terrines-prepares-et-vendus-par-lentreprise-charcuterie-charlevoisienne-73541"
+    },
+    {
+      "rank": 4,
+      "date": "2026-12-15",
+      "pathogen": "Listeria monocytogenes",
+      "pathogen_raw": "Listeria monocytogenes",
+      "tier": 1,
+      "outbreak": false,
+      "company": "Origin: Slovakia | Notifying: Czechia",
+      "brand": "—",
+      "product": "Listeria monocytogenes in bacon from Slovakia.",
+      "country": "Slovakia",
+      "source": "RASFF (EU)",
+      "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/893400"
+    },
+    {
+      "rank": 5,
+      "date": "2026-12-14",
+      "pathogen": "Listeria monocytogenes",
+      "pathogen_raw": "Listeria monocytogenes",
+      "tier": 1,
+      "outbreak": false,
+      "company": "Beneli",
+      "brand": "Beneli",
+      "product": "Shredded chicken (chiffonnade de poulet) — l'Original — kosher",
+      "country": "France",
+      "source": "RappelConso (FR)",
+      "url": "https://rappel.conso.gouv.fr/fiche-rappel/24394/interne"
     }
   ],
   "country_count": 27
