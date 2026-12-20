@@ -620,7 +620,7 @@ def call_exa_search(target_date: date, region: str, agencies: str,
             continue
         hazard_type = _infer_hazard_type(blob) or "PATHOGEN"
 
-        outbreak = _gf_detect_outbreak(blob)
+        outbreak = _gf_detect_outbreak(blob, url)
         company, product = _gf_extract_company_product(title, content)
         if not product:
             # Sanitize before taking the "first sentence" (audit 2026-09-16).

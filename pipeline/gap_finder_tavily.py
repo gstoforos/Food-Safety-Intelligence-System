@@ -339,7 +339,20 @@ _OUTBREAK_RX = re.compile(
 )
 
 
-def _detect_outbreak(text: str) -> int:
+# A RASFF Window notification page is never evidence of an outbreak by
+# word match. Outbreak-check 2026-12-20: every RASFF row the search
+# extractors produced from 2026-12-14 on carried Outbreak=1 and the Reason
+# "<hazard> — outbreak" (lactose, poultry, animal feed, mouldy chestnuts),
+# none with a case named on the notice. The official RASFF collector
+# (scrapers/eu_wide/rasff.py) has always set 0. George's rule: an outbreak
+# flag only when the link to cases is confirmed — set by a reviewer, never
+# by a keyword on this page.
+_NO_WORD_MATCH_OUTBREAK_HOSTS = ("webgate.ec.europa.eu/rasff-window",)
+
+
+def _detect_outbreak(text: str, url: str = "") -> int:
+    if url and any(h in url.lower() for h in _NO_WORD_MATCH_OUTBREAK_HOSTS):
+        return 0
     return 1 if _OUTBREAK_RX.search(text) else 0
 
 
@@ -1008,7 +1021,7 @@ def _item_to_recall(item: Dict[str, Any],
         return None  # no recognised food-safety hazard → drop
     pathogen = normalize_pathogen(pathogen_raw)
 
-    outbreak = _detect_outbreak(blob)
+    outbreak = _detect_outbreak(blob, url)
     country  = normalize_country(country_guess) or country_guess
 
     company, product = _extract_company_product(title, content)

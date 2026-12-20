@@ -177,9 +177,48 @@ _LANDING_PATHS = frozenset({
 _LANG_SEGMENT = re.compile(r"^/[a-z]{2}(?=/)")
 
 
+# A LANGUAGE ROOT IS THE SITE'S FRONT DOOR (morning fix 2026-12-20).
+#
+# _LANDING_PATHS holds "" — the bare host — and _LANG_SEGMENT above strips
+# ONE two-letter segment before the membership test, so /en/food-alerts is
+# refused. Neither reaches the shape in between: a path that is NOTHING BUT
+# a language segment. `https://www.cfs.gov.hk/tc_chi/` is the Centre for
+# Food Safety's home page in traditional Chinese, exactly as
+# `https://www.cfs.gov.hk/` is in whatever language the host serves by
+# default, and the gate passed it.
+#
+# THE ROW THAT FOUND IT: CFS (HK), 2026-12-14, Product "主頁 - CFS"
+# ("Homepage - CFS"), Company = Brand = "食物安全中心" (the Centre itself),
+# Pathogen Listeria monocytogenes, Tier 1. Reviewer 1 had archived it —
+# "无法找到官方监管页面", could not find the official regulatory page — and
+# promote_gate_passing re-promoted it on 2026-12-20 because publish_blockers
+# raised nothing, so the ONLY brake on the whole publication path was absent.
+# The recall it was a garbled echo of (CFIA RA-83110, La Leyenda sheep cheese
+# with Espelette pepper) was already published from the CFIA's own notice.
+#
+# NARROW ON PURPOSE, and measured: the segment must BE a language token from
+# the list below, so a notice slug can never match. Over every sheet of the
+# 2026-12-20 workbook (2,805 published rows, 7,100 archived), the only
+# single-segment path this refuses is /tc_chi — the defect itself. Two-letter
+# ISO codes are handled by the pattern; the named forms are the ones Asian
+# and Pacific regulators serve ("english", "tc_chi", "sc_chi", "en_chi"), and
+# cfs.gov.hk alone uses three of them.
+_LANGUAGE_ROOT_SEGMENT = re.compile(
+    r"^/(?:[a-z]{2}(?:[-_][a-z]{2,4})?"
+    r"|english|chinese|tc_chi|sc_chi|en_chi|tc|sc"
+    r"|espanol|francais|deutsch|italiano|portugues|nederlands)$")
+
+
+def _is_language_root(path: str) -> bool:
+    """True when `path` is only a language segment — the site's own home."""
+    return bool(_LANGUAGE_ROOT_SEGMENT.match(path))
+
+
 def _is_landing_path(path: str) -> bool:
     """True when `path` is a regulator board, in any of its languages."""
     if path in _LANDING_PATHS or _INDEX_PATH_PREFIX.match(path):
+        return True
+    if _is_language_root(path):
         return True
     stripped = _LANG_SEGMENT.sub("", path, count=1)
     return stripped != path and stripped in _LANDING_PATHS
@@ -783,6 +822,8 @@ HAZARD_CLASS_KEYWORDS = {
         # tests/test_a_named_pesticide_is_reachable.py.
         "chlorpyrifos", "chlorpyriphos", "klorpirifos",
         "acetamiprid", "procymidone", "tolfenpyrad",
+        # 2026-12-20: lebensmittelwarnung.de SCHANI chilli powder.
+        "clothianidin", "thiamethoxam", "insecticide", "insektizid",
         # ── AN UNAPPROVED NOVEL FOOD (morning fix 2026-12-09) ────────────
         #
         # The block above covers an unapproved ADDITIVE and the generic
