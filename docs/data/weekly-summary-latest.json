@@ -10,21 +10,21 @@
   "week_end_display": "20 Dec 2026",
   "span_days": 33,
   "bridge_edition": true,
-  "generated_utc": "2026-12-20T16:04:58.211486+00:00",
-  "prev_total": 62,
+  "generated_utc": "2026-12-20T20:11:11.834527+00:00",
+  "prev_total": 61,
   "prev_span_days": 7,
   "delta_per_day_pct": -79,
   "stats": {
-    "total": 62,
-    "tier1": 25,
+    "total": 59,
+    "tier1": 22,
     "outbreaks": 0,
-    "delta": 0,
-    "delta_pct": 0
+    "delta": -2,
+    "delta_pct": -3
   },
   "leading_pathogen": {
-    "name": "Salmonella spp.",
-    "cases": 16,
-    "pct": 26
+    "name": "Foreign material",
+    "cases": 14,
+    "pct": 24
   },
   "ai_lead_paragraph": "",
   "top_threats": [
@@ -49,10 +49,10 @@
       "pathogen_raw": "Listeria monocytogenes",
       "tier": 1,
       "outbreak": false,
-      "company": "Notification 2026.11242",
-      "brand": "Notification 2026.11242",
+      "company": "Origin: Poland | Notifying: Poland",
+      "brand": "—",
       "product": "Listeria monocytogenes in 'Matjas-style' salted herring fillets in oil",
-      "country": "European Union",
+      "country": "Poland",
       "source": "RASFF (EU)",
       "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/893754"
     },
@@ -99,5 +99,5 @@
       "url": "https://rappel.conso.gouv.fr/fiche-rappel/24394/interne"
     }
   ],
-  "country_count": 27
+  "country_count": 26
 }

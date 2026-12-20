@@ -1,0 +1,60 @@
+[
+  {
+    "proposal_id": "167dfe8847516ce1",
+    "action": "enrich",
+    "applied": true,
+    "refusals": [],
+    "detail": "Recalls row 17"
+  },
+  {
+    "proposal_id": "a25b8840107098c8",
+    "action": "enrich",
+    "applied": true,
+    "refusals": [],
+    "detail": "Recalls row 10"
+  },
+  {
+    "proposal_id": "e4685b52902faa4a",
+    "action": "enrich",
+    "applied": true,
+    "refusals": [],
+    "detail": "Recalls row 38"
+  },
+  {
+    "proposal_id": "a9e377ea558f626c",
+    "action": "enrich",
+    "applied": true,
+    "refusals": [],
+    "detail": "Recalls row 58"
+  },
+  {
+    "proposal_id": "67d3eb1332630fc0",
+    "action": "enrich",
+    "applied": true,
+    "refusals": [],
+    "detail": "Recalls row 59"
+  },
+  {
+    "proposal_id": "81003d9af5d8d5f0",
+    "action": "enrich",
+    "applied": true,
+    "refusals": [],
+    "detail": "Recalls row 28"
+  },
+  {
+    "proposal_id": "3fec3c67aaa441be",
+    "action": "enrich",
+    "applied": true,
+    "refusals": [],
+    "detail": "Recalls row 51"
+  },
+  {
+    "proposal_id": "84b7a52984742b7f",
+    "action": "promote",
+    "applied": false,
+    "refusals": [
+      "no row found for 'https://recalls-rappels.canada.ca/en/alert-recall/various-brands-walnuts-recalled-due-shell-fragments' in Pending or Recalls"
+    ],
+    "detail": ""
+  }
+]
