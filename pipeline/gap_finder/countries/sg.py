@@ -46,7 +46,11 @@ SINGAPORE = CountryConfig(
     # Both observed shapes, and the slug must contain "recall" — the
     # newsroom also carries licensing notices and annual reports, and a
     # bare /newsroom/<slug> pattern would take those too.
-    authority_item_url_regex=r"news-publications/newsroom/(?:\d{4}/)?[a-z0-9\-]*recall",
+    # Backfill audit 2026-12-21: SFA also publishes recall-equivalent
+    # actions as "direction to stop sale ..." and "... found adulterated with
+    # substances not permitted ..."; both are already in the register.
+    authority_item_url_regex=(r"news-publications/newsroom/(?:\d{4}/)?[a-z0-9\-]*"
+                              r"(?:recall|stop-sale|adulterated)"),
     authority_index_url="https://www.sfa.gov.sg/news-publications/newsroom",
 
     # ── News sources ────────────────────────────────────────────────────────

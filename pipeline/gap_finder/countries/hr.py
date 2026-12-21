@@ -32,7 +32,10 @@ CROATIA = CountryConfig(
     authority_domain="hapih.hr",
     # Per-recall slug pages: /opoziv-... and /povlacenje-...-opoziv-...
     # (covers 'opoziv-proizvoda-', bare 'opoziv-', and 'povlacenje-i-opoziv-').
-    authority_item_url_regex=r"/(opoziv|povlacenje)[a-z0-9-]+",
+    # Backfill audit 2026-12-21: hapih.hr also prefixes its recall slugs
+    # with "obavijest-za-potrosace-" (consumer notice), e.g.
+    # /obavijest-za-potrosace-opoziv-klice-rotkvice-70g/.
+    authority_item_url_regex=r"/(?:obavijest-za-potrosace-)?(opoziv|povlacenje)[a-z0-9-]+",
     # Consumer-notice index (verified live 2026-06): lists every recall, each
     # linking to its own slug page. Paginated (/page/N/).
     authority_index_url="https://www.hapih.hr/kategorija/obavijesti-za-potrosace/",
