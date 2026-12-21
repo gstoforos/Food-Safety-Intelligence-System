@@ -791,19 +791,28 @@ class RappelConsoScraper(BaseScraper):
         url = f"{self.API_BASE}/{dataset}/records"
         cutoff = (datetime.utcnow() - timedelta(days=since_days)).strftime("%Y-%m-%d")
         for date_field in self.DATE_FIELDS:
-            params = {
-                "where": f'{date_field} >= "{cutoff}"',
-                "limit": 500,
-                "order_by": f"{date_field} DESC",
-            }
-            r = fetch(self.session, url, params=params)
-            if not r or r.status_code != 200:
-                continue
-            try:
-                data = r.json()
-            except Exception:
-                continue
-            results = data.get("results", [])
+            # Backfill 2026-12-21: the explore v2.1 API caps `limit` at 100
+            # (a larger value is refused), so a long window is paged with
+            # `offset` until a short page comes back. A 7-day window is one
+            # page, as before; since_days=356 reaches January 1.
+            results = []
+            for offset in range(0, 10000, 100):
+                params = {
+                    "where": f'{date_field} >= "{cutoff}"',
+                    "limit": 100,
+                    "offset": offset,
+                    "order_by": f"{date_field} DESC",
+                }
+                r = fetch(self.session, url, params=params)
+                if not r or r.status_code != 200:
+                    break
+                try:
+                    page = r.json().get("results", [])
+                except Exception:
+                    break
+                results.extend(page)
+                if len(page) < 100:
+                    break
             if results:
                 log.info("RappelConso L1 dataset=%s field=%s -> %d records",
                          dataset, date_field, len(results))
