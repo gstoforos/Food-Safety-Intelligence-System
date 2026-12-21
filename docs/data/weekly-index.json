@@ -3,14 +3,14 @@
     "filename": "2026-W51.html",
     "week_num": 51,
     "year": 2026,
-    "week_start": "2026-11-18",
+    "week_start": "2026-12-14",
     "week_end": "2026-12-20",
-    "generated": "2026-12-21T04:27:05.623514+00:00",
-    "total": 66,
-    "tier1": 29,
+    "generated": "2026-12-21T09:01:12.958540+00:00",
+    "total": 72,
+    "tier1": 32,
     "outbreaks": 0,
     "top_pathogen": "Salmonella spp.",
-    "summary": "Week 51 saw 66 pathogen recalls with Salmonella spp. as primary concern."
+    "summary": "Week 51 saw 72 pathogen recalls with Salmonella spp. as primary concern."
   },
   {
     "filename": "2026-W50.html",
@@ -18,12 +18,12 @@
     "year": 2026,
     "week_start": "2026-12-07",
     "week_end": "2026-12-13",
-    "generated": "2026-12-21T04:27:05.625357+00:00",
-    "total": 62,
-    "tier1": 32,
+    "generated": "2026-12-21T09:01:12.960735+00:00",
+    "total": 63,
+    "tier1": 33,
     "outbreaks": 0,
     "top_pathogen": "Listeria monocytogenes",
-    "summary": "Week 50 saw 62 pathogen recalls with Listeria monocytogenes as primary concern."
+    "summary": "Week 50 saw 63 pathogen recalls with Listeria monocytogenes as primary concern."
   },
   {
     "filename": "2026-W49.html",
@@ -31,12 +31,12 @@
     "year": 2026,
     "week_start": "2026-11-30",
     "week_end": "2026-12-06",
-    "generated": "2026-12-21T04:27:05.627730+00:00",
-    "total": 100,
+    "generated": "2026-12-21T09:01:12.963378+00:00",
+    "total": 101,
     "tier1": 54,
     "outbreaks": 0,
     "top_pathogen": "Clostridium botulinum",
-    "summary": "Week 49 saw 100 pathogen recalls with Clostridium botulinum as primary concern."
+    "summary": "Week 49 saw 101 pathogen recalls with Clostridium botulinum as primary concern."
   },
   {
     "filename": "2026-W48.html",
@@ -44,7 +44,7 @@
     "year": 2026,
     "week_start": "2026-11-23",
     "week_end": "2026-11-29",
-    "generated": "2026-12-21T04:27:05.629822+00:00",
+    "generated": "2026-12-21T09:01:12.965530+00:00",
     "total": 83,
     "tier1": 40,
     "outbreaks": 0,
@@ -57,7 +57,7 @@
     "year": 2026,
     "week_start": "2026-11-16",
     "week_end": "2026-11-22",
-    "generated": "2026-12-21T04:27:05.631778+00:00",
+    "generated": "2026-12-21T09:01:12.967543+00:00",
     "total": 85,
     "tier1": 41,
     "outbreaks": 0,
@@ -70,7 +70,7 @@
     "year": 2026,
     "week_start": "2026-11-09",
     "week_end": "2026-11-15",
-    "generated": "2026-12-21T04:27:05.633661+00:00",
+    "generated": "2026-12-21T09:01:12.969506+00:00",
     "total": 80,
     "tier1": 42,
     "outbreaks": 0,
@@ -83,7 +83,7 @@
     "year": 2026,
     "week_start": "2026-11-02",
     "week_end": "2026-11-08",
-    "generated": "2026-12-21T04:27:05.635352+00:00",
+    "generated": "2026-12-21T09:01:12.971467+00:00",
     "total": 61,
     "tier1": 37,
     "outbreaks": 0,
@@ -96,12 +96,12 @@
     "year": 2026,
     "week_start": "2026-10-26",
     "week_end": "2026-11-01",
-    "generated": "2026-12-21T04:27:05.637340+00:00",
-    "total": 85,
+    "generated": "2026-12-21T09:01:12.973573+00:00",
+    "total": 86,
     "tier1": 49,
     "outbreaks": 0,
     "top_pathogen": "Listeria monocytogenes",
-    "summary": "Week 44 saw 85 pathogen recalls with Listeria monocytogenes as primary concern."
+    "summary": "Week 44 saw 86 pathogen recalls with Listeria monocytogenes as primary concern."
   },
   {
     "filename": "2026-W43.html",
@@ -109,7 +109,7 @@
     "year": 2026,
     "week_start": "2026-10-19",
     "week_end": "2026-10-25",
-    "generated": "2026-12-21T04:27:05.639686+00:00",
+    "generated": "2026-12-21T09:01:12.976041+00:00",
     "total": 97,
     "tier1": 64,
     "outbreaks": 1,
@@ -122,12 +122,12 @@
     "year": 2026,
     "week_start": "2026-10-12",
     "week_end": "2026-10-18",
-    "generated": "2026-12-21T04:27:05.641642+00:00",
-    "total": 79,
+    "generated": "2026-12-21T09:01:12.978077+00:00",
+    "total": 80,
     "tier1": 53,
     "outbreaks": 1,
     "top_pathogen": "Listeria monocytogenes",
-    "summary": "Week 42 saw 79 pathogen recalls with Listeria monocytogenes as primary concern."
+    "summary": "Week 42 saw 80 pathogen recalls with Listeria monocytogenes as primary concern."
   },
   {
     "filename": "2026-W41.html",
@@ -135,12 +135,12 @@
     "year": 2026,
     "week_start": "2026-10-05",
     "week_end": "2026-10-11",
-    "generated": "2026-12-21T04:27:05.643635+00:00",
-    "total": 88,
-    "tier1": 61,
+    "generated": "2026-12-21T09:01:12.980256+00:00",
+    "total": 90,
+    "tier1": 62,
     "outbreaks": 2,
     "top_pathogen": "Salmonella spp.",
-    "summary": "Week 41 saw 88 pathogen recalls with Salmonella spp. as primary concern."
+    "summary": "Week 41 saw 90 pathogen recalls with Salmonella spp. as primary concern."
   },
   {
     "filename": "2026-W40.html",
@@ -148,12 +148,12 @@
     "year": 2026,
     "week_start": "2026-09-28",
     "week_end": "2026-10-04",
-    "generated": "2026-12-21T04:27:05.645596+00:00",
-    "total": 77,
+    "generated": "2026-12-21T09:01:12.982225+00:00",
+    "total": 78,
     "tier1": 50,
     "outbreaks": 1,
     "top_pathogen": "Salmonella spp.",
-    "summary": "Week 40 saw 77 pathogen recalls with Salmonella spp. as primary concern."
+    "summary": "Week 40 saw 78 pathogen recalls with Salmonella spp. as primary concern."
   },
   {
     "filename": "2026-W39.html",
@@ -161,12 +161,12 @@
     "year": 2026,
     "week_start": "2026-09-21",
     "week_end": "2026-09-27",
-    "generated": "2026-12-21T04:27:05.647455+00:00",
-    "total": 73,
+    "generated": "2026-12-21T09:01:12.984355+00:00",
+    "total": 74,
     "tier1": 49,
     "outbreaks": 1,
     "top_pathogen": "Salmonella spp.",
-    "summary": "Week 39 saw 73 pathogen recalls with Salmonella spp. as primary concern."
+    "summary": "Week 39 saw 74 pathogen recalls with Salmonella spp. as primary concern."
   },
   {
     "filename": "2026-W38.html",
@@ -174,12 +174,12 @@
     "year": 2026,
     "week_start": "2026-09-14",
     "week_end": "2026-09-20",
-    "generated": "2026-12-21T04:27:05.648997+00:00",
-    "total": 66,
-    "tier1": 44,
+    "generated": "2026-12-21T09:01:12.986077+00:00",
+    "total": 72,
+    "tier1": 46,
     "outbreaks": 1,
     "top_pathogen": "Salmonella spp.",
-    "summary": "Week 38 saw 66 pathogen recalls with Salmonella spp. as primary concern."
+    "summary": "Week 38 saw 72 pathogen recalls with Salmonella spp. as primary concern."
   },
   {
     "filename": "2026-W37.html",
@@ -187,12 +187,12 @@
     "year": 2026,
     "week_start": "2026-09-07",
     "week_end": "2026-09-13",
-    "generated": "2026-12-21T04:27:05.650775+00:00",
-    "total": 56,
-    "tier1": 39,
+    "generated": "2026-12-21T09:01:12.988225+00:00",
+    "total": 63,
+    "tier1": 40,
     "outbreaks": 1,
     "top_pathogen": "Salmonella spp.",
-    "summary": "Week 37 saw 56 pathogen recalls with Salmonella spp. as primary concern."
+    "summary": "Week 37 saw 63 pathogen recalls with Salmonella spp. as primary concern."
   },
   {
     "filename": "2026-W36.html",
@@ -200,12 +200,12 @@
     "year": 2026,
     "week_start": "2026-08-28",
     "week_end": "2026-09-06",
-    "generated": "2026-12-21T04:27:05.653039+00:00",
-    "total": 83,
+    "generated": "2026-12-21T09:01:12.990599+00:00",
+    "total": 86,
     "tier1": 62,
     "outbreaks": 5,
     "top_pathogen": "Listeria monocytogenes",
-    "summary": "Week 36 saw 83 pathogen recalls with Listeria monocytogenes as primary concern."
+    "summary": "Week 36 saw 86 pathogen recalls with Listeria monocytogenes as primary concern."
   },
   {
     "filename": "2026-W35.html",
@@ -213,12 +213,12 @@
     "year": 2026,
     "week_start": "2026-08-21",
     "week_end": "2026-08-27",
-    "generated": "2026-12-21T04:27:05.654493+00:00",
-    "total": 44,
+    "generated": "2026-12-21T09:01:12.992403+00:00",
+    "total": 47,
     "tier1": 35,
     "outbreaks": 2,
     "top_pathogen": "Listeria monocytogenes",
-    "summary": "Week 35 saw 44 pathogen recalls with Listeria monocytogenes as primary concern."
+    "summary": "Week 35 saw 47 pathogen recalls with Listeria monocytogenes as primary concern."
   },
   {
     "filename": "2026-W34.html",
@@ -226,12 +226,12 @@
     "year": 2026,
     "week_start": "2026-08-14",
     "week_end": "2026-08-20",
-    "generated": "2026-12-21T04:27:05.656221+00:00",
-    "total": 58,
-    "tier1": 40,
+    "generated": "2026-12-21T09:01:12.994326+00:00",
+    "total": 64,
+    "tier1": 44,
     "outbreaks": 0,
     "top_pathogen": "Listeria monocytogenes",
-    "summary": "Week 34 saw 58 pathogen recalls with Listeria monocytogenes as primary concern."
+    "summary": "Week 34 saw 64 pathogen recalls with Listeria monocytogenes as primary concern."
   },
   {
     "filename": "2026-W33.html",
@@ -239,12 +239,12 @@
     "year": 2026,
     "week_start": "2026-08-07",
     "week_end": "2026-08-13",
-    "generated": "2026-12-21T04:27:05.657676+00:00",
-    "total": 63,
+    "generated": "2026-12-21T09:01:12.996145+00:00",
+    "total": 72,
     "tier1": 52,
     "outbreaks": 0,
     "top_pathogen": "Salmonella spp.",
-    "summary": "Week 33 saw 63 pathogen recalls with Salmonella spp. as primary concern."
+    "summary": "Week 33 saw 72 pathogen recalls with Salmonella spp. as primary concern."
   },
   {
     "filename": "2026-W32.html",
@@ -252,12 +252,12 @@
     "year": 2026,
     "week_start": "2026-07-31",
     "week_end": "2026-08-06",
-    "generated": "2026-12-21T04:27:05.659282+00:00",
-    "total": 64,
-    "tier1": 51,
+    "generated": "2026-12-21T09:01:12.998008+00:00",
+    "total": 68,
+    "tier1": 52,
     "outbreaks": 1,
     "top_pathogen": "Listeria monocytogenes",
-    "summary": "Week 32 saw 64 pathogen recalls with Listeria monocytogenes as primary concern."
+    "summary": "Week 32 saw 68 pathogen recalls with Listeria monocytogenes as primary concern."
   },
   {
     "filename": "2026-W31.html",
@@ -265,12 +265,12 @@
     "year": 2026,
     "week_start": "2026-07-24",
     "week_end": "2026-07-30",
-    "generated": "2026-12-21T04:27:05.661053+00:00",
-    "total": 82,
-    "tier1": 59,
+    "generated": "2026-12-21T09:01:13.000071+00:00",
+    "total": 89,
+    "tier1": 62,
     "outbreaks": 0,
     "top_pathogen": "Listeria monocytogenes",
-    "summary": "Week 31 saw 82 pathogen recalls with Listeria monocytogenes as primary concern."
+    "summary": "Week 31 saw 89 pathogen recalls with Listeria monocytogenes as primary concern."
   },
   {
     "filename": "2026-W30.html",
@@ -278,12 +278,12 @@
     "year": 2026,
     "week_start": "2026-07-17",
     "week_end": "2026-07-23",
-    "generated": "2026-12-21T04:27:05.662804+00:00",
-    "total": 72,
-    "tier1": 57,
+    "generated": "2026-12-21T09:01:13.001969+00:00",
+    "total": 77,
+    "tier1": 61,
     "outbreaks": 3,
     "top_pathogen": "Listeria monocytogenes",
-    "summary": "Week 30 saw 72 pathogen recalls with Listeria monocytogenes as primary concern."
+    "summary": "Week 30 saw 77 pathogen recalls with Listeria monocytogenes as primary concern."
   },
   {
     "filename": "2026-W29.html",
@@ -291,12 +291,12 @@
     "year": 2026,
     "week_start": "2026-07-10",
     "week_end": "2026-07-16",
-    "generated": "2026-12-21T04:27:05.664208+00:00",
-    "total": 55,
-    "tier1": 44,
+    "generated": "2026-12-21T09:01:13.003772+00:00",
+    "total": 60,
+    "tier1": 45,
     "outbreaks": 0,
     "top_pathogen": "Listeria monocytogenes",
-    "summary": "Week 29 saw 55 pathogen recalls with Listeria monocytogenes as primary concern."
+    "summary": "Week 29 saw 60 pathogen recalls with Listeria monocytogenes as primary concern."
   },
   {
     "filename": "2026-W28.html",
@@ -304,12 +304,12 @@
     "year": 2026,
     "week_start": "2026-07-03",
     "week_end": "2026-07-09",
-    "generated": "2026-12-21T04:27:05.665665+00:00",
-    "total": 61,
-    "tier1": 47,
+    "generated": "2026-12-21T09:01:13.005571+00:00",
+    "total": 70,
+    "tier1": 51,
     "outbreaks": 1,
     "top_pathogen": "Listeria monocytogenes",
-    "summary": "Week 28 saw 61 pathogen recalls with Listeria monocytogenes as primary concern."
+    "summary": "Week 28 saw 70 pathogen recalls with Listeria monocytogenes as primary concern."
   },
   {
     "filename": "2026-W27.html",
@@ -317,12 +317,12 @@
     "year": 2026,
     "week_start": "2026-06-26",
     "week_end": "2026-07-02",
-    "generated": "2026-12-21T04:27:05.667118+00:00",
-    "total": 57,
-    "tier1": 39,
+    "generated": "2026-12-21T09:01:13.007396+00:00",
+    "total": 71,
+    "tier1": 43,
     "outbreaks": 1,
     "top_pathogen": "Salmonella spp.",
-    "summary": "Week 27 saw 57 pathogen recalls with Salmonella spp. as primary concern."
+    "summary": "Week 27 saw 71 pathogen recalls with Salmonella spp. as primary concern."
   },
   {
     "filename": "2026-W26.html",
@@ -330,12 +330,12 @@
     "year": 2026,
     "week_start": "2026-06-19",
     "week_end": "2026-06-25",
-    "generated": "2026-12-21T04:27:05.668639+00:00",
-    "total": 59,
-    "tier1": 44,
+    "generated": "2026-12-21T09:01:13.009227+00:00",
+    "total": 68,
+    "tier1": 47,
     "outbreaks": 1,
     "top_pathogen": "Salmonella spp.",
-    "summary": "Week 26 saw 59 pathogen recalls with Salmonella spp. as primary concern."
+    "summary": "Week 26 saw 68 pathogen recalls with Salmonella spp. as primary concern."
   },
   {
     "filename": "2026-W25.html",
@@ -343,12 +343,12 @@
     "year": 2026,
     "week_start": "2026-06-12",
     "week_end": "2026-06-18",
-    "generated": "2026-12-21T04:27:05.670032+00:00",
-    "total": 53,
-    "tier1": 41,
+    "generated": "2026-12-21T09:01:13.010852+00:00",
+    "total": 57,
+    "tier1": 44,
     "outbreaks": 1,
     "top_pathogen": "Listeria monocytogenes",
-    "summary": "Week 25 saw 53 pathogen recalls with Listeria monocytogenes as primary concern."
+    "summary": "Week 25 saw 57 pathogen recalls with Listeria monocytogenes as primary concern."
   },
   {
     "filename": "2026-W24.html",
@@ -356,12 +356,12 @@
     "year": 2026,
     "week_start": "2026-06-05",
     "week_end": "2026-06-11",
-    "generated": "2026-12-21T04:27:05.671369+00:00",
-    "total": 53,
-    "tier1": 39,
+    "generated": "2026-12-21T09:01:13.012583+00:00",
+    "total": 63,
+    "tier1": 41,
     "outbreaks": 0,
     "top_pathogen": "Salmonella spp.",
-    "summary": "Week 24 saw 53 pathogen recalls with Salmonella spp. as primary concern."
+    "summary": "Week 24 saw 63 pathogen recalls with Salmonella spp. as primary concern."
   },
   {
     "filename": "2026-W23.html",
@@ -369,12 +369,12 @@
     "year": 2026,
     "week_start": "2026-05-29",
     "week_end": "2026-06-04",
-    "generated": "2026-12-21T04:27:05.672871+00:00",
-    "total": 62,
-    "tier1": 56,
+    "generated": "2026-12-21T09:01:13.014253+00:00",
+    "total": 65,
+    "tier1": 57,
     "outbreaks": 1,
     "top_pathogen": "Listeria monocytogenes",
-    "summary": "Week 23 saw 62 pathogen recalls with Listeria monocytogenes as primary concern."
+    "summary": "Week 23 saw 65 pathogen recalls with Listeria monocytogenes as primary concern."
   },
   {
     "filename": "2026-W22.html",
@@ -382,12 +382,12 @@
     "year": 2026,
     "week_start": "2026-05-22",
     "week_end": "2026-05-28",
-    "generated": "2026-12-21T04:27:05.674454+00:00",
-    "total": 63,
-    "tier1": 53,
+    "generated": "2026-12-21T09:01:13.016261+00:00",
+    "total": 73,
+    "tier1": 56,
     "outbreaks": 3,
     "top_pathogen": "Salmonella spp.",
-    "summary": "Week 22 saw 63 pathogen recalls with Salmonella spp. as primary concern."
+    "summary": "Week 22 saw 73 pathogen recalls with Salmonella spp. as primary concern."
   },
   {
     "filename": "2026-W21.html",
@@ -395,12 +395,12 @@
     "year": 2026,
     "week_start": "2026-05-15",
     "week_end": "2026-05-21",
-    "generated": "2026-12-21T04:27:05.675956+00:00",
-    "total": 68,
-    "tier1": 56,
+    "generated": "2026-12-21T09:01:13.018063+00:00",
+    "total": 79,
+    "tier1": 57,
     "outbreaks": 1,
     "top_pathogen": "Salmonella spp.",
-    "summary": "Week 21 saw 68 pathogen recalls with Salmonella spp. as primary concern."
+    "summary": "Week 21 saw 79 pathogen recalls with Salmonella spp. as primary concern."
   },
   {
     "filename": "2026-W20.html",
@@ -408,12 +408,12 @@
     "year": 2026,
     "week_start": "2026-05-08",
     "week_end": "2026-05-14",
-    "generated": "2026-12-21T04:27:05.677331+00:00",
-    "total": 51,
-    "tier1": 46,
+    "generated": "2026-12-21T09:01:13.019856+00:00",
+    "total": 58,
+    "tier1": 48,
     "outbreaks": 2,
-    "top_pathogen": "Listeria monocytogenes",
-    "summary": "Week 20 saw 51 pathogen recalls with Listeria monocytogenes as primary concern."
+    "top_pathogen": "Salmonella spp.",
+    "summary": "Week 20 saw 58 pathogen recalls with Salmonella spp. as primary concern."
   },
   {
     "filename": "2026-W19.html",
@@ -421,12 +421,12 @@
     "year": 2026,
     "week_start": "2026-05-01",
     "week_end": "2026-05-07",
-    "generated": "2026-12-21T04:27:05.678628+00:00",
-    "total": 55,
-    "tier1": 44,
+    "generated": "2026-12-21T09:01:13.021519+00:00",
+    "total": 67,
+    "tier1": 46,
     "outbreaks": 0,
     "top_pathogen": "Salmonella spp.",
-    "summary": "Week 19 saw 55 pathogen recalls with Salmonella spp. as primary concern."
+    "summary": "Week 19 saw 67 pathogen recalls with Salmonella spp. as primary concern."
   },
   {
     "filename": "2026-W18.html",
@@ -434,12 +434,12 @@
     "year": 2026,
     "week_start": "2026-04-24",
     "week_end": "2026-04-30",
-    "generated": "2026-12-21T04:27:05.680068+00:00",
-    "total": 56,
-    "tier1": 41,
+    "generated": "2026-12-21T09:01:13.023272+00:00",
+    "total": 67,
+    "tier1": 47,
     "outbreaks": 0,
     "top_pathogen": "Salmonella spp.",
-    "summary": "Week 18 saw 56 pathogen recalls with Salmonella spp. as primary concern."
+    "summary": "Week 18 saw 67 pathogen recalls with Salmonella spp. as primary concern."
   },
   {
     "filename": "2026-W17.html",
@@ -447,12 +447,12 @@
     "year": 2026,
     "week_start": "2026-04-17",
     "week_end": "2026-04-23",
-    "generated": "2026-12-21T04:27:05.681961+00:00",
-    "total": 90,
-    "tier1": 50,
+    "generated": "2026-12-21T09:01:13.025522+00:00",
+    "total": 97,
+    "tier1": 53,
     "outbreaks": 3,
     "top_pathogen": "Salmonella spp.",
-    "summary": "Week 17 saw 90 pathogen recalls with Salmonella spp. as primary concern."
+    "summary": "Week 17 saw 97 pathogen recalls with Salmonella spp. as primary concern."
   },
   {
     "filename": "2026-W16.html",
@@ -460,12 +460,12 @@
     "year": 2026,
     "week_start": "2026-04-10",
     "week_end": "2026-04-16",
-    "generated": "2026-12-21T04:27:05.683780+00:00",
-    "total": 74,
-    "tier1": 51,
+    "generated": "2026-12-21T09:01:13.027680+00:00",
+    "total": 83,
+    "tier1": 54,
     "outbreaks": 0,
     "top_pathogen": "Listeria monocytogenes",
-    "summary": "Week 16 saw 74 pathogen recalls with Listeria monocytogenes as primary concern."
+    "summary": "Week 16 saw 83 pathogen recalls with Listeria monocytogenes as primary concern."
   },
   {
     "filename": "2026-W15.html",
@@ -473,12 +473,12 @@
     "year": 2026,
     "week_start": "2026-04-03",
     "week_end": "2026-04-09",
-    "generated": "2026-12-21T04:27:05.685946+00:00",
-    "total": 128,
-    "tier1": 115,
+    "generated": "2026-12-21T09:01:13.030066+00:00",
+    "total": 136,
+    "tier1": 118,
     "outbreaks": 3,
     "top_pathogen": "Listeria monocytogenes",
-    "summary": "Week 15 saw 128 pathogen recalls with Listeria monocytogenes as primary concern."
+    "summary": "Week 15 saw 136 pathogen recalls with Listeria monocytogenes as primary concern."
   },
   {
     "filename": "2026-W14.html",
@@ -486,12 +486,12 @@
     "year": 2026,
     "week_start": "2026-03-27",
     "week_end": "2026-04-02",
-    "generated": "2026-12-21T04:27:05.686912+00:00",
-    "total": 32,
-    "tier1": 25,
+    "generated": "2026-12-21T09:01:13.031550+00:00",
+    "total": 41,
+    "tier1": 31,
     "outbreaks": 1,
     "top_pathogen": "Listeria monocytogenes",
-    "summary": "Week 14 saw 32 pathogen recalls with Listeria monocytogenes as primary concern."
+    "summary": "Week 14 saw 41 pathogen recalls with Listeria monocytogenes as primary concern."
   },
   {
     "filename": "2026-W13.html",
@@ -499,12 +499,12 @@
     "year": 2026,
     "week_start": "2026-03-20",
     "week_end": "2026-03-26",
-    "generated": "2026-12-21T04:27:05.687630+00:00",
-    "total": 20,
-    "tier1": 18,
+    "generated": "2026-12-21T09:01:13.032861+00:00",
+    "total": 39,
+    "tier1": 21,
     "outbreaks": 0,
     "top_pathogen": "Salmonella spp.",
-    "summary": "Week 13 saw 20 pathogen recalls with Salmonella spp. as primary concern."
+    "summary": "Week 13 saw 39 pathogen recalls with Salmonella spp. as primary concern."
   },
   {
     "filename": "2026-W12.html",
@@ -512,25 +512,25 @@
     "year": 2026,
     "week_start": "2026-03-13",
     "week_end": "2026-03-19",
-    "generated": "2026-12-21T04:27:05.688332+00:00",
-    "total": 17,
-    "tier1": 16,
+    "generated": "2026-12-21T09:01:13.033997+00:00",
+    "total": 27,
+    "tier1": 19,
     "outbreaks": 1,
     "top_pathogen": "Salmonella spp.",
-    "summary": "Week 12 saw 17 pathogen recalls with Salmonella spp. as primary concern."
+    "summary": "Week 12 saw 27 pathogen recalls with Salmonella spp. as primary concern."
   },
   {
     "filename": "2026-W11.html",
     "week_num": 11,
     "year": 2026,
     "week_start": "2026-03-06",
-    "week_end": "2026-03-11",
-    "generated": "2026-12-21T04:27:05.688962+00:00",
-    "total": 12,
-    "tier1": 11,
+    "week_end": "2026-03-12",
+    "generated": "2026-12-21T09:01:13.035017+00:00",
+    "total": 19,
+    "tier1": 14,
     "outbreaks": 1,
     "top_pathogen": "Salmonella spp.",
-    "summary": "Week 11 saw 12 pathogen recalls with Salmonella spp. as primary concern."
+    "summary": "Week 11 saw 19 pathogen recalls with Salmonella spp. as primary concern."
   },
   {
     "filename": "2026-W10.html",
@@ -538,12 +538,12 @@
     "year": 2026,
     "week_start": "2026-02-27",
     "week_end": "2026-03-05",
-    "generated": "2026-12-21T04:27:05.689536+00:00",
-    "total": 7,
-    "tier1": 7,
+    "generated": "2026-12-21T09:01:13.036522+00:00",
+    "total": 22,
+    "tier1": 10,
     "outbreaks": 1,
-    "top_pathogen": "Salmonella spp.",
-    "summary": "Week 10 saw 7 pathogen recalls with Salmonella spp. as primary concern."
+    "top_pathogen": "Foreign material",
+    "summary": "Week 10 saw 22 pathogen recalls with Foreign material as primary concern."
   },
   {
     "filename": "2026-W09.html",
@@ -551,12 +551,12 @@
     "year": 2026,
     "week_start": "2026-02-20",
     "week_end": "2026-02-26",
-    "generated": "2026-12-21T04:27:05.690097+00:00",
-    "total": 10,
-    "tier1": 9,
+    "generated": "2026-12-21T09:01:13.037994+00:00",
+    "total": 27,
+    "tier1": 12,
     "outbreaks": 0,
     "top_pathogen": "Salmonella spp.",
-    "summary": "Week 9 saw 10 pathogen recalls with Salmonella spp. as primary concern."
+    "summary": "Week 9 saw 27 pathogen recalls with Salmonella spp. as primary concern."
   },
   {
     "filename": "2026-W08.html",
@@ -564,12 +564,12 @@
     "year": 2026,
     "week_start": "2026-02-13",
     "week_end": "2026-02-19",
-    "generated": "2026-12-21T04:27:05.690652+00:00",
-    "total": 6,
-    "tier1": 4,
-    "outbreaks": 1,
+    "generated": "2026-12-21T09:01:13.039245+00:00",
+    "total": 21,
+    "tier1": 10,
+    "outbreaks": 2,
     "top_pathogen": "Salmonella spp.",
-    "summary": "Week 8 saw 6 pathogen recalls with Salmonella spp. as primary concern."
+    "summary": "Week 8 saw 21 pathogen recalls with Salmonella spp. as primary concern."
   },
   {
     "filename": "2026-W07.html",
@@ -577,12 +577,12 @@
     "year": 2026,
     "week_start": "2026-02-06",
     "week_end": "2026-02-12",
-    "generated": "2026-12-21T04:27:05.691233+00:00",
-    "total": 7,
-    "tier1": 7,
+    "generated": "2026-12-21T09:01:13.041070+00:00",
+    "total": 29,
+    "tier1": 15,
     "outbreaks": 1,
-    "top_pathogen": "E. coli",
-    "summary": "Week 7 saw 7 pathogen recalls with E. coli as primary concern."
+    "top_pathogen": "Foreign material",
+    "summary": "Week 7 saw 29 pathogen recalls with Foreign material as primary concern."
   },
   {
     "filename": "2026-W06.html",
@@ -590,25 +590,25 @@
     "year": 2026,
     "week_start": "2026-02-02",
     "week_end": "2026-02-05",
-    "generated": "2026-12-21T04:27:05.691916+00:00",
-    "total": 7,
-    "tier1": 6,
+    "generated": "2026-12-21T09:01:13.042560+00:00",
+    "total": 28,
+    "tier1": 20,
     "outbreaks": 1,
     "top_pathogen": "Bacillus cereus / Cereulide",
-    "summary": "Week 6 saw 7 pathogen recalls with Bacillus cereus / Cereulide as primary concern."
+    "summary": "Week 6 saw 28 pathogen recalls with Bacillus cereus / Cereulide as primary concern."
   },
   {
     "filename": "2026-W05.html",
     "week_num": 5,
     "year": 2026,
     "week_start": "2026-01-23",
-    "week_end": "2026-01-28",
-    "generated": "2026-12-21T04:27:05.692583+00:00",
-    "total": 10,
-    "tier1": 10,
-    "outbreaks": 2,
+    "week_end": "2026-01-29",
+    "generated": "2026-12-21T09:01:13.043904+00:00",
+    "total": 28,
+    "tier1": 18,
+    "outbreaks": 3,
     "top_pathogen": "Bacillus cereus / Cereulide",
-    "summary": "Week 5 saw 10 pathogen recalls with Bacillus cereus / Cereulide as primary concern."
+    "summary": "Week 5 saw 28 pathogen recalls with Bacillus cereus / Cereulide as primary concern."
   },
   {
     "filename": "2026-W04.html",
@@ -616,12 +616,12 @@
     "year": 2026,
     "week_start": "2026-01-16",
     "week_end": "2026-01-22",
-    "generated": "2026-12-21T04:27:05.693310+00:00",
-    "total": 10,
-    "tier1": 9,
+    "generated": "2026-12-21T09:01:13.045601+00:00",
+    "total": 21,
+    "tier1": 13,
     "outbreaks": 2,
-    "top_pathogen": "Listeria monocytogenes",
-    "summary": "Week 4 saw 10 pathogen recalls with Listeria monocytogenes as primary concern."
+    "top_pathogen": "Bacillus cereus / Cereulide",
+    "summary": "Week 4 saw 21 pathogen recalls with Bacillus cereus / Cereulide as primary concern."
   },
   {
     "filename": "2026-W03.html",
@@ -629,24 +629,37 @@
     "year": 2026,
     "week_start": "2026-01-12",
     "week_end": "2026-01-15",
-    "generated": "2026-12-21T04:27:05.693945+00:00",
-    "total": 7,
-    "tier1": 7,
+    "generated": "2026-12-21T09:01:13.047110+00:00",
+    "total": 26,
+    "tier1": 15,
     "outbreaks": 0,
     "top_pathogen": "Bacillus cereus / Cereulide",
-    "summary": "Week 3 saw 7 pathogen recalls with Bacillus cereus / Cereulide as primary concern."
+    "summary": "Week 3 saw 26 pathogen recalls with Bacillus cereus / Cereulide as primary concern."
   },
   {
     "filename": "2026-W02.html",
     "week_num": 2,
     "year": 2026,
     "week_start": "2026-01-02",
-    "week_end": "2026-01-07",
-    "generated": "2026-12-21T04:27:05.694566+00:00",
-    "total": 9,
-    "tier1": 9,
-    "outbreaks": 0,
+    "week_end": "2026-01-08",
+    "generated": "2026-12-21T09:01:13.048510+00:00",
+    "total": 34,
+    "tier1": 25,
+    "outbreaks": 1,
     "top_pathogen": "Bacillus cereus / Cereulide",
-    "summary": "Week 2 saw 9 pathogen recalls with Bacillus cereus / Cereulide as primary concern."
+    "summary": "Week 2 saw 34 pathogen recalls with Bacillus cereus / Cereulide as primary concern."
+  },
+  {
+    "filename": "2026-W01.html",
+    "week_num": 1,
+    "year": 2026,
+    "week_start": "2025-12-26",
+    "week_end": "2026-01-01",
+    "generated": "2026-12-21T09:01:13.049267+00:00",
+    "total": 1,
+    "tier1": 0,
+    "outbreaks": 0,
+    "top_pathogen": "Foreign material",
+    "summary": "Week 1 saw 1 pathogen recalls with Foreign material as primary concern."
   }
 ]
