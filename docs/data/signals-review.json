@@ -1,10 +1,10 @@
 {
  "meta": {
-  "week": "2026-12-07/2026-12-13",
-  "week_start": "2026-12-07",
-  "week_end": "2026-12-13",
-  "corpus_week_total": 61,
-  "generated_utc": "2026-12-14T03:26:40+00:00",
+  "week": "2026-12-14/2026-12-20",
+  "week_start": "2026-12-14",
+  "week_end": "2026-12-20",
+  "corpus_week_total": 65,
+  "generated_utc": "2026-12-21T03:26:43+00:00",
   "agent": "signal_review_agent",
   "model": null,
   "advisory_only": true,
@@ -20,72 +20,27 @@
   "hazards": [
    "Clostridium botulinum"
   ],
-  "n": 4,
-  "n_sentinel_hazard": 2,
-  "n_botulism_risk_indicator": 2,
+  "n": 1,
+  "n_sentinel_hazard": 1,
+  "n_botulism_risk_indicator": 0,
   "n_outbreak": 0,
   "by_hazard": {
-   "Clostridium botulinum": 2
+   "Clostridium botulinum": 1
   },
   "items": [
    {
-    "date": "2026-12-12",
+    "date": "2026-12-14",
     "hazard": "Clostridium botulinum",
     "pathogen": "Clostridium botulinum",
-    "source": "RappelConso (FR)",
-    "company": "Toque du Chef",
-    "product": "Tortillas, references \"Saveur Nature\" and \"Saveur Oignons\", GTIN 4335619209497 and 4335619209480, all lots",
-    "country": "France",
+    "source": "RASFF (EU)",
+    "company": "Origin: Spain | Notifying: France",
+    "product": "Viable Clostridium botulinum producing type B toxins in tortillas from Spain",
+    "country": "Spain",
     "tier": "1",
     "outbreak": false,
-    "url": "https://rappel.conso.gouv.fr/fiche-rappel/24389/interne",
+    "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/892570",
     "why": [
      "sentinel hazard"
-    ]
-   },
-   {
-    "date": "2026-12-11",
-    "hazard": "Clostridium botulinum",
-    "pathogen": "Clostridium botulinum",
-    "source": "RappelConso (FR)",
-    "company": "Auchan",
-    "product": "Spanish-style potato tortilla with chorizo (Auchan La Cocina en España), 500 g, GTIN 3596710529575, lot 01171",
-    "country": "France",
-    "tier": "1",
-    "outbreak": false,
-    "url": "https://rappel.conso.gouv.fr/fiche-rappel/24388/interne",
-    "why": [
-     "sentinel hazard"
-    ]
-   },
-   {
-    "date": "2026-12-07",
-    "hazard": "Inadequate sterilization (microbiological hazard)",
-    "pathogen": "Inadequate sterilization (microbiological hazard)",
-    "source": "RappelConso (FR)",
-    "company": "Le Fumoir de la Guib'",
-    "product": "Ocean pot with smoked flavors (Marmite océane aux saveurs fumées), canned (conserve), 750 g; GTIN 2000000440101; lots 1 ",
-    "country": "France",
-    "tier": "3",
-    "outbreak": false,
-    "url": "https://rappel.conso.gouv.fr/fiche-rappel/24291/Interne",
-    "why": [
-     "botulism-risk indicator"
-    ]
-   },
-   {
-    "date": "2026-12-07",
-    "hazard": "Inadequate sterilization (microbiological hazard)",
-    "pathogen": "Inadequate sterilization (microbiological hazard)",
-    "source": "RappelConso (FR)",
-    "company": "Le Fumoir de la Guib'",
-    "product": "Salmon and tuna axoa (Axoa de saumon et thon), canned (conserve), 750 g; GTIN 2000000500010; lots 1 19 03 26 and 2 19 03",
-    "country": "France",
-    "tier": "3",
-    "outbreak": false,
-    "url": "https://rappel.conso.gouv.fr/fiche-rappel/24292/Interne",
-    "why": [
-     "botulism-risk indicator"
     ]
    }
   ],
@@ -94,39 +49,8 @@
  },
  "novelty": [
   {
-   "pathogen": "Cereulide (B. cereus toxin)",
-   "stratum_key": "global::Cereulide (B. cereus toxin)",
-   "observed": 1,
-   "baseline": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "first_appearance_ever": false,
-   "outbreak_records": 0,
-   "tier1_records": 1,
-   "severity": "tier-1",
-   "records": [
-    {
-     "date": "2026-12-07",
-     "source": "RASFF (EU)",
-     "company": "Origin: Switzerland | Notifying: Switzerland",
-     "product": "Cereulide in infant formulae",
-     "country": "Switzerland",
-     "outbreak": false,
-     "tier": "1"
-    }
-   ],
-   "testable": false,
-   "why_untestable": "guarded 7-week baseline is entirely zero: the sparsity ladder suppresses the stratum (mean < 1/week, no non-zero weeks) and with pi_hat = 0 the share-channel binomial is degenerate. A p-value cannot be measured against a baseline that does not exist; this is reported as a fact, not scored."
-  },
-  {
-   "pathogen": "Inadequate sterilization (microbiological hazard)",
-   "stratum_key": "global::Inadequate sterilization (microbiological hazard)",
+   "pathogen": "Toxic seeds of Abrus precatorius",
+   "stratum_key": "global::Toxic seeds of Abrus precatorius",
    "observed": 2,
    "baseline": [
     0,
@@ -137,57 +61,26 @@
     0,
     0
    ],
-   "first_appearance_ever": false,
+   "first_appearance_ever": true,
    "outbreak_records": 0,
    "tier1_records": 0,
    "severity": "no severity flag",
    "records": [
     {
-     "date": "2026-12-07",
-     "source": "RappelConso (FR)",
-     "company": "Le Fumoir de la Guib'",
-     "product": "Ocean pot with smoked flavors (Marmite océane aux saveurs fumées), canned (conserve), 750 g; GTIN 20",
-     "country": "France",
+     "date": "2026-12-18",
+     "source": "AESAN (ES)",
+     "company": "El Corte Inglés",
+     "product": "Mixed peppercorns",
+     "country": "Spain",
      "outbreak": false,
-     "tier": "3"
+     "tier": "2"
     },
     {
-     "date": "2026-12-07",
-     "source": "RappelConso (FR)",
-     "company": "Le Fumoir de la Guib'",
-     "product": "Salmon and tuna axoa (Axoa de saumon et thon), canned (conserve), 750 g; GTIN 2000000500010; lots 1 ",
-     "country": "France",
-     "outbreak": false,
-     "tier": "3"
-    }
-   ],
-   "testable": false,
-   "why_untestable": "guarded 7-week baseline is entirely zero: the sparsity ladder suppresses the stratum (mean < 1/week, no non-zero weeks) and with pi_hat = 0 the share-channel binomial is degenerate. A p-value cannot be measured against a baseline that does not exist; this is reported as a fact, not scored."
-  },
-  {
-   "pathogen": "Alternaria toxins",
-   "stratum_key": "global::Alternaria toxins",
-   "observed": 1,
-   "baseline": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "first_appearance_ever": false,
-   "outbreak_records": 0,
-   "tier1_records": 0,
-   "severity": "no severity flag",
-   "records": [
-    {
-     "date": "2026-12-07",
-     "source": "RASFF (EU)",
-     "company": "Origin: Germany | Notifying: Austria",
-     "product": "Fruit purée for infants and young children with elevated levels of Alternaria toxins",
-     "country": "Germany",
+     "date": "2026-12-18",
+     "source": "AESAN (ES)",
+     "company": "Especies Teixidor",
+     "product": "Pink pepper and mixed peppers",
+     "country": "Spain",
      "outbreak": false,
      "tier": "2"
     }
@@ -196,8 +89,101 @@
    "why_untestable": "guarded 7-week baseline is entirely zero: the sparsity ladder suppresses the stratum (mean < 1/week, no non-zero weeks) and with pi_hat = 0 the share-channel binomial is degenerate. A p-value cannot be measured against a baseline that does not exist; this is reported as a fact, not scored."
   },
   {
-   "pathogen": "Amanita muscaria toxin (muscimol)",
-   "stratum_key": "global::Amanita muscaria toxin (muscimol)",
+   "pathogen": "Abrin (Abrus precatorius seeds)",
+   "stratum_key": "global::Abrin (Abrus precatorius seeds)",
+   "observed": 1,
+   "baseline": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "first_appearance_ever": true,
+   "outbreak_records": 0,
+   "tier1_records": 0,
+   "severity": "no severity flag",
+   "records": [
+    {
+     "date": "2026-12-16",
+     "source": "AESAN (ES)",
+     "company": "Producer not named on the notice",
+     "product": "Duck pâté with four peppers (Mitjans, Casa Forner, Ametller Origen; pre-cut, slices, tray) and foie ",
+     "country": "Spain",
+     "outbreak": false,
+     "tier": "3"
+    }
+   ],
+   "testable": false,
+   "why_untestable": "guarded 7-week baseline is entirely zero: the sparsity ladder suppresses the stratum (mean < 1/week, no non-zero weeks) and with pi_hat = 0 the share-channel binomial is degenerate. A p-value cannot be measured against a baseline that does not exist; this is reported as a fact, not scored."
+  },
+  {
+   "pathogen": "Abrus precatorius seeds",
+   "stratum_key": "global::Abrus precatorius seeds",
+   "observed": 1,
+   "baseline": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "first_appearance_ever": true,
+   "outbreak_records": 0,
+   "tier1_records": 0,
+   "severity": "no severity flag",
+   "records": [
+    {
+     "date": "2026-12-18",
+     "source": "AESAN (ES)",
+     "company": "Centros Comerciales Carrefour S.A.",
+     "product": "Chicken with 5 Peppers",
+     "country": "Spain",
+     "outbreak": false,
+     "tier": "2"
+    }
+   ],
+   "testable": false,
+   "why_untestable": "guarded 7-week baseline is entirely zero: the sparsity ladder suppresses the stratum (mean < 1/week, no non-zero weeks) and with pi_hat = 0 the share-channel binomial is degenerate. A p-value cannot be measured against a baseline that does not exist; this is reported as a fact, not scored."
+  },
+  {
+   "pathogen": "Clothianidin and thiamethoxam (pesticide residue)",
+   "stratum_key": "global::Clothianidin and thiamethoxam (pesticide residue)",
+   "observed": 1,
+   "baseline": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "first_appearance_ever": true,
+   "outbreak_records": 0,
+   "tier1_records": 0,
+   "severity": "no severity flag",
+   "records": [
+    {
+     "date": "2026-12-14",
+     "source": "BVL (DE)",
+     "company": "Global Foods Trading GmbH",
+     "product": "SCHANI Chilli Powder – Extra Hot, 100 g, 400 g and 1000 g; lots SCCHP250812-1, SCCHP250812-2, SCCHP2",
+     "country": "Germany",
+     "outbreak": false,
+     "tier": "3"
+    }
+   ],
+   "testable": false,
+   "why_untestable": "guarded 7-week baseline is entirely zero: the sparsity ladder suppresses the stratum (mean < 1/week, no non-zero weeks) and with pi_hat = 0 the share-channel binomial is degenerate. A p-value cannot be measured against a baseline that does not exist; this is reported as a fact, not scored."
+  },
+  {
+   "pathogen": "Foreign body",
+   "stratum_key": "global::Foreign body",
    "observed": 1,
    "baseline": [
     0,
@@ -214,166 +200,166 @@
    "severity": "no severity flag",
    "records": [
     {
-     "date": "2026-12-07",
-     "source": "RappelConso (FR)",
-     "company": "Bien Etre Chamonix",
-     "product": "Loose muscimol gummies, 5 mg (gummies muscimol en vrac - 5 mg), all lots",
-     "country": "France",
-     "outbreak": false,
-     "tier": "3"
-    }
-   ],
-   "testable": false,
-   "why_untestable": "guarded 7-week baseline is entirely zero: the sparsity ladder suppresses the stratum (mean < 1/week, no non-zero weeks) and with pi_hat = 0 the share-channel binomial is degenerate. A p-value cannot be measured against a baseline that does not exist; this is reported as a fact, not scored."
-  },
-  {
-   "pathogen": "Chlorpyrifos (pesticide residue)",
-   "stratum_key": "global::Chlorpyrifos (pesticide residue)",
-   "observed": 1,
-   "baseline": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "first_appearance_ever": true,
-   "outbreak_records": 0,
-   "tier1_records": 0,
-   "severity": "no severity flag",
-   "records": [
-    {
-     "date": "2026-12-07",
-     "source": "BLV (CH)",
-     "company": "Aldi Suisse",
-     "product": "Happy Harvest Express, variety: bulgur & quinoa, 250 g",
-     "country": "Switzerland",
-     "outbreak": false,
-     "tier": "3"
-    }
-   ],
-   "testable": false,
-   "why_untestable": "guarded 7-week baseline is entirely zero: the sparsity ladder suppresses the stratum (mean < 1/week, no non-zero weeks) and with pi_hat = 0 the share-channel binomial is degenerate. A p-value cannot be measured against a baseline that does not exist; this is reported as a fact, not scored."
-  },
-  {
-   "pathogen": "Foreign material (nitrile glove fragments)",
-   "stratum_key": "global::Foreign material (nitrile glove fragments)",
-   "observed": 1,
-   "baseline": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "first_appearance_ever": true,
-   "outbreak_records": 0,
-   "tier1_records": 0,
-   "severity": "no severity flag",
-   "records": [
-    {
-     "date": "2026-12-09",
-     "source": "CAA (JP)",
-     "company": "Ibuki Welfare Association",
-     "product": "Karinto (fried dough snack), matcha, sold in Gifu Prefecture",
-     "country": "Japan",
-     "outbreak": false,
-     "tier": "3"
-    }
-   ],
-   "testable": false,
-   "why_untestable": "guarded 7-week baseline is entirely zero: the sparsity ladder suppresses the stratum (mean < 1/week, no non-zero weeks) and with pi_hat = 0 the share-channel binomial is degenerate. A p-value cannot be measured against a baseline that does not exist; this is reported as a fact, not scored."
-  },
-  {
-   "pathogen": "Pesticide residues (etofenprox)",
-   "stratum_key": "global::Pesticide residues (etofenprox)",
-   "observed": 1,
-   "baseline": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "first_appearance_ever": true,
-   "outbreak_records": 0,
-   "tier1_records": 0,
-   "severity": "no severity flag",
-   "records": [
-    {
-     "date": "2026-12-08",
-     "source": "CAA (JP)",
-     "company": "JA Aichi Mikawa Agricultural Cooperative",
-     "product": "Turnips (grower Sayoko Yamamoto), sold at the Fujikawajuku roadside station",
-     "country": "Japan",
-     "outbreak": false,
-     "tier": "3"
-    }
-   ],
-   "testable": false,
-   "why_untestable": "guarded 7-week baseline is entirely zero: the sparsity ladder suppresses the stratum (mean < 1/week, no non-zero weeks) and with pi_hat = 0 the share-channel binomial is degenerate. A p-value cannot be measured against a baseline that does not exist; this is reported as a fact, not scored."
-  },
-  {
-   "pathogen": "Pesticide residues (metalaxyl)",
-   "stratum_key": "global::Pesticide residues (metalaxyl)",
-   "observed": 1,
-   "baseline": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "first_appearance_ever": true,
-   "outbreak_records": 0,
-   "tier1_records": 0,
-   "severity": "no severity flag",
-   "records": [
-    {
-     "date": "2026-12-08",
-     "source": "HAH (HR)",
-     "company": "METRO Cash & Carry Hrvatska",
-     "product": "Aro pickled cucumbers (6-9 cm), 680 g, EAN 3856024709507, LOT 1850706026/1/D1, best before 04.07.202",
-     "country": "Croatia",
-     "outbreak": false,
-     "tier": "3"
-    }
-   ],
-   "testable": false,
-   "why_untestable": "guarded 7-week baseline is entirely zero: the sparsity ladder suppresses the stratum (mean < 1/week, no non-zero weeks) and with pi_hat = 0 the share-channel binomial is degenerate. A p-value cannot be measured against a baseline that does not exist; this is reported as a fact, not scored."
-  },
-  {
-   "pathogen": "Plastic part",
-   "stratum_key": "global::Plastic part",
-   "observed": 1,
-   "baseline": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "first_appearance_ever": true,
-   "outbreak_records": 0,
-   "tier1_records": 0,
-   "severity": "no severity flag",
-   "records": [
-    {
-     "date": "2026-12-09",
+     "date": "2026-12-16",
      "source": "BVL (DE)",
-     "company": "Firma Lebkuchen-Schmidt GmbH & Co. KG",
-     "product": "Fine Chocolate Lebkuchen, Fine Chocolate Lebkuchen Bruch",
+     "company": "Reimann Wurstliebhaber GmbH",
+     "product": "Knackwurst without cumin",
      "country": "Germany",
+     "outbreak": false,
+     "tier": "3"
+    }
+   ],
+   "testable": false,
+   "why_untestable": "guarded 7-week baseline is entirely zero: the sparsity ladder suppresses the stratum (mean < 1/week, no non-zero weeks) and with pi_hat = 0 the share-channel binomial is degenerate. A p-value cannot be measured against a baseline that does not exist; this is reported as a fact, not scored."
+  },
+  {
+   "pathogen": "Foreign material (cherry pits)",
+   "stratum_key": "global::Foreign material (cherry pits)",
+   "observed": 1,
+   "baseline": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "first_appearance_ever": true,
+   "outbreak_records": 0,
+   "tier1_records": 0,
+   "severity": "no severity flag",
+   "records": [
+    {
+     "date": "2026-12-18",
+     "source": "FDA",
+     "company": "GoMacro",
+     "product": "Cherries + Berries MacroBar; Breakfast Variety Pack (select lots)",
+     "country": "United States",
+     "outbreak": false,
+     "tier": "3"
+    }
+   ],
+   "testable": false,
+   "why_untestable": "guarded 7-week baseline is entirely zero: the sparsity ladder suppresses the stratum (mean < 1/week, no non-zero weeks) and with pi_hat = 0 the share-channel binomial is degenerate. A p-value cannot be measured against a baseline that does not exist; this is reported as a fact, not scored."
+  },
+  {
+   "pathogen": "Foreign material (toxic pufferfish fin)",
+   "stratum_key": "global::Foreign material (toxic pufferfish fin)",
+   "observed": 1,
+   "baseline": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "first_appearance_ever": true,
+   "outbreak_records": 0,
+   "tier1_records": 0,
+   "severity": "no severity flag",
+   "records": [
+    {
+     "date": "2026-12-18",
+     "source": "CAA (JP)",
+     "company": "Kaneshin",
+     "product": "Skinned pufferfish (mukifugu)",
+     "country": "Japan",
+     "outbreak": false,
+     "tier": "3"
+    }
+   ],
+   "testable": false,
+   "why_untestable": "guarded 7-week baseline is entirely zero: the sparsity ladder suppresses the stratum (mean < 1/week, no non-zero weeks) and with pi_hat = 0 the share-channel binomial is degenerate. A p-value cannot be measured against a baseline that does not exist; this is reported as a fact, not scored."
+  },
+  {
+   "pathogen": "Fumonisin",
+   "stratum_key": "global::Fumonisin",
+   "observed": 1,
+   "baseline": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "first_appearance_ever": true,
+   "outbreak_records": 0,
+   "tier1_records": 0,
+   "severity": "no severity flag",
+   "records": [
+    {
+     "date": "2026-12-14",
+     "source": "Ministero della Salute (IT)",
+     "company": "Zangani Mauro & Figli Snc",
+     "product": "maize flour",
+     "country": "Italy",
+     "outbreak": false,
+     "tier": "2"
+    }
+   ],
+   "testable": false,
+   "why_untestable": "guarded 7-week baseline is entirely zero: the sparsity ladder suppresses the stratum (mean < 1/week, no non-zero weeks) and with pi_hat = 0 the share-channel binomial is degenerate. A p-value cannot be measured against a baseline that does not exist; this is reported as a fact, not scored."
+  },
+  {
+   "pathogen": "Inorganic arsenic",
+   "stratum_key": "global::Inorganic arsenic",
+   "observed": 1,
+   "baseline": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "first_appearance_ever": true,
+   "outbreak_records": 0,
+   "tier1_records": 0,
+   "severity": "no severity flag",
+   "records": [
+    {
+     "date": "2026-12-16",
+     "source": "CFS (HK)",
+     "company": "Taxco International Trading Limited",
+     "product": "Frozen coral clams",
+     "country": "Hong Kong",
+     "outbreak": false,
+     "tier": "2"
+    }
+   ],
+   "testable": false,
+   "why_untestable": "guarded 7-week baseline is entirely zero: the sparsity ladder suppresses the stratum (mean < 1/week, no non-zero weeks) and with pi_hat = 0 the share-channel binomial is degenerate. A p-value cannot be measured against a baseline that does not exist; this is reported as a fact, not scored."
+  },
+  {
+   "pathogen": "Tetrodotoxin (pufferfish toxin)",
+   "stratum_key": "global::Tetrodotoxin (pufferfish toxin)",
+   "observed": 1,
+   "baseline": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "first_appearance_ever": true,
+   "outbreak_records": 0,
+   "tier1_records": 0,
+   "severity": "no severity flag",
+   "records": [
+    {
+     "date": "2026-12-15",
+     "source": "CAA (JP)",
+     "company": "Maruei Uchiya (J-Maruei Izumi, Hiromote, Kyokunan, Barajima, Okubo, Sakata-kita,",
+     "product": "Skinned pufferfish (medium-small), skinned pufferfish (large), pufferfish milt (small)",
+     "country": "Japan",
      "outbreak": false,
      "tier": "3"
     }
@@ -385,22 +371,18 @@
  "outbreak_channel": {
   "observed": 0,
   "baseline": [
-   2,
    1,
    1,
+   0,
    0,
    0,
    0,
    0
   ],
-  "baseline_mean": 0.57,
+  "baseline_mean": 0.29,
   "poisson_p_upper": 1.0,
   "note": "exact Poisson upper tail vs the guarded 7-week mean; small counts — read the tail, do not threshold it",
   "series_12w": [
-   {
-    "week": "2026-09-21/2026-09-27",
-    "n": 1
-   },
    {
     "week": "2026-09-28/2026-10-04",
     "n": 1
@@ -444,132 +426,352 @@
    {
     "week": "2026-12-07/2026-12-13",
     "n": 0
+   },
+   {
+    "week": "2026-12-14/2026-12-20",
+    "n": 0
    }
   ],
   "records": []
  },
  "news": {
-  "n_headlines": 35,
+  "n_headlines": 47,
   "burst_threshold": 3,
   "applies_to_week": true,
   "note": "rolling 7-day NEWS sheet read at run time; describes the latest complete week",
-  "baseline_weeks_available": 15,
+  "baseline_weeks_available": 16,
   "pathogens": [
    {
     "pathogen": "Salmonella",
-    "headlines": 14,
+    "headlines": 13,
     "burst": true,
     "baseline_weeks": 7,
     "baseline_mean": 8.43,
     "samples": [
-     "Organic Neem Leaf Powder recalled because of Salmonella contamination",
-     "Tea recalled because of Salmonella contamination",
-     "University of Arkansas Researchers Develop Breakthrough Vaccine Technology for Salmonella in Poultry",
-     "Toxaway Tea Recalled For Possible Salmonella Contamination",
-     "FDA Issues Safety Alert For Little Wicomico Raw Oysters"
+     "FDA steps up enforcement of import regs for pesticides, Salmonella, and sulfites",
+     "Little Wicomico Oyster Salmonella Outbreak Ends With 39 Sick",
+     "CDC reports oyster outbreak is over",
+     "New Zealand report reveals 2025 foodborne illness trends",
+     "San Francisco Herb Yellow Dock Root Recalled For Salmonella"
     ]
    },
    {
     "pathogen": "Listeria monocytogenes",
-    "headlines": 5,
+    "headlines": 7,
     "burst": true,
     "baseline_weeks": 7,
-    "baseline_mean": 4.57,
+    "baseline_mean": 4.86,
     "samples": [
-     "Sheep cheese recalled in Canada because of Listeria contamination",
-     "La Fromage au Village Cheese Recall For Listeria Expanded",
-     "EU Foodborne Illness Data for 2025 Shows Salmonella in Eggs Remains a Leading Cause of Outbreaks",
-     "Le Fromage au Village Fleurs d’ail Recalled For Possible Listeria",
-     "Suspiros Cakes Recalled for Listeria: 29 Flavors, Six Lot Codes, Sold From Refrigerated Cases at Suspiros Stor"
-    ]
-   },
-   {
-    "pathogen": "Possible incomplete pasteurization (process deviation)",
-    "headlines": 3,
-    "burst": true,
-    "baseline_weeks": 7,
-    "baseline_mean": 2.29,
-    "samples": [
-     "Toxaway Tea Recalled For Possible Salmonella Contamination",
-     "Le Fromage au Village Fleurs d’ail Recalled For Possible Listeria",
-     "Go Goats Milk Chèvre Recalled For Improper Pasteurization"
-    ]
-   },
-   {
-    "pathogen": "Possible foreign body (Steel sphere)",
-    "headlines": 2,
-    "burst": false,
-    "baseline_weeks": 7,
-    "baseline_mean": 1.86,
-    "samples": [
-     "Toxaway Tea Recalled For Possible Salmonella Contamination",
-     "Le Fromage au Village Fleurs d’ail Recalled For Possible Listeria"
+     "organicgirl bagged salads recalled because of Listeria contamination",
+     "Settlement reached in fatal Magrudis Listeria case",
+     "La Leyenda Sheep Cheese With Espelette Pepper Recalled For Listeria",
+     "FDA finds Listeria in peaches and enoki mushrooms Salmonella in dog treats",
+     "Waffle House Pulled Its Biscuits on November 11. Wendy’s Threw Its Out in November. The Public Learned Both on"
     ]
    },
    {
     "pathogen": "Botulism potential",
+    "headlines": 7,
+    "burst": true,
+    "baseline_weeks": 7,
+    "baseline_mean": 0.43,
+    "samples": [
+     "Ukraine disease report reveals three botulism deaths",
+     "Questions surround Tufts E. coli outbreak; France issues botulism warning",
+     "Botulism risk prompts French warning",
+     "Zenith Foods recalls Taranka with caviar because of botulism risk",
+     "BAKREU Dried Taranka with Caviar Recalled For Botulism Risk"
+    ]
+   },
+   {
+    "pathogen": "Clostridium botulinum",
+    "headlines": 6,
+    "burst": true,
+    "baseline_weeks": 7,
+    "baseline_mean": 2.71,
+    "samples": [
+     "Ukraine disease report reveals three botulism deaths",
+     "Botulism risk prompts French warning",
+     "Zenith Foods recalls Taranka with caviar because of botulism risk",
+     "BAKREU Dried Taranka with Caviar Recalled For Botulism Risk",
+     "BAKREU Dried Goby Fish Recalled For Botulism Risk"
+    ]
+   },
+   {
+    "pathogen": "Clostridium perfringens",
+    "headlines": 6,
+    "burst": true,
+    "baseline_weeks": 7,
+    "baseline_mean": 2.71,
+    "samples": [
+     "Ukraine disease report reveals three botulism deaths",
+     "Botulism risk prompts French warning",
+     "Zenith Foods recalls Taranka with caviar because of botulism risk",
+     "BAKREU Dried Taranka with Caviar Recalled For Botulism Risk",
+     "BAKREU Dried Goby Fish Recalled For Botulism Risk"
+    ]
+   },
+   {
+    "pathogen": "Yellow oleander (cardiac glycosides)",
+    "headlines": 4,
+    "burst": true,
+    "baseline_weeks": 7,
+    "baseline_mean": 0.43,
+    "samples": [
+     "San Francisco Herb Yellow Dock Root Recalled For Salmonella",
+     "Yellow dock root recalled because of Salmonella contamination",
+     "San Francisco Herb Company Recalls Yellow Dock Root for Salmonella: Lot 180, 226 One-Pound Packages Sold in 23",
+     "Great Value and Food Lion Sliced Yellow Cling Peaches Recalled for Lead: 19,584 Cans, Lot 9HS7206D20520929, Be"
+    ]
+   },
+   {
+    "pathogen": "Foreign material (dried stem fragments)",
+    "headlines": 4,
+    "burst": true,
+    "baseline_weeks": 7,
+    "baseline_mean": 0.57,
+    "samples": [
+     "BAKREU Dried Taranka with Caviar Recalled For Botulism Risk",
+     "BAKREU Dried Goby Fish Recalled For Botulism Risk",
+     "Zenith Foods Recalls Bakreu Dried Goby and Dried Taranka with Caviar Sold Nationwide: Uneviscerated Fish and t",
+     "33 bread products recalled because of aluminum fragments"
+    ]
+   },
+   {
+    "pathogen": "Undeclared pharmaceutical adulterant",
+    "headlines": 3,
+    "burst": true,
+    "baseline_weeks": 7,
+    "baseline_mean": 1.29,
+    "samples": [
+     "Chocolate bars recalled because of undeclared milk",
+     "Breakfast wraps recalled because of undeclared milk",
+     "USDA issues alert about Trader Joe's meatloaf because of undeclared allergen"
+    ]
+   },
+   {
+    "pathogen": "Undeclared pharmacological ingredient",
+    "headlines": 3,
+    "burst": true,
+    "baseline_weeks": 7,
+    "baseline_mean": 1.43,
+    "samples": [
+     "Chocolate bars recalled because of undeclared milk",
+     "Breakfast wraps recalled because of undeclared milk",
+     "USDA issues alert about Trader Joe's meatloaf because of undeclared allergen"
+    ]
+   },
+   {
+    "pathogen": "Undeclared pharmacological ingredient (yohimbine)",
+    "headlines": 3,
+    "burst": true,
+    "baseline_weeks": 7,
+    "baseline_mean": 1.43,
+    "samples": [
+     "Chocolate bars recalled because of undeclared milk",
+     "Breakfast wraps recalled because of undeclared milk",
+     "USDA issues alert about Trader Joe's meatloaf because of undeclared allergen"
+    ]
+   },
+   {
+    "pathogen": "Foreign material (shell fragments)",
     "headlines": 2,
     "burst": false,
     "baseline_weeks": 7,
     "baseline_mean": 0.14,
     "samples": [
-     "USDA investigating botulism outbreak; fails to reveal any information",
-     "USDA Opened a Botulism Outbreak Investigation in December With the Food Listed as Unknown. It Is the Agency’s "
+     "Shellfish toxin behind outbreak in China",
+     "33 bread products recalled because of aluminum fragments"
     ]
    },
    {
-    "pathogen": "Clostridium botulinum",
-    "headlines": 2,
+    "pathogen": "Abamectin (pesticide residue)",
+    "headlines": 1,
     "burst": false,
     "baseline_weeks": 7,
-    "baseline_mean": 2.71,
+    "baseline_mean": 0.14,
     "samples": [
-     "USDA investigating botulism outbreak; fails to reveal any information",
-     "USDA Opened a Botulism Outbreak Investigation in December With the Food Listed as Unknown. It Is the Agency’s "
+     "FDA steps up enforcement of import regs for pesticides, Salmonella, and sulfites"
     ]
    },
    {
-    "pathogen": "Clostridium perfringens",
-    "headlines": 2,
+    "pathogen": "Acephate and methamidophos (pesticide residues)",
+    "headlines": 1,
     "burst": false,
     "baseline_weeks": 7,
-    "baseline_mean": 2.71,
+    "baseline_mean": 0.14,
     "samples": [
-     "USDA investigating botulism outbreak; fails to reveal any information",
-     "USDA Opened a Botulism Outbreak Investigation in December With the Food Listed as Unknown. It Is the Agency’s "
+     "FDA steps up enforcement of import regs for pesticides, Salmonella, and sulfites"
     ]
    },
    {
-    "pathogen": "Undeclared pharmaceutical adulterant",
-    "headlines": 2,
+    "pathogen": "Acetamiprid (pesticide residue)",
+    "headlines": 1,
     "burst": false,
     "baseline_weeks": 7,
-    "baseline_mean": 1.0,
+    "baseline_mean": 0.14,
     "samples": [
-     "Canned vegetables, some sold at Walmart, recalled because of undeclared wheat",
-     "Butterschotch cookie mix recalled because of undeclared peanuts"
+     "FDA steps up enforcement of import regs for pesticides, Salmonella, and sulfites"
     ]
    },
    {
-    "pathogen": "Undeclared pharmacological ingredient",
-    "headlines": 2,
+    "pathogen": "Chlorpyrifos (pesticide residue)",
+    "headlines": 1,
     "burst": false,
     "baseline_weeks": 7,
-    "baseline_mean": 1.14,
+    "baseline_mean": 0.0,
     "samples": [
-     "Canned vegetables, some sold at Walmart, recalled because of undeclared wheat",
-     "Butterschotch cookie mix recalled because of undeclared peanuts"
+     "FDA steps up enforcement of import regs for pesticides, Salmonella, and sulfites"
     ]
    },
    {
-    "pathogen": "Undeclared pharmacological ingredient (yohimbine)",
-    "headlines": 2,
+    "pathogen": "Chlorpyrifos (pesticide residue) and unauthorized dye E 122",
+    "headlines": 1,
     "burst": false,
     "baseline_weeks": 7,
-    "baseline_mean": 1.14,
+    "baseline_mean": 0.14,
     "samples": [
-     "Canned vegetables, some sold at Walmart, recalled because of undeclared wheat",
-     "Butterschotch cookie mix recalled because of undeclared peanuts"
+     "FDA steps up enforcement of import regs for pesticides, Salmonella, and sulfites"
+    ]
+   },
+   {
+    "pathogen": "Clothianidin and thiamethoxam (pesticide residue)",
+    "headlines": 1,
+    "burst": false,
+    "baseline_weeks": 7,
+    "baseline_mean": 0.0,
+    "samples": [
+     "FDA steps up enforcement of import regs for pesticides, Salmonella, and sulfites"
+    ]
+   },
+   {
+    "pathogen": "Diazinon (pesticide residue)",
+    "headlines": 1,
+    "burst": false,
+    "baseline_weeks": 7,
+    "baseline_mean": 0.14,
+    "samples": [
+     "FDA steps up enforcement of import regs for pesticides, Salmonella, and sulfites"
+    ]
+   },
+   {
+    "pathogen": "Pesticide",
+    "headlines": 1,
+    "burst": false,
+    "baseline_weeks": 7,
+    "baseline_mean": 0.14,
+    "samples": [
+     "FDA steps up enforcement of import regs for pesticides, Salmonella, and sulfites"
+    ]
+   },
+   {
+    "pathogen": "Pesticide residue",
+    "headlines": 1,
+    "burst": false,
+    "baseline_weeks": 7,
+    "baseline_mean": 0.14,
+    "samples": [
+     "FDA steps up enforcement of import regs for pesticides, Salmonella, and sulfites"
+    ]
+   },
+   {
+    "pathogen": "Pesticide residue exceeding limit (klorpirifos)",
+    "headlines": 1,
+    "burst": false,
+    "baseline_weeks": 7,
+    "baseline_mean": 0.14,
+    "samples": [
+     "FDA steps up enforcement of import regs for pesticides, Salmonella, and sulfites"
+    ]
+   },
+   {
+    "pathogen": "Pesticide residues",
+    "headlines": 1,
+    "burst": false,
+    "baseline_weeks": 7,
+    "baseline_mean": 0.14,
+    "samples": [
+     "FDA steps up enforcement of import regs for pesticides, Salmonella, and sulfites"
+    ]
+   },
+   {
+    "pathogen": "Pesticide residues (above MRL)",
+    "headlines": 1,
+    "burst": false,
+    "baseline_weeks": 7,
+    "baseline_mean": 0.14,
+    "samples": [
+     "FDA steps up enforcement of import regs for pesticides, Salmonella, and sulfites"
+    ]
+   },
+   {
+    "pathogen": "Pesticide residues (ethion, fipronil, tolfenpyrad) exceeding limit",
+    "headlines": 1,
+    "burst": false,
+    "baseline_weeks": 7,
+    "baseline_mean": 0.14,
+    "samples": [
+     "FDA steps up enforcement of import regs for pesticides, Salmonella, and sulfites"
+    ]
+   },
+   {
+    "pathogen": "Pesticide residues (etofenprox)",
+    "headlines": 1,
+    "burst": false,
+    "baseline_weeks": 7,
+    "baseline_mean": 0.0,
+    "samples": [
+     "FDA steps up enforcement of import regs for pesticides, Salmonella, and sulfites"
+    ]
+   },
+   {
+    "pathogen": "Pesticide residues (metalaxyl)",
+    "headlines": 1,
+    "burst": false,
+    "baseline_weeks": 7,
+    "baseline_mean": 0.0,
+    "samples": [
+     "FDA steps up enforcement of import regs for pesticides, Salmonella, and sulfites"
+    ]
+   },
+   {
+    "pathogen": "Pesticide residues exceeding limit",
+    "headlines": 1,
+    "burst": false,
+    "baseline_weeks": 7,
+    "baseline_mean": 0.14,
+    "samples": [
+     "FDA steps up enforcement of import regs for pesticides, Salmonella, and sulfites"
+    ]
+   },
+   {
+    "pathogen": "Procymidone (pesticide residue)",
+    "headlines": 1,
+    "burst": false,
+    "baseline_weeks": 7,
+    "baseline_mean": 0.14,
+    "samples": [
+     "FDA steps up enforcement of import regs for pesticides, Salmonella, and sulfites"
+    ]
+   },
+   {
+    "pathogen": "Tetraconazole (pesticide residue)",
+    "headlines": 1,
+    "burst": false,
+    "baseline_weeks": 7,
+    "baseline_mean": 0.14,
+    "samples": [
+     "FDA steps up enforcement of import regs for pesticides, Salmonella, and sulfites"
+    ]
+   },
+   {
+    "pathogen": "Tolfenpyrad (pesticide residue)",
+    "headlines": 1,
+    "burst": false,
+    "baseline_weeks": 7,
+    "baseline_mean": 0.14,
+    "samples": [
+     "FDA steps up enforcement of import regs for pesticides, Salmonella, and sulfites"
     ]
    },
    {
@@ -579,85 +781,313 @@
     "baseline_weeks": 7,
     "baseline_mean": 0.57,
     "samples": [
-     "EU reports rise in Campylobacter and E. coli infections"
+     "EU Agencies Link Antibiotic Use in Poultry to Drug-Resistant Campylobacter Infections in Humans"
     ]
    },
    {
-    "pathogen": "Coliform / total bacterial count",
+    "pathogen": "Cyclospora",
     "headlines": 1,
     "burst": false,
     "baseline_weeks": 7,
-    "baseline_mean": 1.43,
+    "baseline_mean": 1.0,
     "samples": [
-     "EU countries flag wide range of non-compliant food in October"
+     "Inspection Records Reveal Sanitation Violations at Taylor Farms Mexico Facility Behind Lettuce Cyclospora Outb"
     ]
    },
    {
-    "pathogen": "Escherichia coli (generic)",
+    "pathogen": "Possible foreign body (Steel sphere)",
     "headlines": 1,
     "burst": false,
     "baseline_weeks": 7,
-    "baseline_mean": 1.57,
+    "baseline_mean": 2.0,
     "samples": [
-     "FDA Posted Its Closing Report on the Alfalfa Sprout Outbreak. Its Own June Samples Found the Outbreak E. coli "
+     "Organic Neem Leaf Powder Recalled For Possible Salmonella"
     ]
    },
    {
-    "pathogen": "Yellow oleander (cardiac glycosides)",
+    "pathogen": "Possible incomplete pasteurization (process deviation)",
+    "headlines": 1,
+    "burst": false,
+    "baseline_weeks": 7,
+    "baseline_mean": 2.57,
+    "samples": [
+     "Organic Neem Leaf Powder Recalled For Possible Salmonella"
+    ]
+   },
+   {
+    "pathogen": "Mushroom toxins (Amanita-class)",
+    "headlines": 1,
+    "burst": false,
+    "baseline_weeks": 7,
+    "baseline_mean": 0.14,
+    "samples": [
+     "FDA finds Listeria in peaches and enoki mushrooms Salmonella in dog treats"
+    ]
+   },
+   {
+    "pathogen": "Mushroom toxins (Clitocybe nebularis)",
+    "headlines": 1,
+    "burst": false,
+    "baseline_weeks": 7,
+    "baseline_mean": 0.14,
+    "samples": [
+     "FDA finds Listeria in peaches and enoki mushrooms Salmonella in dog treats"
+    ]
+   },
+   {
+    "pathogen": "Mushroom toxins (morels, suspected)",
+    "headlines": 1,
+    "burst": false,
+    "baseline_weeks": 7,
+    "baseline_mean": 0.0,
+    "samples": [
+     "FDA finds Listeria in peaches and enoki mushrooms Salmonella in dog treats"
+    ]
+   },
+   {
+    "pathogen": "Paralytic shellfish toxins (PSP)",
+    "headlines": 1,
+    "burst": false,
+    "baseline_weeks": 7,
+    "baseline_mean": 0.14,
+    "samples": [
+     "Shellfish toxin behind outbreak in China"
+    ]
+   },
+   {
+    "pathogen": "Norovirus",
     "headlines": 1,
     "burst": false,
     "baseline_weeks": 7,
     "baseline_mean": 0.29,
     "samples": [
-     "Nuwati Herbals Toxaway Tea Recalled for Salmonella in Its Yellow Dock Root: Batch 261502, Sold Through Amazon "
+     "Norovirus-Like Illness Closed Central Elementary in Burden, Kansas: About 55 of 150 Students Out Sick, Six Tea"
+    ]
+   },
+   {
+    "pathogen": "Foreign material (hard black fragments)",
+    "headlines": 1,
+    "burst": false,
+    "baseline_weeks": 7,
+    "baseline_mean": 0.0,
+    "samples": [
+     "33 bread products recalled because of aluminum fragments"
+    ]
+   },
+   {
+    "pathogen": "Foreign material (nitrile glove fragments)",
+    "headlines": 1,
+    "burst": false,
+    "baseline_weeks": 7,
+    "baseline_mean": 0.0,
+    "samples": [
+     "33 bread products recalled because of aluminum fragments"
+    ]
+   },
+   {
+    "pathogen": "Foreign material (plastic and gravel fragments)",
+    "headlines": 1,
+    "burst": false,
+    "baseline_weeks": 7,
+    "baseline_mean": 0.0,
+    "samples": [
+     "33 bread products recalled because of aluminum fragments"
+    ]
+   },
+   {
+    "pathogen": "Foreign material (plastic fragments)",
+    "headlines": 1,
+    "burst": false,
+    "baseline_weeks": 7,
+    "baseline_mean": 0.0,
+    "samples": [
+     "33 bread products recalled because of aluminum fragments"
+    ]
+   },
+   {
+    "pathogen": "Glass fragments",
+    "headlines": 1,
+    "burst": false,
+    "baseline_weeks": 7,
+    "baseline_mean": 0.0,
+    "samples": [
+     "33 bread products recalled because of aluminum fragments"
+    ]
+   },
+   {
+    "pathogen": "Metal fragments",
+    "headlines": 1,
+    "burst": false,
+    "baseline_weeks": 7,
+    "baseline_mean": 0.0,
+    "samples": [
+     "33 bread products recalled because of aluminum fragments"
+    ]
+   },
+   {
+    "pathogen": "Plastic fragments",
+    "headlines": 1,
+    "burst": false,
+    "baseline_weeks": 7,
+    "baseline_mean": 0.0,
+    "samples": [
+     "33 bread products recalled because of aluminum fragments"
+    ]
+   },
+   {
+    "pathogen": "Foreign material (cherry pits)",
+    "headlines": 1,
+    "burst": false,
+    "baseline_weeks": 7,
+    "baseline_mean": 0.0,
+    "samples": [
+     "GoMacro Recalled Its Cherries + Berries Bars Because Customers Kept Finding Cherry Pits. Its Own Notice Says S"
     ]
    }
   ],
   "news_only": [
    {
-    "pathogen": "Possible incomplete pasteurization (process deviation)",
+    "pathogen": "Botulism potential",
+    "headlines": 7,
+    "register_records_this_week": 0,
+    "samples": [
+     "Ukraine disease report reveals three botulism deaths",
+     "Questions surround Tufts E. coli outbreak; France issues botulism warning",
+     "Botulism risk prompts French warning",
+     "Zenith Foods recalls Taranka with caviar because of botulism risk",
+     "BAKREU Dried Taranka with Caviar Recalled For Botulism Risk"
+    ]
+   },
+   {
+    "pathogen": "Clostridium perfringens",
+    "headlines": 6,
+    "register_records_this_week": 0,
+    "samples": [
+     "Ukraine disease report reveals three botulism deaths",
+     "Botulism risk prompts French warning",
+     "Zenith Foods recalls Taranka with caviar because of botulism risk",
+     "BAKREU Dried Taranka with Caviar Recalled For Botulism Risk",
+     "BAKREU Dried Goby Fish Recalled For Botulism Risk"
+    ]
+   },
+   {
+    "pathogen": "Yellow oleander (cardiac glycosides)",
+    "headlines": 4,
+    "register_records_this_week": 0,
+    "samples": [
+     "San Francisco Herb Yellow Dock Root Recalled For Salmonella",
+     "Yellow dock root recalled because of Salmonella contamination",
+     "San Francisco Herb Company Recalls Yellow Dock Root for Salmonella: Lot 180, 226 One-Pound Packages Sold in 23",
+     "Great Value and Food Lion Sliced Yellow Cling Peaches Recalled for Lead: 19,584 Cans, Lot 9HS7206D20520929, Be"
+    ]
+   },
+   {
+    "pathogen": "Foreign material (dried stem fragments)",
+    "headlines": 4,
+    "register_records_this_week": 0,
+    "samples": [
+     "BAKREU Dried Taranka with Caviar Recalled For Botulism Risk",
+     "BAKREU Dried Goby Fish Recalled For Botulism Risk",
+     "Zenith Foods Recalls Bakreu Dried Goby and Dried Taranka with Caviar Sold Nationwide: Uneviscerated Fish and t",
+     "33 bread products recalled because of aluminum fragments"
+    ]
+   },
+   {
+    "pathogen": "Undeclared pharmaceutical adulterant",
     "headlines": 3,
     "register_records_this_week": 0,
     "samples": [
-     "Toxaway Tea Recalled For Possible Salmonella Contamination",
-     "Le Fromage au Village Fleurs d’ail Recalled For Possible Listeria",
-     "Go Goats Milk Chèvre Recalled For Improper Pasteurization"
+     "Chocolate bars recalled because of undeclared milk",
+     "Breakfast wraps recalled because of undeclared milk",
+     "USDA issues alert about Trader Joe's meatloaf because of undeclared allergen"
+    ]
+   },
+   {
+    "pathogen": "Undeclared pharmacological ingredient",
+    "headlines": 3,
+    "register_records_this_week": 0,
+    "samples": [
+     "Chocolate bars recalled because of undeclared milk",
+     "Breakfast wraps recalled because of undeclared milk",
+     "USDA issues alert about Trader Joe's meatloaf because of undeclared allergen"
+    ]
+   },
+   {
+    "pathogen": "Undeclared pharmacological ingredient (yohimbine)",
+    "headlines": 3,
+    "register_records_this_week": 0,
+    "samples": [
+     "Chocolate bars recalled because of undeclared milk",
+     "Breakfast wraps recalled because of undeclared milk",
+     "USDA issues alert about Trader Joe's meatloaf because of undeclared allergen"
     ]
    }
   ]
  },
  "alarm_reviews": [
   {
-   "label": "Foreign material (glass) · Europe",
-   "stratum_key": "region::Foreign material (glass)::Europe",
-   "channel": "count-only",
-   "effect": 3.11,
-   "p_value": 0.015445311375043775,
-   "fdr_pass": false,
-   "records": 4,
-   "distinct_firms": 2,
-   "top_firm": "le fourgon",
-   "top_firm_share": 0.75,
-   "outbreak_records": 0,
-   "headlines": 0,
-   "verdict_hint": "publication-cluster",
-   "reason": "3 of 4 records from one firm (le fourgon) — one incident, many notices; 100% of records from RappelConso (FR)"
-  },
-  {
-   "label": "Tier 3 · Europe",
-   "stratum_key": "tier::3::Europe",
-   "channel": "count-only",
-   "effect": 1.4,
-   "p_value": 0.01347970391858154,
-   "fdr_pass": false,
-   "records": 14,
-   "distinct_firms": 11,
-   "top_firm": "le fourgon",
-   "top_firm_share": 0.21,
+   "label": "Foreign material (metal) · global",
+   "stratum_key": "global::Foreign material (metal)",
+   "channel": "proportion",
+   "effect": 5.59,
+   "p_value": 0.0002578388895458956,
+   "fdr_pass": true,
+   "records": 7,
+   "distinct_firms": 7,
+   "top_firm": "yamasan shokuhin kogyo",
+   "top_firm_share": 0.14,
    "outbreak_records": 0,
    "headlines": 0,
    "verdict_hint": "unclear",
    "reason": "no corroboration and no artefact signature found"
+  },
+  {
+   "label": "Tier 3 · Asia",
+   "stratum_key": "tier::3::Asia",
+   "channel": "proportion",
+   "effect": 3.14,
+   "p_value": 0.0012077776600080347,
+   "fdr_pass": true,
+   "records": 10,
+   "distinct_firms": 10,
+   "top_firm": "saitama yoho",
+   "top_firm_share": 0.1,
+   "outbreak_records": 0,
+   "headlines": 0,
+   "verdict_hint": "single-publisher",
+   "reason": "100% of records from CAA (JP)"
+  },
+  {
+   "label": "Tier 2 · Europe",
+   "stratum_key": "tier::2::Europe",
+   "channel": "proportion",
+   "effect": 1.98,
+   "p_value": 0.009081971418301521,
+   "fdr_pass": true,
+   "records": 14,
+   "distinct_firms": 14,
+   "top_firm": "el corte inglés",
+   "top_firm_share": 0.07,
+   "outbreak_records": 0,
+   "headlines": 0,
+   "verdict_hint": "unclear",
+   "reason": "no corroboration and no artefact signature found"
+  },
+  {
+   "label": "Aflatoxin · Europe",
+   "stratum_key": "region::Aflatoxin::Europe",
+   "channel": "count-only",
+   "effect": 2.8,
+   "p_value": 0.02737614333295788,
+   "fdr_pass": false,
+   "records": 4,
+   "distinct_firms": 4,
+   "top_firm": "origin: türkiye | notifying: finland",
+   "top_firm_share": 0.25,
+   "outbreak_records": 0,
+   "headlines": 0,
+   "verdict_hint": "single-publisher",
+   "reason": "75% of records from RASFF (EU)"
   }
  ]
 }
