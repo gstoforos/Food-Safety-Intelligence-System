@@ -1,13 +1,13 @@
 {
   "week_end": "2026-12-27",
-  "generated_utc": "2026-12-20T21:03:08+00:00",
-  "row_count": 31,
-  "tier1_count": 2,
+  "generated_utc": "2026-12-21T04:34:29+00:00",
+  "row_count": 33,
+  "tier1_count": 3,
   "outbreak_count": 0,
   "by_reviewer": {
     "gap_finder/za/rules.py": 14,
     "gap_finder/ng/rules.py": 12,
-    "unknown": 4,
+    "unknown": 6,
     "gap_finder/alert_number_year_mismatch": 1
   },
   "rows": [
@@ -55,6 +55,29 @@
       "Week_Added": "2026-12-27",
       "RejectedBy": "unknown",
       "RejectionReason": "Confirmer: row was at pending_gap_v2 (not reviewed by reviewer 2) and Product looks like a headline, not a product name; Date is empty",
+      "Reviewed": "N"
+    },
+    {
+      "Date": "",
+      "Source": "AESAN (ES)",
+      "Company": "",
+      "Brand": "—",
+      "Product": "Further information on the alert concerning Listeria monocytogenes in a meat product from Spain (Ref. ES2025/648)",
+      "Pathogen": "Listeria monocytogenes",
+      "Reason": "Listeria monocytogenes",
+      "Class": "Recall",
+      "Country": "Spain",
+      "Region": "Europe",
+      "Tier": 1,
+      "Outbreak": 0,
+      "URL": "https://www.aesan.gob.es/alertas/2025_55_Amp",
+      "Notes": "REJECTED: URL agent: No specific recall for Listeria monocytogenes in a meat product from Spain found on the official AESAN page. | arrow\\_back Volver atrás # Ampliación de información sobre la alerta por presencia de Listeria monocytogenes en producto cárnico procedente de España (Ref. ES2025/648) Alertas alimentarias de interés para toda la población La Agencia Española de Seguridad Alimentaria y Nutrición (AESAN) amplía la [via Tavily gap-finder, deterministic extract] [date-unknown: claude-check please verify Date] [url-agent 2026-12-20: pending_gap→pending_gap_v1 URL confirmed] [original product: arrow\\_back Volver atrás\n\n# Ampliación de información sobre la alerta por presencia de Listeria monocytogenes en producto cárnico procedente de España (Ref] [morning fix 2026-12-20: Same page debris as the 2026_26 row above, on AESAN's 2025_55_Amp extension notice. Left in Pending for the same reason] [url-guard 2026-12-20: reviewer 1 tried to reject this row as 'could not confirm official recall: Could not find the official regulator URL through search.'; refused — the official URL is on the row. Left in Pending for a later run.] || unknown: Arrived already marked rejected; confirmer did not re-review",
+      "DateAdded": "",
+      "LastUpdated": "",
+      "LastChecked": "",
+      "Week_Added": "2026-12-27",
+      "RejectedBy": "unknown",
+      "RejectionReason": "URL agent: No specific recall for Listeria monocytogenes in a meat product from Spain found on the official AESAN page.",
       "Reviewed": "N"
     },
     {
@@ -124,6 +147,29 @@
       "Week_Added": "2026-12-27",
       "RejectedBy": "unknown",
       "RejectionReason": "Confirmer: row was at pending_gap_v2 (not reviewed by reviewer 2) and Date is empty; Pathogen is empty",
+      "Reviewed": "N"
+    },
+    {
+      "Date": "",
+      "Source": "FDA",
+      "Company": "Organicgirl",
+      "Brand": "—",
+      "Product": "Organicgirl Recalls Limited Quantity 16 Ounce Baby Spring Mix Due Possible Health Risk",
+      "Pathogen": "Listeria monocytogenes",
+      "Reason": "Organicgirl Recalls Limited Quantity 16 Ounce Baby Spring Mix Due Possible Health Risk",
+      "Class": "Recall",
+      "Country": "United States",
+      "Region": "North America",
+      "Tier": 3,
+      "Outbreak": 0,
+      "URL": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/organicgirl-recalls-limited-quantity-16-ounce-baby-spring-mix-due-possible-health-risk",
+      "Notes": "REJECTED: Confirmer: row was at pending_gap_v2 (not reviewed by reviewer 2) and Date is empty | FDA HTML fallback — claude-check needs to enrich Date+Pathogen [url-agent 2026-12-21: pending_enrichment→pending_gap_v2 URL confirmed]",
+      "DateAdded": "",
+      "LastUpdated": "",
+      "LastChecked": "",
+      "Week_Added": "2026-12-27",
+      "RejectedBy": "unknown",
+      "RejectionReason": "Confirmer: row was at pending_gap_v2 (not reviewed by reviewer 2) and Date is empty",
       "Reviewed": "N"
     },
     {
