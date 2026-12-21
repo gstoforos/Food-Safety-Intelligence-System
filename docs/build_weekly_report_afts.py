@@ -319,6 +319,12 @@ except Exception:          # pragma: no cover - builder run outside the package
 # that derives a week's anchor from another date goes through anchor_for().
 ISO_SWITCH = (2026, 36)
 
+# The ONE-OFF 10-day bridge report. The switch from the Friday rule to ISO
+# left rows dated 28-30 Aug 2026 stamped W36 under the old rule, so that one
+# report genuinely covers 28 Aug - 6 Sep. It is the only week whose display
+# period may be wider than its rule window; see _display_window().
+BRIDGE_WEEK_END = date(2026, 9, 6)
+
 
 def anchor_for(d):
     """The anchor date of the ISO week containing `d`: its Friday for weeks
@@ -482,14 +488,36 @@ def _display_window(week_end, filtered_recalls):
         if parsed_dates:
             ds = min(parsed_dates); de = max(parsed_dates)
             if week_end.weekday() == 6:
-                # WIDEN, don't clamp. Under ISO a report may legitimately
-                # hold rows outside its seven-day rule window — the 10-day
-                # bridge is exactly that case — and a header that clamped
-                # to the rule would understate what the reader is looking
-                # at. Clamping was right under the Friday rule, where a row
-                # outside the window meant a stamping fault.
-                display_start = min(rule_start, ds)
-                display_end = max(rule_end, de)
+                # WIDEN ONLY FOR THE BRIDGE (fixed 2026-12-21).
+                #
+                # The widening below was written for the 10-day bridge — the
+                # one week that really does hold rows outside its rule
+                # window, because the Friday-to-ISO switch stamped 28-30 Aug
+                # into W36. It was applied to EVERY ISO week, and under the
+                # sticky report_week stamp that is wrong: the stamp
+                # deliberately attributes a LATE-ARRIVING row to the report
+                # that first published it, however old the row's own Date.
+                # One such row then stretched the header of a seven-day week
+                # to whatever its Date was.
+                #
+                # MEASURED, 2026-12-21: W51 (Mon 14 - Sun 20 Dec) held one
+                # row dated 18 Nov 2026 — a Ruokavirasto notice whose Date
+                # the 2026-12-20 pass had corrected from 18.12 to 18.11,
+                # leaving the W51 stamp it was promoted under. The header of
+                # docs/2026-W51.html, the W51 entry of weekly-index.json and
+                # weekly-summary-latest.json all read "18 Nov - 20 Dec 2026",
+                # span_days 33, bridge_edition true, delta_per_day_pct -77 —
+                # and the 11:00 subscriber email reads that JSON.
+                #
+                # Under ISO the period IS Monday through Sunday. A row
+                # outside it is a late arrival, not a wider report, so the
+                # rule window stands and nothing is derived from the data
+                # span. The bridge keeps the widening it was written for.
+                if week_end == BRIDGE_WEEK_END:
+                    display_start = min(rule_start, ds)
+                    display_end = max(rule_end, de)
+                else:
+                    display_start, display_end = rule_start, rule_end
             else:
                 display_start = max(rule_start, ds)
                 display_end = min(rule_end, de)
@@ -3744,8 +3772,9 @@ def update_dashboard_data(week_end, stats, all_recalls=None):
             # The bridge: rows dated 28-30 Aug 2026 belong to W36, which is
             # anchored on Sun 6 Sep. Make sure that anchor is listed even
             # when no row dated 31 Aug - 6 Sep exists yet.
-            if date(2026, 8, 28) <= rd <= date(2026, 8, 30) and date(2026, 9, 6) <= today:
-                week_ends_seen.add(date(2026, 9, 6))
+            if (date(2026, 8, 28) <= rd <= date(2026, 8, 30)
+                    and BRIDGE_WEEK_END <= today):
+                week_ends_seen.add(BRIDGE_WEEK_END)
 
         for we in sorted(week_ends_seen, reverse=True):
             prev_we = anchor_for(we - timedelta(days=7))
