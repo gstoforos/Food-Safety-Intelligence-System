@@ -3114,6 +3114,57 @@ def promote_approved(
                 "pathogen is empty",
                 "company is empty",
                 "reason is empty",
+                # ── 2026-12-21. THE REST OF THE "<FIELD> IS EMPTY" FAMILY. ─
+                # Seventh instance of the 2026-10-05 Mattilsynet shape, and
+                # the second time this exact lesson has been learned — the
+                # first time it was learned on the OTHER list.
+                #
+                # Publish-gate rule 4 emits its message from ONE f-string,
+                #     for field in ("Company", "Product", "Class", "Date",
+                #                   "Source", "URL"):
+                #         problems.append(f"{field} is empty")  <- ONE f-string
+                # so it writes six verdicts, of which this tuple listed one.
+                #
+                # Keep no line of this comment ending in a closing bracket:
+                # tests/test_a_region_is_a_bucket_not_a_distribution_area
+                # reads this tuple as the source text up to the first ")\n"
+                # and would stop here instead of at the tuple's own close.
+                # promote_gate_passing hit the same wall on 2026-09-30 — an
+                # FSAI Wrights of Marino row archived for "Date is empty"
+                # matched nothing in SUPERSEDE_IF — and fixed it there by
+                # replacing the subset with a regex over the gate's own field
+                # list (_FIELD_EMPTY). That fix never reached this tuple, the
+                # half that decides whether the row comes back AT ALL, so the
+                # two lists have disagreed ever since.
+                #
+                # THE ROW THAT FOUND IT: FDA, organicgirl Baby Spring Mix
+                # 16 oz, potential Listeria monocytogenes, announced and
+                # published 2026-12-19, on the FDA's own per-recall URL —
+                # the only in-scope recall of this sweep's window the
+                # register did not hold. The confirmer archived it as "row
+                # was at pending_gap_v2 (not reviewed by reviewer 2) and Date
+                # is empty"; this morning's pass read the FDA notice and
+                # filled the Date; the row then passed the FULL publish gate
+                # and was refused anyway, with "already in Weekly_Rejected".
+                #
+                # tests/test_every_field_defect_is_repairable.py could not
+                # catch it: it reads the gate's messages as LITERALS off the
+                # source, and these six are an f-string over a loop
+                # variable. test_morning_fix_2026_12_21 pins the family by
+                # building a row that trips each one.
+                #
+                # The field list mirrors promote_gate_passing._FIELD_EMPTY
+                # exactly, so the two lists now move together. Condition 2 —
+                # the full publish gate must pass on the repaired row — is
+                # unchanged, so a row still missing one of these fields stays
+                # refused by the gate itself; a row with no URL can never
+                # pass it at all.
+                "brand is empty",
+                "product is empty",
+                "class is empty",
+                "date is empty",
+                "source is empty",
+                "url is empty",
                 "product is a fragment",
                 "reason is only a reference number",
                 "llm-extraction-failed",

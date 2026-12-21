@@ -603,6 +603,22 @@ HAZARD_CLASS_KEYWORDS = {
         "plomb",
         "dioxin", "pcb", "acrylamide", "perchlorate", "melamine",
         "ethylene oxide", "chlorate",
+        # ── BACKFILL AUDIT 2026-12-21 ─────────────────────────────────────
+        # Three chemical hazards the regulators printed in 2026 and this
+        # class could not see, so the Pending gate refused them as
+        # "pathogen_out_of_scope":
+        #   CFS (HK) 2026-08-29  formaldehyde 12 ppm in rice noodles;
+        #   MAST (IS) / Foedevarestyrelsen (DK)  aluminum released into
+        #     matcha tea from its can / measured too high in the tea;
+        #   MAST (IS)  3-MCPD and glycidyl fatty-acid esters in noodles
+        #     (process contaminants with EU maximum levels).
+        "formaldehyde", "formaldehyd", "formol",
+        "aluminum", "aluminium",
+        "3-mcpd", "mcpd", "glycidyl",
+        #   CAA (JP) 2026: hypochlorite left in bottled water after
+        #     sterilization; Foedevarestyrelsen (DK): anthraquinone residues;
+        #   SZPI (CZ): sodium hydroxide (lye, pH 14) found in a sample.
+        "hypochlorite", "anthraquinone", "sodium hydroxide", "caustic soda",
         # ── INORGANIC BROMINE: BROMIDE AND BROMATE (audit 2026-10-22) ────
         # "chlorate" and "perchlorate" have been here since this class was
         # written; bromide, the third anion of the same kind and capped by

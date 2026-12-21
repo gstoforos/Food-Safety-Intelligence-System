@@ -648,6 +648,13 @@ def product_needs_english(text) -> bool:
             and not (w & _ENGLISH_PRODUCT_WORDS)
             and not (w & _ENGLISH_MARKERS)):
         return True
+    # A dual-language Product that split_bilingual() can still resolve is
+    # not in English yet, whatever the word lists make of either half
+    # (2026-12-21; see the note on the 4+-slash boundary in
+    # split_bilingual). Checked before the word-list rules below, because
+    # those are exactly what missed the four rows that prompted it.
+    if _has_language_divider(text):
+        return True
     if not looks_non_english(text):
         return False
     return not (w & _ENGLISH_PRODUCT_WORDS)
@@ -674,6 +681,22 @@ _TAIL = re.compile(r"(;\s*risk:.*)$", re.IGNORECASE | re.DOTALL)
 # recall_confirm_agent runs englishify_reason() on every Reason it publishes,
 # so this was live. Held by tests/test_a_semicolon_is_not_a_language_border.py.
 _SEPARATORS = ("/////", "////", "///", "//", " / ", "/ ", " /")
+
+
+# A run of four or more slashes with substantial text on both sides: the
+# divider a regulator leaves when it concatenates its national subject with
+# the English one. Used by product_needs_english() so the detector sees the
+# shape split_bilingual() resolves, and by the register test.
+_LANGUAGE_DIVIDER = re.compile(r"/{4,}")
+
+
+def _has_language_divider(text) -> bool:
+    s = str(text or "")
+    m = _LANGUAGE_DIVIDER.search(s)
+    if not m:
+        return False
+    left, right = s[:m.start()].strip(), s[m.end():].strip()
+    return len(left) >= 20 and len(right) >= 20
 
 
 def _english_score(part: str) -> int:
@@ -729,6 +752,32 @@ def split_bilingual(text) -> Optional[str]:
         longest_other = max(others, key=len)
         if len(best) < 20 or len(longest_other) < 20:
             continue
+        # A RUN OF FOUR OR MORE SLASHES IS ITSELF THE BOUNDARY (2026-12-21).
+        #
+        # The language test below asks looks_non_english() to confirm the
+        # discarded half, and detect_language() needs TWO function-word hits
+        # from a fixed per-language list. Polish and Italian subjects clear
+        # that bar only by luck, so the split was refused and the row was
+        # published with BOTH languages in one field:
+        #
+        #   "Obecność bakterii Salmonella z grupy O:8 (C2-C3) w próbkach
+        #    skórek z szyjek drobiowych////Presence of Salmonella bacteria
+        #    from group O:8 (C2-C3) in poultry meat cuts"   (RASFF 2026.11294,
+        #                                                    published 18 Dec)
+        #
+        # Measured on the 2026-12-21 register: 4 published Products carried a
+        # 4+-slash divider, and product_needs_english() flagged none of them,
+        # so neither gate nor detector ever saw the shape.
+        #
+        # The 2026-08-04 audit that added this test was about "; " and a
+        # single "/" — both of which are LIST separators in real product
+        # designations. A run of four or more slashes is not: it appears in
+        # no list in the corpus, only where a regulator concatenated its
+        # national subject with the English one. The length floor above still
+        # applies, so debris cannot split a row.
+        if sep in ("////", "/////"):
+            best = best.strip().strip("/").strip()
+            return (best + tail).strip()
         if not looks_non_english(longest_other):
             continue
         # Strip separator debris left when the regulator omits the space
