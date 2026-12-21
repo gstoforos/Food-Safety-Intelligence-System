@@ -1408,6 +1408,22 @@
   "Notes": "source_id=GN-f172cb1cafbd [via Google News: FDA US food recall botulism] [news_src=https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbEpJWlRZdERsMzNDd1Npc1lZRkREMDNKTjF4emRHZlMwbzJjTnA1eE1HMk9ycWZPck9JbE5RbUZHV2pWQnVqNU1uYUV0ek9IU0E5VlR2WjExQlJVNFNfdWJOOG4zT01VdkV3aE9sUklHeDFzaWNFcUtoQzZrOGdPTWswdnZXN2pBaDln?oc=5] [url-agent 2026-12-20: pending_gap→pending_gap_v1 URL confirmed] [url-guard 2026-12-20: reviewer 1 tried to reject this row as 'could not confirm official recall: Unable to find the official regulator URL through the search query.'; refused — the official URL is on the row. Left in Pending for a later run.] [url-agent 2026-12-20: pending_gap_v1→pending_gap_v2 URL confirmed] [original source: FDA (via Google News)] [original company: ] [original brand: ] [original product: Bakreu dried fish recalled nationwide over botulism risk after state inspectors’ tests - AOL.co.uk] [original reason: Bakreu dried fish recalled nationwide over botulism risk after state inspectors’ tests - AOL.co.uk] [morning fix 2026-12-21: Company was empty and Product and Reason both held the news headline the row was discovered through. Company, brand, pack size, production date and the reason read off the FDA notice 2026-12-21. Date is the FDA publish date (company announcement 2026-12-09), the convention every other uneviscerated-fish row in this register follows. Source said 'FDA (via Google News)' — a DISCOVERY CHANNEL, which the publish gate refuses and rightly: the notice on the row's own URL is the FDA's own, so the regulator is FDA and the channel stays in Notes, where the gap finder already recorded it. Distribution: nationwide, retail] [promote 2026-12-21: status 'pending_gap_v2'->'pending' — passes every publish-gate rule]"
  },
  {
+  "Date": "2026-12-11",
+  "Source": "ANVISA (BR)",
+  "Company": "Tomix Suplementos Ltda.",
+  "Brand": "Tomix",
+  "Product": "All supplements",
+  "Pathogen": "Salmonella sp. and Escherichia coli exceeding limit",
+  "Reason": "Presence of bacteria Salmonella sp. and Escherichia coli above the limits set by Law 9.782 and Resolution of the College Board 655/2022 (Recall ID ANVISA-2026-12-11)",
+  "Class": "Recall",
+  "Country": "Brazil",
+  "Region": "Latin America",
+  "Tier": 1,
+  "Outbreak": 0,
+  "URL": "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-determina-recolhimento-de-todos-os-suplementos-da-marca-tomix?utm_source=chatgpt.com",
+  "Notes": "Discovered via news: estadao.com.br [confirm-agent 2026-12-21: pending → pending; deterministic checks passed; reviewer 2 did NOT review this row]"
+ },
+ {
   "Date": "2026-12-10",
   "Source": "CAA (JP)",
   "Company": "Lopia (Goshogawara store)",
@@ -1742,6 +1758,22 @@
   "Outbreak": 0,
   "URL": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/12_Dezember/261209_04_BY_Lebkuchen/261209_04_BY_Lebkuchen.html",
   "Notes": "Discovered via news: produktwarnung.eu [reason-cleanup: the extractor's own empty-identifier template text was stripped from Reason — it names no identifier and would have been published verbatim. Same class of defect as the 'Recall ID 842632' prompt example named in publish-gate rule 2] [re-promotion allowed 2026-09-27: was archived as 'gap_finder/de/rules.py: llm-extraction-failed: Llama timeout or circuit-open; title-only fallback could not produce clean fields. Not a content verdict — re-ext'; that defect is repaired and the row now passes every publish-gate rule] [reviewer-1 holds: verify-and-tag-only; reviewer 3 publishes] [re-promotion allowed 2026-09-27: was archived as 'gap_finder/de/rules.py: llm-extraction-failed: Llama timeout or circuit-open; title-only fallback could not produce clean fields. Not a content verdict — re-ext'; that defect is repaired and the row now passes every publish-gate rule]"
+ },
+ {
+  "Date": "2026-12-09",
+  "Source": "Ministero della Salute (IT)",
+  "Company": "Biomed S.r.l.",
+  "Brand": "SERENITY+ ENERGIA POSITIVA",
+  "Product": "Lithium spray",
+  "Pathogen": "Lithium exceeding limit",
+  "Reason": "Ritiro dal mercato del prodotto per presenza di una sostanza non autorizzata (litio) in integratori alimentari.",
+  "Class": "Recall",
+  "Country": "Italy",
+  "Region": "Europe",
+  "Tier": 3,
+  "Outbreak": 0,
+  "URL": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/Cartello%20di%20richiamo_Gocce%20di%20Litio%20spray_1796640015.pdf",
+  "Notes": "Discovered via news: ilfattoalimentare.it [locality: Austria] [needs cleanup: Reason not in English] [confirm-agent 2026-12-21: pending → pending; deterministic checks passed; reviewer 2 did NOT review this row] [needs cleanup: Reason not in English and no verified translation on file] [re-promotion allowed 2026-09-27: was archived as 'confirm-agent:  | Discovered via news: ilfattoalimentare.it [locality: Austria] [confirm-agent 2026-12-10: pending → pending; deterministic checks passed; revie'; that defect is repaired and the row now passes every publish-gate rule]"
  },
  {
   "Date": "2026-12-08",
