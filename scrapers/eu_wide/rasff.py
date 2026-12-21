@@ -266,7 +266,13 @@ class RASFFScraper(BaseScraper):
         n_drop_pathogen = n_drop_dup = 0
         seen_refs = set()
 
-        for page in range(1, MAX_PAGES + 1):
+        # Backfill 2026-12-21: RASFF Window publishes roughly 10-15
+        # notifications a day across every type and class, all of which
+        # page through here before the filters. MAX_PAGES (10 x 50) covers
+        # about a month; a long window gets enough pages to reach its
+        # cutoff, where the descending dates stop the loop anyway.
+        max_pages = max(MAX_PAGES, since_days // 3 + 10)
+        for page in range(1, max_pages + 1):
             payload = {"parameters": {"pageNumber": page,
                                       "itemsPerPage": PAGE_SIZE}}
             resp = fetch(
