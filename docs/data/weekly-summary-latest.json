@@ -10,21 +10,21 @@
   "week_end_display": "20 Dec 2026",
   "span_days": 33,
   "bridge_edition": true,
-  "generated_utc": "2026-12-20T16:04:58.211486+00:00",
+  "generated_utc": "2026-12-21T02:12:20.099430+00:00",
   "prev_total": 62,
   "prev_span_days": 7,
-  "delta_per_day_pct": -79,
+  "delta_per_day_pct": -77,
   "stats": {
-    "total": 62,
-    "tier1": 25,
+    "total": 66,
+    "tier1": 29,
     "outbreaks": 0,
-    "delta": 0,
-    "delta_pct": 0
+    "delta": 4,
+    "delta_pct": 6
   },
   "leading_pathogen": {
     "name": "Salmonella spp.",
-    "cases": 16,
-    "pct": 26
+    "cases": 20,
+    "pct": 30
   },
   "ai_lead_paragraph": "",
   "top_threats": [
