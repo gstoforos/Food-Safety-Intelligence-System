@@ -8,16 +8,16 @@
   "window_end": "2026-05-31",
   "month_end": "2026-05-31",
   "stats": {
-    "total": 258,
-    "tier1": 219,
+    "total": 296,
+    "tier1": 225,
     "outbreaks": 6,
-    "delta": -106,
-    "delta_pct": -29
+    "delta": -107,
+    "delta_pct": -27
   },
   "leading_pathogen": {
     "name": "Salmonella spp.",
-    "cases": 104,
-    "pct": 40
+    "cases": 107,
+    "pct": 36
   },
   "top_threats": [
     {
@@ -73,22 +73,22 @@
       "date": "2026-05-27",
       "country": "United States",
       "pathogen": "Salmonella spp.",
-      "company": "Total Nutrition, Inc.",
-      "brand": "TNVitamins, Doctor's Pride",
+      "company": "Total Nutrition Inc.",
+      "brand": "TNVitamins / Doctor's Pride",
       "product": "Moringa capsules (TNVitamins Ultra Potent Complete Green Superfood Moringa, Doctor's Pride Complete Green Superfood Ultra Potent Moringa)",
       "url": "https://www.cdc.gov/salmonella/outbreaks/supergreenssupplementpowders-1-26/index.html",
       "tier": 1,
       "outbreak": 1
     }
   ],
-  "total": 258,
-  "tier1": 219,
+  "total": 296,
+  "tier1": 225,
   "outbreaks": 6,
-  "delta": -106,
-  "delta_pct": -29,
+  "delta": -107,
+  "delta_pct": -27,
   "top_pathogen": [
     "Salmonella spp.",
-    104
+    107
   ],
   "top_countries": [
     [
@@ -100,16 +100,16 @@
       30
     ],
     [
+      "Netherlands",
+      13
+    ],
+    [
       "Ireland",
       13
     ],
     [
-      "Canada",
-      11
-    ],
-    [
-      "Spain",
-      10
+      "Poland",
+      12
     ]
   ],
   "top_sources": [
@@ -119,18 +119,18 @@
     ],
     [
       "RASFF (EU)",
-      93
+      92
     ],
     [
       "FDA",
       20
     ],
     [
-      "CFIA",
-      11
+      "FSAI (IE)",
+      10
     ],
     [
-      "FSAI (IE)",
+      "CFIA",
       10
     ]
   ],
@@ -138,133 +138,116 @@
     "values": [
       [
         "2026-01",
-        36
+        110
       ],
       [
         "2026-02",
-        32
+        107
       ],
       [
         "2026-03",
-        69
+        126
       ],
       [
         "2026-04",
-        364
+        403
       ],
       [
         "2026-05",
-        258
+        296
       ]
     ],
-    "delta_pct": -29,
+    "delta_pct": -27,
     "direction": "down",
     "z_score": null,
     "z_score_raw": 0.8,
     "anomaly_flag": false,
-    "baseline_n": 5,
+    "baseline_n": 4,
     "baseline_too_narrow": true,
-    "rolling_mean": 125.0,
-    "rolling_std": 160.0
+    "rolling_mean": 186.0,
+    "rolling_std": 144.6
   },
   "hotspots": [
-    {
-      "country": "Canada",
-      "pathogen": "E. coli",
-      "observed": 5,
-      "expected": 0.46,
-      "stdres": 6.73,
-      "ratio": 10.97
-    },
     {
       "country": "United States",
       "pathogen": "Salmonella spp.",
       "observed": 19,
-      "expected": 10.91,
-      "stdres": 2.45,
-      "ratio": 1.74
+      "expected": 11.4,
+      "stdres": 2.25,
+      "ratio": 1.67
     },
     {
       "country": "France",
       "pathogen": "Listeria monocytogenes",
       "observed": 51,
-      "expected": 37.49,
-      "stdres": 2.21,
-      "ratio": 1.36
+      "expected": 38.18,
+      "stdres": 2.07,
+      "ratio": 1.34
     }
   ],
-  "clusters": [
-    {
-      "pathogen": "Salmonella spp.",
-      "size": 7,
-      "span_days": 14,
-      "start": "2026-05-04",
-      "end": "2026-05-18",
-      "countries": [
-        "Austria",
-        "Canada",
-        "United States"
-      ]
-    },
-    {
-      "pathogen": "Salmonella spp.",
-      "size": 4,
-      "span_days": 7,
-      "start": "2026-05-20",
-      "end": "2026-05-27",
-      "countries": [
-        "United States"
-      ]
-    }
-  ],
+  "clusters": [],
   "concentration": {
-    "hhi_source": 2996.0,
-    "hhi_bucket": "highly concentrated",
-    "gini_country": 0.713,
+    "hhi_source": 2277.0,
+    "hhi_bucket": "moderately concentrated",
+    "gini_country": 0.68,
     "gini_bucket": "highly concentrated",
-    "tier1_share": 0.849,
-    "baseline_tier1_share": 0.88,
-    "tier1_intensity_ratio": 0.97,
-    "n_countries": 40,
-    "n_sources": 15,
-    "top_country_share": 0.422
+    "tier1_share": 0.76,
+    "baseline_tier1_share": 0.633,
+    "tier1_intensity_ratio": 1.2,
+    "n_countries": 46,
+    "n_sources": 23,
+    "top_country_share": 0.368
   },
   "severity": {
-    "score": 51.9,
+    "score": 46.4,
     "bucket": "elevated",
-    "tier1_count": 219,
+    "tier1_count": 225,
     "outbreak_count": 6,
-    "tier1_share": 0.849,
-    "outbreak_share": 0.023
+    "tier1_share": 0.76,
+    "outbreak_share": 0.02
   },
   "emerging": [
     {
       "pathogen": "STEC / Shiga-toxin E. coli",
       "count": 26,
-      "share_current": 0.101,
-      "share_hist_mean": 0.042,
-      "z_score": 4.3,
-      "growth_pct": 394
+      "share_current": 0.088,
+      "share_hist_mean": 0.025,
+      "z_score": 3.6,
+      "growth_pct": 452
+    },
+    {
+      "pathogen": "E. coli",
+      "count": 7,
+      "share_current": 0.024,
+      "share_hist_mean": 0.007,
+      "z_score": 2.0,
+      "growth_pct": 418
     }
   ],
   "linear_trend": {
     "status": "active",
     "n": 5,
     "n_dof": 3,
-    "slope_per_month": 77.6,
-    "intercept": -3.4,
-    "r_squared": 0.662,
-    "slope_se": 31.993,
-    "t_stat": 2.43,
+    "slope_per_month": 66.8,
+    "intercept": 74.8,
+    "r_squared": 0.617,
+    "slope_se": 30.373,
+    "t_stat": 2.2,
     "slope_significant": false,
-    "next_month_point": 385,
+    "report_significance": false,
+    "t_critical_05": 3.182,
+    "next_month_point": 409,
     "next_month_ci95": [
-      97,
-      672
+      0,
+      852
     ],
-    "note": "Direction: rising (slope +77.6/month, r²=0.66). Estimate is exploratory — only 5 monthly observations available; a formal significance test requires n ≥ 12 (critical t at α=0.05 is approximately 3.18 with the current n−2 = 3 degrees of freedom)."
+    "next_month_pi95": [
+      0,
+      852
+    ],
+    "note": "Direction: rising (slope +66.8/month, r²=0.62, t=2.20, df=3). The estimated slope is not significant at the 5% level (two-sided critical t at α=0.05 is approximately 3.182 for df=3), but the result remains highly uncertain and should be treated as exploratory: it rests on only 5 monthly observations and may be sensitive to individual months. AFTS does not lean on a trend claim below n ≥ 12 monthly observations — a house reporting rule, not a property of the test."
   },
-  "narrative": "May 2026 produced 258 food-safety hazard recall incidents across the AFTS monitoring network, a -29% move below the prior month — the rolling baseline is too narrow for a Z estimate this early in the series. Salmonella spp. dominated with 104 of 258 incidents (40%). The composite severity index closed at 51.9/100 (elevated), with 219 Tier-1 critical events and 6 outbreak-associated events, forming 2 same-pathogen temporal clusters on record. The standout hotspot was Canada × E. coli, with 5 recalls against an independence-baseline expectation of 0.46 (stdres +6.73).\n\nStructurally, the month reads as strongly concentrated in a few jurisdictions with mixed signal concentration (Source HHI 2996.0, Geographic Gini 0.713). For a Salmonella spp.-dominated month, the relevant failure modes are Listeria persistence on food-contact surfaces and in associated equipment niches, followed by post-process contamination of RTE foods, together with sanitation SOP drift and cold-chain lapses. These are the leading hypotheses for a Salmonella spp.-dominated month; inadequate process delivery or other control failures cannot be excluded without event-specific evidence. The Tier-1 intensity ratio of 0.97× vs the rolling baseline indicates severity is in line.\n\nLooking forward, operators in Salmonella spp.-relevant commodity categories should re-verify the single highest-leverage control this month: environmental monitoring swab frequency on RTE deli and dairy lines, or product-specific thermal lethality validation for low-moisture commodities — measured under the actual water activity, formulation and process conditions rather than a generic D-value — whichever matches their product mix. The linear-trend projection for next month stands at 385 recalls (95% CI [97, 672]), with r²=0.662, slope 77.6/month and t=2.43 on 3 degrees of freedom. The estimate is exploratory because the series is short — only 5 monthly observation(s) — and the slope is not statistically significant at α=0.05. Documentation packages should be ready for rapid regulatory response given continued inspection intensity.\n\nProcess Authority Note: This window includes Clostridium botulinum or botulism-relevant recalls. The control review for such events is product-specific. For shelf-stable low-acid, acidified, aseptic, or commercially sterile products, scheduled-process adequacy under a qualified process authority is the central control. For refrigerated anaerobic products — peeled garlic, sous-vide, vacuum or modified-atmosphere packs, smoked or fermented fish — the operative controls are validated refrigeration discipline, water-activity, pH, salt content, oxygen barrier integrity, and shelf-life qualification, with or without a thermal step. Across global jurisdictions the regulatory architecture differs but the engineering principle converges. In the United States, FDA 21 CFR 113 (thermally processed low-acid canned foods) and 21 CFR 114 (acidified foods) require a scheduled process established by a qualified process authority. In the European Union, Regulation 852/2004 imposes general hygiene and HACCP obligations on food-business operators, and Regulation 2073/2005 fixes microbiological criteria — neither is a direct equivalent of US LACF/acidified-food filing, but both presuppose process control validated against a documented hazard analysis, with national LACF/acidified-food rules layered on top in some Member States. Canada's Safe Food for Canadians Regulations, FSA / FSS in the UK, FSANZ in Australia and New Zealand, and Japan's MHLW each impose comparable preventive-control obligations. The common engineering principle: low-acid, aseptic, and commercially sterile products require a scheduled process established by a qualified process authority and executed under documented GMP oversight. Recall events in this category most commonly trace to one of: an unfiled or outdated scheduled process; a deviation resolved without qualified review; a formulation or packaging change introduced without process re-evaluation; a temperature-abuse event in the cold chain; or seal-integrity loss in anaerobic packaging. Manufacturers producing low-acid canned, acidified, fermented, or anaerobically packaged products — including refrigerated anaerobic products — should confirm with a qualified process authority that filings, multi-hurdle controls, GMP programmes, and deviation handling remain current before any production change.",
+  "narrative": "May 2026 produced 296 food-safety hazard recall incidents across the AFTS monitoring network, a -27% move below the prior month — the rolling baseline is too narrow for a Z estimate this early in the series. Salmonella spp. dominated with 107 of 296 incidents (36%). The composite severity index closed at 46.4/100 (elevated), with 225 Tier-1 critical events and 6 outbreak-associated incidents (no temporal clustering) on record. The standout hotspot was United States × Salmonella spp., with 19 recalls against an independence-baseline expectation of 11.4 (stdres +2.25).\n\nStructurally, the month is strongly concentrated across a limited number of reported countries or origins with moderate source concentration (Source HHI 2277.0, Geographic Gini 0.68). For a Salmonella spp.-dominated month, the relevant failure modes are contaminated raw materials — poultry, eggs and low-moisture ingredients such as seeds, nuts, spices and powders — carried through processes whose kill step is absent or not validated for the matrix, together with raw-to-RTE cross-contamination and post-process contamination of low-moisture foods, where the organism survives for months. These are the leading hypotheses for a Salmonella spp.-dominated month; inadequate process delivery or other control failures cannot be excluded without event-specific evidence. The Tier-1 intensity ratio of 1.20× vs the rolling baseline indicates severity is elevated.\n\nLooking forward, operators in Salmonella spp.-relevant commodity categories should re-verify the single highest-leverage control this month: environmental monitoring swab frequency on RTE deli and dairy lines, or product-specific thermal lethality validation for low-moisture commodities — measured under the actual water activity, formulation and process conditions rather than a generic D-value — whichever matches their product mix. The linear-trend projection for next month stands at 409 recalls (95% prediction interval [0, 852]), with r²=0.617, slope 66.8/month and t=2.2 on 3 degrees of freedom. The estimated slope is not significant at the 5% level (two-sided critical t at α=0.05 is approximately 3.182 for df=3), but the result remains highly uncertain and should be treated as exploratory: it rests on only 5 monthly observations and may be sensitive to individual months. AFTS withholds trend claims below twelve monthly observations as a model-maturity reporting rule, which is a house convention rather than a statistical definition of significance. Documentation packages should be ready for rapid regulatory response given continued inspection intensity.\n\nProcess Authority Note: This window includes Clostridium botulinum or botulism-relevant recalls. The control review for such events is product-specific. For shelf-stable low-acid, acidified, aseptic, or commercially sterile products, scheduled-process adequacy under a qualified process authority is the central control. For refrigerated anaerobic products — peeled garlic, sous-vide, vacuum or modified-atmosphere packs, smoked or fermented fish — the operative controls are validated refrigeration discipline, water-activity, pH, salt content, oxygen barrier integrity, and shelf-life qualification, with or without a thermal step. Across global jurisdictions the regulatory architecture differs but the engineering principle converges. In the United States, FDA 21 CFR 113 (thermally processed low-acid canned foods) and 21 CFR 114 (acidified foods) require a scheduled process established by a qualified process authority. In the European Union, Regulation 852/2004 imposes general hygiene and HACCP obligations on food-business operators, and Regulation 2073/2005 fixes microbiological criteria — neither is a direct equivalent of US LACF/acidified-food filing, but both presuppose process control validated against a documented hazard analysis, with national LACF/acidified-food rules layered on top in some Member States. Canada's Safe Food for Canadians Regulations, FSA / FSS in the UK, FSANZ in Australia and New Zealand, and Japan's MHLW each impose comparable preventive-control obligations. The common engineering principle: shelf-stable low-acid, aseptic and commercially sterile products require a scientifically established and validated process, executed under documented GMP oversight. In the United States that process must be established by a qualified process authority under the LACF and acidified-food rules; other jurisdictions apply their own validation, HACCP and preventive-control requirements to the same end. Recall events in this category most commonly trace to one of: an unfiled or outdated scheduled process; a deviation resolved without qualified review; a formulation or packaging change introduced without process re-evaluation; a temperature-abuse event in the cold chain; or seal-integrity loss in anaerobic packaging. Manufacturers producing low-acid canned, acidified, fermented, or anaerobically packaged products — including refrigerated anaerobic products — should confirm with a qualified process authority that filings, multi-hurdle controls, GMP programmes, and deviation handling remain current before any production change.",
   "report_url": "https://fsis.advfood.tech/2026-M05.html",
   "all_month_url": "https://fsis.advfood.tech/2026-M05-all.html",
   "dashboard_url": "https://www.advfood.tech/fsis-recalls",
@@ -334,8 +317,8 @@
       "date": "2026-05-27",
       "pathogen": "Salmonella spp.",
       "pathogen_raw": "Salmonella",
-      "company": "Total Nutrition, Inc.",
-      "brand": "TNVitamins, Doctor's Pride",
+      "company": "Total Nutrition Inc.",
+      "brand": "TNVitamins / Doctor's Pride",
       "product": "Moringa capsules (TNVitamins Ultra Potent Complete Green Superfood Moringa, Doctor's Pride Complete Green Superfood Ultra Potent Moringa)",
       "country": "United States",
       "source": "CDC",
@@ -396,7 +379,7 @@
       "pathogen_raw": "Listeria monocytogenes",
       "company": "SILVE INTERMARCHE",
       "brand": "Monique Ranou",
-      "product": "lardons fumes 2x200g",
+      "product": "Smoked lardons 2x200g",
       "country": "France",
       "source": "RappelConso (FR)",
       "tier": 1,
@@ -411,7 +394,7 @@
       "pathogen_raw": "Listeria monocytogenes",
       "company": "BPC KAMBIO",
       "brand": "Jom Bao",
-      "product": "accras de légumes à la thaï jom bao 220g (RappelConso fiche 22413)",
+      "product": "Thai-style vegetable accras (fritters) Jom Bao 220g (RappelConso fiche 22413)",
       "country": "France",
       "source": "RappelConso (FR)",
       "tier": 1,
@@ -420,7 +403,7 @@
       "url_ok": true
     }
   ],
-  "email_html": "<!DOCTYPE html><html><body style=\"margin:0;padding:0;background:#f5f5f7;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;color:#1f2937\">\n<div style=\"max-width:600px;margin:20px auto;background:#fff;border:1px solid #e5e7eb\">\n\n<div style=\"background:#0a0e1a;color:#fff;padding:20px 24px\">\n<div style=\"font-family:Georgia,serif;font-weight:800;font-size:16px;text-transform:uppercase;letter-spacing:-0.01em\">\nAdvanced Food-Tech Solutions <span style=\"color:#E8601A\">·</span> AFTS</div>\n<div style=\"font-family:monospace;font-size:9px;color:#94a3b8;text-transform:uppercase;letter-spacing:0.14em;margin-top:3px\">\nMonthly Briefing · May 2026</div>\n</div>\n\n<div style=\"padding:28px 24px 16px\">\n<h1 style=\"font-family:Georgia,serif;font-weight:800;font-size:24px;margin:0 0 8px;color:#0a0e1a\">Hazard &amp; Pathogen Surveillance · May 2026</h1>\n<div style=\"font-family:monospace;font-size:10px;color:#6b7280;letter-spacing:0.1em;text-transform:uppercase;margin-bottom:18px\">\n01 May – 31 May 2026 · 258 recalls · 219 Tier-1 · 6 outbreaks\n</div>\n\n<table cellpadding=\"0\" cellspacing=\"0\" style=\"width:100%;border-collapse:collapse;margin-bottom:20px\">\n<tr>\n<td style=\"width:25%;padding:14px 12px;background:#f9fafb;border:1px solid #e5e7eb;text-align:center\">\n<div style=\"font-family:Georgia,serif;font-weight:800;font-size:26px;color:#0a0e1a\">258</div>\n<div style=\"font-family:monospace;font-size:9px;color:#6b7280;letter-spacing:0.08em;text-transform:uppercase;margin-top:4px\">Total</div>\n</td>\n<td style=\"width:25%;padding:14px 12px;background:#f9fafb;border:1px solid #e5e7eb;text-align:center\">\n<div style=\"font-family:Georgia,serif;font-weight:800;font-size:26px;color:#dc2626\">219</div>\n<div style=\"font-family:monospace;font-size:9px;color:#6b7280;letter-spacing:0.08em;text-transform:uppercase;margin-top:4px\">Tier-1</div>\n</td>\n<td style=\"width:25%;padding:14px 12px;background:#f9fafb;border:1px solid #e5e7eb;text-align:center\">\n<div style=\"font-family:Georgia,serif;font-weight:800;font-size:26px;color:#7c3aed\">6</div>\n<div style=\"font-family:monospace;font-size:9px;color:#6b7280;letter-spacing:0.08em;text-transform:uppercase;margin-top:4px\">Outbreaks</div>\n</td>\n<td style=\"width:25%;padding:14px 12px;background:#f9fafb;border:1px solid #e5e7eb;text-align:center\">\n<div style=\"font-family:Georgia,serif;font-weight:800;font-size:18px;color:#E8601A;font-style:italic\">Salmonella spp.</div>\n<div style=\"font-family:monospace;font-size:9px;color:#6b7280;letter-spacing:0.08em;text-transform:uppercase;margin-top:4px\">Leading</div>\n</td>\n</tr>\n</table>\n\n<div style=\"background:#f9fafb;border-left:3px solid #E8601A;padding:14px 18px;margin-bottom:20px\">\n<div style=\"font-family:monospace;font-size:10px;color:#6b7280;letter-spacing:0.1em;text-transform:uppercase;font-weight:700;margin-bottom:6px\">Month signal</div>\n<div style=\"font-size:14px;line-height:1.55\"><strong>-29%</strong> vs prior month\n\n· severity index <strong>51.9/100</strong> (elevated).</div>\n<div style=\"font-size:13px;margin-top:8px\"><strong>Top hotspot:</strong> Canada × <em>E. coli</em> (5 recalls, 10.97× expected).</div><div style=\"font-size:13px;margin-top:8px\"><strong>Next-month forecast:</strong> 385 recalls (95% CI [97, 672]).</div>\n</div>\n\n<div style=\"text-align:center;margin:28px 0 12px\">\n<a href=\"https://fsis.advfood.tech/2026-M05.html\" target=\"_blank\" style=\"display:inline-block;background:#0a0e1a;color:#fff;padding:14px 28px;text-decoration:none;font-family:monospace;font-size:12px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;border-radius:3px\">View Full Monthly Report →</a>\n</div>\n\n<div style=\"font-size:11px;color:#94a3b8;text-align:center;margin-top:20px\">\nAdvanced Food-Tech Solutions · advfood.tech · info@advfood.tech\n</div>\n</div>\n</div>\n</body></html>",
-  "generated_utc": "2026-08-30T21:17:00.377129+00:00",
-  "generated_at": "2026-08-30T21:17:00.377144+00:00"
+  "email_html": "<!DOCTYPE html><html><body style=\"margin:0;padding:0;background:#f5f5f7;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;color:#1f2937\">\n<div style=\"max-width:600px;margin:20px auto;background:#fff;border:1px solid #e5e7eb\">\n\n<div style=\"background:#0a0e1a;color:#fff;padding:20px 24px\">\n<div style=\"font-family:Georgia,serif;font-weight:800;font-size:16px;text-transform:uppercase;letter-spacing:-0.01em\">\nAdvanced Food-Tech Solutions <span style=\"color:#E8601A\">·</span> AFTS</div>\n<div style=\"font-family:monospace;font-size:9px;color:#94a3b8;text-transform:uppercase;letter-spacing:0.14em;margin-top:3px\">\nMonthly Briefing · May 2026</div>\n</div>\n\n<div style=\"padding:28px 24px 16px\">\n<h1 style=\"font-family:Georgia,serif;font-weight:800;font-size:24px;margin:0 0 8px;color:#0a0e1a\">Hazard &amp; Pathogen Surveillance · May 2026</h1>\n<div style=\"font-family:monospace;font-size:10px;color:#6b7280;letter-spacing:0.1em;text-transform:uppercase;margin-bottom:18px\">\n01 May – 31 May 2026 · 296 recalls · 225 Tier-1 · 6 outbreaks\n</div>\n\n<table cellpadding=\"0\" cellspacing=\"0\" style=\"width:100%;border-collapse:collapse;margin-bottom:20px\">\n<tr>\n<td style=\"width:25%;padding:14px 12px;background:#f9fafb;border:1px solid #e5e7eb;text-align:center\">\n<div style=\"font-family:Georgia,serif;font-weight:800;font-size:26px;color:#0a0e1a\">296</div>\n<div style=\"font-family:monospace;font-size:9px;color:#6b7280;letter-spacing:0.08em;text-transform:uppercase;margin-top:4px\">Total</div>\n</td>\n<td style=\"width:25%;padding:14px 12px;background:#f9fafb;border:1px solid #e5e7eb;text-align:center\">\n<div style=\"font-family:Georgia,serif;font-weight:800;font-size:26px;color:#dc2626\">225</div>\n<div style=\"font-family:monospace;font-size:9px;color:#6b7280;letter-spacing:0.08em;text-transform:uppercase;margin-top:4px\">Tier-1</div>\n</td>\n<td style=\"width:25%;padding:14px 12px;background:#f9fafb;border:1px solid #e5e7eb;text-align:center\">\n<div style=\"font-family:Georgia,serif;font-weight:800;font-size:26px;color:#7c3aed\">6</div>\n<div style=\"font-family:monospace;font-size:9px;color:#6b7280;letter-spacing:0.08em;text-transform:uppercase;margin-top:4px\">Outbreak-assoc. records</div>\n</td>\n<td style=\"width:25%;padding:14px 12px;background:#f9fafb;border:1px solid #e5e7eb;text-align:center\">\n<div style=\"font-family:Georgia,serif;font-weight:800;font-size:18px;color:#E8601A;font-style:italic\">Salmonella spp.</div>\n<div style=\"font-family:monospace;font-size:9px;color:#6b7280;letter-spacing:0.08em;text-transform:uppercase;margin-top:4px\">Leading</div>\n</td>\n</tr>\n</table>\n\n<div style=\"background:#f9fafb;border-left:3px solid #E8601A;padding:14px 18px;margin-bottom:20px\">\n<div style=\"font-family:monospace;font-size:10px;color:#6b7280;letter-spacing:0.1em;text-transform:uppercase;font-weight:700;margin-bottom:6px\">Month signal</div>\n<div style=\"font-size:14px;line-height:1.55\"><strong>-27%</strong> vs prior month\n\n· severity index <strong>46.4/100</strong> (elevated).</div>\n<div style=\"font-size:13px;margin-top:8px\"><strong>Top hotspot:</strong> United States × <em>Salmonella spp.</em> (19 recalls, 1.67× expected).</div><div style=\"font-size:13px;margin-top:8px\"><strong>Next-month forecast:</strong> 409 recalls (95% prediction interval [0, 852]).</div>\n</div>\n\n<div style=\"text-align:center;margin:28px 0 12px\">\n<a href=\"https://fsis.advfood.tech/2026-M05.html\" target=\"_blank\" style=\"display:inline-block;background:#0a0e1a;color:#fff;padding:14px 28px;text-decoration:none;font-family:monospace;font-size:12px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;border-radius:3px\">View Full Monthly Report →</a>\n</div>\n\n<div style=\"font-size:11px;color:#94a3b8;text-align:center;margin-top:20px\">\nAdvanced Food-Tech Solutions · advfood.tech · info@advfood.tech\n</div>\n</div>\n</div>\n</body></html>",
+  "generated_utc": "2026-12-21T09:29:30.741566+00:00",
+  "generated_at": "2026-12-21T09:29:30.741578+00:00"
 }
