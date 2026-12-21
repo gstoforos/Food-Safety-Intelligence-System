@@ -1,0 +1,169 @@
+{
+  "schema": 1,
+  "agent": "outbreak-intel",
+  "generated_utc": "20261221T075510Z",
+  "proposals": [
+    {
+      "action": "link_event",
+      "target": {
+        "url": "https://recalls-rappels.canada.ca/en/alert-recall/alasko-brand-frozen-whole-raspberries-recalled-due-norovirus"
+      },
+      "changes": {
+        "candidate_event": "https://www.foodsafetynews.com/2026/12/imported-berries-sicken-hundreds-in-norway"
+      },
+      "reason": "Candidate relation to the reported outbreak, on retrieval only: pathogen genus norovirus; food terms frozen. NOT an assertion that this row belongs to that outbreak — the curator requires regulator evidence before any link is written.",
+      "evidence": [
+        {
+          "kind": "news_article",
+          "url": "https://www.foodsafetynews.com/2026/12/imported-berries-sicken-hundreds-in-norway",
+          "quote": "Berries from Poland have been linked to 200 cases of norovirus in Norway.",
+          "retrieved_utc": "2026-12-21T07:44:00+00:00"
+        },
+        {
+          "kind": "corpus_row",
+          "url": "https://recalls-rappels.canada.ca/en/alert-recall/alasko-brand-frozen-whole-raspberries-recalled-due-norovirus",
+          "quote": "2026-09-15 CFIA Whole Raspberries (frozen) 1 kg, UPC 6 95058 00205 4; IQF Whole Raspberries 5 kg (5 x 1 kg",
+          "retrieved_utc": "2026-12-21T07:44:00+00:00"
+        }
+      ],
+      "confidence": 0.7,
+      "agent": "outbreak-intel",
+      "proposal_id": "6199bc958bf05ecf"
+    },
+    {
+      "action": "link_event",
+      "target": {
+        "url": "https://recalls-rappels.canada.ca/en/alert-recall/certain-summerhill-market-brand-raspberries-and-raspberry-containing-products-recalled"
+      },
+      "changes": {
+        "candidate_event": "https://www.foodsafetynews.com/2026/12/imported-berries-sicken-hundreds-in-norway"
+      },
+      "reason": "Candidate relation to the reported outbreak, on retrieval only: pathogen genus norovirus; food terms frozen. NOT an assertion that this row belongs to that outbreak — the curator requires regulator evidence before any link is written.",
+      "evidence": [
+        {
+          "kind": "news_article",
+          "url": "https://www.foodsafetynews.com/2026/12/imported-berries-sicken-hundreds-in-norway",
+          "quote": "Berries from Poland have been linked to 200 cases of norovirus in Norway.",
+          "retrieved_utc": "2026-12-21T07:44:00+00:00"
+        },
+        {
+          "kind": "corpus_row",
+          "url": "https://recalls-rappels.canada.ca/en/alert-recall/certain-summerhill-market-brand-raspberries-and-raspberry-containing-products-recalled",
+          "quote": "2026-09-29 CFIA Frozen Raspberries 800 g; Frozen Berry Mix 900 g; Frozen Smoothie Mix 900 g; Protein Power",
+          "retrieved_utc": "2026-12-21T07:44:00+00:00"
+        }
+      ],
+      "confidence": 0.7,
+      "agent": "outbreak-intel",
+      "proposal_id": "a4946f631957a8c6"
+    },
+    {
+      "action": "link_event",
+      "target": {
+        "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/890731"
+      },
+      "changes": {
+        "candidate_event": "https://www.foodsafetynews.com/2026/12/imported-berries-sicken-hundreds-in-norway"
+      },
+      "reason": "Candidate relation to the reported outbreak, on retrieval only: pathogen genus norovirus; food terms frozen. NOT an assertion that this row belongs to that outbreak — the curator requires regulator evidence before any link is written.",
+      "evidence": [
+        {
+          "kind": "news_article",
+          "url": "https://www.foodsafetynews.com/2026/12/imported-berries-sicken-hundreds-in-norway",
+          "quote": "Berries from Poland have been linked to 200 cases of norovirus in Norway.",
+          "retrieved_utc": "2026-12-21T07:44:00+00:00"
+        },
+        {
+          "kind": "corpus_row",
+          "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/890731",
+          "quote": "2026-12-02 RASFF (EU) Norovirus  in frozen blueberries from Netherlands",
+          "retrieved_utc": "2026-12-21T07:44:00+00:00"
+        }
+      ],
+      "confidence": 0.7,
+      "agent": "outbreak-intel",
+      "proposal_id": "e47b0deddbccbf53"
+    },
+    {
+      "action": "link_event",
+      "target": {
+        "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/893413"
+      },
+      "changes": {
+        "candidate_event": "https://www.foodsafetynews.com/2026/12/imported-berries-sicken-hundreds-in-norway"
+      },
+      "reason": "Candidate relation to the reported outbreak, on retrieval only: pathogen genus norovirus; food terms frozen, lingonberries. NOT an assertion that this row belongs to that outbreak — the curator requires regulator evidence before any link is written.",
+      "evidence": [
+        {
+          "kind": "news_article",
+          "url": "https://www.foodsafetynews.com/2026/12/imported-berries-sicken-hundreds-in-norway",
+          "quote": "Berries from Poland have been linked to 200 cases of norovirus in Norway.",
+          "retrieved_utc": "2026-12-21T07:44:00+00:00"
+        },
+        {
+          "kind": "corpus_row",
+          "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/893413",
+          "quote": "2026-12-16 RASFF (EU) Suspected norovirus in frozen lingonberries from Poland",
+          "retrieved_utc": "2026-12-21T07:44:00+00:00"
+        }
+      ],
+      "confidence": 0.7,
+      "agent": "outbreak-intel",
+      "proposal_id": "489fcbe9bdc5ab4a"
+    },
+    {
+      "action": "link_event",
+      "target": {
+        "url": "https://www.foodstandards.gov.au/food-recalls/recall-alert/bottega-1995-brie-mon-sire-1kg"
+      },
+      "changes": {
+        "candidate_event": "https://www.foodsafetynews.com/2026/12/listeria-rise-prompts-australian-warning"
+      },
+      "reason": "Candidate relation to the reported outbreak, on retrieval only: pathogen genus listeria; country named in the article. NOT an assertion that this row belongs to that outbreak — the curator requires regulator evidence before any link is written.",
+      "evidence": [
+        {
+          "kind": "news_article",
+          "url": "https://www.foodsafetynews.com/2026/12/listeria-rise-prompts-australian-warning",
+          "quote": "",
+          "retrieved_utc": "2026-12-21T07:44:46+00:00"
+        },
+        {
+          "kind": "corpus_row",
+          "url": "https://www.foodstandards.gov.au/food-recalls/recall-alert/bottega-1995-brie-mon-sire-1kg",
+          "quote": "2026-09-04 FSANZ (AU) Brie Mon Sire - 1Kg",
+          "retrieved_utc": "2026-12-21T07:44:46+00:00"
+        }
+      ],
+      "confidence": 0.7,
+      "agent": "outbreak-intel",
+      "proposal_id": "7f315238d55e03f6"
+    },
+    {
+      "action": "link_event",
+      "target": {
+        "url": "https://www.foodstandards.gov.au/food-recalls/recall-alert/woodbridge-smokehouse-smoked-salmon-spread-150g"
+      },
+      "changes": {
+        "candidate_event": "https://www.foodsafetynews.com/2026/12/listeria-rise-prompts-australian-warning"
+      },
+      "reason": "Candidate relation to the reported outbreak, on retrieval only: pathogen genus listeria; country named in the article. NOT an assertion that this row belongs to that outbreak — the curator requires regulator evidence before any link is written.",
+      "evidence": [
+        {
+          "kind": "news_article",
+          "url": "https://www.foodsafetynews.com/2026/12/listeria-rise-prompts-australian-warning",
+          "quote": "",
+          "retrieved_utc": "2026-12-21T07:44:46+00:00"
+        },
+        {
+          "kind": "corpus_row",
+          "url": "https://www.foodstandards.gov.au/food-recalls/recall-alert/woodbridge-smokehouse-smoked-salmon-spread-150g",
+          "quote": "2026-11-19 FSANZ (AU) Woodbridge Smokehouse Smoked Salmon Spread - 150g (batch number 26300, use by 28/12/2026)",
+          "retrieved_utc": "2026-12-21T07:44:46+00:00"
+        }
+      ],
+      "confidence": 0.7,
+      "agent": "outbreak-intel",
+      "proposal_id": "be136e35a61c4f8c"
+    }
+  ]
+}
