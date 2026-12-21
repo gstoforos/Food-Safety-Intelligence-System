@@ -31,7 +31,10 @@ class MattilsynetScraper(GenericLLMScraper):
         "describes a 'tilbakekalling' (recall) with company, product, "
         "and reason. Pathogen-related entries may mention 'Listeria', "
         "'Salmonella', 'Bacillus cereus', 'cereulide', 'E. coli', "
-        "'EHEC', 'Campylobacter', or 'patogen'. Skip non-pathogen "
-        "recalls (allergens, foreign objects, illegal additives like "
-        "E 127) — those are out of FSIS scope."
+        "'EHEC', 'Campylobacter', or 'patogen'. Also extract foreign "
+        "objects ('fremmedlegemer': glass, metal, plastic), pests, mould "
+        "('mugg'), toxins, pesticide residues and illegal additives "
+        "(e.g. E 127) — all in AFTS scope since the 2026-09-30 printed-scope "
+        "ruling. Skip only allergen-only, labelling-only and quality-only "
+        "recalls."
     )
