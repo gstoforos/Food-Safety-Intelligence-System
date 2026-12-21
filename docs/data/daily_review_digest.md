@@ -1,7 +1,7 @@
-# FSIS Daily Review — 2026-12-20 (Athens)
+# FSIS Daily Review — 2026-12-21 (Athens)
 
-Mode: **live** · generated 2026-12-20T13:20:03+02:00
-Recalls rows reviewed: **2805** · in-progress week (never published): **W51**
+Mode: **live** · generated 2026-12-21T15:45:02+02:00
+Recalls rows reviewed: **3215** · in-progress week (never published): **W52**
 
 ## 1. Integrity
 - Duplicate URL groups: **0**
@@ -14,6 +14,8 @@ Recalls rows reviewed: **2805** · in-progress week (never published): **W51**
 - none
 
 ## 3. Lane B — proposed deletions (QUEUED, nothing deleted)
+> ⚠️ **27 proposed deletions exceed the 25/day link limit — this digest escalates to a single manual review instead of per-item links.**
+
 - **[cfs_foreign_repost · high]** 2026-09-04 · Noja Fine Trade Limited, Maxly Food Company Limited and King Rise (Asia) Limited (importers) · Listeria monocytogenes — https://www.cfs.gov.hk/english/whatsnew/whatsnew_fa/2026_628.html
   - Evidence: cfs.gov.hk row whose origin Country is not Hong Kong — cross-source re-post of an upstream regulator's recall
   - id `c549d1ac3975ffdf` — Approve: ⟨token⟩ · Reject: ⟨token⟩  _(Phase 2 fills signed links)_
@@ -67,6 +69,18 @@ Recalls rows reviewed: **2805** · in-progress week (never published): **W51**
   - Evidence: CFIA slug variants of one recall (shared stem: charlevoisienne-joe-meat-smoked)
   - Duplicate of: https://recalls-rappels.canada.ca/en/alert-recall/charlevoisienne-and-joe-smoked-meat-brand-meat-products-recalled-due-listeria
   - id `4ae9dcc6ef9bc9fc` — Approve: ⟨token⟩ · Reject: ⟨token⟩  _(Phase 2 fills signed links)_
+- **[cfia_duplicate · high]** 2026-03-17 · Importations Mini Italia · Listeria monocytogenes — https://recalls-rappels.canada.ca/en/alert-recall/auricchio-brand-taleggio-dop-cheese-recalled-due-listeria-monocytogenes
+  - Evidence: CFIA slug variants of one recall (shared stem: auricchio-cheese-dop-taleggio)
+  - Duplicate of: https://recalls-rappels.canada.ca/en/alert-recall/auricchio-brand-taleggio-dop-cheese-recalled-due-listeria-monocytogenes-1
+  - id `65c3f5a108ad21b8` — Approve: ⟨token⟩ · Reject: ⟨token⟩  _(Phase 2 fills signed links)_
+- **[cfia_duplicate · high]** 2026-03-11 · 9300341 Canada Inc. · Salmonella — https://recalls-rappels.canada.ca/en/alert-recall/katilo-brand-classic-roomy-recalled-due-salmonella
+  - Evidence: CFIA slug variants of one recall (shared stem: classic-katilo-roomy)
+  - Duplicate of: https://recalls-rappels.canada.ca/en/alert-recall/katilo-brand-classic-roomy-full-cream-recalled-due-generic-e-coli
+  - id `a5a2e593fd85af88` — Approve: ⟨token⟩ · Reject: ⟨token⟩  _(Phase 2 fills signed links)_
+- **[cfia_duplicate · high]** 2026-02-13 · Transhing Investment Inc. · Veterinary drug residue — https://recalls-rappels.canada.ca/en/alert-recall/ts-brand-sushi-ebi-frozen-cooked-shrimp-recalled-due-3-amino-2-oxazolidinone
+  - Evidence: CFIA near-identical slug/date (shared: amino-cooked-ebi-frozen-oxazolidinone-shrimp-sushi)
+  - Duplicate of: https://recalls-rappels.canada.ca/en/alert-recall/golden-sea-brand-sushi-ebi-frozen-cooked-shrimp-recalled-due-3-amino-2-oxazolidinone
+  - id `fde7b1a2a1ee1147` — Approve: ⟨token⟩ · Reject: ⟨token⟩  _(Phase 2 fills signed links)_
 - **[cross_source_dup · medium]** 2026-11-06 · Alnatura · Salmonella — https://rappel.conso.gouv.fr/fiche-rappel/24032/interne
   - Evidence: same content identity (date + company + pathogen) as a row from a different source (hah (hr))
   - Duplicate of: https://www.hapih.hr/opoziv-proizvoda-alnatura-mjesavina-sjemenki-za-salatu-100-g-ekoproizvod-i-alnatura-pinjoli-ekoproizvod-60-g/
@@ -83,6 +97,14 @@ Recalls rows reviewed: **2805** · in-progress week (never published): **W51**
   - Evidence: same content identity (date + company + pathogen) as a row from a different source (fsa (uk))
   - Duplicate of: https://www.food.gov.uk/news-alerts/alert/fsa-prin-20-2026
   - id `e96aa2b1ef3d3756` — Approve: ⟨token⟩ · Reject: ⟨token⟩  _(Phase 2 fills signed links)_
+- **[cross_source_dup · medium]** 2026-03-20 · Dunnes Stores · Foreign material (metal) — https://www.fsai.ie/news-and-alerts/food-alerts/recall-of-specific-batches-of-dunnes-store-plain-t
+  - Evidence: same content identity (date + company + pathogen) as a row from a different source (fsa (uk))
+  - Duplicate of: https://alerts.food.gov.uk/news-alerts/alert/FSA-PRIN-12-2026
+  - id `99d999eec6c0fe2a` — Approve: ⟨token⟩ · Reject: ⟨token⟩  _(Phase 2 fills signed links)_
+- **[cross_source_dup · medium]** 2026-02-06 · Danone · Cereulide (B. cereus toxin) — https://nvwa.nl/documenten/waarschuwingen/2026/02/06/veiligheidswaarschuwing-verschillende-nutrilon-producten-van-danone
+  - Evidence: same content identity (date + company + pathogen) as a row from a different source (fsa (uk))
+  - Duplicate of: https://www.food.gov.uk/news-alerts/alert/fsa-prin-05-2026
+  - id `c83377571a873be2` — Approve: ⟨token⟩ · Reject: ⟨token⟩  _(Phase 2 fills signed links)_
 - **[cross_source_dup · medium]** 2026-01-23 · Danone · Cereulide (B. cereus toxin) — https://www.fsai.ie/news-and-alerts/latest-news/danone-infant-formula-and-follow-on-formula-recall
   - Evidence: same content identity (date + company + pathogen) as a row from a different source (afsca (be))
   - Duplicate of: https://favv-afsca.be/nl/producten/terugroeping-van-danone-0
@@ -90,9 +112,10 @@ Recalls rows reviewed: **2805** · in-progress week (never published): **W51**
 
 ## 4. Reports flagged stale (rebuild → UPDATED masthead)
 - Weeklies: W06, W26, W34, W36, W37, W40
-- Monthlies: M08, M09, M10, M11
+- Monthlies: M02, M06, M08, M09
 
 ## 5. Asset / deliverable integrity
 - **[unexpected_pdf_link]** M01: M01 has a pdf_url but is HTML-only by rule
+- **[unexpected_pdf_link]** M02: M02 has a pdf_url but is HTML-only by rule
 
 _Lane A applies automatically. Lane B removals require your approval and are archived to Weekly_Rejected on execution — nothing is ever silently deleted._

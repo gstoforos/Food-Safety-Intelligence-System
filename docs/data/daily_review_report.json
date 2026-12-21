@@ -1,19 +1,19 @@
 {
-  "generated": "2026-12-20T13:20:03+02:00",
-  "date": "2026-12-20",
+  "generated": "2026-12-21T15:45:02+02:00",
+  "date": "2026-12-21",
   "mode": "live",
-  "in_progress_week": "W51",
+  "in_progress_week": "W52",
   "counts": {
-    "recalls_rows": 2805,
+    "recalls_rows": 3215,
     "duplicate_url_groups": 0,
     "shared_nonspecific_urls": 0,
     "blank_field_rows": 0,
     "mistiered_rows": 0,
     "date_issue_rows": 0,
     "lane_a_changes": 0,
-    "proposed_deletions": 22,
+    "proposed_deletions": 27,
     "ledger_resolved": 0,
-    "asset_issues": 1
+    "asset_issues": 2
   },
   "integrity": {
     "duplicate_urls": [],
@@ -27,6 +27,11 @@
       "kind": "unexpected_pdf_link",
       "month": "M01",
       "detail": "M01 has a pdf_url but is HTML-only by rule"
+    },
+    {
+      "kind": "unexpected_pdf_link",
+      "month": "M02",
+      "detail": "M02 has a pdf_url but is HTML-only by rule"
     }
   ],
   "lane_a": {
@@ -344,6 +349,84 @@
         }
       },
       {
+        "id": "65c3f5a108ad21b8",
+        "category": "cfia_duplicate",
+        "confidence": "high",
+        "reason": "CFIA slug variants of one recall (shared stem: auricchio-cheese-dop-taleggio)",
+        "row": {
+          "Date": "2026-03-17",
+          "Source": "CFIA",
+          "Company": "Importations Mini Italia",
+          "Product": "Taleggio D.O.P. Cheese 200 g, UPC 8 004603 104099, L 2532200, 07/07/2026",
+          "Pathogen": "Listeria monocytogenes",
+          "Country": "Canada",
+          "Tier": 1,
+          "URL": "https://recalls-rappels.canada.ca/en/alert-recall/auricchio-brand-taleggio-dop-cheese-recalled-due-listeria-monocytogenes"
+        },
+        "duplicate_of": {
+          "Date": "2026-04-02",
+          "Source": "CFIA",
+          "Company": "Auricchio brand Taleggio D.O.P. Cheese",
+          "Product": "Taleggio D.O.P. Cheese",
+          "Pathogen": "Listeria monocytogenes",
+          "Country": "Canada",
+          "Tier": 1,
+          "URL": "https://recalls-rappels.canada.ca/en/alert-recall/auricchio-brand-taleggio-dop-cheese-recalled-due-listeria-monocytogenes-1"
+        }
+      },
+      {
+        "id": "a5a2e593fd85af88",
+        "category": "cfia_duplicate",
+        "confidence": "high",
+        "reason": "CFIA slug variants of one recall (shared stem: classic-katilo-roomy)",
+        "row": {
+          "Date": "2026-03-11",
+          "Source": "CFIA",
+          "Company": "9300341 Canada Inc.",
+          "Product": "Classic Roomy (cheese) 200 g, UPC 6 223004 833045, Pro 04 FEB 2026, Exp 03 FEB 2027, P. No. 35",
+          "Pathogen": "Salmonella",
+          "Country": "Canada",
+          "Tier": 1,
+          "URL": "https://recalls-rappels.canada.ca/en/alert-recall/katilo-brand-classic-roomy-recalled-due-salmonella"
+        },
+        "duplicate_of": {
+          "Date": "2026-03-27",
+          "Source": "CFIA",
+          "Company": "9300341 Canada Inc.",
+          "Product": "Classic Roomy – Full Cream (cheese) 12.5 kg, UPC 6 223004 833007, Pro 04 FEB 2026, Exp 03 FEB 2027, P. No. 35",
+          "Pathogen": "Escherichia coli (generic)",
+          "Country": "Canada",
+          "Tier": 2,
+          "URL": "https://recalls-rappels.canada.ca/en/alert-recall/katilo-brand-classic-roomy-full-cream-recalled-due-generic-e-coli"
+        }
+      },
+      {
+        "id": "fde7b1a2a1ee1147",
+        "category": "cfia_duplicate",
+        "confidence": "high",
+        "reason": "CFIA near-identical slug/date (shared: amino-cooked-ebi-frozen-oxazolidinone-shrimp-sushi)",
+        "row": {
+          "Date": "2026-02-13",
+          "Source": "CFIA",
+          "Company": "Transhing Investment Inc.",
+          "Product": "Sushi EBI Frozen Cooked Shrimp (size 3L) 155 g, UPC 8 16553 00490 3, codes 2027 JN 02; VN499VI029CAN",
+          "Pathogen": "Veterinary drug residue",
+          "Country": "Canada",
+          "Tier": 3,
+          "URL": "https://recalls-rappels.canada.ca/en/alert-recall/ts-brand-sushi-ebi-frozen-cooked-shrimp-recalled-due-3-amino-2-oxazolidinone"
+        },
+        "duplicate_of": {
+          "Date": "2026-02-26",
+          "Source": "CFIA",
+          "Company": "Transhing Investment Inc.",
+          "Product": "Sushi EBI Frozen Cooked Shrimp (size 4L) 210 g, UPC 6 28634 59910 5, codes 2027 JN 02; VN499VI029CAN",
+          "Pathogen": "Veterinary drug residue",
+          "Country": "Canada",
+          "Tier": 3,
+          "URL": "https://recalls-rappels.canada.ca/en/alert-recall/golden-sea-brand-sushi-ebi-frozen-cooked-shrimp-recalled-due-3-amino-2-oxazolidinone"
+        }
+      },
+      {
         "id": "bbc704762c534ba2",
         "category": "cross_source_dup",
         "confidence": "medium",
@@ -448,6 +531,58 @@
         }
       },
       {
+        "id": "99d999eec6c0fe2a",
+        "category": "cross_source_dup",
+        "confidence": "medium",
+        "reason": "same content identity (date + company + pathogen) as a row from a different source (fsa (uk))",
+        "row": {
+          "Date": "2026-03-20",
+          "Source": "FSAI (IE)",
+          "Company": "Dunnes Stores",
+          "Product": "Dunnes Stores Plain Tortilla Wraps 512 g — best before 29/5/2026, 30/5/2026, 31/5/2026",
+          "Pathogen": "Foreign material (metal)",
+          "Country": "Ireland",
+          "Tier": 3,
+          "URL": "https://www.fsai.ie/news-and-alerts/food-alerts/recall-of-specific-batches-of-dunnes-store-plain-t"
+        },
+        "duplicate_of": {
+          "Date": "2026-03-20",
+          "Source": "FSA (UK)",
+          "Company": "Dunnes Stores",
+          "Product": "Dunnes Stores 8 Plain Tortilla Wraps 512 g — best before 29 May 2026 to 31 May 2026",
+          "Pathogen": "Foreign material (metal)",
+          "Country": "United Kingdom",
+          "Tier": 3,
+          "URL": "https://alerts.food.gov.uk/news-alerts/alert/FSA-PRIN-12-2026"
+        }
+      },
+      {
+        "id": "c83377571a873be2",
+        "category": "cross_source_dup",
+        "confidence": "medium",
+        "reason": "same content identity (date + company + pathogen) as a row from a different source (fsa (uk))",
+        "row": {
+          "Date": "2026-02-06",
+          "Source": "NVWA (NL)",
+          "Company": "Danone",
+          "Product": "Various Nutrilon infant and follow-on formula products, various batch numbers (listed in linked PDF)",
+          "Pathogen": "Cereulide (B. cereus toxin)",
+          "Country": "Netherlands",
+          "Tier": 1,
+          "URL": "https://nvwa.nl/documenten/waarschuwingen/2026/02/06/veiligheidswaarschuwing-verschillende-nutrilon-producten-van-danone"
+        },
+        "duplicate_of": {
+          "Date": "2026-02-06",
+          "Source": "FSA (UK)",
+          "Company": "Danone",
+          "Product": "several Aptamil and Cow & Gate First Infant Milk and Follow on Milk formula products",
+          "Pathogen": "Cereulide (B. cereus toxin)",
+          "Country": "United Kingdom",
+          "Tier": 1,
+          "URL": "https://www.food.gov.uk/news-alerts/alert/fsa-prin-05-2026"
+        }
+      },
+      {
         "id": "29c0d765f326ca61",
         "category": "cross_source_dup",
         "confidence": "medium",
@@ -474,7 +609,7 @@
         }
       }
     ],
-    "escalate": false,
+    "escalate": true,
     "max_links": 25
   },
   "stale_reports": {
@@ -487,10 +622,10 @@
       "W40"
     ],
     "monthlies": [
+      "M02",
+      "M06",
       "M08",
-      "M09",
-      "M10",
-      "M11"
+      "M09"
     ]
   },
   "rebuilt": {
@@ -502,6 +637,9 @@
       "W37",
       "W40"
     ],
-    "monthlies": []
+    "monthlies": [
+      "M02",
+      "M06"
+    ]
   }
 }
