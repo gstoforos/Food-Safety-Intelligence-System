@@ -144,6 +144,22 @@
   "Notes": "Andersson & Tillman återkallar Kalvsylta i bit 300 gram - kan innehålla listeria\n\n# Andersson & Tillman återkallar Kalvsylta i bit 300 gram - kan innehålla listeria\n\n 2026-12-21 \n\nAndersson & Tillman återkallar Kalvsylta i bit 300 gram eftersom den kan innehålla listeria.\n\nAndersson & Tillmans press  [via Exa gap-finder, deterministic extract] [confirm-agent 2026-12-21: pending_gap → pending; deterministic checks passed; reviewer 2 did NOT review this row]"
  },
  {
+  "Date": "2026-12-21",
+  "Source": "AESAN (ES)",
+  "Company": "BONPREU",
+  "Brand": "BONPREU",
+  "Product": "Five pink peppercorns",
+  "Pathogen": "Semillas de Abrus precatorius",
+  "Reason": "Presence of Abrus precatorius seeds (Recall ID ES2026/756)",
+  "Class": "Alert",
+  "Country": "Spain",
+  "Region": "Europe",
+  "Tier": 2,
+  "Outbreak": 0,
+  "URL": "https://www.aesan.gob.es/alertas/2026_95",
+  "Notes": "Discovered via news: abc.es [locality: Cataluña] [reviewer-1 holds: verify-and-tag-only; reviewer 3 publishes]"
+ },
+ {
   "Date": "2026-12-19",
   "Source": "FDA",
   "Company": "Organicgirl",
