@@ -1,0 +1,54 @@
+[
+  {
+    "Date": "2026-12-21",
+    "Source": "RappelConso (FR)",
+    "Company": "Palmid'Or Bourgogne",
+    "Brand": "BENELI",
+    "Product": "Chiffonnade de poulet - L'original - Casher (shredded chicken, kosher), 110 g tray packed under protective atmosphere",
+    "Pathogen": "Listeria monocytogenes",
+    "Reason": "Presence of Listeria monocytogenes",
+    "Class": "Recall",
+    "Country": "France",
+    "URL": "https://rappel.conso.gouv.fr/fiche-rappel/24444/Interne",
+    "Notes": "Added by the morning fix of 2026-12-23 — the pipeline did not hold this fiche in any of the five sheets, while five other fiches of the same day (24440, 24436, 24437, 24442, 24445) were published. Read on fiche 24444 today: h1 'Chiffonnade de poulet - L'original - Casher', Nom de la marque 'BENELI', Noms des modeles ou references 'Chiffonnade de poulet - L'original - Casher', Conditionnements 'Barquette de 110g conditionnee sous atmosphere protectrice', Motif du rappel 'Presence de Listeria monocytogenes', Risques encourus par le consommateur 'Listeria monocytogenes (agent responsable de la listeriose)', Origine de la fiche 'PALMI D'OR BOURGOGNE PALMID'OR BOURGOGNE', Fiche ref. 2026-12-0212 Version 1 dated 21/12/2026, Distributeurs 'Magasins de proximite/distributeurs CASHER', Categorie Alimentation / Viandes. Company is read from 'Origine de la fiche'; the fiche names no other manufacturer. [original product: Chiffonnade de poulet - L'original - Casher]"
+  },
+  {
+    "Date": "2026-12-21",
+    "Source": "RappelConso (FR)",
+    "Company": "SARL Nord Aveyron Porcs",
+    "Brand": "LA DROSERA GOURMANDE",
+    "Product": "Pork liver confit 180 g; sliced turkey gizzards 190 g; duck gizzards 380 g; chestnut galantine 400 g; duck leg confit 2 legs; chestnut terrine 180 g - all lots, sold 01/01/2022 to 18/12/2026",
+    "Pathogen": "Other biological contaminants",
+    "Reason": "Non-compliant stability analysis results on shelf-stable preserved meat products.",
+    "Class": "Recall",
+    "Country": "France",
+    "URL": "https://rappel.conso.gouv.fr/fiche-rappel/24402/Interne",
+    "Notes": "Added by the morning fix of 2026-12-23 — not in any of the five sheets. Read on fiche 24402 today: Nom de la marque 'LA DROSERA GOURMANDE', Motif du rappel 'resultats d'analyse de stabilite non-conforme', Risques encourus par le consommateur 'Autres contaminants biologiques', Origine de la fiche 'SARL NORD AVEYRON PORCS SARL NORD AVEYRON PORC (41053725200026)', Fiche ref. 2026-12-0170 Version 1 dated 21/12/2026, Distributeurs 'Professionnels et particuliers cf. liste points de ventes', Categorie Alimentation / Viandes. The six products, their weights and GTINs (3760148070354, 376014807330, 3760148070163, 3760148070460, 3760148070439, 3760148070293) and the commercialisation period 01/01/2022-18/12/2026 are all on the fiche; every product is listed as all lots. Pathogen is the fiche's OWN risk category translated - the notice names no organism, so none is written. The register's precedent for this hazard shape is the published RappelConso fiche 24125 of 2026-11-20 (Lait Prairies du Boulonnais), whose Pathogen reads 'Unspecified microbiological contamination (potentially pathogenic microorganism)' from the same 'stability test' wording. [original Reason (fr): \"resultats d'analyse de stabilite non-conforme\"] [original risque (fr): \"Autres contaminants biologiques\"]"
+  },
+  {
+    "Date": "2026-12-21",
+    "Source": "RappelConso (FR)",
+    "Company": "SARL Nord Aveyron Porcs",
+    "Brand": "LA DROSERA GOURMANDE",
+    "Product": "Quail pate with Sauternes; pate with 20% foie gras; quail stuffed with foie gras; duck breast stuffed with foie gras; jambonneau 180 g and 360 g; duck confit 6 legs; duck liver pate 50% foie gras; turkey galantine with 20% foie gras block; morel mousse; duck liver mousse 50% foie gras; chestnut galantine with 20% foie gras block; pate de campagne 180 g and 190 g",
+    "Pathogen": "Other biological contaminants",
+    "Reason": "Sterilisation values not validated for shelf-stable preserved meat products.",
+    "Class": "Recall",
+    "Country": "France",
+    "URL": "https://rappel.conso.gouv.fr/fiche-rappel/24403/Interne",
+    "Notes": "Added by the morning fix of 2026-12-23 — not in any of the five sheets. Read on fiche 24403 today: Nom de la marque 'LA DROSERA GOURMANDE', Motif du rappel 'valeurs sterilisatrices non validees', Risques encourus par le consommateur 'Autres contaminants biologiques', Origine de la fiche 'SARL NORD AVEYRON PORCS', Fiche ref. 2026-12-0171 Version 1 dated 21/12/2026, Distributeurs 'Professionnels' with the point-of-sale list in an attachment, Categorie Alimentation / Viandes. The 'Noms des modeles ou references' field itself reads 'Cf liste des produits concernes en PJ', so the product list above is transcribed from the fiche's product identification table and is what the page shows; the attachment was not opened and nothing from it is claimed. Pathogen is the fiche's OWN risk category translated - the notice names no organism, so none is written, even though an unvalidated sterilisation value on a shelf-stable meat conserve is the classic Clostridium botulinum hazard. SAME FIRM AND SAME DAY as fiche 24402; if the near-duplicate rule folds one into the other, that refusal is correct and this row is the extension. [original Reason (fr): \"valeurs sterilisatrices non validees\"] [original risque (fr): \"Autres contaminants biologiques\"]"
+  },
+  {
+    "Date": "2026-12-22",
+    "Source": "FSA (UK)",
+    "Company": "(not named in FSA alert FSA-FAFA-04-2026)",
+    "Brand": "Bad Manners",
+    "Product": "Bad Manners Vodka, all bottle sizes, all best-before dates",
+    "Pathogen": "Isopropyl alcohol",
+    "Reason": "The product may contain isopropyl alcohol, an industrial solvent that is not intended for human consumption. Drinking it could cause isopropyl alcohol poisoning, with nausea, vomiting, headache and dizziness; in extreme cases it can be fatal.",
+    "Class": "Alert",
+    "Country": "United Kingdom",
+    "URL": "https://alerts.food.gov.uk/article/7075",
+    "Notes": "Added by the morning fix of 2026-12-23 — not in any of the five sheets, and the only in-scope recall of the 24-hour window that the register did not hold. Discovered via efoodalert's 21-22 December digest and then read on the FSA's own pages: alerts.food.gov.uk/article/7075 gives the title 'Food Alert \"For Action\": To Food Businesses and Consumers who have purchased and sold Bad Manners Vodka', reference FSA-FAFA-04-2026, published 22 December 2026 00:00 (last modified 22 December 2026 21:00), product 'Bad Manners Vodka' / 'All bottle sizes' / best before 'All dates', hazard 'may contain Isopropyl alcohol, an industrial solvent that is not intended for human consumption', and the action is withdrawal by businesses plus recall where there were retail sales. Cross-read on the FSA's structured record at data.food.gov.uk/food-alerts/id/FSA-FAFA-04-2026, which carries the same fields plus the risk statement quoted in Reason. NEITHER PAGE NAMES THE BUSINESS: both say only 'the company', so Company records that the alert names none rather than guessing a firm. Pathogen 'Isopropyl alcohol' reached no term in pipeline/_publish_gate.classify_hazard or tools/alert_vocab.py until both were given the word this same morning, so this row was added and made alertable in one pass rather than published unreachable."
+  }
+]

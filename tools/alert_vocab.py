@@ -153,7 +153,34 @@ PATHOGEN: dict[str, list[str]] = {
         "unspecified microbiological", "microbiological contamination",
         # 2026-10-10: RappelConso 23698 canned king crab, "suspected
         # microbiological risk (container swelling)".
-        "microbiological risk"],
+        "microbiological risk",
+        # ── THE FRENCH RISK CATEGORY ITSELF (morning fix 2026-12-23) ─────
+        # RappelConso files a recall whose cause is a FAILED PROCESS rather
+        # than a found organism under its own risk heading "Autres
+        # contaminants biologiques", and names no organism at all. Two such
+        # fiches of 21/12/2026 were missing from the register this morning,
+        # both SARL Nord Aveyron Porcs / LA DROSERA GOURMANDE:
+        #   24402  "resultats d'analyse de stabilite non-conforme"
+        #   24403  "valeurs sterilisatrices non validees"
+        # On a shelf-stable meat conserve an unvalidated sterilisation value
+        # is the textbook Clostridium botulinum hazard, but the notice does
+        # not say so, and rule 4 of this pass forbids writing an organism
+        # the page does not name. So the Pathogen is the fiche's own risk
+        # category, translated — and NO term in this vocabulary reached it,
+        # so the publish gate's reachability rule held both rows. The gate
+        # was right and the vocabulary was short.
+        #
+        # This is the alert a subscriber would already pick for the hazard:
+        # the register's precedent for the same shape, published fiche
+        # 24125 of 2026-11-20 (Lait Prairies du Boulonnais, "microbiological
+        # stability test ... potentially pathogenic microorganism"), is
+        # reached by "microbiological contamination" above. Both the English
+        # and the French wording are added, because the French is what the
+        # fiche prints and a future row may carry it untranslated.
+        "biological contaminant", "contaminants biologiques",
+        "sterilisation values not validated",
+        "valeurs sterilisatrices non validees",
+        "stability analysis", "analyse de stabilite"],
     "Ochratoxin": ["ochratoxin"],                                   # 91
     "Patulin": ["patulin"],                                         # 2
     "T-2 / HT-2 toxin": ["t-2", "ht-2", "t2 toxin"],                # 10
@@ -186,7 +213,9 @@ PATHOGEN: dict[str, list[str]] = {
                                 # alert term until now.
                                 "oleander", "cardiac glycoside",
                                 # 2026-12-17: AESAN 2026_90 duck pâté.
-                                "abrus", "abrin"],                  # 4
+                                "abrus", "abrin",
+                                # 2026-12-23: GIS (PL) bitter apricot kernels.
+                                "cyanide", "cyanogenic", "amygdalin"],                  # 4
 
     # --- chemical -------------------------------------------------------
     # "kadmium" added 2026-10-27. Livsmedelsverket published "Kadmium
@@ -285,6 +314,24 @@ PATHOGEN: dict[str, list[str]] = {
                                         "ethion", "fipronil",
                                         "tolfenpyrad"],  # 6
     "Industrial chemical contaminant": ["pfoa", "pfas", "dioxin",
+                                        # ── AN INDUSTRIAL SOLVENT IN A
+                                        # DRINK (morning fix 2026-12-23).
+                                        # FSA food alert FSA-FAFA-04-2026,
+                                        # 22 December 2026, Bad Manners
+                                        # Vodka, all bottle sizes, all
+                                        # dates: the product "may contain
+                                        # Isopropyl alcohol, an industrial
+                                        # solvent that is not intended for
+                                        # human consumption", and the FSA
+                                        # risk statement says isopropyl
+                                        # alcohol poisoning "in extreme
+                                        # cases can be fatal". This
+                                        # vocabulary's industrial bucket
+                                        # held nine contaminants and not
+                                        # one solvent, so a subscriber had
+                                        # no term that reaches the row.
+                                        # Added with the row, not after it.
+                                        "isopropyl", "isopropanol",
                                         # 2026-11-30: RappelConso 24199,
                                         # Fuze Tea Peach, "Teneur en
                                         # chlorate non conforme" — the
