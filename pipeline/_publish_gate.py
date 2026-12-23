@@ -593,6 +593,38 @@ HAZARD_CLASS_KEYWORDS = {
         # matched against Reason as well as Pathogen, and "180 g tin" and
         # "sold in tins" are everywhere in the register.
         "thallium", " nickel ",
+        # ── LITHIUM: THE ALERT VOCABULARY GOT IT, THIS CLASS DID NOT ──────
+        # (morning fix 2026-12-23.) "lithium" / "litio" were added to
+        # tools/alert_vocab.py on 2026-12-20 for the Ministero della Salute
+        # withdrawal of Biomed S.r.l. "SERENITY+ ENERGIA POSITIVA" lithium
+        # spray (2026-12-09, "presenza di una sostanza non autorizzata
+        # (litio) in integratori alimentari"). They were NOT added here.
+        #
+        # So the two halves of the gate disagreed: a subscriber could pick
+        # "Heavy metals" and reach the row, while classify_hazard("Lithium
+        # exceeding limit") returned the EMPTY SET, is_in_afts_scope said
+        # False, and pipeline/agents/curator.check_scope refused the hazard
+        # of a row the register has PUBLISHED since 2026-12-09 (Recalls,
+        # salute.gov.it "Gocce di Litio spray"). Two tests were red on main
+        # this morning because of it — test_curator_scope_2026_09_09 and
+        # test_morning_fix_2026_12_13::test_the_curator_refuses_no_published
+        # _hazard — which is the same failure mode as thallium above, and
+        # the fourth time a hazard has been admitted to one gate and not
+        # the other.
+        #
+        # Bare, like "thallium": "lithium" is not a word food prose uses.
+        # A lithium BATTERY is not food and never reaches this class — the
+        # gate's own non-food check answers that, as it does for mercury.
+        "lithium", "litio",
+        # ── ISOPROPYL ALCOHOL (morning fix 2026-12-23) ───────────────────
+        # Added with the FSA "Bad Manners Vodka" alert FSA-FAFA-04-2026
+        # (22 December 2026): the product "may contain Isopropyl alcohol,
+        # an industrial solvent that is not intended for human
+        # consumption". An industrial solvent in a drink is squarely the
+        # printed AFTS chemical scope, and no token in this class — not
+        # "chemical contaminant", not "chemical residue" — reaches the
+        # regulator's own word. Both spellings the notices use.
+        "isopropyl alcohol", "isopropanol", "isopropyl",
         # NOT a bare " lead " (audit 2026-08-02). Once the French motifs were
         # translated, "…can lead to poor preservation and microbial growth"
         # classified as CHEMICAL and manufactured a contradiction against a

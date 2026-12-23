@@ -332,7 +332,39 @@ _FRENCH_FOOD_WORDS = frozenset("""
     barquette barquettes pistache pistaches protectrice protectrices
     bûchette bûchettes buchette buchettes cendré cendrée cendree
     pommes consommation
+    gelee gelée
 """.split())
+#
+# THE ASPIC (morning fix 2026-12-23). Two published Products carried the
+# French "en gelee" and NEITHER carried a stamp:
+#
+#   fiche 24432, Charculor, Listeria monocytogenes, published 2026-12-22
+#       'cochonette en gelee 600g / cochonette en gelee 1.100kg'
+#   fiche 24120, Morvan Charcuteries Salaison, Listeria monocytogenes,
+#       published 2026-11-20 — THIRTY-THREE DAYS untranslated
+#       'petit sale cuit en gelee'
+#
+# Both are Tier 1. Neither reaches any list in this module: "cochonette",
+# "petit", "sale" and "cuit" are in none of them, the accents are stripped
+# in the source data so "gelée" never appears, and the two-hit function-word
+# detector sees no French function word at all in either string. The first
+# was found by the by-hand read of every Product published in the last 26 h;
+# the second was found only because "gelee" was added here and the sweep was
+# re-run over the whole register. That is the argument for adding the word
+# rather than hand-fixing the row.
+#
+# MEASURED BEFORE ADDING, on all 3240 published rows: "gelee" hits exactly
+# those two Products and nothing else, and "gelée" hits none (the register
+# holds no accented form). The neighbouring words tried at the same time
+# were REJECTED on the module's own false-positive rule: "saucissons" and
+# "secs" each hit one defective row and one GOOD one — "Mini dry sausages
+# with Parmesan (Mini saucissons secs au parmesan), 75 g bag" keeps the
+# French name in parentheses exactly as this register's house style asks —
+# and "rigate" hits "Pezzullo penne rigate" in a correctly-English Italian
+# pasta row. "nature" hits nine Products, eight of them good. None of the
+# four is added; the two rows they would have reached
+# ('mini saucissons secs nature 75g leader price', 'creste rigate') are
+# translated by hand in tools/repair_2026_12_23.py and said so there.
 #
 # THE POTATO (morning fix pass 2026-12-17). Published 2026-12-14, fiche
 # 24385, Eco+, foreign material (metal):
