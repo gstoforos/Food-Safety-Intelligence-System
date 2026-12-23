@@ -365,7 +365,7 @@
   "Tier": 1,
   "Outbreak": 0,
   "URL": "https://webgate.ec.europa.eu/rasff-window/screen/notification/894885",
-  "Notes": "[RASFF #2026.11413; classification: information notification for attention; category: poultry meat and poultry meat products; notifId=894885] [reviewer-1 holds: verify-and-tag-only; reviewer 3 publishes]"
+  "Notes": "[RASFF #2026.11413; classification: information notification for attention; category: poultry meat and poultry meat products; notifId=894885] [reviewer-1 holds: verify-and-tag-only; reviewer 3 publishes] [promote 2026-12-23: status 'nan'->'pending' — passes every publish-gate rule]"
  },
  {
   "Date": "2026-12-19",
