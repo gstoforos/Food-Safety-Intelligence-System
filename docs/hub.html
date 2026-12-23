@@ -15,303 +15,345 @@
 <meta http-equiv="Pragma" content="no-cache"/>
 <meta http-equiv="Expires" content="0"/>
 <title>Food recalls, month by month · AFTS-FSIS</title>
+<meta name="description" content="Food recalls counted each month from more than 70 official sources, with the highest-risk class, the outbreaks and the leading pathogen. A one-page PDF for every month."/>
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Syne:wght@800&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,600;0,700;1,500&family=Syne:wght@800&display=swap" rel="stylesheet"/>
 <style>
+/* Same look as advfood.tech/fsis-home: warm paper, ink, orange, a serif italic beside Syne */
 :root{
-  --page:#f5f0e3; --ink:#16140f; --ink2:#575140; --line:#d6cdb6;
-  --dark:#16140f; --dark2:#cfc7b2; --accent:#c94b0d; --tint:#ebe4d2;
+  --paper:#f5f0e3; --ink:#16140f; --mu:#575140; --line:#d6cdb6; --rest:#8d846b;
+  --or:#c94b0d; --or2:#ff9a5c; --on:#ddd5c1;
   --side:max(5vw, calc((100vw - 2100px) / 2));
 }
-*{box-sizing:border-box;margin:0;padding:0}
-html,body{background:var(--page);color:var(--ink);overflow-x:hidden}
-body{font-family:'DM Sans',system-ui,sans-serif;font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased}
-.wrap{padding-left:var(--side);padding-right:var(--side)}
-h1,h2,.big,.num{font-family:'Syne','DM Sans',sans-serif;font-weight:800;letter-spacing:-0.01em}
-a{color:inherit}
-:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+/* No scroll bars inside the Wix frame: the parent page scrolls, the frame only
+   reports its height ({type:'fsis-resize'}). Never give html or body a height or
+   a min-height in vh: the frame would grow without end. */
+html{scrollbar-width:none;-ms-overflow-style:none;background:var(--paper)}
+html::-webkit-scrollbar,body::-webkit-scrollbar{display:none;width:0;height:0}
+body{font-family:'DM Sans',system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.55;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+h1,h2,.n{font-family:'Syne','DM Sans',sans-serif;font-weight:800;letter-spacing:-.025em;line-height:1.04;text-wrap:balance}
+.s{font-family:Georgia,'Times New Roman','Noto Serif',serif;font-style:italic;font-weight:400;letter-spacing:-.025em}
+h1 .s,h2 .s{font-size:1.1em}
+ul{list-style:none}a{color:inherit}[hidden]{display:none!important}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+:focus-visible{outline:3px solid #1f6feb;outline-offset:3px;border-radius:6px}
+.dk :focus-visible{outline-color:#ffb27f}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.sec{padding:clamp(52px,5.6vw,108px) var(--side)}
+h2{font-size:clamp(1.7rem,3.5vw,4.4rem)}
+.lead{color:var(--mu);font-size:clamp(1.02rem,1.2vw,1.35rem);max-width:36em}
+.b{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:12px 24px;border-radius:12px;border:1.5px solid #857b62;font-weight:700;line-height:1.2;text-decoration:none;text-align:center;transition:background .2s,border-color .2s,color .2s}
+.b:hover{background:var(--ink);border-color:var(--ink);color:#fff}
+.hot{background:var(--or);border-color:var(--or);color:#fff}.hot:hover{background:#a93d08;border-color:#a93d08}
+.dk .b{border-color:#8d8369}.dk .b:hover{background:#fff;border-color:#fff;color:var(--ink)}
+.dk .hot{border-color:var(--or)}.dk .hot:hover{background:#a93d08;border-color:#a93d08;color:#fff}
+.hb{display:flex;flex-wrap:wrap;gap:12px}
 
-/* 1 — title and year total */
-.top{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:32px;align-items:end;padding-top:56px;padding-bottom:40px;border-bottom:1px solid var(--line)}
-h1{font-size:clamp(32px,4.2vw,60px);line-height:1.05;max-width:16ch}
-.lede{color:var(--ink2);font-size:18px;margin-top:14px;max-width:46ch}
-.total{text-align:right}
-.big{font-size:clamp(60px,8.5vw,140px);line-height:.9;color:var(--ink)}
-.total .cap{color:var(--ink2);font-size:16px;margin-top:8px}
+/* 1 — the year on a dial */
+.top{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(20px,3vw,70px);align-items:center;padding:clamp(26px,2.8vw,56px) var(--side) clamp(30px,3.2vw,66px)}
+.nm{font-weight:700;font-size:1.1rem;margin-bottom:14px}
+h1{font-size:clamp(1.9rem,4.6vw,6.4rem);letter-spacing:-.03em}
+.top .lead{margin-top:clamp(16px,1.6vw,30px)}
+.tot{margin-top:clamp(22px,2.6vw,48px)}
+.tot .n{font-size:clamp(3.2rem,8vw,11rem);line-height:.86;letter-spacing:-.055em;font-variant-numeric:lining-nums;display:block}
+.tot span{display:block;margin-top:clamp(12px,1.1vw,22px);font-weight:600;font-size:1.1rem;color:var(--mu)}
+.yb{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.yb button{min-height:48px;padding:8px 20px;border-radius:12px;border:1.5px solid #857b62;font-weight:700}
+.yb button:hover{border-color:var(--ink)}.yb button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.di{position:relative;width:min(100%,clamp(320px,43vw,900px));margin:0 auto}
+.di svg{display:block;width:100%;height:auto;overflow:visible}
+.di text{font:600 18px 'DM Sans',sans-serif;fill:var(--mu);text-anchor:middle;dominant-baseline:central}
+.di line{stroke-width:38;fill:none;transition:stroke .2s}
+.r0{stroke:var(--rest)}.r1{stroke:var(--ink)}.no{stroke:var(--line);stroke-width:4!important;stroke-dasharray:3 7}
+.mo{cursor:pointer;outline:none}.mo:hover .r1{stroke:#5a4f36}
+.mo[aria-checked=true] .r0{stroke:#e39a72}.mo[aria-checked=true] .r1{stroke:var(--or)}.mo[aria-checked=true] text{fill:var(--ink);font-weight:700}
+.mo .hit{fill:transparent;stroke:none}.mo:focus-visible .hit{stroke:#1f6feb;stroke-width:4}
+@media (prefers-reduced-motion:no-preference){.mo line{stroke-dasharray:var(--l) 400;animation:grow .9s cubic-bezier(.2,.8,.2,1) both;animation-delay:var(--d)}@keyframes grow{from{stroke-dasharray:0 400}}}
+.md{position:absolute;inset:27%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;pointer-events:none}
+.md .n{font-size:clamp(2.1rem,5.2vw,7rem);line-height:.98;letter-spacing:-.045em;font-variant-numeric:lining-nums}
+.md .s{font-size:clamp(1.1rem,1.7vw,2.3rem);line-height:1.15;color:#b03f08}.md span:last-child{color:var(--mu)}
+.key{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 22px;margin-top:12px;color:var(--mu)}
+.key span{display:inline-flex;align-items:center;gap:8px}.key span::before{content:"";width:16px;height:16px;border-radius:3px;background:var(--ink)}.key span+span::before{background:var(--rest)}
 
-/* 2 — bar chart */
-.chart{padding-top:40px;padding-bottom:16px}
-.chart h2,.sec h2{font-size:clamp(22px,2.2vw,30px);margin-bottom:6px}
-.hint{color:var(--ink2);font-size:15px;margin-bottom:22px}
-.bars{display:grid;grid-template-columns:repeat(12,1fr);gap:clamp(4px,.8vw,14px);align-items:end;height:260px;border-bottom:2px solid var(--ink)}
-.bar{appearance:none;border:0;background:none;cursor:pointer;height:100%;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;font:inherit;color:var(--ink);padding:0}
-.bar .v{font-size:14px;font-weight:700;margin-bottom:6px}
-.bar .col{width:100%;max-width:96px;background:var(--line);border-radius:6px 6px 0 0;transition:background .2s ease}
-.bar:hover .col{background:#bfb397}
-.bar[aria-pressed="true"] .col{background:var(--accent)}
-.bar[disabled]{cursor:default}
-.bar[disabled] .col{background:transparent;border:1px dashed var(--line);border-bottom:0}
-.mlabels{display:grid;grid-template-columns:repeat(12,1fr);gap:clamp(4px,.8vw,14px);margin-top:8px}
-.mlabels span{text-align:center;font-size:14px;color:var(--ink2)}
-.mlabels .s{display:none}
+/* 2 — the month you chose */
+.dk{background:var(--ink);color:#fff}
+.mth{padding:clamp(28px,3vw,58px) var(--side) clamp(32px,3.4vw,66px)}
+.mh{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 28px}
+.mh h2{font-size:clamp(2rem,4.6vw,6rem);color:var(--or2);line-height:1}
+.st{display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) minmax(0,1.35fr);gap:0 clamp(16px,2vw,44px);margin-top:clamp(22px,2.4vw,46px)}
+.st>div{border-top:2px solid #7d745d;padding:14px 0 6px}
+.st dt{font-weight:600}.st .n{font-size:clamp(2.5rem,5vw,6.4rem);line-height:1;letter-spacing:-.05em;margin:8px 0 10px;font-variant-numeric:lining-nums}
+.st .n.w{font:italic 400 clamp(1.7rem,3vw,3.9rem)/1.06 Georgia,'Times New Roman',serif;letter-spacing:-.03em;padding-top:.24em;overflow-wrap:anywhere}
+.st .n.w em{font-style:normal}
+.st dd+dd{color:var(--on)}
+.mth .hb{margin-top:clamp(20px,2.2vw,42px)}
 
-/* 3 — selected month, dark band */
-.band{background:var(--dark);color:var(--page);margin-top:32px;padding-top:44px;padding-bottom:48px}
-.band .mname{font-family:'Syne',sans-serif;font-weight:800;font-size:clamp(30px,4vw,52px);line-height:1.05}
-.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin:30px 0 34px}
-.stat .num{font-size:clamp(40px,5vw,72px);line-height:1}
-.stat{min-width:0}
-.stat .num.path{font-size:clamp(22px,2.2vw,34px);line-height:1.15;padding-top:6px;overflow-wrap:anywhere}
-.stat .lbl{color:var(--dark2);font-size:15px;margin-top:8px}
-.btn{display:inline-flex;align-items:center;justify-content:center;height:50px;padding:0 26px;border-radius:12px;background:var(--accent);color:#fff;font-weight:700;font-size:16px;text-decoration:none;border:0}
-.btn:hover{background:#ad3f0a}
-.soon{display:inline-flex;align-items:center;height:50px;padding:0 22px;border-radius:12px;border:1px solid var(--dark2);color:var(--dark2);font-size:16px}
-.band .note{color:var(--dark2);font-size:15px;margin-top:14px}
+/* 3 — every month on one line */
+.rows{margin-top:clamp(20px,2.4vw,46px)}
+.rows li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.3fr) minmax(0,.62fr) minmax(0,.62fr) minmax(0,.78fr) minmax(0,1.25fr) auto;gap:0 clamp(12px,1.5vw,32px);align-items:center;border-top:1.5px solid var(--ink);padding:clamp(10px,.95vw,18px) 0}
+.rows li:last-child{border-bottom:1.5px solid var(--ink)}
+.rows .m{font-size:clamp(1.5rem,2.3vw,3.1rem);line-height:1.05}
+.rows .on .m{color:var(--or)}
+.bar{height:clamp(22px,2vw,38px);display:flex}.bar i{display:block;height:100%;background:var(--ink)}.bar i+i{background:var(--rest);border-radius:0 5px 5px 0}
+.rows .on .bar i{background:var(--or)}.rows .on .bar i+i{background:#e39a72}
+.rows b{display:block;font:800 clamp(1.15rem,1.55vw,2.1rem)/1.15 'Syne',sans-serif;font-variant-numeric:lining-nums}
+.rows small{display:block;font-size:1rem;color:var(--mu);line-height:1.3}
+.rows .p b{font:500 1.06rem/1.3 'DM Sans',sans-serif}
+.rows .b{min-width:84px}
+.er{padding:24px 0!important;display:block!important}
 
-/* 4 — all months as rows */
-.sec{padding-top:48px;padding-bottom:8px}
-.rows{list-style:none;border-top:1px solid var(--line);margin-top:18px}
-.row{display:grid;grid-template-columns:minmax(150px,1.3fr) repeat(3,minmax(70px,.6fr)) minmax(140px,1.2fr) auto;gap:16px;align-items:center;padding:16px 0;border-bottom:1px solid var(--line)}
-.row .m{font-weight:700;font-size:18px}
-.row .c{font-size:16px}
-.row .c small{display:block;color:var(--ink2);font-size:14px}
-.row a.go{display:inline-flex;align-items:center;justify-content:center;height:50px;padding:0 18px;border-radius:12px;border:1.5px solid var(--ink);text-decoration:none;font-weight:700;font-size:15px;white-space:nowrap}
-.row a.go:hover{background:var(--ink);color:var(--page)}
-.row .na{color:var(--ink2);font-size:15px}
-.row.sel{background:var(--tint)}
+/* 4 — the full report */
+.full{background:var(--or);color:#fff;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(22px,4vw,90px);align-items:center}
+.full p{font-size:clamp(1.05rem,1.25vw,1.45rem);margin-bottom:22px;max-width:34em}
+.full .b{border-color:#fff}.full .b:hover{background:var(--ink);border-color:var(--ink)}.full .w{background:#fff;color:var(--ink)}.full .w:hover{color:#fff}
+.full :focus-visible{outline-color:#fff}
 
-/* 5 — counted and sources */
-.two{display:grid;grid-template-columns:1fr 1fr;gap:48px;margin-top:18px}
-.lines{list-style:none}
-.lines li{padding:10px 0;border-bottom:1px solid var(--line);font-size:16px}
-.lines li b{font-weight:700}
-.muted{color:var(--ink2)}
+/* 5 — what we count */
+.ct{margin-top:clamp(20px,2.4vw,46px)}
+.ct li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:6px clamp(18px,3vw,66px);align-items:baseline;border-top:1.5px solid var(--ink);padding:clamp(14px,1.5vw,28px) 0}
+.ct li:last-child{border-bottom:1.5px solid var(--ink)}
+.ct .s{font-size:clamp(1.6rem,2.7vw,3.7rem);line-height:1.05;color:var(--or)}
+.ct p{font-size:1.08rem;color:#3d382b;max-width:46em}
+.src{font-size:clamp(1.12rem,1.6vw,2.1rem);line-height:1.45;margin-top:clamp(22px,2.4vw,46px)}
 
 /* 6 — earlier years */
-.years{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px;padding-bottom:56px}
-.years a{display:inline-flex;align-items:center;height:50px;padding:0 24px;border-radius:12px;border:1.5px solid var(--ink);text-decoration:none;font-weight:700}
-.years a:hover{background:var(--ink);color:var(--page)}
+.yrs{padding-top:0}
+.yrs nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(10px,1.1vw,22px);margin-top:clamp(18px,2vw,38px)}
+.yrs a{display:flex;align-items:flex-end;min-height:clamp(120px,13vw,270px);padding:clamp(12px,1.5vw,30px);border:1.5px solid var(--ink);border-radius:16px;text-decoration:none;font:800 clamp(1.7rem,5.7vw,8rem)/.8 'Syne',sans-serif;letter-spacing:-.055em;font-variant-numeric:lining-nums;transition:background .2s,color .2s}
+.yrs a:hover{background:var(--ink);color:var(--paper)}
 
-.err{padding:24px 0;color:var(--ink2);font-size:16px}
-
-@media (max-width:900px){
-  .top{grid-template-columns:1fr}
-  .total{text-align:left}
-  .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .stat.pw{grid-column:1/-1}
-  .two{grid-template-columns:1fr;gap:24px}
-  .row{grid-template-columns:1fr 1fr 1fr;row-gap:8px;align-items:start}
-  .row .m{grid-column:1/-1}
-  .row .p{grid-column:1/-1}
-  .row .act{grid-column:1/-1}
-  .row .act a.go,.row .act .na{width:100%}
+@media (min-width:1700px){body{font-size:1.07rem}}
+@media (max-width:1050px){
+  .rows li{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) minmax(0,1fr) minmax(0,1.2fr) auto;gap:10px 16px;padding:18px 0}
+  .rows .m{grid-column:1/2}.rows .bar{grid-column:1/-1;grid-row:2}.rows .m{grid-row:1}.rows .p{grid-row:1;grid-column:2/5}.rows .act{grid-row:1;grid-column:5}
+  .rows .c{grid-row:3;align-self:start}.rows .c1{grid-column:1}.rows .c2{grid-column:2}.rows .c3{grid-column:3/-1}
 }
-@media (max-width:520px){
-  .bars{height:200px}
-  .bar .v{display:none}
-  .mlabels span .l{display:none}
-  .mlabels span .s{display:inline}
+@media (max-width:820px){
+  .top,.full{grid-template-columns:minmax(0,1fr)}.di{width:min(100%,600px)}.di text{font-size:25px}
+  .st{grid-template-columns:repeat(3,minmax(0,1fr))}.st .pw{grid-column:1/-1;margin-top:16px}.st .n.w{padding-top:0;font-size:2.2rem}
 }
-@media (prefers-reduced-motion:reduce){
-  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+@media (max-width:600px){
+  :root{--side:18px}
+  h1{font-size:clamp(1.75rem,9.4vw,3.2rem)}h2{font-size:clamp(1.55rem,8vw,2.4rem)}
+  .mh .hb,.mh .b{width:100%}.mh .hb{flex-wrap:nowrap;gap:10px}.mth .hb .hot{padding-left:12px;padding-right:12px}.mth .hb .hot{width:100%}
+  .st{gap:0 12px}.st dt{line-height:1.25;min-height:2.5em}.st .n{font-size:clamp(1.55rem,7.7vw,2.7rem)}
+  .rows li{grid-template-columns:repeat(3,minmax(0,1fr))}.rows .m{grid-column:1/3;font-size:1.9rem}.rows .act{grid-column:3;justify-self:end}
+  .rows .c3{grid-column:3}.rows .p{grid-row:4;grid-column:1/-1}
+  .ct li{grid-template-columns:minmax(0,1fr)}.full .b{width:100%}.yrs nav{grid-template-columns:minmax(0,1fr)}.yrs a{min-height:88px;align-items:center;padding:0 20px;font-size:2.7rem;line-height:1}
 }
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
 <body>
 
-<header class="wrap top">
+<header class="top">
   <div>
-    <h1>Food recalls, month by month</h1>
-    <p class="lede">Every recall and safety alert read on the regulator's own notice, counted each month by AFTS&#8209;FSIS</p>
+    <p class="nm">FSIS, Food Safety Intelligence System</p>
+    <h1>Food recalls, <span class="s">month by month</span></h1>
+    <p class="lead">Every recall and safety alert read on the regulator’s own notice, from more than 70 official sources in more than 80 countries. Choose a month on the dial</p>
+    <p class="tot"><b class="n" id="yearTotal">&nbsp;</b><span id="yearCap">&nbsp;</span></p>
+    <div class="yb" id="years" role="group" aria-label="Year" hidden></div>
   </div>
-  <div class="total" aria-live="polite">
-    <div class="big" id="yearTotal">&nbsp;</div>
-    <div class="cap" id="yearCap">recalls so far</div>
+  <div>
+    <div class="di">
+      <svg viewBox="0 0 640 640" id="dial" role="radiogroup" aria-label="Months of the year. The length of a bar is the number of recalls"></svg>
+      <div class="md" aria-hidden="true"><span class="s" id="cName"></span><b class="n" id="cNum"></b><span id="cLab"></span></div>
+    </div>
+    <p class="key" aria-hidden="true"><span>Tier-1, highest risk</span><span>All other recalls</span></p>
   </div>
 </header>
 
-<section class="wrap chart" aria-labelledby="chartTitle">
-  <h2 id="chartTitle">Recalls per month</h2>
-  <p class="hint">Select a month to see its numbers</p>
-  <div class="bars" id="bars" role="group" aria-label="Recalls per month"></div>
-  <div class="mlabels" id="mlabels" aria-hidden="true"></div>
+<section class="mth dk" id="sel" aria-labelledby="selName">
+  <div class="mh"><h2 class="s" id="selName">&nbsp;</h2>
+    <div class="hb" style="margin:0"><button type="button" class="b" id="prev"></button><button type="button" class="b" id="next"></button></div></div>
+  <dl class="st" id="selStats"></dl>
+  <div class="hb" id="selAction"></div>
+  <p class="vh" id="say" role="status"></p>
 </section>
 
-<section class="band wrap" id="sel" aria-live="polite" aria-labelledby="selName">
-  <div class="mname" id="selName">&nbsp;</div>
-  <div class="stats" id="selStats"></div>
-  <div id="selAction"></div>
-  <p class="note" id="selNote"></p>
+<section class="sec" aria-labelledby="allTitle">
+  <h2 id="allTitle">Every month, <span class="s">side by side</span></h2>
+  <ul class="rows" id="rows"><li class="er">Loading the monthly reports</li></ul>
 </section>
 
-<section class="wrap sec" aria-labelledby="allTitle">
-  <h2 id="allTitle">All months</h2>
-  <ul class="rows" id="rows">
-    <li class="err">Loading the monthly reports</li>
+<section class="sec full" aria-labelledby="fullTitle">
+  <h2 id="fullTitle">The full report, <span class="s">on the 1st</span></h2>
+  <div><p>This page is the public count. Subscribers get the monthly report by email, with the daily brief, the weekly digest, custom alerts and the live dashboard</p>
+  <div class="hb"><a class="b w" href="https://www.advfood.tech/fsis-home" target="_top">See FSIS</a><a class="b" href="https://www.advfood.tech/fsispreview" target="_top">Open the free preview</a></div></div>
+</section>
+
+<section class="sec" aria-labelledby="whatTitle">
+  <h2 id="whatTitle">What goes <span class="s">into the count</span></h2>
+  <ul class="ct">
+    <li><b class="s">Counted</b><p>Pathogens, toxins, mycotoxins, mold, foreign matter, pests and chemical hazards</p></li>
+    <li><b class="s">Not counted</b><p>Allergen-only, labeling-only and quality recalls</p></li>
+    <li><b class="s">Tier-1</b><p>Our highest-risk class, counted as recall events</p></li>
+    <li><b class="s">Outbreak-linked</b><p>Only when the authority itself links the product to human cases</p></li>
   </ul>
+  <p class="src"><span class="s">Among the sources:</span> FDA, USDA FSIS, CFIA Canada, EU RASFF, RappelConso France, FSA UK, FSAI Ireland, BVL Germany, AESAN Spain, CAA Japan, CFS Hong Kong, FSANZ, MPI New Zealand <span class="s">and many more</span></p>
 </section>
 
-<section class="wrap sec" aria-labelledby="whatTitle">
-  <h2 id="whatTitle">What we count</h2>
-  <div class="two">
-    <ul class="lines">
-      <li><b>Counted</b> <span class="muted">pathogens, toxins, mycotoxins, mold, foreign matter, pests and chemical hazards</span></li>
-      <li><b>Not counted</b> <span class="muted">allergen-only, labeling-only and quality recalls</span></li>
-      <li><b>Tier-1</b> <span class="muted">AFTS highest-risk class, counted as recall events</span></li>
-      <li><b>Outbreak-linked</b> <span class="muted">only when the authority links the product to human cases</span></li>
-    </ul>
-    <ul class="lines">
-      <li><b>Sources</b> <span class="muted">45+ official regulators in 90+ countries</span></li>
-      <li><b>Europe</b> <span class="muted">RASFF, RappelConso, FSA, FSAI, BVL, AESAN and more</span></li>
-      <li><b>Americas</b> <span class="muted">FDA, USDA FSIS, CFIA</span></li>
-      <li><b>Asia-Pacific</b> <span class="muted">CAA Japan, CFS Hong Kong, FSANZ, MPI and more</span></li>
-    </ul>
-  </div>
-</section>
-
-<section class="wrap sec" aria-labelledby="pastTitle">
-  <h2 id="pastTitle">Earlier years</h2>
-  <nav class="years" aria-label="Earlier years">
-    <a href="https://www.advfood.tech/2025-recalls-market-withdrawals" target="_blank" rel="noopener noreferrer">2025</a>
-    <a href="https://www.advfood.tech/recalls-market-withdrawals-2024" target="_blank" rel="noopener noreferrer">2024</a>
-    <a href="https://www.advfood.tech/recalls-market-withdrawals-2023" target="_blank" rel="noopener noreferrer">2023</a>
+<section class="sec yrs" aria-labelledby="pastTitle">
+  <h2 id="pastTitle">Earlier <span class="s">years</span></h2>
+  <nav aria-label="Earlier years">
+    <a href="https://www.advfood.tech/2025-recalls-market-withdrawals" target="_top">2025</a>
+    <a href="https://www.advfood.tech/recalls-market-withdrawals-2024" target="_top">2024</a>
+    <a href="https://www.advfood.tech/recalls-market-withdrawals-2023" target="_top">2023</a>
   </nav>
 </section>
 
 <script>
 /* Data: data/monthly-index.json on the same GitHub Pages site, the only
    source. The monthly workflow rewrites it on the 1st; nothing here needs an
-   edit when a month or a year is added. Only PDFs are linked, never the full
-   subscriber report. */
+   edit when a month or a year is added (a second year brings year buttons).
+   Only PDFs are linked, never the full subscriber report. */
 var IDX_URL = 'data/monthly-index.json';
 
-/* January and February 2026 PDFs live on Wix (one-time, never changed). */
+/* January and February 2026 PDFs live on Wix: used only if pdf_url is empty. */
 var LEGACY_PDF = {
   '2026-M01':'https://www.advfood.tech/_files/ugd/2f8d35_ba11aad7c3b04e628aee49ea60708931.pdf',
   '2026-M02':'https://www.advfood.tech/_files/ugd/2f8d35_990e8bcb73474933945b1531dd45dbd6.pdf'
 };
 var MONTHS = ['January','February','March','April','May','June','July','August','September','October','November','December'];
-var SHORT = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+var DATA = [], YEAR = null, SEL = null;
 
+function $(id){ return document.getElementById(id); }
 function mkey(e){ return e.year+'-M'+String(e.month_num).padStart(2,'0'); }
 function pdfFor(e){ return e.pdf_url || LEGACY_PDF[mkey(e)] || null; }
 function esc(s){ return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];}); }
-function fmt(n){ return n==null ? '–' : Number(n).toLocaleString('en-US'); }
-function pathogen(p){ return p ? String(p).replace(/\s+spp\.?$/,'') : '–'; }
+function num(v){ return v==null || isNaN(v) ? null : Number(v); }
+function fmt(n){ return num(n)==null ? '–' : Number(n).toLocaleString('en-US'); }
+function inYear(){ return DATA.filter(function(e){ return e.year===YEAR; }); }
 
-var DATA = [], YEAR = null, SEL = null;
+/* Species names in italics, "spp." left out, the toxin after a comma in roman */
+var GENUS = /^((?:Salmonella|Listeria|Bacillus|Escherichia|Clostridium|Campylobacter|Cronobacter|Staphylococcus|Vibrio|Yersinia|Shigella|Brucella|Cyclospora|Aspergillus)(?: (?!spp)[a-z]+)?|[A-Z]\. [a-z]+)/;
+function plain(p){ return p ? String(p).replace(/\s+spp\.?/g,'').split(/\s*\/\s*/).map(function(x,i){ return i ? x.charAt(0).toLowerCase()+x.slice(1) : x; }).join(', ') : 'Not stated'; }
+function species(p, tag){ return esc(plain(p)).replace(GENUS, '<'+tag+'>$1</'+tag+'>'); }
 
+/* The height goes to the Wix frame. It is the height of the body, never the
+   scroll height: that one follows the frame, so each answer made it 24 px taller. */
 var _lastH = 0;
 function sendH(){
-  var h = Math.ceil(document.documentElement.scrollHeight);
+  var h = Math.ceil(document.body.getBoundingClientRect().height);
   if (h === _lastH) return;
   _lastH = h;
   if (window.parent !== window) window.parent.postMessage({type:'fsis-resize',height:h}, '*');
 }
 
-function select(key, focus){
-  SEL = key;
-  var e = DATA.filter(function(d){ return mkey(d)===key; })[0];
-  var bars = document.querySelectorAll('.bar');
-  for (var i=0;i<bars.length;i++) bars[i].setAttribute('aria-pressed', bars[i].getAttribute('data-key')===key ? 'true':'false');
-  var rows = document.querySelectorAll('.row[data-key]');
-  for (var j=0;j<rows.length;j++) rows[j].classList.toggle('sel', rows[j].getAttribute('data-key')===key);
-  if (!e) return;
-  document.getElementById('selName').textContent = MONTHS[e.month_num-1]+' '+e.year;
-  document.getElementById('selStats').innerHTML =
-      '<div class="stat"><div class="num">'+fmt(e.total)+'</div><div class="lbl">Recalls</div></div>'
-    + '<div class="stat"><div class="num">'+fmt(e.tier1)+'</div><div class="lbl">Tier-1 (highest risk)</div></div>'
-    + '<div class="stat"><div class="num">'+fmt(e.outbreaks)+'</div><div class="lbl">Outbreak-linked</div></div>'
-    + '<div class="stat pw"><div class="num path">'+esc(pathogen(e.top_pathogen))+'</div><div class="lbl">Leading pathogen</div></div>';
-  var pdf = pdfFor(e);
-  document.getElementById('selAction').innerHTML = pdf
-    ? '<a class="btn" href="'+esc(pdf)+'" target="_blank" rel="noopener noreferrer">Open the PDF report</a>'
-    : '<span class="soon">Coming soon</span>';
-  document.getElementById('selNote').textContent = pdf ? 'One-page PDF summary' : 'Published on the 1st of the next month';
-  if (focus) document.querySelector('.bar[data-key="'+key+'"]').focus();
+function el(n,a,p){ var x=document.createElementNS('http://www.w3.org/2000/svg',n); for(var k in a)x.setAttribute(k,a[k]); p.appendChild(x); return x; }
+function at(deg,r){ var a=(deg-90)*Math.PI/180; return [(320+r*Math.cos(a)).toFixed(1),(320+r*Math.sin(a)).toFixed(1)]; }
+function wedge(d){ var a=at(d-15,140),b=at(d-15,318),c=at(d+15,318),e=at(d+15,140); return 'M'+a+'L'+b+'A318 318 0 0 1 '+c+'L'+e+'A140 140 0 0 0 '+a+'Z'; }
+
+function dial(){
+  var svg=$('dial'), list=inYear(), by={}, R0=150, L=122;
+  svg.innerHTML='';
+  list.forEach(function(e){ by[e.month_num]=e; });
+  var peak=Math.max.apply(null,list.map(function(e){return num(e.total)||0;}).concat([1]));
+  for (var m=1;m<=12;m++){
+    var d=(m-1)*30, e=by[m], t=at(d,298), a=at(d,R0);
+    if (!e){ var z=at(d,R0+L*.42); el('line',{'class':'no',x1:a[0],y1:a[1],x2:z[0],y2:z[1]},svg); el('text',{x:t[0],y:t[1],opacity:.75},svg).textContent=MONTHS[m-1].slice(0,3); continue; }
+    var len=Math.max(3,(num(e.total)||0)/peak*L), l1=Math.min(len,(num(e.tier1)||0)/peak*L), b=at(d,R0+len), c=at(d,R0+l1);
+    var g=el('g',{'class':'mo',role:'radio','data-key':mkey(e),tabindex:-1,'aria-checked':'false','aria-label':MONTHS[m-1]+' '+e.year+', '+fmt(e.total)+' recalls',style:'--d:'+(m*40)+'ms'},svg);
+    el('path',{'class':'hit',d:wedge(d)},g);
+    el('line',{'class':'r0',x1:a[0],y1:a[1],x2:b[0],y2:b[1],style:'--l:'+len.toFixed(1)},g);
+    if (l1>0) el('line',{'class':'r1',x1:a[0],y1:a[1],x2:c[0],y2:c[1],style:'--l:'+l1.toFixed(1)},g);
+    el('text',{x:t[0],y:t[1]},g).textContent=MONTHS[m-1].slice(0,3);
+  }
+}
+
+function select(key, focus, say){
+  var list=inYear(), i=-1; list.forEach(function(e,k){ if(mkey(e)===key) i=k; });
+  if (i<0) return;
+  SEL=key;
+  var e=list[i], all=DATA.indexOf(e), before=DATA[all-1], name=MONTHS[e.month_num-1];
+  [].forEach.call(document.querySelectorAll('.mo'),function(g){ var on=g.getAttribute('data-key')===key; g.setAttribute('aria-checked',on); g.setAttribute('tabindex',on?0:-1); if(on&&focus)g.focus({preventScroll:true}); });
+  [].forEach.call(document.querySelectorAll('#rows li[data-key]'),function(r){ r.classList.toggle('on',r.getAttribute('data-key')===key); });
+  $('cName').textContent=name; $('cNum').textContent=fmt(e.total); $('cLab').textContent='recalls';
+  $('selName').textContent=name+' '+e.year;
+
+  var gap = before && num(e.total)!=null && num(before.total)!=null ? e.total-before.total : null;
+  var next1 = before && (before.year*12+before.month_num)===(e.year*12+e.month_num-1);
+  var move = gap==null || !next1 ? '' : gap===0 ? 'The same as in '+MONTHS[before.month_num-1] : fmt(Math.abs(gap))+(gap>0?' more':' fewer')+' than in '+MONTHS[before.month_num-1];
+  var share = num(e.total) && num(e.tier1)!=null ? Math.round(e.tier1/e.total*100)+'% of the month' : '';
+  var ob = num(e.outbreaks);
+  function cell(c,t,v,w,n){ return '<div'+(c?' class="'+c+'"':'')+'><dt>'+t+'</dt><dd class="n'+(w?' w':'')+'">'+v+'</dd>'+(n?'<dd>'+n+'</dd>':'')+'</div>'; }
+  $('selStats').innerHTML = cell('','Recalls',fmt(e.total),0,move)
+    + cell('','Tier-1, highest risk',fmt(e.tier1),0,share)
+    + cell('','Outbreak-linked',fmt(e.outbreaks),0,ob===0?'None linked by an authority':ob?'Linked by the authority':'')
+    + cell('pw','Leading pathogen',species(e.top_pathogen,'span').replace(/<\/span>(.+)$/,'</span><em>$1</em>'),1,'');
+
+  var pdf=pdfFor(e);
+  $('selAction').innerHTML = pdf
+    ? '<a class="b hot" href="'+esc(pdf)+'" target="_blank" rel="noopener noreferrer">Open the '+name+' PDF, one page</a>'
+    : '<p>The report comes on the 1st of the next month</p>';
+  var held=document.activeElement;
+  function step(btn,x){ btn.hidden=!x; btn.textContent=x?MONTHS[x.month_num-1]:'–'; btn.onclick=x?function(){ select(mkey(x),false,true); }:null; }
+  step($('prev'),list[i-1]); step($('next'),list[i+1]);
+  $('prev').setAttribute('aria-label','Earlier month: '+$('prev').textContent); $('next').setAttribute('aria-label','Later month: '+$('next').textContent);
+  if (list[i-1]) $('prev').textContent='← '+$('prev').textContent;
+  if (list[i+1]) $('next').textContent=$('next').textContent+' →';
+  if (held && held.hidden) ($('prev').hidden ? $('next') : $('prev')).focus({preventScroll:true});
+  if (say) $('say').textContent=name+' '+e.year+': '+fmt(e.total)+' recalls, '+fmt(e.tier1)+' Tier-1, '+fmt(e.outbreaks)+' outbreak-linked, leading pathogen '+plain(e.top_pathogen);
   sendH();
+}
+
+function show(year){
+  YEAR=year;
+  var list=inYear(), sum=list.reduce(function(s,e){ return s+(num(e.total)||0); },0);
+  var peak=Math.max.apply(null,list.map(function(e){return num(e.total)||0;}).concat([1]));
+  $('yearTotal').textContent=fmt(sum);
+  $('yearCap').textContent='recalls in '+YEAR+(list.length<12?', January to '+MONTHS[list[list.length-1].month_num-1]:'');
+  if (list.length===1) $('yearCap').textContent='recalls in '+MONTHS[list[0].month_num-1]+' '+YEAR;
+  [].forEach.call($('years').children,function(b){ b.setAttribute('aria-pressed',Number(b.textContent)===YEAR); });
+  dial();
+  $('rows').innerHTML=list.slice().reverse().map(function(e){
+    var pdf=pdfFor(e), t=num(e.total)||0, h=Math.min(t,num(e.tier1)||0), name=MONTHS[e.month_num-1];
+    if (!pdf && window.console) console.warn('[FSIS hub] no PDF for '+mkey(e)+' — pdf_url is null and there is no LEGACY_PDF entry');
+    return '<li data-key="'+mkey(e)+'"><span class="m s">'+name+'</span>'
+      + '<span class="bar" aria-hidden="true"><i style="width:'+(h/peak*100).toFixed(2)+'%"></i><i style="width:'+((t-h)/peak*100).toFixed(2)+'%"></i></span>'
+      + '<span class="c c1"><b>'+fmt(e.total)+'</b><small>recalls</small></span>'
+      + '<span class="c c2"><b>'+fmt(e.tier1)+'</b><small>Tier-1</small></span>'
+      + '<span class="c c3"><b>'+fmt(e.outbreaks)+'</b><small>outbreak-linked</small></span>'
+      + '<span class="p"><b>'+species(e.top_pathogen,'i')+'</b><small>leading pathogen</small></span>'
+      + '<span class="act">'+(pdf ? '<a class="b" href="'+esc(pdf)+'" target="_blank" rel="noopener noreferrer" aria-label="'+name+' '+e.year+' report, PDF">PDF</a>' : 'Soon')+'</span></li>';
+  }).join('');
+  select(mkey(list[list.length-1]));
 }
 
 function render(idx){
   DATA = idx.filter(function(e){ return e && e.year && e.month_num; })
             .sort(function(a,b){ return mkey(a) < mkey(b) ? -1 : 1; });
-  var rowsEl = document.getElementById('rows');
   if (!DATA.length){
-    rowsEl.innerHTML = '<li class="err">The monthly reports could not be loaded right now. Please try again later</li>';
-    document.getElementById('yearTotal').textContent = '–';
-    document.getElementById('yearCap').textContent = 'Reports temporarily unavailable';
-    document.getElementById('sel').style.display = 'none';
+    $('rows').innerHTML='<li class="er">The monthly reports could not be loaded right now. Please try again later</li>';
+    document.querySelector('.tot').hidden=true; $('sel').hidden=true; document.querySelector('.key').hidden=true; YEAR=0; dial();
     sendH(); return;
   }
-  YEAR = DATA[DATA.length-1].year;
-  var inYear = DATA.filter(function(e){ return e.year===YEAR; });
-  var sum = inYear.reduce(function(s,e){ return s + (Number(e.total)||0); }, 0);
-  document.getElementById('yearTotal').textContent = sum.toLocaleString('en-US');
-  document.getElementById('yearCap').textContent = 'recalls in '+YEAR+' so far';
-
-  var byMonth = {}; inYear.forEach(function(e){ byMonth[e.month_num] = e; });
-  var peak = Math.max.apply(null, inYear.map(function(e){ return Number(e.total)||0; }).concat([1]));
-  var bars = '', labels = '';
-  for (var m=1;m<=12;m++){
-    var e = byMonth[m];
-    if (e){
-      var h = Math.max(2, Math.round((Number(e.total)||0)/peak*100));
-      bars += '<button type="button" class="bar" data-key="'+mkey(e)+'" aria-pressed="false" '
-            + 'aria-label="'+MONTHS[m-1]+' '+YEAR+', '+fmt(e.total)+' recalls">'
-            + '<span class="v" aria-hidden="true">'+fmt(e.total)+'</span>'
-            + '<span class="col" style="height:calc('+h+'% - 28px)"></span></button>';
-    } else {
-      bars += '<button type="button" class="bar" disabled aria-label="'+MONTHS[m-1]+' '+YEAR+', not published yet">'
-            + '<span class="col" style="height:16px"></span></button>';
-    }
-    labels += '<span><span class="l">'+SHORT[m-1]+'</span><span class="s">'+SHORT[m-1].charAt(0)+'</span></span>';
+  var ys=DATA.map(function(e){return e.year;}).filter(function(y,i,a){return a.indexOf(y)===i;});
+  if (ys.length>1){
+    $('years').hidden=false;
+    $('years').innerHTML=ys.slice().reverse().map(function(y){return '<button type="button">'+y+'</button>';}).join('');
+    [].forEach.call($('years').children,function(b){ b.addEventListener('click',function(){ show(Number(b.textContent)); }); });
   }
-  document.getElementById('bars').innerHTML = bars;
-  document.getElementById('mlabels').innerHTML = labels;
-
-  var html = '';
-  DATA.slice().reverse().forEach(function(e){
-    var pdf = pdfFor(e);
-    html += '<li class="row" data-key="'+mkey(e)+'">'
-      + '<span class="m">'+MONTHS[e.month_num-1]+' '+e.year+'</span>'
-      + '<span class="c">'+fmt(e.total)+'<small>Recalls</small></span>'
-      + '<span class="c">'+fmt(e.tier1)+'<small>Tier-1</small></span>'
-      + '<span class="c">'+fmt(e.outbreaks)+'<small>Outbreak-linked</small></span>'
-      + '<span class="c p">'+esc(pathogen(e.top_pathogen))+'<small>Leading pathogen</small></span>'
-      + '<span class="act">'+(pdf
-          ? '<a class="go" href="'+esc(pdf)+'" target="_blank" rel="noopener noreferrer" aria-label="Open the PDF report for '+MONTHS[e.month_num-1]+' '+e.year+'">Open the PDF report</a>'
-          : '<span class="na">Coming soon</span>')+'</span>'
-      + '</li>';
-    if (!pdf && window.console) console.warn('[FSIS hub] no PDF for '+mkey(e)+' — pdf_url is null and there is no LEGACY_PDF entry');
-  });
-  rowsEl.innerHTML = html;
-
-  var btns = document.querySelectorAll('.bar:not([disabled])');
-  Array.prototype.forEach.call(btns, function(b, i){
-    b.addEventListener('click', function(){ select(b.getAttribute('data-key')); });
-    b.addEventListener('keydown', function(ev){
-      var k = ev.key, n = null;
-      if (k==='ArrowRight') n = btns[Math.min(btns.length-1, i+1)];
-      else if (k==='ArrowLeft') n = btns[Math.max(0, i-1)];
-      else if (k==='Home') n = btns[0];
-      else if (k==='End') n = btns[btns.length-1];
-      if (n){ ev.preventDefault(); select(n.getAttribute('data-key'), true); }
-    });
-  });
-  select(mkey(inYear[inYear.length-1]));
+  show(ys[ys.length-1]);
 }
+
+$('dial').addEventListener('click',function(ev){ var g=ev.target.closest('.mo'); if(g) select(g.getAttribute('data-key'),true); });
+$('dial').addEventListener('keydown',function(ev){
+  var g=[].slice.call(document.querySelectorAll('.mo')), i=g.findIndex(function(x){return x.getAttribute('data-key')===SEL;}), n=null, k=ev.key;
+  if (k==='ArrowRight'||k==='ArrowDown') n=(i+1)%g.length; else if (k==='ArrowLeft'||k==='ArrowUp') n=(i+g.length-1)%g.length; else if (k==='Home') n=0; else if (k==='End') n=g.length-1;
+  if (n!=null && g[n]){ ev.preventDefault(); select(g[n].getAttribute('data-key'),true); }
+});
 
 fetch(IDX_URL, {cache:'no-store'})
   .then(function(r){ return r.ok ? r.json() : null; })
   .then(function(idx){ render(Array.isArray(idx) ? idx : []); })
   .catch(function(){ render([]); });
 
-/* Height to the parent Wix page after every change of height. */
 window.addEventListener('load', sendH);
 window.addEventListener('resize', sendH);
-if (window.ResizeObserver) new ResizeObserver(sendH).observe(document.documentElement);
-new MutationObserver(sendH).observe(document.body,{childList:true,subtree:true,attributes:true});
+if (window.ResizeObserver) new ResizeObserver(sendH).observe(document.body);
 if (document.fonts && document.fonts.ready) document.fonts.ready.then(sendH);
 </script>
 </body>
