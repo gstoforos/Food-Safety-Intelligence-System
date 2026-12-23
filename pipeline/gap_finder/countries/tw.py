@@ -49,8 +49,12 @@ TAIWAN = CountryConfig(
     authority_domain="fda.gov.tw",
     # Host-optional prefix; the id lives in the query string, which IS part
     # of the string matched. See base.py.
+    # 2026-12-23: TFDA also publishes one stable page per border
+    # non-compliance (/UnsafeFood/UnsafeFoodContent.aspx?id=6343): product,
+    # brand, manufacturer, importer, weight, detected level and limit.
     authority_item_url_regex=(
-        r"^(?:https?://[^/]+)?/(?:tc|eng|ENG|TC)/newsContent\.aspx\?"
+        r"^(?:https?://[^/]+)?/(?:(?:tc|eng|ENG|TC)/newsContent|"
+        r"UnsafeFood/UnsafeFoodContent)\.aspx\?"
         r"(?:.*&)?id=[a-zA-Z]?\d+"
     ),
     authority_index_url="https://www.fda.gov.tw/tc/news.aspx?cid=4",
