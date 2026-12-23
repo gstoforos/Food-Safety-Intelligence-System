@@ -51822,5 +51822,21 @@
   "Outbreak": 0,
   "URL": "https://recalls-rappels.canada.ca/en/alert-recall/so-delicious-dairy-free-brand-cashew-base-non-dairy-frozen-dessert-salted-caramel",
   "Notes": "Backfill audit 2026-12-21 — read on the regulator's notice: Original published 2026-01-02 (recall date 2025-12-22); Class 2; recalling firm Danone Inc.; So Delicious Dairy Free Cashew Base Non-Dairy Frozen Dessert Salted Caramel 500 ml, UPC 7 44473 27613 4, BB 13 FEB 2026 to 10 JUL 2027; Food - Extraneous Material, 'plastic-like and gravel-like fragments'; distribution National; no illness statement. [promote 2026-12-21: status 'pending'->'pending' — passes every publish-gate rule]"
+ },
+ {
+  "Date": "2026-12-21",
+  "Source": "RASFF (EU)",
+  "Company": "Origin: Poland | Notifying: Czechia",
+  "Brand": "—",
+  "Product": "Salmonella spp. in chilled turkey breast fillet from Poland",
+  "Pathogen": "Salmonella",
+  "Reason": "Salmonella spp. in chilled turkey breast fillet from Poland; risk: potential risk; category: poultry meat and poultry meat products",
+  "Class": "Information",
+  "Country": "Poland",
+  "Region": "Europe",
+  "Tier": 1,
+  "Outbreak": 0,
+  "URL": "https://webgate.ec.europa.eu/rasff-window/screen/notification/894885",
+  "Notes": "[RASFF #2026.11413; classification: information notification for attention; category: poultry meat and poultry meat products; notifId=894885] [reviewer-1 holds: verify-and-tag-only; reviewer 3 publishes] [promote 2026-12-23: status 'nan'->'pending' — passes every publish-gate rule]"
  }
 ]
