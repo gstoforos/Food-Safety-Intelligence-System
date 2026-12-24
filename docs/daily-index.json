@@ -1,16 +1,29 @@
 {
   "entries": [
     {
-      "date": "2026-12-22",
-      "url": "daily/2026-12-22.html",
-      "total": 22,
-      "tier1": 11,
+      "date": "2026-12-23",
+      "url": "daily/2026-12-23.html",
+      "total": 6,
+      "tier1": 3,
       "outbreak": 0,
       "by_region": {
-        "Europe": 15,
-        "Asia": 7
+        "Europe": 6
       },
-      "generated": "2026-12-23T15:07:07Z"
+      "generated": "2026-12-24T08:12:19Z"
+    },
+    {
+      "date": "2026-12-22",
+      "url": "daily/2026-12-22.html",
+      "total": 25,
+      "tier1": 13,
+      "outbreak": 0,
+      "by_region": {
+        "Europe": 16,
+        "Asia": 7,
+        "Africa": 1,
+        "Latin America": 1
+      },
+      "generated": "2026-12-24T08:12:22Z"
     },
     {
       "date": "2026-12-21",
@@ -22,7 +35,7 @@
         "Europe": 18,
         "Asia": 2
       },
-      "generated": "2026-12-23T15:07:05Z"
+      "generated": "2026-12-24T08:12:25Z"
     },
     {
       "date": "2026-12-20",
@@ -31,7 +44,7 @@
       "tier1": 0,
       "outbreak": 0,
       "by_region": {},
-      "generated": "2026-12-23T08:12:09Z"
+      "generated": "2026-12-24T08:12:28Z"
     },
     {
       "date": "2026-12-19",
@@ -42,7 +55,7 @@
       "by_region": {
         "North America": 1
       },
-      "generated": "2026-12-23T08:12:11Z"
+      "generated": "2026-12-24T08:12:31Z"
     },
     {
       "date": "2026-12-18",
@@ -56,7 +69,7 @@
         "Africa": 1,
         "North America": 2
       },
-      "generated": "2026-12-23T08:12:13Z"
+      "generated": "2026-12-24T08:12:34Z"
     },
     {
       "date": "2026-12-17",
@@ -69,20 +82,7 @@
         "Asia": 2,
         "Latin America": 1
       },
-      "generated": "2026-12-23T08:12:15Z"
-    },
-    {
-      "date": "2026-12-16",
-      "url": "daily/2026-12-16.html",
-      "total": 13,
-      "tier1": 4,
-      "outbreak": 0,
-      "by_region": {
-        "Asia": 4,
-        "Europe": 8,
-        "North America": 1
-      },
-      "generated": "2026-12-23T08:12:17Z"
+      "generated": "2026-12-24T08:12:37Z"
     }
   ]
 }
