@@ -96,6 +96,22 @@
   "Notes": "leclerc, la ferme la pommaraie, la ferme du chateau [needs cleanup: Reason not in English] [needs cleanup: Product not in English] [promote 2026-12-23: status 'pending'->'pending' — passes every publish-gate rule]"
  },
  {
+  "Date": "2026-12-23",
+  "Source": "AESAN (ES)",
+  "Company": "CAP D'URDET",
+  "Brand": "",
+  "Product": "Olive oil virgin extra and CHILIES, LAUREL AND PIMI",
+  "Pathogen": "Toxic seeds of Abrus precatorius",
+  "Reason": "Possible presence of highly toxic Abrus precatorius seeds in spicy olive oil (Recall ID ES2026/753)",
+  "Class": "Alert",
+  "Country": "Spain",
+  "Region": "Europe",
+  "Tier": 2,
+  "Outbreak": 0,
+  "URL": "https://www.aesan.gob.es/alertas/2026_97",
+  "Notes": "Discovered via news: abc.es [locality: Catalonia] [reviewer-1 holds: verify-and-tag-only; reviewer 3 publishes]"
+ },
+ {
   "Date": "2026-12-22",
   "Source": "RappelConso (FR)",
   "Company": "Le Grain A Table",
@@ -494,6 +510,38 @@
   "Outbreak": 0,
   "URL": "https://webgate.ec.europa.eu/rasff-window/screen/notification/895315",
   "Notes": "[RASFF #2026.11490; classification: information notification for follow-up; category: poultry meat and poultry meat products; notifId=895315] [promote 2026-12-23: status 'pending'->'pending' — passes every publish-gate rule]"
+ },
+ {
+  "Date": "2026-12-22",
+  "Source": "RASFF (EU)",
+  "Company": "Notification 2026.11457",
+  "Brand": "Notification 2026.11457",
+  "Product": "Salmonella spp. in organic pine nuts from Germany, with raw material from Italy",
+  "Pathogen": "Salmonella",
+  "Reason": "Salmonella",
+  "Class": "Recall",
+  "Country": "European Union",
+  "Region": "Europe",
+  "Tier": 1,
+  "Outbreak": 0,
+  "URL": "https://webgate.ec.europa.eu/rasff-window/screen/notification/895078",
+  "Notes": "Notification 2026.11457 - Salmonella spp. in organic pine nuts from Germany, with raw material from Italy\n\n# Notification 2026.11457 Salmonella spp. in organic pine nuts from Germany, with raw material from Italy \n\n Notified 22 DEC 2026 by \n\n Germany \n\n | Last update: 23 DEC 2026 \n\n EC validated \n\n#  [via Exa daily search, deterministic extract]  [via Exa daily search, deterministic extract] [url-guard 2026-12-24: reviewer 1 tried to reject this row as 'could not confirm official recall: Could not find the official regulator URL through the search query'; refused — the official URL is on the row. Left in Pending for a later run.] [confirm-agent 2026-12-24: pending_gap → pending; deterministic checks passed; reviewer 2 did NOT review this row]"
+ },
+ {
+  "Date": "2026-12-22",
+  "Source": "RASFF (EU)",
+  "Company": "Notification 2026.11468",
+  "Brand": "Notification 2026.11468",
+  "Product": "Salmonella spp. in chilled chicken quarters from Poland",
+  "Pathogen": "Salmonella",
+  "Reason": "Salmonella",
+  "Class": "Recall",
+  "Country": "European Union",
+  "Region": "Europe",
+  "Tier": 1,
+  "Outbreak": 0,
+  "URL": "https://webgate.ec.europa.eu/rasff-window/screen/notification/895247",
+  "Notes": "Notification 2026.11468 - Salmonella spp. in chilled chicken quarters from Poland\n\n# Notification 2026.11468 Salmonella spp. in chilled chicken quarters from Poland \n\n Notified 22 DEC 2026 by \n\n Czechia \n\n | Last update: 22 DEC 2026 \n\n EC validated \n\n## Organisations\n\n Czechia (n)(d)(op) \n\n Poland (  [via Exa daily search, deterministic extract]  [via Exa daily search, deterministic extract] [url-guard 2026-12-24: reviewer 1 tried to reject this row as 'No official regulator page found for the given product and hazard'; refused — the official URL is on the row. Left in Pending for a later run.] [confirm-agent 2026-12-24: pending_gap → pending; deterministic checks passed; reviewer 2 did NOT review this row]"
  },
  {
   "Date": "2026-12-21",
