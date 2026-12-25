@@ -1,0 +1,23 @@
+[
+  {
+    "proposal_id": "9fcb8de0b3264563",
+    "action": "reject",
+    "applied": true,
+    "refusals": [],
+    "detail": "Recalls row 147"
+  },
+  {
+    "proposal_id": "a9d731f05c70dc4b",
+    "action": "reject",
+    "applied": true,
+    "refusals": [],
+    "detail": "Recalls row 126"
+  },
+  {
+    "proposal_id": "bc38a3c3f1697f26",
+    "action": "reject",
+    "applied": true,
+    "refusals": [],
+    "detail": "Recalls row 115"
+  }
+]

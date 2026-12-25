@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "agent": "weekly-reviewer",
+  "generated_utc": "2026-12-25T02:50:00Z",
+  "proposals": [
+    {
+      "action": "reject",
+      "target": {
+        "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/892924"
+      },
+      "changes": {},
+      "reason": "Out of scope: RASFF classes this notification as product type 'feed' (feed materials). AFTS-FSIS covers human food only; animal feed is excluded by the scope printed on every weekly report.",
+      "evidence": [
+        {
+          "kind": "regulator_api",
+          "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/view/id/892924/",
+          "quote": "Subject \"Salmonella Stanley and DDT in feed supplement from Switzerland\"; productType \"feed\"; productCategory \"feed materials\"",
+          "retrieved_utc": "2026-12-25T02:50:00Z"
+        }
+      ],
+      "confidence": 0.98,
+      "agent": "weekly-reviewer",
+      "proposal_id": ""
+    },
+    {
+      "action": "reject",
+      "target": {
+        "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/893475"
+      },
+      "changes": {},
+      "reason": "Out of scope: RASFF classes this notification as product type 'feed' (feed materials). AFTS-FSIS covers human food only; animal feed is excluded by the scope printed on every weekly report.",
+      "evidence": [
+        {
+          "kind": "regulator_api",
+          "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/view/id/893475/",
+          "quote": "Subject \"Salmonella in processed animal proteins (Ovis aries) from Australia\"; productType \"feed\"; productCategory \"feed materials\"",
+          "retrieved_utc": "2026-12-25T02:50:00Z"
+        }
+      ],
+      "confidence": 0.98,
+      "agent": "weekly-reviewer",
+      "proposal_id": ""
+    },
+    {
+      "action": "reject",
+      "target": {
+        "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/893471"
+      },
+      "changes": {},
+      "reason": "Out of scope: RASFF classes this notification as product type 'feed' (feed materials). AFTS-FSIS covers human food only; animal feed is excluded by the scope printed on every weekly report.",
+      "evidence": [
+        {
+          "kind": "regulator_api",
+          "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/view/id/893471/",
+          "quote": "Subject \"Salmonella in lactose from the Netherlands\"; productType \"feed\"; productCategory \"feed materials\"",
+          "retrieved_utc": "2026-12-25T02:50:00Z"
+        }
+      ],
+      "confidence": 0.98,
+      "agent": "weekly-reviewer",
+      "proposal_id": ""
+    }
+  ]
+}
