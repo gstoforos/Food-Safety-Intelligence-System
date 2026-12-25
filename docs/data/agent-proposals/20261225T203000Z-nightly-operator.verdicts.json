@@ -1,0 +1,144 @@
+[
+  {
+    "proposal_id": "edc0e1b93e1faec6",
+    "action": "enrich",
+    "applied": true,
+    "refusals": [],
+    "detail": "Recalls row 2"
+  },
+  {
+    "proposal_id": "cf74333591777dea",
+    "action": "enrich",
+    "applied": true,
+    "refusals": [],
+    "detail": "Recalls row 3"
+  },
+  {
+    "proposal_id": "39dcf67b47585339",
+    "action": "enrich",
+    "applied": true,
+    "refusals": [],
+    "detail": "Recalls row 4"
+  },
+  {
+    "proposal_id": "27809c15ce7c0062",
+    "action": "enrich",
+    "applied": true,
+    "refusals": [],
+    "detail": "Recalls row 5"
+  },
+  {
+    "proposal_id": "d305de47c44bee3c",
+    "action": "enrich",
+    "applied": true,
+    "refusals": [],
+    "detail": "Recalls row 6"
+  },
+  {
+    "proposal_id": "8025f1a022cb072d",
+    "action": "enrich",
+    "applied": true,
+    "refusals": [],
+    "detail": "Recalls row 7"
+  },
+  {
+    "proposal_id": "d0d035a9a3a0c931",
+    "action": "enrich",
+    "applied": true,
+    "refusals": [],
+    "detail": "Recalls row 17"
+  },
+  {
+    "proposal_id": "fe4989e2c56350dc",
+    "action": "enrich",
+    "applied": true,
+    "refusals": [],
+    "detail": "Recalls row 18"
+  },
+  {
+    "proposal_id": "2692df36df0630ad",
+    "action": "enrich",
+    "applied": true,
+    "refusals": [],
+    "detail": "Recalls row 39"
+  },
+  {
+    "proposal_id": "de90d6f942422f96",
+    "action": "enrich",
+    "applied": true,
+    "refusals": [],
+    "detail": "Recalls row 40"
+  },
+  {
+    "proposal_id": "f58f38284e63586d",
+    "action": "enrich",
+    "applied": true,
+    "refusals": [],
+    "detail": "Recalls row 41"
+  },
+  {
+    "proposal_id": "6e75cc05ac218932",
+    "action": "enrich",
+    "applied": true,
+    "refusals": [],
+    "detail": "Recalls row 44"
+  },
+  {
+    "proposal_id": "5a3ff4e44864eaaf",
+    "action": "enrich",
+    "applied": true,
+    "refusals": [],
+    "detail": "Recalls row 70"
+  },
+  {
+    "proposal_id": "12567a0e86bc055e",
+    "action": "enrich",
+    "applied": true,
+    "refusals": [],
+    "detail": "Recalls row 71"
+  },
+  {
+    "proposal_id": "6b5037e781616212",
+    "action": "enrich",
+    "applied": true,
+    "refusals": [],
+    "detail": "Recalls row 72"
+  },
+  {
+    "proposal_id": "aa9bcd4c7c02a1b1",
+    "action": "enrich",
+    "applied": true,
+    "refusals": [],
+    "detail": "Recalls row 28"
+  },
+  {
+    "proposal_id": "1125802e50a6f881",
+    "action": "enrich",
+    "applied": true,
+    "refusals": [],
+    "detail": "Recalls row 29"
+  },
+  {
+    "proposal_id": "6c9e0b713857588d",
+    "action": "enrich",
+    "applied": true,
+    "refusals": [],
+    "detail": "Recalls row 30"
+  },
+  {
+    "proposal_id": "1e275af75fb96f62",
+    "action": "enrich",
+    "applied": false,
+    "refusals": [
+      "Company is not English: 'Les Conserves de Pauline'"
+    ],
+    "detail": ""
+  },
+  {
+    "proposal_id": "2f0f19850120a941",
+    "action": "enrich",
+    "applied": true,
+    "refusals": [],
+    "detail": "Recalls row 27"
+  }
+]
