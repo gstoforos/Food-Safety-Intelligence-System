@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-24T14:55:39+02:00",
-  "date": "2026-12-24",
+  "generated": "2026-12-25T14:47:22+02:00",
+  "date": "2026-12-25",
   "mode": "live",
   "in_progress_week": "W52",
   "counts": {
-    "recalls_rows": 3268,
+    "recalls_rows": 3295,
     "duplicate_url_groups": 0,
     "shared_nonspecific_urls": 0,
     "blank_field_rows": 0,
@@ -619,13 +619,16 @@
       "W34",
       "W36",
       "W37",
-      "W40"
+      "W40",
+      "W43",
+      "W52"
     ],
     "monthlies": [
       "M02",
       "M06",
       "M08",
-      "M09"
+      "M09",
+      "M10"
     ]
   },
   "rebuilt": {
@@ -635,7 +638,9 @@
       "W34",
       "W36",
       "W37",
-      "W40"
+      "W40",
+      "W43",
+      "W52"
     ],
     "monthlies": [
       "M02",
