@@ -1809,22 +1809,6 @@
  },
  {
   "Date": "2026-12-16",
-  "Source": "RASFF (EU)",
-  "Company": "Notification 2026.11183",
-  "Brand": "Notification 2026.11183",
-  "Product": "Salmonella in lactose from the Netherlands",
-  "Pathogen": "Salmonella",
-  "Reason": "Salmonella",
-  "Class": "Recall",
-  "Country": "European Union",
-  "Region": "Europe",
-  "Tier": 1,
-  "Outbreak": 0,
-  "URL": "https://webgate.ec.europa.eu/rasff-window/screen/notification/893471",
-  "Notes": "Notification 2026.11183 - Salmonella in lactose from the Netherlands\n\n# Notification 2026.11183 Salmonella in lactose from the Netherlands \n\n Notified 16 DEC 2026 by \n\n Belgium \n\n | Last update: 16 DEC 2026 \n\n EC validated \n\n## Organisations\n\n Belgium (n)(o)(d)(op) \n\n Hungary (d)(op)(ffup) \n\n Nether  [via Exa daily search, deterministic extract]  [via Exa daily search, deterministic extract] [url-guard 2026-12-18: reviewer 1 tried to reject this row as 'No official regulator page found for the given product and hazard'; refused — the official URL is on the row. Left in Pending for a later run.] [confirm-agent 2026-12-18: pending_gap → pending; deterministic checks passed; reviewer 2 did NOT review this row] [outbreak-check 2026-12-20: Outbreak 1 -> 0. The flag came from the search extractor's word match on the RASFF Window page, not from a case named on the notice; a flag is set only when the link is confirmed]"
- },
- {
-  "Date": "2026-12-16",
   "Source": "CFS (HK)",
   "Company": "Taxco International Trading Limited",
   "Brand": "Hoi Mei Kai",
@@ -1982,22 +1966,6 @@
   "Outbreak": 0,
   "URL": "https://www.mpi.govt.nz/food-safety-home/food-recalls-and-complaints/recalled-food-products/tasti-brand-various-products-recalled",
   "Notes": "Tasti brand various products recalled because the products may contain foreign matter (metal wire) | MPI Last reviewed: 16.12.26 # Tasti brand various products recalled because the products may contain foreign matter (metal wire) Recalled on 15 December 2026 by Tasti Products Limited. ## What [via Exa daily search, deterministic extract] [via Exa daily search, deterministic extract] [url-agent 2026-12-16: pending_gap→pending_gap_v1 URL confirmed] [url-agent 2026-12-16: pending_gap_v1→pending_gap_v2 URL confirmed] [confirm-agent hold: 2026-12-17: no recalling firm on the row (Brand '—'); not published and not rejected — reviewer 2 to read the firm from the notice] [original company: ] [original brand: —] [original product: Last reviewed: 16.12.26] [original pathogen: Foreign material] [original reason: Foreign material] [original date: 2026-12-16] [morning fix pass 2026-12-17: repaired from the MPI page itself, read today. Product was 'Last reviewed: 16.12.26' — the page's own footer line, captured as the product name — with Company empty, which is the field the publish gate was refusing it on, and a SCRAPE DATE in Date. The page reads: heading 'Tasti brand various products recalled because the products may contain foreign matter (metal wire)', 'Recalled on 15 December 2026 by Tasti Products Limited', the three pack sizes above, and best-before dates in 2027. Date corrected from the scrape date 2026-12-16 to the recall date the page states. No best-before list is copied into Product.] [promote 2026-12-17: status 'pending_gap_v2'->'pending' — passes every publish-gate rule]"
- },
- {
-  "Date": "2026-12-15",
-  "Source": "RASFF (EU)",
-  "Company": "Notification 2026.11175",
-  "Brand": "Notification 2026.11175",
-  "Product": "Salmonella in processed animal proteins (Ovis aries) from Australia",
-  "Pathogen": "Salmonella",
-  "Reason": "Salmonella",
-  "Class": "Recall",
-  "Country": "European Union",
-  "Region": "Europe",
-  "Tier": 1,
-  "Outbreak": 0,
-  "URL": "https://webgate.ec.europa.eu/rasff-window/screen/notification/893475",
-  "Notes": "Notification 2026.11175 - Salmonella in processed animal proteins (Ovis aries) from Australia\n\n# Notification 2026.11175 Salmonella in processed animal proteins (Ovis aries) from Australia \n\n Notified 15 DEC 2026 by \n\n Belgium \n\n | Last update: 15 DEC 2026 \n\n EC validated \n\n## Organisations\n\n Austra  [via Exa gap-finder, deterministic extract] [url-guard 2026-12-18: reviewer 1 tried to reject this row as 'No official regulator page found for the given product and hazard'; refused — the official URL is on the row. Left in Pending for a later run.] [confirm-agent 2026-12-18: pending_gap → pending; deterministic checks passed; reviewer 2 did NOT review this row] [outbreak-check 2026-12-20: Outbreak 1 -> 0. The flag came from the search extractor's word match on the RASFF Window page, not from a case named on the notice; a flag is set only when the link is confirmed]"
  },
  {
   "Date": "2026-12-15",
@@ -2318,22 +2286,6 @@
   "Outbreak": 0,
   "URL": "https://webgate.ec.europa.eu/rasff-window/screen/notification/893220",
   "Notes": "[RASFF #2026.11130; classification: alert notification; category: poultry meat and poultry meat products; notifId=893220] [reviewer-1 holds: verify-and-tag-only; reviewer 3 publishes]"
- },
- {
-  "Date": "2026-12-14",
-  "Source": "RASFF (EU)",
-  "Company": "Notification 2026.11128",
-  "Brand": "Notification 2026.11128",
-  "Product": "Salmonella Stanley and DDT in feed supplement from Switzerland",
-  "Pathogen": "Salmonella",
-  "Reason": "Salmonella",
-  "Class": "Recall",
-  "Country": "European Union",
-  "Region": "Europe",
-  "Tier": 1,
-  "Outbreak": 0,
-  "URL": "https://webgate.ec.europa.eu/rasff-window/screen/notification/892924",
-  "Notes": "Notification 2026.11128 - Salmonella Stanley and DDT in feed supplement from Switzerland\n\n# Notification 2026.11128 Salmonella Stanley and DDT in feed supplement from Switzerland \n\n Notified 14 DEC 2026 by \n\n Germany \n\n | Last update: 14 DEC 2026 \n\n EC validated \n\n## Organisations\n\n Germany (n)(o)(d  [via Exa gap-finder, deterministic extract] [url-guard 2026-12-17: reviewer 1 tried to reject this row as 'No official regulator page found for the given product and hazard'; refused — the official URL is on the row. Left in Pending for a later run.] [confirm-agent 2026-12-17: pending_gap → pending; deterministic checks passed; reviewer 2 did NOT review this row] [outbreak-check 2026-12-20: Outbreak 1 -> 0. The flag came from the search extractor's word match on the RASFF Window page, not from a case named on the notice; a flag is set only when the link is confirmed]"
  },
  {
   "Date": "2026-12-14",

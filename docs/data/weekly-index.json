@@ -18,12 +18,12 @@
     "year": 2026,
     "week_start": "2026-12-14",
     "week_end": "2026-12-20",
-    "generated": "2026-12-24T16:27:21.468530+00:00",
-    "total": 72,
-    "tier1": 32,
+    "generated": "2026-12-25T02:56:28.907644+00:00",
+    "total": 69,
+    "tier1": 29,
     "outbreaks": 0,
     "top_pathogen": "Salmonella spp.",
-    "summary": "Week 51 saw 72 pathogen recalls with Salmonella spp. as primary concern."
+    "summary": "Week 51 saw 69 pathogen recalls with Salmonella spp. as primary concern."
   },
   {
     "filename": "2026-W50.html",
