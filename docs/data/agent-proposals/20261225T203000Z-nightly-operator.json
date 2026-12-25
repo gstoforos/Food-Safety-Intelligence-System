@@ -1,0 +1,467 @@
+{
+  "schema": 1,
+  "agent": "nightly-operator",
+  "generated_utc": "20261225T203000Z",
+  "proposals": [
+    {
+      "action": "enrich",
+      "target": {
+        "url": "https://rappel.conso.gouv.fr/fiche-rappel/24494/interne"
+      },
+      "changes": {
+        "Product": "Provencal-style octopus, 2- and 4-portion jars",
+        "Reason": "Insufficient validation of the heat treatment (sterilisation) relative to the stated shelf life; risk of Clostridium botulinum cannot be ruled out. Precautionary recall.",
+        "Notes": "l'autrefois, l'autrefois aix, martino, domaine de suriane [promote 2026-12-24: status 'pending'->'pending' — passes every publish-gate rule] [original Product (fr): \"poulpe à la provençale 2 parts et 4 parts\"] [original Reason (fr): \"Validation insuffisante du traitement thermique (stérilisation) au regard de la durée de conservation indiquée. le risque de développement de Clostridium botulinum ne peut être écarté. rappel effectué par mesure de précaution.\"]"
+      },
+      "reason": "French Product and Reason on a published row; translated from the fiche.",
+      "evidence": [
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24494/interne",
+          "quote": "Motif du rappel : Validation insuffisante du traitement thermique (stérilisation) au regard de la durée de conservation indiquée. Risques : Clostridium botulinum (agent responsable du botulisme)",
+          "retrieved_utc": "2026-12-25T20:30:00Z"
+        }
+      ],
+      "confidence": 0.95,
+      "agent": "nightly-operator"
+    },
+    {
+      "action": "enrich",
+      "target": {
+        "url": "https://rappel.conso.gouv.fr/fiche-rappel/24493/interne"
+      },
+      "changes": {
+        "Product": "Stuffed lamb tripe parcels, 2- and 4-portion jars",
+        "Reason": "Insufficient validation of the heat treatment (sterilisation) relative to the stated shelf life; risk of Clostridium botulinum cannot be ruled out. Precautionary recall.",
+        "Notes": "l'autrefois, l'autrefois aix, martino, domaine de suriane [promote 2026-12-24: status 'pending'->'pending' — passes every publish-gate rule] [original Product (fr): \"pieds paquets 2 parts et 4 parts\"] [original Reason (fr): \"Validation insuffisante du traitement thermique (stérilisation) au regard de la durée de conservation indiquée. le risque de développement de Clostridium botulinum ne peut être écarté. rappel effectué par mesure de précaution.\"]"
+      },
+      "reason": "French Product and Reason on a published row; translated from the fiche.",
+      "evidence": [
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24493/interne",
+          "quote": "Motif du rappel : Validation insuffisante du traitement thermique (stérilisation) au regard de la durée de conservation indiquée. Risques : Clostridium botulinum (agent responsable du botulisme)",
+          "retrieved_utc": "2026-12-25T20:30:00Z"
+        }
+      ],
+      "confidence": 0.95,
+      "agent": "nightly-operator"
+    },
+    {
+      "action": "enrich",
+      "target": {
+        "url": "https://rappel.conso.gouv.fr/fiche-rappel/24492/interne"
+      },
+      "changes": {
+        "Product": "Beef stew, 2- and 4-portion jars",
+        "Reason": "Insufficient validation of the heat treatment (sterilisation) relative to the stated shelf life; risk of Clostridium botulinum cannot be ruled out. Precautionary recall.",
+        "Notes": "l'autrefois, l'autrefois aix, martino, domaine de suriane [promote 2026-12-24: status 'pending'->'pending' — passes every publish-gate rule] [original Product (fr): \"daube 2 parts et 4 parts\"] [original Reason (fr): \"Validation insuffisante du traitement thermique (stérilisation) au regard de la durée de conservation indiquée. le risque de développement de Clostridium botulinum ne peut être écarté. rappel effectué par mesure de précaution.\"]"
+      },
+      "reason": "French Product and Reason on a published row; translated from the fiche.",
+      "evidence": [
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24492/interne",
+          "quote": "Motif du rappel : Validation insuffisante du traitement thermique (stérilisation) au regard de la durée de conservation indiquée. Risques : Clostridium botulinum (agent responsable du botulisme)",
+          "retrieved_utc": "2026-12-25T20:30:00Z"
+        }
+      ],
+      "confidence": 0.95,
+      "agent": "nightly-operator"
+    },
+    {
+      "action": "enrich",
+      "target": {
+        "url": "https://rappel.conso.gouv.fr/fiche-rappel/24491/interne"
+      },
+      "changes": {
+        "Product": "Camargue bull stew, 2- and 4-portion jars",
+        "Reason": "Insufficient validation of the heat treatment (sterilisation) relative to the stated shelf life; risk of Clostridium botulinum cannot be ruled out. Precautionary recall.",
+        "Notes": "l'autrefois, l'autrefois aix, martino, domaine de suriane [promote 2026-12-24: status 'pending'->'pending' — passes every publish-gate rule] [original Product (fr): \"gardianne de taureau 2 parts et 4 parts\"] [original Reason (fr): \"Validation insuffisante du traitement thermique (stérilisation) au regard de la durée de conservation indiquée. le risque de développement de Clostridium botulinum ne peut être écarté. rappel effectué par mesure de précaution.\"]"
+      },
+      "reason": "French Product and Reason on a published row; translated from the fiche.",
+      "evidence": [
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24491/interne",
+          "quote": "Motif du rappel : Validation insuffisante du traitement thermique (stérilisation) au regard de la durée de conservation indiquée. Risques : Clostridium botulinum (agent responsable du botulisme)",
+          "retrieved_utc": "2026-12-25T20:30:00Z"
+        }
+      ],
+      "confidence": 0.95,
+      "agent": "nightly-operator"
+    },
+    {
+      "action": "enrich",
+      "target": {
+        "url": "https://rappel.conso.gouv.fr/fiche-rappel/24490/interne"
+      },
+      "changes": {
+        "Product": "Basque-style pork cheeks, 2- and 4-portion jars",
+        "Reason": "Insufficient validation of the heat treatment (sterilisation) relative to the stated shelf life; risk of Clostridium botulinum cannot be ruled out. Precautionary recall.",
+        "Notes": "l'autrefois, l'autrefois aix, martino, domaine de suriane [promote 2026-12-24: status 'pending'->'pending' — passes every publish-gate rule] [original Product (fr): \"joue de porc à la basquaise 2 parts et 4 parts\"] [original Reason (fr): \"Validation insuffisante du traitement thermique (stérilisation) au regard de la durée de conservation indiquée. le risque de développement de Clostridium botulinum ne peut être écarté. rappel effectué par mesure de précaution\"]"
+      },
+      "reason": "French Product and Reason on a published row; translated from the fiche.",
+      "evidence": [
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24490/interne",
+          "quote": "Motif du rappel : Validation insuffisante du traitement thermique (stérilisation) au regard de la durée de conservation indiquée. Risques : Clostridium botulinum (agent responsable du botulisme)",
+          "retrieved_utc": "2026-12-25T20:30:00Z"
+        }
+      ],
+      "confidence": 0.95,
+      "agent": "nightly-operator"
+    },
+    {
+      "action": "enrich",
+      "target": {
+        "url": "https://rappel.conso.gouv.fr/fiche-rappel/24489/interne"
+      },
+      "changes": {
+        "Product": "Veal blanquette, 2- and 4-portion jars",
+        "Reason": "Insufficient validation of the heat treatment (sterilisation) relative to the stated shelf life; risk of Clostridium botulinum cannot be ruled out. Precautionary recall.",
+        "Notes": "l'autrefois salon, l'autrefois aix, martino, domaine de suriane [promote 2026-12-24: status 'pending'->'pending' — passes every publish-gate rule] [original Product (fr): \"blanquette de veau 2 parts et 4 parts\"] [original Reason (fr): \"Validation insuffisante du traitement thermique (stérilisation) au regard de la durée de conservation indiquée. le risque de développement de Clostridium botulinum ne peut être écarté. rappel effectué par mesure de précaution\"]"
+      },
+      "reason": "French Product and Reason on a published row; translated from the fiche.",
+      "evidence": [
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24489/interne",
+          "quote": "Motif du rappel : Validation insuffisante du traitement thermique (stérilisation) au regard de la durée de conservation indiquée. Risques : Clostridium botulinum (agent responsable du botulisme)",
+          "retrieved_utc": "2026-12-25T20:30:00Z"
+        }
+      ],
+      "confidence": 0.95,
+      "agent": "nightly-operator"
+    },
+    {
+      "action": "enrich",
+      "target": {
+        "url": "https://rappel.conso.gouv.fr/fiche-rappel/24495/interne"
+      },
+      "changes": {
+        "Product": "Mackerel fillets",
+        "Reason": "Histamine level above the regulatory limit.",
+        "Notes": "super u carpentras [promote 2026-12-24: status 'pending'->'pending' — passes every publish-gate rule] [original Product (fr): \"filets de maquereaux\"] [original Reason (fr): \"Critère histamine supérieur au seuil règlementaire.\"]"
+      },
+      "reason": "French Product and Reason on a published row; translated from the fiche.",
+      "evidence": [
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24495/interne",
+          "quote": "Nom du produit : Filets de maquereaux. Motif du rappel : Critère Histamine supérieur au seuil règlementaire. Risques : Toxines endogènes : histamine",
+          "retrieved_utc": "2026-12-25T20:30:00Z"
+        }
+      ],
+      "confidence": 0.95,
+      "agent": "nightly-operator"
+    },
+    {
+      "action": "enrich",
+      "target": {
+        "url": "https://rappel.conso.gouv.fr/fiche-rappel/24468/interne"
+      },
+      "changes": {
+        "Company": "CE Cavac; Marcy Volailles",
+        "Product": "Stuffed poultry roasts, unbranded: duck with honey-citrus stuffing 800 g; capon with foie gras stuffing 800 g; guinea fowl with mushroom stuffing 800 g; capon with mushroom stuffing 1.2 kg",
+        "Reason": "Suspected presence of Salmonella spp. (presence established in a raw material by the supplier).",
+        "Notes": "ce cavac   marcy volailles [promote 2026-12-24: status 'pending'->'pending' — passes every publish-gate rule] [original Product (fr): \"roti de canard miel agrumes farce volaille 800g; roti de chapon foie gras farce volaille 800g; roti de pintade forestier farce volaille 800g; roti de chapon forestier farce volaille 1.2kg\"] [original Reason (fr): \"Suspicion présence Salmonella spp. (présence établie sur matière première par fournisseur)\"]"
+      },
+      "reason": "French Product and Reason and a run-together distributor string; translated from the fiche.",
+      "evidence": [
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24468/interne",
+          "quote": "ROTI DE CANARD MIEL AGRUMES FARCE VOLAILLE 800G; ROTI DE CHAPON FOIE GRAS FARCE VOLAILLE 800G; ROTI DE PINTADE FORESTIER FARCE VOLAILLE 800G; ROTI DE CHAPON FORESTIER FARCE VOLAILLE 1.2KG. Motif : Suspicion présence Salmonella spp (présence établie sur matière première par fournisseur). Distributeurs : CE CAVAC ; MARCY VOLAILLES",
+          "retrieved_utc": "2026-12-25T20:30:00Z"
+        }
+      ],
+      "confidence": 0.95,
+      "agent": "nightly-operator"
+    },
+    {
+      "action": "enrich",
+      "target": {
+        "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/895684"
+      },
+      "changes": {
+        "Company": "Origin: Poland | Notifying: Czechia",
+        "Brand": "—",
+        "Reason": "Salmonella Newport in chilled chicken breast from Poland; risk: potential risk; category: poultry meat and poultry meat products",
+        "Class": "Information",
+        "Country": "Poland",
+        "Region": "Europe"
+      },
+      "reason": "RASFF 2026.11540: Company/Brand were 'Notification 2026.11540', Class 'Recall', Country 'European Union'; set to the RASFF API record in the scraper's standard format.",
+      "evidence": [
+        {
+          "kind": "regulator_api",
+          "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/view/id/895684/",
+          "quote": "subject: \"Salmonella Newport in chilled chicken breast from Poland\"; reference: \"2026.11540\"; productType: \"food\"; productCategory: \"poultry meat and poultry meat products\"; risk decision: \"potential risk\"; classification: \"information notification for follow-up\"; NOTIFYING: Czechia; ORIGIN: Poland",
+          "retrieved_utc": "2026-12-25T20:30:00Z"
+        }
+      ],
+      "confidence": 0.95,
+      "agent": "nightly-operator"
+    },
+    {
+      "action": "enrich",
+      "target": {
+        "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/895725"
+      },
+      "changes": {
+        "Company": "Origin: Poland | Notifying: Czechia",
+        "Brand": "—",
+        "Reason": "Salmonella Infantis in chilled chicken breasts from Poland; risk: potential risk; category: poultry meat and poultry meat products",
+        "Class": "Information",
+        "Country": "Poland",
+        "Region": "Europe"
+      },
+      "reason": "RASFF 2026.11554: Company/Brand were 'Notification 2026.11554', Class 'Recall', Country 'European Union'; set to the RASFF API record in the scraper's standard format.",
+      "evidence": [
+        {
+          "kind": "regulator_api",
+          "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/view/id/895725/",
+          "quote": "subject: \"Salmonella Infantis in chilled chicken breasts from Poland\"; reference: \"2026.11554\"; productType: \"food\"; productCategory: \"poultry meat and poultry meat products\"; risk decision: \"potential risk\"; classification: \"information notification for attention\"; NOTIFYING: Czechia; ORIGIN: Poland",
+          "retrieved_utc": "2026-12-25T20:30:00Z"
+        }
+      ],
+      "confidence": 0.95,
+      "agent": "nightly-operator"
+    },
+    {
+      "action": "enrich",
+      "target": {
+        "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/895572"
+      },
+      "changes": {
+        "Company": "Origin: Brazil | Notifying: Czechia",
+        "Brand": "—",
+        "Reason": "Salmonella spp. in frozen chicken half breast skinless from Brazil via Netherlands; risk: potentially serious; category: poultry meat and poultry meat products",
+        "Class": "Information",
+        "Country": "Brazil",
+        "Region": "Latin America"
+      },
+      "reason": "RASFF 2026.11524: Company/Brand were 'Notification 2026.11524', Class 'Recall', Country 'European Union'; set to the RASFF API record in the scraper's standard format.",
+      "evidence": [
+        {
+          "kind": "regulator_api",
+          "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/view/id/895572/",
+          "quote": "subject: \"Salmonella spp. in frozen chicken half breast skinless from Brazil via Netherlands\"; reference: \"2026.11524\"; productType: \"food\"; productCategory: \"poultry meat and poultry meat products\"; risk decision: \"potentially serious\"; classification: \"information notification for follow-up\"; NOTIFYING: Czechia; ORIGIN: Brazil",
+          "retrieved_utc": "2026-12-25T20:30:00Z"
+        }
+      ],
+      "confidence": 0.95,
+      "agent": "nightly-operator"
+    },
+    {
+      "action": "enrich",
+      "target": {
+        "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/895751"
+      },
+      "changes": {
+        "Company": "Origin: Poland | Notifying: Czechia",
+        "Brand": "—",
+        "Reason": "Salmonella spp. in chilled chicken breasts from Poland; risk: potential risk; category: poultry meat and poultry meat products",
+        "Class": "Information",
+        "Country": "Poland",
+        "Region": "Europe"
+      },
+      "reason": "RASFF 2026.11548: Company/Brand were 'Notification 2026.11548', Class 'Recall', Country 'European Union'; set to the RASFF API record in the scraper's standard format.",
+      "evidence": [
+        {
+          "kind": "regulator_api",
+          "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/view/id/895751/",
+          "quote": "subject: \"Salmonella spp. in chilled chicken breasts from Poland\"; reference: \"2026.11548\"; productType: \"food\"; productCategory: \"poultry meat and poultry meat products\"; risk decision: \"potential risk\"; classification: \"information notification for attention\"; NOTIFYING: Czechia; ORIGIN: Poland",
+          "retrieved_utc": "2026-12-25T20:30:00Z"
+        }
+      ],
+      "confidence": 0.95,
+      "agent": "nightly-operator"
+    },
+    {
+      "action": "enrich",
+      "target": {
+        "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/895078"
+      },
+      "changes": {
+        "Company": "Origin: Italy | Notifying: Germany",
+        "Brand": "—",
+        "Reason": "Salmonella spp. in organic pine nuts from Germany, with raw material from Italy; risk: serious; category: nuts, nut products and seeds",
+        "Class": "Alert",
+        "Country": "Italy",
+        "Region": "Europe"
+      },
+      "reason": "RASFF 2026.11457: Company/Brand were 'Notification 2026.11457', Class 'Recall', Country 'European Union'; set to the RASFF API record in the scraper's standard format.",
+      "evidence": [
+        {
+          "kind": "regulator_api",
+          "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/view/id/895078/",
+          "quote": "subject: \"Salmonella spp. in organic pine nuts from Germany, with raw material from Italy\"; reference: \"2026.11457\"; productType: \"food\"; productCategory: \"nuts, nut products and seeds\"; risk decision: \"serious\"; classification: \"alert notification\"; NOTIFYING: Germany; ORIGIN: Italy",
+          "retrieved_utc": "2026-12-25T20:30:00Z"
+        }
+      ],
+      "confidence": 0.95,
+      "agent": "nightly-operator"
+    },
+    {
+      "action": "enrich",
+      "target": {
+        "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/895247"
+      },
+      "changes": {
+        "Company": "Origin: Poland | Notifying: Czechia",
+        "Brand": "—",
+        "Reason": "Salmonella spp. in chilled chicken quarters from Poland; risk: potential risk; category: poultry meat and poultry meat products",
+        "Class": "Information",
+        "Country": "Poland",
+        "Region": "Europe"
+      },
+      "reason": "RASFF 2026.11468: Company/Brand were 'Notification 2026.11468', Class 'Recall', Country 'European Union'; set to the RASFF API record in the scraper's standard format.",
+      "evidence": [
+        {
+          "kind": "regulator_api",
+          "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/view/id/895247/",
+          "quote": "subject: \"Salmonella spp. in chilled chicken quarters from Poland\"; reference: \"2026.11468\"; productType: \"food\"; productCategory: \"poultry meat and poultry meat products\"; risk decision: \"potential risk\"; classification: \"information notification for attention\"; NOTIFYING: Czechia; ORIGIN: Poland",
+          "retrieved_utc": "2026-12-25T20:30:00Z"
+        }
+      ],
+      "confidence": 0.95,
+      "agent": "nightly-operator"
+    },
+    {
+      "action": "enrich",
+      "target": {
+        "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/895243"
+      },
+      "changes": {
+        "Company": "Origin: Ukraine | Notifying: Czechia",
+        "Brand": "—",
+        "Reason": "Salmonella Infantis in chilled chicken breast fillets from Ukraine, packaged in Slovakia; risk: potential risk; category: poultry meat and poultry meat products",
+        "Class": "Information",
+        "Country": "Ukraine",
+        "Region": "Europe"
+      },
+      "reason": "RASFF 2026.11463: Company/Brand were 'Notification 2026.11463', Class 'Recall', Country 'European Union'; set to the RASFF API record in the scraper's standard format.",
+      "evidence": [
+        {
+          "kind": "regulator_api",
+          "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/view/id/895243/",
+          "quote": "subject: \"Salmonella Infantis in chilled chicken breast fillets from Ukraine, packaged in Slovakia\"; reference: \"2026.11463\"; productType: \"food\"; productCategory: \"poultry meat and poultry meat products\"; risk decision: \"potential risk\"; classification: \"information notification for attention\"; NOTIFYING: Czechia; ORIGIN: Ukraine",
+          "retrieved_utc": "2026-12-25T20:30:00Z"
+        }
+      ],
+      "confidence": 0.95,
+      "agent": "nightly-operator"
+    },
+    {
+      "action": "enrich",
+      "target": {
+        "url": "https://rappel.conso.gouv.fr/fiche-rappel/24467/interne"
+      },
+      "changes": {
+        "Product": "Coconut confectionery",
+        "Notes": "euro disney associes sas [offline-enrich 2026-12-23: Pathogen '' -> 'Mold', read from this row's own hazard text; no fetch, no model] [promote 2026-12-23: status 'pending_enrichment'->'pending' — passes every publish-gate rule] [tier-guard 2026-10-03: mold is Tier 2 for every source (operator rule); set from Tier 3] [original Product (fr): \"confiserie à la noix de coco\"]"
+      },
+      "reason": "French Product on a published row; translated from the fiche.",
+      "evidence": [
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24467/interne",
+          "quote": "Nom du produit : Confiserie à la noix de coco. Motif : Présence de moisissures. Risques : Autres contaminants biologiques",
+          "retrieved_utc": "2026-12-25T20:30:00Z"
+        }
+      ],
+      "confidence": 0.95,
+      "agent": "nightly-operator"
+    },
+    {
+      "action": "enrich",
+      "target": {
+        "url": "https://rappel.conso.gouv.fr/fiche-rappel/24460/interne"
+      },
+      "changes": {
+        "Product": "Fresh liver sausage",
+        "Reason": "Microbiological non-compliance detected during the company's own checks (Escherichia coli, Salmonella spp.).",
+        "Notes": "maison bertrand – magasin de vente directe, zi de vitrac, rue alfred nobel, 11200 lézignan-corbières.; ; centre e.leclerc [promote 2026-12-23: status 'pending'->'pending' — passes every publish-gate rule] [original Product (fr): \"saucisse de foie fraîche\"] [original Reason (fr): \"Non-conformité microbiologique detected dans le cadre de nos autocontrôles\"]"
+      },
+      "reason": "French Product and part-French Reason on a published row; translated from the fiche.",
+      "evidence": [
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24460/interne",
+          "quote": "Nom du produit : Saucisse de foie fraîche. Motif : Non-conformité microbiologique détectée dans le cadre de nos autocontrôles. Risques : Escherichia coli ; Salmonella spp (agent responsable de la salmonellose)",
+          "retrieved_utc": "2026-12-25T20:30:00Z"
+        }
+      ],
+      "confidence": 0.95,
+      "agent": "nightly-operator"
+    },
+    {
+      "action": "enrich",
+      "target": {
+        "url": "https://rappel.conso.gouv.fr/fiche-rappel/24466/interne"
+      },
+      "changes": {
+        "Product": "Algerian dates, 1 kg, category 1 (El Riad)",
+        "Reason": "Ochratoxin A content too high.",
+        "Notes": "agidra, réseau de magasin grand frais [promote 2026-12-23: status 'pending'->'pending' — passes every publish-gate rule] [original Product (fr): \"dattes d'algerie 1kg cat 1 - el riad\"] [original Reason (fr): \"Teneur trop élevée en ochratoxine a\"]"
+      },
+      "reason": "French Product and Reason on a published row; translated from the fiche.",
+      "evidence": [
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24466/interne",
+          "quote": "DATTES D'ALGERIE 1KG CAT 1 - EL RIAD. Motif : teneur trop élevée en ochratoxine A",
+          "retrieved_utc": "2026-12-25T20:30:00Z"
+        }
+      ],
+      "confidence": 0.95,
+      "agent": "nightly-operator"
+    },
+    {
+      "action": "enrich",
+      "target": {
+        "url": "https://rappel.conso.gouv.fr/fiche-rappel/24462/interne"
+      },
+      "changes": {
+        "Product": "Soups and veloutés: red kuri squash; butternut; red kuri squash and chestnut; Rouge vif d'Étampes pumpkin; Provence musk pumpkin; asparagus velouté; cauliflower velouté; red lentil; sweet potato; winter vegetable",
+        "Reason": "Sterilisation schedules not under control; risk of Clostridium botulinum.",
+        "Notes": "leclerc, la ferme la pommaraie, la ferme du chateau [promote 2026-12-23: status 'pending'->'pending' — passes every publish-gate rule] [original Product (fr): \"soupe potimarron; soupe butternut; soupe potimarron châtaigne; soupe potiron rouge vif d'estampe; soupe potiron musqué de provences; velouté asperges; velouté chou fleur; soupe lentilles corail; soupe patate douce; soupe légumes d'hiver\"] [original Reason (fr): \"Non maîtrise des barèmes de stérilisation\"]"
+      },
+      "reason": "French Product and Reason on a published row; translated from the fiche.",
+      "evidence": [
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24462/interne",
+          "quote": "Soupe potimarron ; Soupe butternut ; Soupe potimarron châtaigne ; Soupe potiron rouge vif d'estampe ; Soupe potiron musqué de Provences ; Velouté asperges ; Velouté chou fleur ; Soupe lentilles corail ; Soupe patate douce ; Soupe légumes d'hiver. Motif : Non maîtrise des barèmes de stérilisation. Risques : Clostridium botulinum",
+          "retrieved_utc": "2026-12-25T20:30:00Z"
+        }
+      ],
+      "confidence": 0.95,
+      "agent": "nightly-operator"
+    },
+    {
+      "action": "enrich",
+      "target": {
+        "url": "https://rappel.conso.gouv.fr/fiche-rappel/24482/interne"
+      },
+      "changes": {
+        "Product": "Bacon sold at the traditional deli counter",
+        "Notes": "carrefour tourville la riviere [promote 2026-12-23: status 'pending'->'pending' — passes every publish-gate rule] [original Product (fr): \"bacon vendu au rayon traditionnel\"]"
+      },
+      "reason": "French Product on a published row; translated from the fiche.",
+      "evidence": [
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24482/interne",
+          "quote": "Nom du produit : Bacon vendu au rayon traditionnel. Motif : Présence de Listeria. Risques : Listeria monocytogenes",
+          "retrieved_utc": "2026-12-25T20:30:00Z"
+        }
+      ],
+      "confidence": 0.95,
+      "agent": "nightly-operator"
+    }
+  ]
+}
