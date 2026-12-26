@@ -1,17 +1,17 @@
 {
-  "generated": "2026-12-25T14:47:22+02:00",
-  "date": "2026-12-25",
+  "generated": "2026-12-26T14:03:52+02:00",
+  "date": "2026-12-26",
   "mode": "live",
   "in_progress_week": "W52",
   "counts": {
-    "recalls_rows": 3295,
+    "recalls_rows": 3310,
     "duplicate_url_groups": 0,
     "shared_nonspecific_urls": 0,
     "blank_field_rows": 0,
     "mistiered_rows": 0,
     "date_issue_rows": 0,
     "lane_a_changes": 0,
-    "proposed_deletions": 27,
+    "proposed_deletions": 29,
     "ledger_resolved": 0,
     "asset_issues": 2
   },
@@ -295,6 +295,58 @@
           "URL": "https://www.cfs.gov.hk/english/rc/subject/files/20260302_1.pdf"
         },
         "duplicate_of": null
+      },
+      {
+        "id": "8ee9d1564485e84e",
+        "category": "cfia_duplicate",
+        "confidence": "high",
+        "reason": "CFIA slug variants of one recall (shared stem: au-fromage-village)",
+        "row": {
+          "Date": "2026-12-23",
+          "Source": "CFIA",
+          "Company": "L'ACIA révoque la licence pour la salubrité des aliments au Canada de l'entreprise Le Fromage au Village Inc. (licence n",
+          "Product": "inspection.canada.ca",
+          "Pathogen": "Listeria monocytogenes",
+          "Country": "Canada",
+          "Tier": 1,
+          "URL": "https://inspection.canada.ca/fr/inspection-application/mesures-prises/permis/fromage-au-village-inc-1"
+        },
+        "duplicate_of": {
+          "Date": "2026-12-23",
+          "Source": "CFIA",
+          "Company": "CFIA cancels the Safe Food for Canadians licence of Le Fromage au Village Inc. (Licence #9DM4P9DP), Lorrainville, Quebec",
+          "Product": "inspection.canada.ca",
+          "Pathogen": "Listeria monocytogenes",
+          "Country": "Canada",
+          "Tier": 1,
+          "URL": "https://inspection.canada.ca/en/inspection-and-enforcement/actions-taken/licences/fromage-au-village-inc-1"
+        }
+      },
+      {
+        "id": "2c34d65e5ce154d7",
+        "category": "cfia_duplicate",
+        "confidence": "high",
+        "reason": "CFIA slug variants of one recall (shared stem: au-fromage-village)",
+        "row": {
+          "Date": "2026-12-23",
+          "Source": "CFIA",
+          "Company": "CFIA cancels the Safe Food for Canadians licence of Le Fromage au Village Inc. (Licence #9DM4P9DP), Lorrainville, Quebec",
+          "Product": "inspection.canada.ca",
+          "Pathogen": "Listeria monocytogenes",
+          "Country": "Canada",
+          "Tier": 1,
+          "URL": "https://inspection.canada.ca/en/inspection-and-enforcement/actions-taken/licences/fromage-au-village-inc-1"
+        },
+        "duplicate_of": {
+          "Date": "2026-12-10",
+          "Source": "CFIA",
+          "Company": "Le Fromage au Village Inc.",
+          "Product": "Cheese Products",
+          "Pathogen": "Listeria monocytogenes",
+          "Country": "Canada",
+          "Tier": 1,
+          "URL": "https://recalls-rappels.canada.ca/en/alert-recall/fromage-au-village-brand-freshfun-fantastic-brand-and-fromagerie-taiga-brand-cheese-0?wbdisable=true"
+        }
       },
       {
         "id": "c37b43f7d35065f3",
@@ -620,7 +672,6 @@
       "W36",
       "W37",
       "W40",
-      "W43",
       "W52"
     ],
     "monthlies": [
@@ -639,7 +690,6 @@
       "W36",
       "W37",
       "W40",
-      "W43",
       "W52"
     ],
     "monthlies": [
