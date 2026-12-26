@@ -1,5 +1,37 @@
 [
  {
+  "Date": "2026-12-25",
+  "Source": "AESAN (ES)",
+  "Company": "Doña Tomasa",
+  "Brand": "aceite de oliva virgen extra 'picantona'",
+  "Product": "hot olive oil",
+  "Pathogen": "Toxic seeds of Abrus precatorius",
+  "Reason": "Possible presence of highly toxic seeds of Abrus precatorius in hot olive oil (Recall ID ES2026/753)",
+  "Class": "Alert",
+  "Country": "Spain",
+  "Region": "Europe",
+  "Tier": 2,
+  "Outbreak": 0,
+  "URL": "https://www.aesan.gob.es/alertas/2026_97_amp",
+  "Notes": "Discovered via news: 20minutos.es [locality: Spain] [reviewer-1 holds: verify-and-tag-only; reviewer 3 publishes]"
+ },
+ {
+  "Date": "2026-12-25",
+  "Source": "HAH (HR)",
+  "Company": "SPAR Hrvatska d.o.o.",
+  "Brand": "Mijukić-prom, Runović",
+  "Product": "Dalmatian pancetta",
+  "Pathogen": "Listeria monocytogenes",
+  "Reason": "Potential contamination with Listeria monocytogenes",
+  "Class": "Recall",
+  "Country": "Croatia",
+  "Region": "Europe",
+  "Tier": 1,
+  "Outbreak": 0,
+  "URL": "https://www.hapih.hr/opoziv-proizvoda-spar-dalmatinska-panceta-zozp-100-g/",
+  "Notes": "Discovered via news: index.hr [locality: Croatia] [reason-cleanup: the extractor's own empty-identifier template text was stripped from Reason — it names no identifier and would have been published verbatim. Same class of defect as the 'Recall ID 842632' prompt example named in publish-gate rule 2] [reviewer-1 holds: verify-and-tag-only; reviewer 3 publishes]"
+ },
+ {
   "Date": "2026-12-24",
   "Source": "RappelConso (FR)",
   "Company": "L'Autrefois",
@@ -704,6 +736,22 @@
   "Notes": "Notification 2026.11548 - Salmonella spp. in chilled chicken breasts from Poland\n\n# Notification 2026.11548 Salmonella spp. in chilled chicken breasts from Poland \n\n Notified 23 DEC 2026 by \n\n Czechia \n\n | Last update: 23 DEC 2026 \n\n EC validated \n\n## Organisations\n\n Czechia (n)(d)(op) \n\n Poland (o)  [via Exa gap-finder, deterministic extract] [url-guard 2026-12-25: reviewer 1 tried to reject this row as 'No official regulator page found for the given product and hazard'; refused — the official URL is on the row. Left in Pending for a later run.] [confirm-agent 2026-12-25: pending_gap → pending; deterministic checks passed; reviewer 2 did NOT review this row]"
  },
  {
+  "Date": "2026-12-23",
+  "Source": "FSAI (IE)",
+  "Company": "Marca Regional CO",
+  "Brand": "Pimienta Rosa",
+  "Product": "Pimienta Rosa; pack size: 32g",
+  "Pathogen": "Abrus precatorius seeds",
+  "Reason": "The seeds of Abrus precatorius contain a naturally occurring toxin called abrin, which is highly toxic. Consumption of these seeds may cause serious illness.",
+  "Class": "Alert",
+  "Country": "Ireland",
+  "Region": "Europe",
+  "Tier": 3,
+  "Outbreak": 0,
+  "URL": "https://www.fsai.ie/news-and-alerts/food-alerts/recall-of-a-batch-of-marca-regional-co-pimienta-ro",
+  "Notes": "FSAI HTML listing fallback — claude-check please enrich Pathogen+Date+Reason from detail page [url-guard 2026-12-25: reviewer 1 tried to reject this row as 'No official regulator URL found'; refused — the official URL is on the row. Left in Pending for a later run.] [url-guard 2026-12-26: reviewer 1 tried to reject this row as 'No official regulator URL found' for the 2nd time; refused AND escalated — the URL is on the authority's own domain and is a specific page, not a listing. URL confirmed deterministically; Pathogen left empty because this path did not enrich.] [review-agent 2026-12-26: pending_gap_v2 → pending_gap_v3 (Qwen verified; awaiting reviewer 3 confirmation)] [date-normalised Pending: 'Wednesday, 23 December 2026' -> 2026-12-23] [writer 2026-12-26: folded 1 duplicate queued row(s) on this URL; the copy carrying the most fields was kept and the others' notes appended. Reviewer 2 indexes the queue one slot per URL, so a second copy is invisible to it.] [confirm-agent 2026-1 [re-promotion allowed 2026-09-27: was archived as 'unknown: Confirmer: row was at pending_gap_v2 (not reviewed by reviewer 2) and Date is empty | REJECTED: Confirmer: row was at pending_gap_v2 (not reviewed by r'; that defect is repaired and the row now passes every publish-gate rule]"
+ },
+ {
   "Date": "2026-12-22",
   "Source": "RappelConso (FR)",
   "Company": "Le Grain A Table",
@@ -1150,6 +1198,22 @@
   "Outbreak": 0,
   "URL": "https://webgate.ec.europa.eu/rasff-window/screen/notification/895243",
   "Notes": "Notification 2026.11463 - Salmonella Infantis in chilled chicken breast fillets from Ukraine, packaged in Slovakia\n\n# Notification 2026.11463 Salmonella Infantis in chilled chicken breast fillets from Ukraine, packaged in Slovakia \n\n Notified 22 DEC 2026 by \n\n Czechia \n\n | Last update: 23 DEC 2026 \n  [via Exa gap-finder, deterministic extract] [url-guard 2026-12-25: reviewer 1 tried to reject this row as 'No official regulator URL found'; refused — the official URL is on the row. Left in Pending for a later run.] [confirm-agent 2026-12-25: pending_gap → pending; deterministic checks passed; reviewer 2 did NOT review this row]"
+ },
+ {
+  "Date": "2026-12-22",
+  "Source": "MAPAQ QC",
+  "Company": "Charcuterie Charlevoisienne",
+  "Brand": "Clément le Gourmand, Charcuterie Charlevoisienne",
+  "Product": "Various products (divers produits)",
+  "Pathogen": "Listeria monocytogenes",
+  "Reason": "Presence of Listeria monocytogenes",
+  "Class": "Recall",
+  "Country": "Canada",
+  "Region": "North America",
+  "Tier": 1,
+  "Outbreak": 0,
+  "URL": "https://www.quebec.ca/nouvelles/actualites/details/mise-en-garde-a-la-population-presence-possible-de-listeria-monocytogenes-dans-divers-produits-de-marques-clement-le-gourmand-et-charcuterie-charlevoisienne-prepares-et-vendus-par-lentreprise-charcuterie-charlevoisienne-73642",
+  "Notes": "Discovered via news: quebec.ca [locality: Quebec] [reason-cleanup: the extractor's own empty-identifier template text was stripped from Reason — it names no identifier and would have been published verbatim. Same class of defect as the 'Recall ID 842632' prompt example named in publish-gate rule 2] [reviewer-1 holds: verify-and-tag-only; reviewer 3 publishes]"
  },
  {
   "Date": "2026-12-21",
