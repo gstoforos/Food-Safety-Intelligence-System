@@ -384,6 +384,22 @@
   "Notes": "[RASFF #2026.11607; classification: information notification for attention; category: poultry meat and poultry meat products; notifId=895983] [promote 2026-12-25: status 'pending'->'pending' — passes every publish-gate rule]"
  },
  {
+  "Date": "2026-12-24",
+  "Source": "RASFF (EU)",
+  "Company": "Origin: United Kingdom | Notifying: France",
+  "Brand": "—",
+  "Product": "Detection of Salmonella in live hard clams from the United Kingdom",
+  "Pathogen": "Salmonella",
+  "Reason": "Detection of Salmonella in live hard clams from the United Kingdom; risk: serious; category: fish and fish products",
+  "Class": "Alert",
+  "Country": "United Kingdom",
+  "Region": "Europe",
+  "Tier": 1,
+  "Outbreak": 0,
+  "URL": "https://webgate.ec.europa.eu/rasff-window/screen/notification/896015",
+  "Notes": "[RASFF #2026.11610; classification: alert notification; category: fish and fish products; notifId=896015] [reviewer-1 holds: verify-and-tag-only; reviewer 3 publishes]"
+ },
+ {
   "Date": "2026-12-23",
   "Source": "FSA BiH (BA)",
   "Company": "Ledo d.o.o. Čitluk",
