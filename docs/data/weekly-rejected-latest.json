@@ -1,7 +1,7 @@
 {
   "week_end": "2026-12-27",
-  "generated_utc": "2026-12-26T14:27:02+00:00",
-  "row_count": 802,
+  "generated_utc": "2026-12-26T21:08:47+00:00",
+  "row_count": 803,
   "tier1_count": 22,
   "outbreak_count": 5,
   "by_reviewer": {
@@ -12,7 +12,7 @@
     "gap_finder/pl/rules.py": 49,
     "gap_finder/se/rules.py": 49,
     "unknown": 44,
-    "gap_finder/za/rules.py": 38,
+    "gap_finder/za/rules.py": 39,
     "gap_finder/md/rules.py": 35,
     "gap_finder/de/rules.py": 34,
     "gap_finder/cn/rules.py": 30,
@@ -1222,8 +1222,8 @@
       "LastChecked": "",
       "Week_Added": "2026-12-27",
       "RejectedBy": "unknown",
-      "RejectionReason": "Confirmer: row was at pending_gap_v2 (not reviewed by reviewer 2) and Date is empty",
-      "Reviewed": "N"
+      "RejectionReason": "[SUPERSEDED 2026-12-26 — the defect named below was repaired and this recall is PUBLISHED in Recalls. This row is kept only as the audit trail of the original refusal; the Recalls copy is what the register says.] Confirmer: row was at pending_gap_v2 (not reviewed by reviewer 2) and Date is empty",
+      "Reviewed": "SUPERSEDED"
     },
     {
       "Date": "",
@@ -1315,6 +1315,29 @@
       "Week_Added": "2026-12-27",
       "RejectedBy": "gap_finder/md/rules.py",
       "RejectionReason": "no-authority-url: no official ANSA press-release URL in the source article (news-only discovery)",
+      "Reviewed": "N"
+    },
+    {
+      "Date": "2026-12-26",
+      "Source": "NCC (ZA)",
+      "Company": "",
+      "Brand": "",
+      "Product": "NCC to verify destruction of E. coli-hit Brenell desserts - SABC News",
+      "Pathogen": "e. coli",
+      "Reason": "No official NCC press-release URL found in the source article — discovery via news only; not promoted to Recalls.",
+      "Class": "",
+      "Country": "South Africa",
+      "Region": "",
+      "Tier": "",
+      "Outbreak": "",
+      "URL": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYXI1TGQ0WlM1NmdLdU85WUJ6MVhsbzJuZDQyWHBJZTJ4aUU0OXZlSWdLcWd3RmFIczBMZi1ZdE9QRHduZTVGOUJtVlBfZm9TX3V5ZXNCZnAwbTJyNmRzSlJ2Q1drazBnREFtdnVSNUhaMVhQcTF6RXQtQ2RQbjJYUU9JenQxUXhuVDQzVDdPY1NjVF8zTHc?oc=5",
+      "Notes": "Discovered via news: sabcnews.com",
+      "DateAdded": "2026-12-26T18:45:52.102184+00:00",
+      "LastUpdated": "",
+      "LastChecked": "",
+      "Week_Added": "2026-12-27",
+      "RejectedBy": "gap_finder/za/rules.py",
+      "RejectionReason": "no-authority-url: no official NCC press-release URL in the source article (news-only discovery)",
       "Reviewed": "N"
     },
     {
