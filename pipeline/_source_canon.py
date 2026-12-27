@@ -86,6 +86,8 @@ CANONICAL: Dict[str, str] = {
     "FDA": "US-FDA",
     "USDA FSIS": "US-FSIS",
     "CDC": "US-CDC",
+    # Washington State Dept. of Agriculture (state raw-milk and dairy recalls)
+    "WSDA (US-WA)": "US-WA-WSDA",
     "FDA PH": "PH-FDA",          # Philippines FDA — NOT the US FDA
     # Everything else, one label one source.
     "RappelConso (FR)": "FR-RAPPELCONSO",

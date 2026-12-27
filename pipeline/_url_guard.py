@@ -478,6 +478,93 @@ _IN_SCOPE_HAZARD_REASON = re.compile(
     re.I)
 
 
+# ── ONE QUESTION, ONE VOCABULARY (morning fix 2026-12-27) ────────────────
+#
+# _IN_SCOPE_HAZARD_REASON above answers "does this rejection name an in-scope
+# hazard as its ground?". merge_master._microbial_only_refusal_excused
+# answers the SAME question, for the re-promotion gate, from its own list —
+# _NON_MICROBIAL_IN_SCOPE_HAZARDS. Two vocabularies for one question,
+# disagreeing: the shape merge_master.py documents finding five times, and
+# the shape the 2026-11-26, 2026-11-30 and 2026-12-08 widenings of the list
+# above each fixed one instance of.
+#
+# merge_master's list is the broader and the better maintained of the two —
+# it holds thc, cannabinoid, psychoactive, lead, cadmium, heavy metal,
+# pesticide, mycotoxin, uninspected, process deviation — and it is matched
+# as a PLAIN SUBSTRING anywhere in the text, with no positional rule at all.
+# This module's regex demanded the hazard word sit immediately after
+# "hazard is", or within 60 characters AFTER "not a microbial pathogen".
+#
+# MEASURED ON THE 2026-12-27 WORKBOOK. Four rejections made in the five days
+# to 2026-12-27 state the hazard BEFORE the microbial verdict, or put a
+# noun phrase between "hazard is" and the hazard, and the regex above
+# matched none of them while merge_master's list matches all four:
+#
+#   Weekly_Rejected  BLV (CH), recallswiss 1225, TRS Cinnamon Powder
+#     "URL agent: Hazard is a health risk due to heavy metals, not a
+#      microbial pathogen"           — "heavy metals" is after "hazard is a
+#                                      health risk due to", not against it
+#   Weekly_Rejected  BLV (CH), blv.admin.ch/de/newnsb/Jkelbg0yBRXO, the SAME
+#     recall from BLV's own public warning
+#     "URL agent: The hazard is undeclared allergen (Blei) and not a
+#      microbial pathogen."          — Blei is German for LEAD, read as an
+#                                      allergen; "lead" never appears
+#   Weekly_Rejected  RappelConso fiches 24465 and 24464, Lemonnade 10 mg D9
+#     "URL agent: Hazard is THC, not a microbial pathogen"
+#     "URL agent: Presence of THC, not a microbial pathogen"
+#                                    — "thc" was in merge_master's list
+#                                      since 2026-10-29 and never here
+#   Weekly_Rejected  NVWA, 2026-12-23
+#     "URL agent: The hazard is chemical contamination (cadmium) and not a
+#      microbial pathogen."          — the list above holds "chemical
+#                                      contaminant", not "contamination"
+#
+# The cost was a real recall reaching no subscriber: BLV's TRS Cinnamon
+# Powder, lead above the legal maximum, published by the FSVO on
+# 23.12.2026, was archived from BOTH of its pages on that reason and sits
+# in no sheet but the archives. tools/repair_2026_12_27.py queues it back.
+#
+# So this guard now asks merge_master's list as well. The POSITIONAL rules
+# are what failed, so the shared list is matched without them — but only
+# inside the one shape that makes a hazard word a scope verdict rather than
+# a passing mention: the rejection must rest on "not a microbial pathogen"
+# or "no microbial hazard". That is exactly the condition
+# _microbial_only_refusal_excused applies, so the two gates now agree by
+# construction and tests/test_morning_fix_2026_12_27.py holds them level.
+#
+# What this does NOT widen: a rejection that says nothing about microbes.
+# Allergen-only, labelling, packaging, quality, pet food, animal feed,
+# non-food, pre-2026 and "not a recall" never mention a microbial verdict,
+# so they pass through untouched, exactly as before — including the six
+# CBD-for-pets rows the 2026-11-30 note deliberately left to reviewer 1.
+_MICROBIAL_VERDICT = re.compile(
+    r"not\s+a\s+microbial\s+pathogen|no\s+microbial\s+hazard"
+    r"|not\s+a\s+pathogen\b", re.I)
+
+
+def _shared_in_scope_hazard(why: str) -> bool:
+    """Does merge_master's in-scope hazard list name a hazard in this text?
+
+    Imported lazily and defensively: this module is also written to disk
+    from a workflow heredoc, where merge_master may not be importable, and
+    a guard that raises is a guard that stops protecting rows.
+    """
+    try:
+        from pipeline.merge_master import _NON_MICROBIAL_IN_SCOPE_HAZARDS
+    except Exception:                                        # noqa: BLE001
+        return False
+    low = str(why or "").lower()
+    return any(h in low for h in _NON_MICROBIAL_IN_SCOPE_HAZARDS)
+
+
+def in_scope_hazard_reason(why: str) -> bool:
+    """Is an IN-SCOPE hazard being given as the ground for rejection?"""
+    if _IN_SCOPE_HAZARD_REASON.search(str(why or "")):
+        return True
+    return bool(_MICROBIAL_VERDICT.search(str(why or ""))
+                and _shared_in_scope_hazard(why))
+
+
 # ── A TRANSPORT FAILURE IS NOT A VERDICT (morning fix 2026-12-06) ───────
 #
 # _NOT_FOUND_REASON above catches the ways a reviewer SAYS it could not
@@ -673,7 +760,7 @@ def reject_refusal(row: Dict[str, Any], reason: str) -> str:
     why = str(reason or "").strip()
     if not why:
         return ""
-    in_scope_hazard = bool(_IN_SCOPE_HAZARD_REASON.search(why))
+    in_scope_hazard = in_scope_hazard_reason(why)
     transport = transport_refusal(why)
     if not in_scope_hazard and not transport \
             and not _not_found_verdict(why):

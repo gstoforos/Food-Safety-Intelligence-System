@@ -165,6 +165,7 @@ HOST_FOR_CANONICAL_SOURCE: Dict[str, tuple] = {
     "GR-EFET":        ("efet.gr",),
     "ZA-NCC":         ("thencc.org.za",),
     "US-FSIS":        ("fsis.usda.gov",),
+    "US-WA-WSDA":     ("agr.wa.gov",),
     "US-FDA":         ("fda.gov", "accessdata.fda.gov"),
     "CA-CFIA":        ("recalls-rappels.canada.ca", "inspection.canada.ca"),
     "US-CDC":         ("cdc.gov",),

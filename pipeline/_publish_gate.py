@@ -2131,6 +2131,117 @@ def _non_food_appliance_blockers(row: Dict[str, Any]) -> List[str]:
     return out
 
 
+#: THE REGULATOR'S OWN SCOPE STATEMENT (morning fix 2026-12-27).
+#:
+#: THE ROWS THAT FOUND IT. Nine rows published on 2026-12-24 and counted in
+#: W52, every one of them LIVESTOCK FEED:
+#:
+#:   Recalls  2026-12-24  RappelConso (FR)  fiches 24471 … 24479
+#:     Product   "aa025522 - tradiponte perfo mi s25k", "aa014727 - pondeuse
+#:               regal ve", "aa029491 - mais regal s20k", …
+#:     Pathogen  Aflatoxin
+#:     Reason    "Teneur en aflatoxine b1 superieure a la limite
+#:               reglementaire …"
+#:
+#: Every one of those fiches is filed by the portal under "Alimentation >
+#: Aliments pour animaux d'elevage" and says, in its own words, "Aliment
+#: destine a l'alimentation animale" or "Mais a destination de
+#: l'alimentation animale". AFTS-FSIS is a HUMAN-food register by the
+#: standing pet_food_out_of_scope rule, so none of the nine belonged here.
+#:
+#: WHY EVERY EXISTING RULE WAS VACUOUS. is_pet_food_product() reads Product,
+#: Company, Brand and Reason, and is_pet_food_url() reads the URL slug.
+#: Nothing animal appears in any of them: the Product is a stock code, the
+#: Reason is about aflatoxin, and a RappelConso URL is /fiche-rappel/24479/
+#: interne. _PET_FOOD_RE itself is not at fault — hand it the string
+#: "Aliments pour animaux d'elevage" and it matches at once. The fact was
+#: simply never carried to any gate: the scraper read the sub-category for a
+#: Product fallback and threw it away, and its own non-food skip list, which
+#: does hold "animaux", is matched against the TOP-LEVEL category, which for
+#: livestock feed reads "Alimentation".
+#:
+#: So the scraper now records the regulator's own sub-category in Notes and
+#: this rule reads it. A classification the regulator published is better
+#: evidence of scope than any word list, and it needs no vocabulary kept in
+#: step with anybody: _PET_FOOD_RE already knows the phrases, in six
+#: languages, and now gets to see them.
+_SUBCATEGORY_NOTE = re.compile(
+    r"\[(?:sous-cat[ée]gorie|subcategory|regulator subcategory)\s*:\s*([^\]]{1,200})\]",
+    re.I)
+
+
+def _regulator_subcategory(row: Dict[str, Any]) -> str:
+    """The regulator's own sub-category, as a scraper recorded it in Notes."""
+    m = _SUBCATEGORY_NOTE.search(str(row.get("Notes") or ""))
+    return (m.group(1).strip() if m else "")
+
+
+def _animal_feed_blockers(row: Dict[str, Any]) -> List[str]:
+    """The regulator itself files this product as feed for animals."""
+    sub = _regulator_subcategory(row)
+    if not sub:
+        return []
+    try:
+        from pipeline._pathogen_scope import is_pet_food_product
+    except Exception:                                        # noqa: BLE001
+        return []
+    if not is_pet_food_product(sub):
+        return []
+    return [f"the regulator files this product under {sub!r} — animal feed "
+            f"and pet food are out of scope; AFTS-FSIS is a human-food "
+            f"register"]
+
+
+#: A NECKLACE IS NOT A FOOD EITHER (morning fix 2026-12-27).
+#:
+#: The durable-goods list above is appliances, the list beside it cosmetics,
+#: the next one cleaning chemicals, and none of the three holds a word for
+#: jewellery or a worn accessory. NVWA publishes consumer-product warnings
+#: on the same pages as its food ones, and on 2026-12-23 it warned about a
+#: "Goudkleurige Slangenketting" — a gold-coloured snake-chain NECKLACE —
+#: for cadmium. The row reached Weekly_Rejected with "Company is empty" as
+#: its ONLY publish-gate blocker: fill a firm in and a necklace publishes.
+#:
+#: Added here rather than left alone because the same morning widened
+#: pipeline/_url_guard.reject_refusal to stop reviewer 1 discarding rows on
+#: "the hazard is cadmium, not a microbial pathogen" — a widening that is
+#: right for food and would otherwise have parked this necklace in Pending
+#: and, on a second refusal, offered it to the livelock escalation. A guard
+#: that stops a false negative must not open a false positive beside it.
+_NON_FOOD_WORN_ITEM_MARKERS = (
+    # English
+    "necklace", "bracelet", "earring", "pendant", "anklet", "brooch",
+    "jewellery", "jewelry", "wristband", "watch strap", "sunglasses",
+    "contact lens", "contact lenses",
+    # the words the collectors' own titles and URL slugs carry
+    "slangenketting", "ketting", "armband", "oorbel", "sieraden",   # nl
+    "halskette", "armreif", "ohrring", "schmuck",                   # de
+    "collier", "bracelet fantaisie", "bijoux",                      # fr
+    "collar fantasia", "pulsera", "pendiente", "bisuteria",         # es
+    "collana", "bracciale", "orecchino", "bigiotteria",             # it
+)
+
+
+def _non_food_worn_item_blockers(row: Dict[str, Any]) -> List[str]:
+    """The thing recalled is jewellery or another worn accessory.
+
+    Reads Product and the URL slug only. Reason is deliberately NOT read,
+    for the reason given above _NON_FOOD_HOUSEHOLD_PRODUCT_MARKERS: a food
+    notice may mention a contaminant that also turns up in jewellery.
+    """
+    out: List[str] = []
+    blob = str(row.get("Product") or "").lower() + " " \
+        + str(row.get("URL") or "").lower().replace("-", " ")
+    for t in _NON_FOOD_WORN_ITEM_MARKERS:
+        if _word_in(blob, t):
+            out.append(
+                f"the row's own text names a worn accessory ({t!r}) — "
+                f"jewellery is not a food, however the regulator files it, "
+                f"and this is a food recall register")
+            break
+    return out
+
+
 #: tools/alert_vocab.py, loaded once. `tools` is a namespace package with no
 #: __init__.py, so `from tools import alert_vocab` works only when the repo
 #: ROOT is on sys.path — true for pytest and for `python -m pipeline.…`, not
@@ -3057,6 +3168,14 @@ def publish_blockers(row: Dict[str, Any]) -> List[str]:
     #      were both vacuous on the NKFH Bactador enzyme cleaner published
     #      on 2026-11-22. See _NON_FOOD_HOUSEHOLD_PRODUCT_MARKERS.
     problems.extend(_non_food_household_product_blockers(row))
+
+    # 10b-iii. THE REGULATOR'S OWN SUB-CATEGORY SAYS ANIMAL FEED
+    #      (2026-12-27). Nine livestock-feed rows published on 2026-12-24
+    #      are named above _SUBCATEGORY_NOTE. A JEWELLERY WARNING IS NOT A
+    #      FOOD RECALL either; the NVWA necklace that found it is named
+    #      above _NON_FOOD_WORN_ITEM_MARKERS.
+    problems.extend(_animal_feed_blockers(row))
+    problems.extend(_non_food_worn_item_blockers(row))
 
     # 10b-iii. A FIRM NAME NEVER CARRIES A CALENDAR DATE (2026-11-22).
     #      See _DATE_IN_A_NAME for the Étang de Thau row and the
