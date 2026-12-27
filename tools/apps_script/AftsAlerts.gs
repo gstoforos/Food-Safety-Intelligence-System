@@ -781,7 +781,7 @@ var PRODUCT_VOCAB = {
 };
 
 var COUNTRY_LIST = [
-  "Afghanistan", "Albania", "Argentina", "Australia", "Austria",
+  "Afghanistan", "Albania", "Algeria", "Argentina", "Australia", "Austria",
   "Azerbaijan", "Belgium", "Bolivia", "Bosnia and Herzegovina", "Botswana",
   "Brazil", "Bulgaria", "Canada", "Chile", "China", "Colombia", "Croatia",
   "Cyprus", "Czechia", "Denmark", "Ecuador", "Egypt", "Estonia",
