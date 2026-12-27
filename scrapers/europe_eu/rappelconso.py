@@ -560,6 +560,47 @@ def _is_non_food_category(cat: str) -> bool:
     return any(c.startswith(p) for p in RappelConsoScraper.NON_FOOD_PREFIXES)
 
 
+def _is_animal_feed_subcategory(subcat: str) -> bool:
+    """True when the record's SUB-category says the product is animal feed.
+
+    THE NINE ROWS THAT FOUND IT (morning fix 2026-12-27). Fiches 24471 to
+    24479, published 24/12/2026, aflatoxin B1 above the regulatory limit,
+    were all emitted by this scraper and all published as human-food
+    recalls. Every one is filed by the portal as
+
+        Categorie        "Alimentation"
+        Sous-categorie   "Aliments pour animaux d'elevage"
+
+    and says on its own page "Aliment destine a l'alimentation animale" or
+    "Mais a destination de l'alimentation animale".
+
+    NON_FOOD_PREFIXES above already holds "animaux", and the comment on it
+    says the list is "matched as accent-stripped lower-case PREFIXES of the
+    category field only, never on the sub-category". That was written for
+    pet food, which RappelConso files under a top-level "Animaux" category.
+    LIVESTOCK feed is not filed there: its top-level category is
+    "Alimentation", which is food, so the skip never fired and the only
+    statement of scope the portal makes about these records — the
+    sub-category — was read for a Product fallback and thrown away.
+
+    The vocabulary is _PET_FOOD_RE's, which already recognises "aliments
+    pour animaux", "alimentation animale", "diervoeding", "Futtermittel"
+    and the rest in six languages. Nothing new to keep in step with the
+    portal: the regulator's own classification does the work.
+
+    A SKIP LIST ONLY, like the one above: this is asked about the
+    sub-category and nothing else, so no human-food record can be lost to
+    it. Held by tests/test_morning_fix_2026_12_27.py.
+    """
+    if not str(subcat or "").strip():
+        return False
+    try:
+        from pipeline._pathogen_scope import is_pet_food_product
+    except Exception:                                        # noqa: BLE001
+        return False
+    return bool(is_pet_food_product(str(subcat)))
+
+
 class RappelConsoScraper(BaseScraper):
     AGENCY = "RappelConso (FR)"
     COUNTRY = "France"
@@ -979,6 +1020,18 @@ class RappelConsoScraper(BaseScraper):
                 # categories is skipped; anything else (Alimentation, or a
                 # V2 food sub-category surfacing in this field) still passes,
                 # so no food row can be lost to this check.
+                # The portal's own SUB-category is the only place a
+                # livestock-feed record says so; see
+                # _is_animal_feed_subcategory for the nine rows this cost.
+                _subcat_scope, _ = self._first(rec, self.SUBCATEGORY_FIELDS)
+                if _subcat_scope and _is_animal_feed_subcategory(_subcat_scope):
+                    skipped_non_food += 1
+                    log.info(
+                        "RappelConso fid=%s skipped: sub-category %r is "
+                        "animal feed, and AFTS-FSIS is a human-food register",
+                        self._first(rec, self.FID_FIELDS)[0],
+                        str(_subcat_scope)[:80])
+                    continue
                 if cat and _is_non_food_category(cat):
                     skipped_non_food += 1
                     log.info("RappelConso: skipped non-food fiche %s (%s)",
@@ -1193,6 +1246,13 @@ class RappelConsoScraper(BaseScraper):
 
                 # Notes — encode field provenance for claude-check
                 notes_parts = [distrib[:120]] if distrib else []
+                # The regulator's own classification, recorded so a
+                # downstream gate can read it rather than guess from a
+                # product name. pipeline/_publish_gate._animal_feed_blockers
+                # reads exactly this stamp.
+                if _subcat_scope:
+                    notes_parts.append(
+                        "[sous-categorie: %s]" % str(_subcat_scope)[:90])
                 if not company_raw and not brand_raw:
                     notes_parts.append(
                         "[scraper-flag: no Company/Brand from API — "
