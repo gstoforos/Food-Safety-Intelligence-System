@@ -1,5 +1,5 @@
 {
- "count": 78,
+ "count": 79,
  "countries": 67,
  "sources": [
   {
@@ -206,6 +206,11 @@
    "label": "CDC",
    "country": "United States",
    "domain": "cdc.gov"
+  },
+  {
+   "label": "WSDA (US-WA)",
+   "country": "United States",
+   "domain": "agr.wa.gov"
   },
   {
    "label": "CFIA",

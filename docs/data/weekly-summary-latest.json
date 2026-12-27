@@ -10,21 +10,21 @@
   "week_end_display": "27 Dec 2026",
   "span_days": 7,
   "bridge_edition": false,
-  "generated_utc": "2026-12-27T04:27:06.160378+00:00",
-  "prev_total": 72,
+  "generated_utc": "2026-12-27T08:43:48.867239+00:00",
+  "prev_total": 73,
   "prev_span_days": 7,
   "delta_per_day_pct": null,
   "stats": {
-    "total": 96,
-    "tier1": 52,
+    "total": 91,
+    "tier1": 53,
     "outbreaks": 0,
-    "delta": 24,
-    "delta_pct": 33
+    "delta": 18,
+    "delta_pct": 25
   },
   "leading_pathogen": {
     "name": "Salmonella spp.",
     "cases": 22,
-    "pct": 23
+    "pct": 24
   },
   "ai_lead_paragraph": "",
   "top_threats": [
@@ -37,7 +37,7 @@
       "outbreak": false,
       "company": "L'Autrefois",
       "brand": "L'Autrefois",
-      "product": "poulpe à la provençale 2 parts et 4 parts",
+      "product": "Octopus Provençal style (poulpe à la provençale), 2-portion and 4-portion",
       "country": "France",
       "source": "RappelConso (FR)",
       "url": "https://rappel.conso.gouv.fr/fiche-rappel/24494/interne"
@@ -51,7 +51,7 @@
       "outbreak": false,
       "company": "L'Autrefois",
       "brand": "L'Autrefois",
-      "product": "pieds paquets 2 parts et 4 parts",
+      "product": "Pieds et paquets, Provençal tripe and trotter stew, 2-portion and 4-portion",
       "country": "France",
       "source": "RappelConso (FR)",
       "url": "https://rappel.conso.gouv.fr/fiche-rappel/24493/interne"
