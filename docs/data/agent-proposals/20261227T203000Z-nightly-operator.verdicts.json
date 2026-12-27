@@ -1,0 +1,58 @@
+[
+  {
+    "proposal_id": "f871fb2ea2c66b43",
+    "action": "reject",
+    "applied": true,
+    "refusals": [],
+    "detail": "Pending row 3"
+  },
+  {
+    "proposal_id": "4b38fd807ee05cc7",
+    "action": "reject",
+    "applied": true,
+    "refusals": [],
+    "detail": "Pending row 4"
+  },
+  {
+    "proposal_id": "f5a5724cd452702f",
+    "action": "reject",
+    "applied": true,
+    "refusals": [],
+    "detail": "Pending row 6"
+  },
+  {
+    "proposal_id": "8c35bb1a1241c518",
+    "action": "reject",
+    "applied": true,
+    "refusals": [],
+    "detail": "Pending row 2"
+  },
+  {
+    "proposal_id": "ce6820e64921ae4a",
+    "action": "reject",
+    "applied": true,
+    "refusals": [],
+    "detail": "Pending row 8"
+  },
+  {
+    "proposal_id": "b1ea76049f41b374",
+    "action": "reject",
+    "applied": true,
+    "refusals": [],
+    "detail": "Pending row 9"
+  },
+  {
+    "proposal_id": "e56bbab7c7cad9a9",
+    "action": "reject",
+    "applied": true,
+    "refusals": [],
+    "detail": "Pending row 10"
+  },
+  {
+    "proposal_id": "1e035c79159e1158",
+    "action": "reject",
+    "applied": true,
+    "refusals": [],
+    "detail": "Pending row 11"
+  }
+]
