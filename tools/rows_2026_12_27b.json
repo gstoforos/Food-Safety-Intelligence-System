@@ -1,0 +1,17 @@
+[
+ {
+  "Date": "2026-12-14",
+  "Source": "WSDA (US-WA)",
+  "Company": "True North Creamery LLC",
+  "Brand": "True North Creamery",
+  "Product": "Retail raw whole milk, half-gallon and quart containers, best by 12/15 through 12/18",
+  "Pathogen": "Shiga toxin-producing E. coli (STEC)",
+  "Reason": "STEC found in retail raw whole milk by routine WSDA sampling on 12/07/2026; no known illnesses",
+  "Class": "Recall",
+  "Country": "United States",
+  "Region": "North America",
+  "Outbreak": 0,
+  "URL": "https://agr.wa.gov/lookuptypes/recallfile/172",
+  "Notes": "Added by the daily-global review 2026-12-27 (MISSING, absent from all five sheets; outside the brief's window, published 12/14/2026). Read on the Washington State Department of Agriculture's own notice: \"TRUE NORTH CREAMERY LLC VOLUNTARILY RECALLS WHOLE RETAIL RAW MILK BECAUSE OF POSSIBLE HEALTH RISK\"; Northport WA; half-gallon and quart; best by 12/15-12/18; Shiga toxin-producing E. coli found by WSDA routine sampling 12/07/2026; sold in Eastern Washington including retail stores; no known illnesses. US state agriculture departments are not a configured source."
+ }
+]

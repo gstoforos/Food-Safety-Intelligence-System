@@ -1,0 +1,62 @@
+[
+ {
+  "Date": "2026-12-23",
+  "Source": "BLV (CH)",
+  "Company": "Barkat Cash & Carry GmbH",
+  "Brand": "TRS",
+  "Product": "Cinnamon powder (Zimtpulver), 100 g, lot 2026030, best before 31.03.2029",
+  "Pathogen": "Lead (heavy metal)",
+  "Reason": "Lead content above the legal maximum level; a health risk cannot be ruled out",
+  "Class": "Recall",
+  "Country": "Switzerland",
+  "Region": "Europe",
+  "Outbreak": 0,
+  "URL": "https://www.blv.admin.ch/de/newnsb/Jkelbg0yBRXO",
+  "Notes": "Added by the morning fix pass 2026-12-27. Read on the BLV/FSVO public warning at blv.admin.ch/de/newnsb/Jkelbg0yBRXO, published 23 December 2026: product «Cinnamon Powder» (Zimtpulver) 100 g, Marke TRS, Los 2026030, MHD 31.03.2029; importer Barkat Cash & Carry GmbH, which «umgehend aus dem Verkauf genommen und einen Rückruf gestartet»; hazard «ein zu hoher Bleigehalt nachgewiesen», with a health risk that «kann nicht ausgeschlossen werden». The recall is also carried on the FSVO recall register as recallswiss notice 1225, whose own title says the lead content is above the legal maximum. BLV publishes the notice as an \"Oeffentliche Warnung\" and the FSVO recall register carries it as recall 1225; Class is written as \"Recall\", the value the register already uses for 48 other BLV rows, rather than adding a one-row Class to the controlled vocabulary. Heavy metals are in the printed scope (R6). Reviewer 1 archived both copies as 'not a microbial pathogen' — one of them reading Blei (lead) as an undeclared allergen. [original product: «Cinnamon Powder» (Zimtpulver) der Marke TRS] [original company: BARKAT CASH + CARRY GmbH] [original Reason (de): \"wegen eines erhöhten Blei-Gehalts über dem gesetzlichen Höchstgehalt\"]"
+ },
+ {
+  "Date": "2026-12-23",
+  "Source": "RappelConso (FR)",
+  "Company": "Boutique Elite CBD",
+  "Brand": "LEMONNADE",
+  "Product": "THC gummies \"Sherbert Swirl\" (Lemonade 10 mg D9 Souvenir Gummies)",
+  "Pathogen": "Delta-9-THC (tetrahydrocannabinol)",
+  "Reason": "Prohibited substance: food containing cannabinoids, not authorized for sale; delta-9-tetrahydrocannabinol present at 10 mg per gummy",
+  "Class": "Voluntary",
+  "Country": "France",
+  "Region": "Europe",
+  "Outbreak": 0,
+  "URL": "https://rappel.conso.gouv.fr/fiche-rappel/24465/interne",
+  "Notes": "Added by the morning fix pass 2026-12-27. Read on RappelConso fiche 24465, published 23/12/2026: dénomination « Bonbons gélifiés au THC « Sherbert Swirl » (Lemonade 10 mg D9 Souvenir Gummies) »; marque LEMONNADE; distributeur Boutique Elite CBD, 41 rue Saint-Spire, 91100 Corbeil-Essonnes. THC over a reference dose is in the printed scope (R6) and the register already publishes six Delta-9-THC rows out of RappelConso. Reviewer 1 archived this row as 'Hazard is THC, not a microbial pathogen'. [original product: bonbons gélifiés au THC « Sherbert Swirl » (Lemonade 10 mg D9 Souvenir Gummies)] [original Reason (fr): \"Présence de THC (delta-9-tétrahydrocannabinol) : denrée alimentaire contenant des cannabinoïdes, non autorisée à la vente.\" ; risques encourus \"Présence de substance interdite\"]"
+ },
+ {
+  "Date": "2026-12-23",
+  "Source": "RappelConso (FR)",
+  "Company": "Boutique Elite CBD",
+  "Brand": "LEMONNADE",
+  "Product": "THC gummies \"Black Cherry Soda\" (Lemonade 10 mg D9 Souvenir Gummies)",
+  "Pathogen": "Delta-9-THC (tetrahydrocannabinol)",
+  "Reason": "Prohibited substance: food containing cannabinoids, not authorized for sale; delta-9-tetrahydrocannabinol present at 10 mg per gummy",
+  "Class": "Voluntary",
+  "Country": "France",
+  "Region": "Europe",
+  "Outbreak": 0,
+  "URL": "https://rappel.conso.gouv.fr/fiche-rappel/24464/interne",
+  "Notes": "Added by the morning fix pass 2026-12-27. Read on RappelConso fiche 24464, published 23/12/2026: dénomination « Bonbons gélifiés au THC « Black Cherry Soda » (Lemonade 10 mg D9 Souvenir Gummies) »; marque LEMONNADE; distributeur Boutique Elite CBD, 41 rue Saint-Spire, 91100 Corbeil-Essonnes. THC over a reference dose is in the printed scope (R6). Reviewer 1 archived this row as 'Presence of THC, not a microbial pathogen'. [original product: bonbons gélifiés au THC « Black Cherry Soda » (Lemonade 10 mg D9 Souvenir Gummies)] [original Reason (fr): \"Présence de THC (delta-9-tétrahydrocannabinol) : denrée alimentaire contenant des cannabinoïdes, non autorisée à la vente.\" ; risques encourus \"Présence de substance interdite\"]"
+ },
+ {
+  "Date": "2026-12-23",
+  "Source": "RappelConso (FR)",
+  "Company": "Boutique Elite CBD",
+  "Brand": "Unbranded (bulk, supplier DELI-HEMP PRO)",
+  "Product": "THC gummies 30 mg, USA, strawberry flavor, sold loose",
+  "Pathogen": "Delta-9-THC (tetrahydrocannabinol)",
+  "Reason": "Prohibited substance: high THC content, 30 mg per gummy",
+  "Class": "Voluntary",
+  "Country": "France",
+  "Region": "Europe",
+  "Outbreak": 0,
+  "URL": "https://rappel.conso.gouv.fr/fiche-rappel/24463/interne",
+  "Notes": "Added by the morning fix pass 2026-12-27. Read on RappelConso fiche 24463, published 23/12/2026: dénomination « Gommes au THC 30 mg – USA – saveur fraise (Strawberry), vendues en vrac »; marque « Sans marque (vrac, fournisseur DELI-HEMP PRO) »; distributeur Boutique Elite CBD, 41 rue Saint-Spire, 91100 Corbeil-Essonnes. THC over a reference dose is in the printed scope (R6). Reviewer 1 archived this row as 'Hazard is not a microbial pathogen, but a presence of THC at high concentration'. [original product: gommes au THC 30 mg – USA – saveur fraise (Strawberry), vendues en vrac] [original company: Boutique Elite CBD] [original brand: Sans marque (vrac, fournisseur DELI-HEMP PRO)] [original Reason (fr): \"Présence de THC à forte teneur (30 mg par gomme)\" ; risques encourus \"Présence de substance interdite\"]"
+ }
+]

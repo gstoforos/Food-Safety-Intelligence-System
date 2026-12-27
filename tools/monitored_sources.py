@@ -90,6 +90,9 @@ SOURCES = [
     ("FDA", "United States", "fda.gov"),
     ("USDA FSIS", "United States", "fsis.usda.gov"),
     ("CDC", "United States", "cdc.gov"),
+    # US state agriculture department, added 2026-12-27 for a raw-milk STEC
+    # recall that no federal register carried (daily-global 2026-12-27).
+    ("WSDA (US-WA)", "United States", "agr.wa.gov"),
     ("CFIA", "Canada", "inspection.canada.ca"),
     # Two hosts, both live. MAPAQ's own site carries the programme pages;
     # the per-notice "mise en garde à la population" pages are published on

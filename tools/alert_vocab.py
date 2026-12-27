@@ -726,6 +726,16 @@ COUNTRY: list[str] = [
     # test_alert_vocab.py::test_every_register_country_is_offered — the same
     # gap this test caught for Russia on 2026-10-02 and Iceland on 2026-10-14.
     "Albania",
+    # Algeria entered the register on 2026-12-22 — RASFF notification
+    # 895384, ochratoxin A above the maximum content in branched dates of
+    # Algerian origin, published to Recalls the same week, and RappelConso
+    # fiche 24466 of 2026-12-23 recalls "dattes d'algerie 1kg cat 1" for
+    # the same hazard. No offered word reached either, so a subscriber
+    # watching that origin would not have been alerted. Found by
+    # test_alert_vocab.py::test_every_register_country_is_offered, as
+    # Russia was on 2026-10-02, Iceland on 2026-10-14 and Albania on
+    # 2026-10-26.
+    "Algeria",
     "Argentina", "Australia", "Austria", "Azerbaijan",
     "Belgium", "Bolivia", "Bosnia and Herzegovina", "Botswana", "Brazil",
     "Bulgaria", "Canada", "Chile", "China", "Colombia", "Croatia", "Cyprus",
