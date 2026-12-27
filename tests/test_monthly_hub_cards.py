@@ -114,21 +114,46 @@ class TestHubContractUnchanged(unittest.TestCase):
         if not HUB.exists():                      # pragma: no cover
             self.skipTest("hub.html not present")
 
+    # ── RE-ANCHORED 2026-12-27 ───────────────────────────────────────────
+    #
+    # docs/hub.html was replaced by hand (commit db5b9c31d, "Add files via
+    # upload"): the card carousel and its renderCard/renderComing/linkFor
+    # functions are gone, and the page is now a month dial plus a row list.
+    # These three tests kept grepping for the OLD function names and the old
+    # "Temporarily unavailable" string, so all three failed on main for as
+    # long as the new page has been live, while the three BEHAVIOURS they
+    # exist to protect were in fact all present in it.
+    #
+    # The behaviours are what the contract is, so each test below now asks
+    # the new page, in the new page's own terms, the same question it asked
+    # the old one. Assertions, not string archaeology: if the page is
+    # rewritten again these say what has to survive.
+
     def test_hub_no_longer_silently_deletes_a_month(self):
         """It used to `return ''` and the month vanished without trace. A
-        missing PDF must now be VISIBLE as a Coming Soon card."""
+        month with no PDF must stay VISIBLE."""
         src = HUB.read_text(encoding="utf-8")
         self.assertNotIn("if (!lnk.href) return ''", src,
                          "hub.html is silently omitting months again")
-        self.assertIn("return renderComing(", src)
+        # The dial draws a month with no entry as a dashed spoke …
+        self.assertIn("if (!e){", src,
+                      "the dial no longer draws a month it has no entry for")
+        # … and the row list draws a month with no PDF with 'Soon' in place
+        # of the PDF button, rather than dropping the row.
+        self.assertRegex(
+            src, r"pdf\s*\?[^;]*?PDF</a>'\s*:\s*'Soon'",
+            "a month without a PDF must still render a row, with 'Soon' "
+            "where its PDF button goes")
 
     def test_hub_shows_something_when_the_index_yields_no_cards(self):
         src = HUB.read_text(encoding="utf-8")
-        self.assertIn("Temporarily unavailable", src,
+        self.assertIn("could not be loaded right now", src,
                       "a failed index fetch would leave 'Loading…' up for ever")
 
     def test_hub_logs_a_missing_pdf_url(self):
         src = HUB.read_text(encoding="utf-8")
+        self.assertIn("no PDF for", src,
+                      "hub.html no longer warns about a null pdf_url")
         self.assertIn("set_pdf_urls", src,
                       "the console warning should name the fix")
 
