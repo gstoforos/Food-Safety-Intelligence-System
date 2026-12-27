@@ -1,0 +1,159 @@
+{
+  "schema": 1,
+  "agent": "nightly-operator",
+  "generated_utc": "20261227T203000Z",
+  "proposals": [
+    {
+      "action": "reject",
+      "target": {
+        "url": "https://rappel.conso.gouv.fr/fiche-rappel/24409/interne",
+        "sheet": "Pending"
+      },
+      "changes": {},
+      "reason": "out_of_scope: labelling / hygiene-plan compliance; no hazard agent named on the fiche",
+      "evidence": [
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24409/interne",
+          "quote": "Défaut d'étiquetage avec indication des mentions réglementaires - Absence de PMS (Plan de Maîtrise Sanitaire); Risques encourus: Anomalie d'étiquetage",
+          "retrieved_utc": "2026-12-27T20:20:00Z"
+        }
+      ],
+      "confidence": 0.97,
+      "agent": "nightly-operator"
+    },
+    {
+      "action": "reject",
+      "target": {
+        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/ready-pac-foods-inc-recalls-four-salad-kits-due-possible-health-risk-listeria-monocytogenes",
+        "sheet": "Pending"
+      },
+      "changes": {},
+      "reason": "not_in_period: the FDA page is the Ready Pac salad-kit recall of 8 Feb 2024; Product is a Martha Stewart news headline",
+      "evidence": [
+        {
+          "kind": "regulator_page",
+          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/ready-pac-foods-inc-recalls-four-salad-kits-due-possible-health-risk-listeria-monocytogenes",
+          "quote": "Company Announcement Date: February 08, 2024 ... Southwest Chopped Salad Kit, Bacon Ranch Crunch Kit, Fresh Mex Chopped Kit, Queso Crunch Salad Kit",
+          "retrieved_utc": "2026-12-27T20:20:00Z"
+        }
+      ],
+      "confidence": 0.97,
+      "agent": "nightly-operator"
+    },
+    {
+      "action": "reject",
+      "target": {
+        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/abbott-voluntarily-recalls-select-therapeutic-nutrition-products-sold-predominantly-institutional",
+        "sheet": "Pending"
+      },
+      "changes": {},
+      "reason": "out_of_scope: quality/spoilage, no microorganism or contaminant named on the FDA notice",
+      "evidence": [
+        {
+          "kind": "regulator_page",
+          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/abbott-voluntarily-recalls-select-therapeutic-nutrition-products-sold-predominantly-institutional",
+          "quote": "Reason for Announcement: Due to the potential of spoilage ... Spoiled product could lead to transient gastrointestinal symptoms and should not be consumed",
+          "retrieved_utc": "2026-12-27T20:25:00Z"
+        }
+      ],
+      "confidence": 0.93,
+      "agent": "nightly-operator"
+    },
+    {
+      "action": "reject",
+      "target": {
+        "url": "https://www.recallswiss.admin.ch/customer-access/#Recalls/1225",
+        "sheet": "Pending"
+      },
+      "changes": {},
+      "reason": "duplicate: the TRS cinnamon (lead) recall by Barkat Cash & Carry is already published from the BLV warning blv.admin.ch/de/newnsb/Jkelbg0yBRXO (added 2026-12-27)",
+      "evidence": [
+        {
+          "kind": "corpus_row",
+          "url": "https://www.blv.admin.ch/de/newnsb/Jkelbg0yBRXO",
+          "quote": "Recalls: 2026-12-23 | BLV (CH) | Barkat Cash & Carry GmbH | TRS | Cinnamon powder (Zimtpulver), 100 g, lot 2026030 | Lead (heavy metal)",
+          "retrieved_utc": "2026-12-27T20:10:00Z"
+        }
+      ],
+      "confidence": 0.95,
+      "agent": "nightly-operator"
+    },
+    {
+      "action": "reject",
+      "target": {
+        "url": "https://thencc.org.za/product-recalls-tissue-box-toy-and-batteries-of-a-santa-cruz-heckler-9ebike/",
+        "sheet": "Pending"
+      },
+      "changes": {},
+      "reason": "out_of_scope: non-food articles (a Fisher-Price toy and e-bike lithium batteries); rejected before (gap_finder/za, 2026-08-13)",
+      "evidence": [
+        {
+          "kind": "corpus_row",
+          "url": "https://thencc.org.za/product-recalls-tissue-box-toy-and-batteries-of-a-santa-cruz-heckler-9ebike/",
+          "quote": "Product: Tissue Box Toy and Batteries of a Santa Cruz Heckler 9EBIKE; Reason: Recall of lithium-ion batteries and Tissue Box Toy",
+          "retrieved_utc": "2026-12-27T20:10:00Z"
+        }
+      ],
+      "confidence": 0.95,
+      "agent": "nightly-operator"
+    },
+    {
+      "action": "reject",
+      "target": {
+        "url": "https://thencc.org.za/consumer-groups/",
+        "sheet": "Pending"
+      },
+      "changes": {},
+      "reason": "not_a_recall: generic NCC section page, no product or hazard; rejected twice before (review-agent 2026-12-18: no recall information on the page)",
+      "evidence": [
+        {
+          "kind": "corpus_row",
+          "url": "https://thencc.org.za/consumer-groups/",
+          "quote": "[review-agent 2026-12-18: REJECTED — Review agent: No recall information found on the page]",
+          "retrieved_utc": "2026-12-27T20:10:00Z"
+        }
+      ],
+      "confidence": 0.95,
+      "agent": "nightly-operator"
+    },
+    {
+      "action": "reject",
+      "target": {
+        "url": "https://nafdac.gov.ng/public-alert-no-028-2026-recall-of-childrens-ibuprofen-oral-suspension-in-the-united-states-due-to-potential-contamination-with-foreign-material/",
+        "sheet": "Pending"
+      },
+      "changes": {},
+      "reason": "out_of_scope: a medicine (children's ibuprofen oral suspension), not food; rejected before (review-agent 2026-12-19)",
+      "evidence": [
+        {
+          "kind": "corpus_row",
+          "url": "https://nafdac.gov.ng/public-alert-no-028-2026-recall-of-childrens-ibuprofen-oral-suspension-in-the-united-states-due-to-potential-contamination-with-foreign-material/",
+          "quote": "Brand: Children's Ibuprofen; Product: Ibuprofen Oral Suspension",
+          "retrieved_utc": "2026-12-27T20:10:00Z"
+        }
+      ],
+      "confidence": 0.97,
+      "agent": "nightly-operator"
+    },
+    {
+      "action": "reject",
+      "target": {
+        "url": "https://nafdac.gov.ng/public-alert-no-045-2026-alerts-on-confirmed-counterfeit-roche-oncology-products-in-nigeria/",
+        "sheet": "Pending"
+      },
+      "changes": {},
+      "reason": "out_of_scope: counterfeit oncology medicines (Roche), not food; rejected before (gap_finder/ng)",
+      "evidence": [
+        {
+          "kind": "corpus_row",
+          "url": "https://nafdac.gov.ng/public-alert-no-045-2026-alerts-on-confirmed-counterfeit-roche-oncology-products-in-nigeria/",
+          "quote": "Company: F. Hoffmann-La Roche Ltd.; Product: Oncology Products; Reason: Circulation of multiple confirmed counterfeit oncology products",
+          "retrieved_utc": "2026-12-27T20:10:00Z"
+        }
+      ],
+      "confidence": 0.97,
+      "agent": "nightly-operator"
+    }
+  ]
+}
