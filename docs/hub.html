@@ -310,7 +310,7 @@ function show(year){
   dial();
   $('rows').innerHTML=list.slice().reverse().map(function(e){
     var pdf=pdfFor(e), t=num(e.total)||0, h=Math.min(t,num(e.tier1)||0), name=MONTHS[e.month_num-1];
-    if (!pdf && window.console) console.warn('[FSIS hub] no PDF for '+mkey(e)+' — pdf_url is null and there is no LEGACY_PDF entry');
+    if (!pdf && window.console) console.warn('[FSIS hub] no PDF for '+mkey(e)+' — pdf_url is null and there is no LEGACY_PDF entry. Run: python -m pipeline.set_pdf_urls --index docs/data/monthly-index.json');
     return '<li data-key="'+mkey(e)+'"><span class="m s">'+name+'</span>'
       + '<span class="bar" aria-hidden="true"><i style="width:'+(h/peak*100).toFixed(2)+'%"></i><i style="width:'+((t-h)/peak*100).toFixed(2)+'%"></i></span>'
       + '<span class="c c1"><b>'+fmt(e.total)+'</b><small>recalls</small></span>'
