@@ -254,7 +254,9 @@ HOST_FOR_CANONICAL_SOURCE: Dict[str, tuple] = {
     "KE-KEBS":            ("kebs.org",),   # Kenya
     "CO-INVIMA":      ("invima.gov.co",),
     "AR-ANMAT":       ("argentina.gob.ar", "anmat.gob.ar"),
-    "COMESA":         ("comesa.int",),
+    # comesacompetition.org: the COMESA Competition and Consumer Commission,
+    # which issues COMESA's consumer recall warnings (added 2026-12-27).
+    "COMESA":         ("comesa.int", "comesacompetition.org"),
     "EE-VTA":         ("pta.agri.ee",),
     "GH-FDA":         ("fdaghana.gov.gh",),
 }

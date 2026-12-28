@@ -439,8 +439,29 @@ def merge_xlsx_with_remote(
                 "DateAdded", "LastUpdated", "LastChecked",
                 "Week_Added", "Reviewed",
             ]
-    wr_merged = _merge_unique(wr_remote, wr_ours, _wr_dedup_key)
-    _assert_no_shrink("Weekly_Review", wr_remote, wr_ours, wr_merged, _wr_dedup_key)
+    wr_merged_raw = _merge_unique(wr_remote, wr_ours, _wr_dedup_key)
+    _assert_no_shrink("Weekly_Review", wr_remote, wr_ours, wr_merged_raw, _wr_dedup_key)
+    # ── THE RECALLS RESURRECTION GUARD, FOR ITS COPY TOO (2026-12-27) ──
+    # Weekly_Review holds a copy of every row published in the week, and
+    # this union had no guard. On 2026-12-27 the operator's upload
+    # (b1f02974d) removed nine RappelConso livestock-feed rows from Recalls
+    # AND Weekly_Review and archived them; the Spanish gap finder, in flight
+    # with the pre-upload workbook, merged ten minutes later (d3f744150) and
+    # this union put all nine back into Weekly_Review — where the Sunday
+    # review and the weekly report read them. Recalls stayed clean only
+    # because of the 2026-10-18 guard above. Same rule, same evidence: an
+    # OUR-side Weekly_Review row is dropped only when its key is absent from
+    # the remote's Weekly_Review AND its URL is archived on the remote.
+    _wr_remote_keys = {_wr_dedup_key(r) for r in wr_remote}
+    wr_merged = [
+        r for r in wr_merged_raw
+        if _wr_dedup_key(r) in _wr_remote_keys
+        or str(r.get("URL") or "").strip().lower() not in _rec_archived
+    ]
+    if len(wr_merged) != len(wr_merged_raw):
+        log.warning("xlsx row-union: %d removed Weekly_Review row(s) NOT "
+                    "resurrected (absent from remote, archived on the remote)",
+                    len(wr_merged_raw) - len(wr_merged))
 
     # ── Weekly_Rejected (audit 2026-05-12) ────────────────────────────
     # Pre-2026-05-12 this module silently dropped the Weekly_Rejected

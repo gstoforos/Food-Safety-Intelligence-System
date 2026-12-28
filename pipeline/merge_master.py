@@ -1603,6 +1603,72 @@ _NON_MICROBIAL_IN_SCOPE_HAZARDS = (
     "process deviation",
 )
 
+# ── THE SAME HAZARDS IN THE REGULATORS' OWN LANGUAGES (2026-12-27) ───────
+#
+# Operator ruling 2026-12-27 ("yes, fix it"), on the morning fix's open
+# question. Reviewer 1 copies the regulator's word for the hazard into its
+# English verdict: BLV's TRS Cinnamon Powder (lead over the legal maximum)
+# was archived from its second page on "The hazard is undeclared allergen
+# (Blei) and not a microbial pathogen" — Blei is German for lead, and no
+# English word in the list above appears. The same happens with French
+# (plomb), Spanish (plomo) and Italian (piombo) notices.
+#
+# These are matched as WHOLE WORDS, not substrings: "blei" is the start of
+# "bleiben" (to remain), "verre" of "verrerie", "metal" of "metallic". The
+# English list above keeps its plain-substring match unchanged. Accepted
+# consequence (the operator's call): a "not a microbial pathogen" refusal
+# that names one of these words no longer stands on that ground alone.
+_NON_MICROBIAL_IN_SCOPE_HAZARDS_FOREIGN = (
+    # lead, cadmium, mercury, arsenic, heavy metals
+    "blei", "plomb", "plomo", "piombo",
+    "quecksilber", "mercure", "mercurio",
+    "arsen", "arsenic", "arsénico", "arsenico",
+    "schwermetall", "schwermetalle", "métaux lourds", "metales pesados",
+    "metalli pesanti",
+    # mould
+    "schimmel", "schimmelpilz", "schimmelbefall", "moisissure",
+    "moisissures", "moho", "mohos", "muffa", "muffe",
+    # foreign bodies
+    "fremdkörper", "glassplitter", "glasscherben", "metallteile",
+    "metallsplitter", "kunststoffteile", "corps étranger",
+    "corps étrangers", "morceaux de verre", "fragments de verre",
+    "cuerpo extraño", "cuerpos extraños", "fragmentos de vidrio",
+    "corpo estraneo", "corpi estranei", "frammenti di vetro",
+    "frammenti metallici",
+    # pests
+    "schädlinge", "schädlingsbefall", "mäusekot", "nagetiere", "nagetier",
+    "nuisibles", "rongeurs", "déjections", "crottes de souris",
+    "roedores", "excrementos", "plagas",
+    "roditori", "escrementi", "escrementi di topo", "infestazione",
+    # residues and chemical contaminants
+    "pestizid", "pestizide", "pflanzenschutzmittel", "plaguicida",
+    "plaguicidas", "pesticida", "pesticidi", "fitofarmaci",
+    "ethylenoxid", "oxyde d'éthylène", "óxido de etileno",
+    "ossido di etilene", "rückstände", "résidus", "residuos", "residui",
+    # toxins
+    "aflatoxine", "aflatoxina", "aflatossina", "aflatossine",
+    "ochratoxine", "ocratoxina", "ocratossina", "mykotoxin", "mykotoxine",
+    "mycotoxine", "micotoxina", "micotossine", "tropanalkaloide",
+    "alcaloïdes tropaniques", "alcaloides tropánicos", "alcaloidi tropanici",
+)
+_FOREIGN_HAZARD_RE = re.compile(
+    r"(?<![\wÀ-ÿ])(?:"
+    + "|".join(re.escape(w) for w in sorted(
+        _NON_MICROBIAL_IN_SCOPE_HAZARDS_FOREIGN, key=len, reverse=True))
+    + r")(?![\wÀ-ÿ])",
+    re.I)
+
+
+def names_non_microbial_in_scope_hazard(text: str) -> bool:
+    """Does this text name an in-scope non-microbial hazard, in English
+    (substring, as since 2026-10-29) or in a regulator's own language
+    (whole word, since 2026-12-27)?  The one question both the re-promotion
+    gate and pipeline/_url_guard ask."""
+    low = str(text or "").lower()
+    if any(h in low for h in _NON_MICROBIAL_IN_SCOPE_HAZARDS):
+        return True
+    return bool(_FOREIGN_HAZARD_RE.search(low))
+
 
 def _microbial_only_refusal_excused(desc: str) -> bool:
     """True when a "not microbial" refusal names an in-scope hazard anyway.
@@ -1618,7 +1684,7 @@ def _microbial_only_refusal_excused(desc: str) -> bool:
     if any(m in dl for m in _TERMINAL_REJECTION_MARKERS
            if m not in microbial):
         return False
-    return any(h in dl for h in _NON_MICROBIAL_IN_SCOPE_HAZARDS)
+    return names_non_microbial_in_scope_hazard(dl)
 
 # Rejection reasons that look terminal but must NOT block a re-ingestion any
 # more, because the policy that produced them has since changed (2026-09-07:

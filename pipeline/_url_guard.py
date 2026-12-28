@@ -550,11 +550,12 @@ def _shared_in_scope_hazard(why: str) -> bool:
     a guard that raises is a guard that stops protecting rows.
     """
     try:
-        from pipeline.merge_master import _NON_MICROBIAL_IN_SCOPE_HAZARDS
+        from pipeline.merge_master import names_non_microbial_in_scope_hazard
     except Exception:                                        # noqa: BLE001
         return False
-    low = str(why or "").lower()
-    return any(h in low for h in _NON_MICROBIAL_IN_SCOPE_HAZARDS)
+    # 2026-12-27: the same matcher merge_master uses, which also reads the
+    # hazard in German, French, Spanish and Italian (whole words).
+    return names_non_microbial_in_scope_hazard(why)
 
 
 def in_scope_hazard_reason(why: str) -> bool:
@@ -742,6 +743,91 @@ def _not_found_verdict(reason: str) -> bool:
     return False
 
 
+# ── A ROW WHOSE OWN TEXT IS AN AGGREGATOR HEADLINE (audit 2026-12-28) ────
+#
+# THE ROW THAT FOUND THIS. Pending, Source "FDA (via Google News)", Date
+# 2026-12-21, Company empty, and Product AND Reason both holding one string:
+#
+#   "Packaged Salad Recalled Over Listeria Risk—Check Your Fridge
+#    - Martha Stewart"
+#
+# — a Google News item title, publisher attribution and all. The URL on the
+# row is on FDA's own domain and is a specific recall page:
+#
+#   fda.gov/safety/recalls-market-withdrawals-safety-alerts/
+#   ready-pac-foods-inc-recalls-four-salad-kits-due-possible-health-risk-
+#   listeria-monocytogenes
+#
+# Read on that FDA page today: it is the READY PAC FOODS recall of four
+# salad kits, use-by dates 12/27/2023 to 2/19/2024, published 8 February
+# 2024, secondary to the Rizo-Lopez Foods cheese recall. It is not the
+# recall the headline describes, and it is two years outside the window.
+# The recall the headline DOES describe — organicgirl 16 oz Baby Spring
+# Mix, Listeria monocytogenes, WSDA sample — has been published in Recalls
+# since 2026-12-19 under its own FDA URL (organicgirl-recalls-limited...).
+#
+# WHY IT SURVIVED FOUR DAYS. Reviewer 1 rejected it on 2026-12-25 and again
+# on 2026-12-26 as "No official regulator URL found". Both times
+# reject_refusal below refused the rejection, because _not_found_verdict
+# fired and host_is_authority(url) is true — FDA is an authority host and
+# the page is specific, so by the guard's own test reviewer 1 was wrong
+# about reachability. It was. But reachability was never this row's defect:
+# the URL resolves to a DIFFERENT recall. The guard had no way to see that,
+# and the 2026-09-25 livelock escalation then advanced the row to
+# pending_gap_v2 and left reviewer 2 to "read the firm from the notice".
+# Had reviewer 2 done so and written "Ready Pac Foods, Inc." into Company,
+# every remaining publish-gate rule would have been satisfied and a
+# February-2024 recall would have been published into ISO week 52 of 2026.
+#
+# THE NARROW RULE. An authority host proves the URL exists. On a row whose
+# own Product and Reason are an aggregator's headline there is no recall
+# description on the row to hold the notice to, so the host proves nothing
+# about whether the notice is THIS row's recall, and the guard must not
+# spend a refusal defending it. Reviewer 1's verdict stands and the row is
+# archived like any other news-headline row.
+#
+# Measured over every row of all five sheets of the workbook of 2026-12-28:
+# this predicate is true of ONE row — the Pending row above — and of no row
+# in Recalls. Twenty-seven rows of this shape already sit in Rejected and
+# four in Weekly_Rejected, which is what happens when the guard does not
+# stand in the way; letting a rejection through on an already-rejected row
+# changes nothing.
+#
+#: A news item title ends in the publisher's name after a dash: Google News
+#: builds " - <Publisher>" and " – <Publisher>" that way. Anchored at the
+#: end and capped at 40 characters so a product name containing a dash
+#: ("Pieds et paquets - Provencal tripe") is not mistaken for one.
+_HEADLINE_PUBLISHER_TAIL = re.compile(
+    r"\s[-–—]\s[A-Z][A-Za-z0-9&.'’ ]{2,40}$"
+)
+
+#: Provenance markers the news and gap-finder paths write into Notes.
+_NEWS_PROVENANCE = ("via google news", "news_src=")
+
+
+def row_text_is_an_aggregator_headline(row: Dict[str, Any]) -> bool:
+    """True when this row's Product AND Reason are one news headline.
+
+    All three conditions must hold, so that a real recall description is
+    never mistaken for a headline:
+
+    * Product and Reason are both non-empty and are the SAME string. A row
+      read from a notice has a product in one field and a hazard in the
+      other; only a row built from a feed title has the title in both.
+    * That string ends in a publisher attribution (" - Martha Stewart").
+    * Notes carry a news-path provenance marker, so the row is known to
+      have come from an aggregator rather than from a regulator's page.
+    """
+    product = str(row.get("Product") or "").strip()
+    reason = str(row.get("Reason") or "").strip()
+    if not product or not reason or product != reason:
+        return False
+    if not _HEADLINE_PUBLISHER_TAIL.search(reason):
+        return False
+    notes = str(row.get("Notes") or "").lower()
+    return any(marker in notes for marker in _NEWS_PROVENANCE)
+
+
 def reject_refusal(row: Dict[str, Any], reason: str) -> str:
     """"" if reviewer 1 may reject on this reason, else why it may not.
 
@@ -770,6 +856,24 @@ def reject_refusal(row: Dict[str, Any], reason: str) -> str:
         return ""          # nothing on the row to contradict the model
     if not host_is_authority(url):
         return ""          # a news or unknown host proves nothing
+    if in_scope_hazard:
+        # Checked BEFORE the headline rule below, and deliberately so: this
+        # refusal is about the GROUND reviewer 1 gave, not about the URL. An
+        # in-scope hazard is not a reason to discard any row, whatever the
+        # row's own text looks like, so the headline rule must not reach it.
+        return (f"'{why[:90]}' names a hazard class this register PUBLISHES "
+                f"— foreign material, mould, pest, heavy metals and chemical "
+                f"contaminants are all in scope — so it is not a ground for "
+                f"rejection. The notice is on the authority's own domain "
+                f"({url}). Allergen-only, labelling, packaging, quality and "
+                f"non-food remain yours to reject.")
+    if row_text_is_an_aggregator_headline(row):
+        # The remaining two refusals both rest on the URL being on the
+        # authority's own domain. That proves the URL exists; it cannot prove
+        # the notice is this row's recall, and this row carries no recall
+        # description to hold it to. See the audit note above reject_refusal.
+        # Reviewer 1's verdict stands.
+        return ""
     if transport:
         return (f"the whole verdict on this row is {why[:60]!r} — a "
                 f"transport failure, which is evidence about the network or "
@@ -777,13 +881,6 @@ def reject_refusal(row: Dict[str, Any], reason: str) -> str:
                 f"is on the authority's own domain ({url}). Only a response "
                 f"that proves the resource is gone (404/410) says anything "
                 f"about the URL.")
-    if in_scope_hazard:
-        return (f"'{why[:90]}' names a hazard class this register PUBLISHES "
-                f"— foreign material, mould, pest, heavy metals and chemical "
-                f"contaminants are all in scope — so it is not a ground for "
-                f"rejection. The notice is on the authority's own domain "
-                f"({url}). Allergen-only, labelling, packaging, quality and "
-                f"non-food remain yours to reject.")
     return (f"the row already carries an official regulator URL ({url}); "
             f"'{why[:90]}' is a statement about reachability, not about "
             f"whether the notice exists. Several regulator hosts return "

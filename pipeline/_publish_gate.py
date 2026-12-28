@@ -615,7 +615,14 @@ HAZARD_CLASS_KEYWORDS = {
         # Bare, like "thallium": "lithium" is not a word food prose uses.
         # A lithium BATTERY is not food and never reaches this class — the
         # gate's own non-food check answers that, as it does for mercury.
-        "lithium", "litio",
+        #
+        # REVERSED 2026-12-27 by operator ruling: "Remove 5 — it is not in
+        # our scope." Lithium in a food supplement is an unauthorized
+        # ingredient (a composition question), not a contaminant, so it is
+        # no longer a chemical hazard here or in tools/alert_vocab.py, and
+        # the Biomed S.r.l. row is archived with an out-of-scope verdict
+        # (tools/repair_2026_12_27c.py). tests/test_morning_fix_2026_12_27b
+        # holds the ruling.
         # ── ISOPROPYL ALCOHOL (morning fix 2026-12-23) ───────────────────
         # Added with the FSA "Bad Manners Vodka" alert FSA-FAFA-04-2026
         # (22 December 2026): the product "may contain Isopropyl alcohol,
@@ -976,6 +983,19 @@ HAZARD_CLASS_KEYWORDS = {
         "schaedling", "schädling",            # BVL / BLV
         "infestazione",                       # Ministero della Salute
         "plaga", "plagas",                    # AESAN
+        # 2026-12-27: Al Momtaz sweets (Ministero della Salute, 18.12.2026,
+        # "escrementi di topo") were filed by gap_finder/it as an ALLERGEN
+        # recall — the same notice also named undeclared allergens, and no
+        # pest word here was Italian for droppings. Droppings and rodents
+        # in the four languages the gap fleet reads most, qualified forms.
+        "escrementi", "escrementi di topo", "escrementi di roditori",
+        "feci di topo", "roditori",           # Italian
+        "mäusekot", "mausekot", "rattenkot", "nagetier", "nagetiere",
+        "nagerkot",                           # German
+        "déjections", "dejections", "crottes de souris", "rongeur",
+        "rongeurs",                           # French
+        "excrementos de roedor", "excrementos de roedores", "roedor",
+        "roedores",                           # Spanish
     ),
     "biotoxin": (
         "saxitoxin", "tetrodotoxin", "marine biotoxin", "ciguatoxin",
@@ -1088,6 +1108,14 @@ HAZARD_CLASS_KEYWORDS = {
         "moisissure", "muffa", "moho", "schimmel", "mögel",
         "visible mould", "visible mold", "mouldy", "moldy",
         "ευρωτίασ", "μούχλα", "fungal growth", "fungal contamination",
+        # VISIBLE YEAST GROWTH ON THE FOOD — operator ruling 2026-12-28:
+        # CAA 00000036368 (Saga-n kimchi, "酵母による白い斑点", white spots
+        # of yeast) is in scope, as visible mould is. Qualified forms only:
+        # "yeast contamination" stays under "fermentation" (a fizzing or
+        # re-fermenting drink is a quality defect), and a bare "yeast"
+        # would match every bread and beer notice.
+        "yeast growth", "visible yeast", "yeast colonies", "yeast spots",
+        "white spots of yeast",
     ),
     # UNINSPECTED PRODUCT — in scope from 2026-09-25 (operator decision; see
     # scrapers/_pathogen_vocab.py and pipeline/merge_master._POLICY_REVERSALS).
@@ -1185,6 +1213,18 @@ HAZARD_CLASS_KEYWORDS = {
         "incomplete pasteurization", "incomplete pasteurisation",
         "fully pasteurized", "fully pasteurised",
         "process deviation", "commercial sterility",
+        # LOSS OF COMMERCIAL STERILITY — operator ruling 2026-12-28 ("it's
+        # aseptic spoilage; if food, yes"): Abbott's 52 lots of Ensure,
+        # Glucerna, Osmolite, Vital, Nepro and others in 8 fl oz cartons,
+        # recalled "due to the potential of spoilage" (FDA, 2026-12-26),
+        # named no organism and were rejected as "Pathogen not in scope".
+        # Spoilage of a shelf-stable aseptic or retorted food means it is no
+        # longer commercially sterile — the process or the package failed.
+        # Only sterility wording: plain "spoilage" stays under
+        # "fermentation", so a stale or off-taste product is still quality.
+        "commercially sterile", "loss of sterility", "sterility failure",
+        "non-sterile", "not sterile", "aseptic spoilage",
+        "aseptically packaged",
         "insufficient heat treatment", "inadequate heat treatment",
         "insufficient thermal process", "inadequate thermal process",
         # The French forms the source of both new rows prints.
