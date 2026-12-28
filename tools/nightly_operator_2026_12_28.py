@@ -98,6 +98,11 @@ def main() -> int:
         _to_weekly_rejected(wb, src, PENDING_OUT[k])
         ws.delete_rows(r, 1)
         done.append(k)
+    # After merging main bf28d95 the confirm agent had already archived 24409
+    # itself; a row already archived elsewhere is not a failure.
+    if not done and ws.max_row < 2:
+        print("Pending already empty — nothing to move")
+        return 0
     if sorted(done) != sorted(PENDING_OUT):
         raise SystemExit(f"matched {len(done)} of {len(PENDING_OUT)}: "
                          f"missing {set(PENDING_OUT) - set(done)} — nothing saved")
