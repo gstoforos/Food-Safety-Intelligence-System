@@ -52942,5 +52942,53 @@
   "Outbreak": 0,
   "URL": "https://recalls-rappels.canada.ca/en/alert-recall/so-delicious-dairy-free-brand-cashew-base-non-dairy-frozen-dessert-salted-caramel",
   "Notes": "Backfill audit 2026-12-21 — read on the regulator's notice: Original published 2026-01-02 (recall date 2025-12-22); Class 2; recalling firm Danone Inc.; So Delicious Dairy Free Cashew Base Non-Dairy Frozen Dessert Salted Caramel 500 ml, UPC 7 44473 27613 4, BB 13 FEB 2026 to 10 JUL 2027; Food - Extraneous Material, 'plastic-like and gravel-like fragments'; distribution National; no illness statement. [promote 2026-12-21: status 'pending'->'pending' — passes every publish-gate rule]"
+ },
+ {
+  "Date": "2026-12-28",
+  "Source": "RappelConso (FR)",
+  "Company": "Les Salaisons Bernard",
+  "Brand": "Les Salaisons Bernard",
+  "Product": "saucisson sec p'tit baptiste à la fourme d'ambert aop",
+  "Pathogen": "Listeria monocytogenes",
+  "Reason": "Presence of Listeria",
+  "Class": "Voluntary",
+  "Country": "France",
+  "Region": "Europe",
+  "Tier": 1,
+  "Outbreak": 0,
+  "URL": "https://rappel.conso.gouv.fr/fiche-rappel/24449/interne",
+  "Notes": "carrefour, vival [sous-categorie: viandes] [needs cleanup: Product not in English] [promote 2026-12-28: status 'pending'->'pending' — passes every publish-gate rule]"
+ },
+ {
+  "Date": "2026-12-28",
+  "Source": "RappelConso (FR)",
+  "Company": "E.Leclerc Decize",
+  "Brand": "E.Leclerc Decize",
+  "Product": "saint nectaire fermier",
+  "Pathogen": "Listeria monocytogenes",
+  "Reason": "Presence of Listeria monocytogenes",
+  "Class": "Voluntary",
+  "Country": "France",
+  "Region": "Europe",
+  "Tier": 1,
+  "Outbreak": 0,
+  "URL": "https://rappel.conso.gouv.fr/fiche-rappel/24506/interne",
+  "Notes": "e.leclerc decize [sous-categorie: lait et produits laitiers] [needs cleanup: Product not in English] [promote 2026-12-28: status 'pending'->'pending' — passes every publish-gate rule]"
+ },
+ {
+  "Date": "2026-12-28",
+  "Source": "RappelConso (FR)",
+  "Company": "Tallec",
+  "Brand": "Tallec",
+  "Product": "ballottine de faisan au cognac",
+  "Pathogen": "Listeria monocytogenes",
+  "Reason": "Detection of Listeria monocytogenes",
+  "Class": "Voluntary",
+  "Country": "France",
+  "Region": "Europe",
+  "Tier": 1,
+  "Outbreak": 0,
+  "URL": "https://rappel.conso.gouv.fr/fiche-rappel/24393/interne",
+  "Notes": "intermarché, pomona, gp, groupement saveur passion [sous-categorie: viandes] [needs cleanup: Product not in English] [promote 2026-12-28: status 'pending'->'pending' — passes every publish-gate rule]"
  }
 ]
