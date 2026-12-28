@@ -8,15 +8,15 @@
   "window_end": "2026-04-30",
   "month_end": "2026-04-30",
   "stats": {
-    "total": 403,
-    "tier1": 287,
+    "total": 399,
+    "tier1": 283,
     "outbreaks": 7,
-    "delta": 277,
-    "delta_pct": 220
+    "delta": 275,
+    "delta_pct": 222
   },
   "leading_pathogen": {
     "name": "Listeria monocytogenes",
-    "cases": 163,
+    "cases": 161,
     "pct": 40
   },
   "top_threats": [
@@ -81,14 +81,14 @@
       "outbreak": 1
     }
   ],
-  "total": 403,
-  "tier1": 287,
+  "total": 399,
+  "tier1": 283,
   "outbreaks": 7,
-  "delta": 277,
-  "delta_pct": 220,
+  "delta": 275,
+  "delta_pct": 222,
   "top_pathogen": [
     "Listeria monocytogenes",
-    163
+    161
   ],
   "top_countries": [
     [
@@ -126,11 +126,11 @@
       13
     ],
     [
-      "BVL (DE)",
-      11
+      "GIS (PL)",
+      9
     ],
     [
-      "GIS (PL)",
+      "BVL (DE)",
       9
     ]
   ],
@@ -142,66 +142,66 @@
       ],
       [
         "2026-02",
-        107
+        106
       ],
       [
         "2026-03",
-        126
+        124
       ],
       [
         "2026-04",
-        403
+        399
       ]
     ],
-    "delta_pct": 220,
+    "delta_pct": 222,
     "direction": "up",
     "z_score": null,
-    "z_score_raw": 28.3,
+    "z_score_raw": 30.2,
     "anomaly_flag": false,
     "baseline_n": 3,
     "baseline_too_narrow": true,
-    "rolling_mean": 114.0,
-    "rolling_std": 10.2
+    "rolling_mean": 113.0,
+    "rolling_std": 9.5
   },
   "hotspots": [
     {
       "country": "Turkey",
       "pathogen": "Ochratoxin A",
       "observed": 20,
-      "expected": 2.76,
-      "stdres": 10.38,
-      "ratio": 7.25
+      "expected": 2.79,
+      "stdres": 10.3,
+      "ratio": 7.16
     },
     {
       "country": "Turkey",
       "pathogen": "Aflatoxin",
       "observed": 12,
-      "expected": 2.63,
-      "stdres": 5.77,
-      "ratio": 4.55
+      "expected": 2.67,
+      "stdres": 5.72,
+      "ratio": 4.5
     },
     {
       "country": "Poland",
       "pathogen": "Salmonella spp.",
       "observed": 13,
-      "expected": 3.42,
-      "stdres": 5.18,
-      "ratio": 3.8
+      "expected": 3.46,
+      "stdres": 5.13,
+      "ratio": 3.76
     },
     {
       "country": "United States",
       "pathogen": "Aflatoxin",
       "observed": 6,
-      "expected": 1.04,
-      "stdres": 4.87,
-      "ratio": 5.78
+      "expected": 1.05,
+      "stdres": 4.83,
+      "ratio": 5.71
     },
     {
       "country": "France",
       "pathogen": "Listeria monocytogenes",
       "observed": 128,
-      "expected": 87.79,
-      "stdres": 4.29,
+      "expected": 87.6,
+      "stdres": 4.32,
       "ratio": 1.46
     }
   ],
@@ -220,83 +220,83 @@
     }
   ],
   "concentration": {
-    "hhi_source": 2761.0,
+    "hhi_source": 2814.0,
     "hhi_bucket": "highly concentrated",
-    "gini_country": 0.695,
+    "gini_country": 0.697,
     "gini_bucket": "highly concentrated",
-    "tier1_share": 0.712,
-    "baseline_tier1_share": 0.607,
+    "tier1_share": 0.709,
+    "baseline_tier1_share": 0.609,
     "tier1_intensity_ratio": 1.17,
     "n_countries": 46,
-    "n_sources": 31,
-    "top_country_share": 0.422
+    "n_sources": 30,
+    "top_country_share": 0.426
   },
   "severity": {
-    "score": 43.4,
+    "score": 43.3,
     "bucket": "moderate",
-    "tier1_count": 287,
+    "tier1_count": 283,
     "outbreak_count": 7,
-    "tier1_share": 0.712,
-    "outbreak_share": 0.017
+    "tier1_share": 0.709,
+    "outbreak_share": 0.018
   },
   "emerging": [
     {
       "pathogen": "Aflatoxin",
       "count": 41,
-      "share_current": 0.102,
+      "share_current": 0.103,
       "share_hist_mean": 0.017,
       "z_score": 11.5,
-      "growth_pct": 1993
+      "growth_pct": 1992
     },
     {
       "pathogen": "STEC / Shiga-toxin E. coli",
-      "count": 20,
-      "share_current": 0.05,
+      "count": 19,
+      "share_current": 0.048,
       "share_hist_mean": 0.017,
-      "z_score": 4.4,
-      "growth_pct": 921
+      "z_score": 4.1,
+      "growth_pct": 870
     },
     {
       "pathogen": "Listeria monocytogenes",
-      "count": 163,
+      "count": 161,
       "share_current": 0.404,
-      "share_hist_mean": 0.097,
-      "z_score": 4.1,
-      "growth_pct": 1358
+      "share_hist_mean": 0.099,
+      "z_score": 4.0,
+      "growth_pct": 1336
     },
     {
       "pathogen": "Histamine",
       "count": 9,
-      "share_current": 0.022,
+      "share_current": 0.023,
       "share_hist_mean": 0.006,
       "z_score": 3.1,
-      "growth_pct": 1183
+      "growth_pct": 1188
     }
   ],
   "linear_trend": {
     "status": "active",
     "n": 4,
     "n_dof": 2,
-    "slope_per_month": 89.8,
-    "intercept": 51.8,
-    "r_squared": 0.643,
-    "slope_se": 47.313,
-    "t_stat": 1.9,
+    "slope_per_month": 88.5,
+    "intercept": 52.0,
+    "r_squared": 0.638,
+    "slope_se": 47.14,
+    "t_stat": 1.88,
     "slope_significant": false,
     "report_significance": false,
     "t_critical_05": 4.303,
-    "next_month_point": 411,
+    "next_month_point": 406,
     "next_month_ci95": [
       0,
-      1131
+      1123
     ],
     "next_month_pi95": [
       0,
-      1131
+      1123
     ],
-    "note": "Direction: rising (slope +89.8/month, r²=0.64, t=1.90, df=2). The estimated slope is not significant at the 5% level (two-sided critical t at α=0.05 is approximately 4.303 for df=2), but the result remains highly uncertain and should be treated as exploratory: it rests on only 4 monthly observations and may be sensitive to individual months. AFTS does not lean on a trend claim below n ≥ 12 monthly observations — a house reporting rule, not a property of the test."
+    "note": "Direction: rising (slope +88.5/month, r²=0.64, t=1.88, df=2). The estimated slope is not significant at the 5% level (two-sided critical t at α=0.05 is approximately 4.303 for df=2), but the result remains highly uncertain and should be treated as exploratory: it rests on only 4 monthly observations and may be sensitive to individual months. AFTS does not lean on a trend claim below n ≥ 12 monthly observations — a house reporting rule, not a property of the test."
   },
-  "narrative": "April 2026 produced 403 food-safety hazard recall incidents across the AFTS monitoring network, a 220% move above the prior month — the rolling baseline is too narrow for a Z estimate this early in the series. Listeria monocytogenes dominated with 163 of 403 incidents (40%). The composite severity index closed at 43.4/100 (moderate), with 287 Tier-1 critical events and 7 outbreak-associated incidents, forming 1 same-pathogen temporal cluster on record. The standout hotspot was Turkey × Ochratoxin A, with 20 recalls against an independence-baseline expectation of 2.76 (stdres +10.38).\n\nStructurally, the month is strongly concentrated across a limited number of reported countries or origins with a signal driven by one or two agencies (Source HHI 2761.0, Geographic Gini 0.695). For a Listeria monocytogenes-dominated month, the relevant failure modes are Listeria persistence on food-contact surfaces and in associated equipment niches, followed by post-process contamination of RTE foods, together with sanitation SOP drift and cold-chain lapses. These are the leading hypotheses for a Listeria monocytogenes-dominated month; inadequate process delivery or other control failures cannot be excluded without event-specific evidence. The Tier-1 intensity ratio of 1.17× vs the rolling baseline indicates severity is elevated.\n\nLooking forward, operators in Listeria monocytogenes-relevant commodity categories should re-verify the single highest-leverage control this month: environmental monitoring swab frequency on RTE deli and dairy lines, or product-specific thermal lethality validation for low-moisture commodities — measured under the actual water activity, formulation and process conditions rather than a generic D-value — whichever matches their product mix. The linear-trend projection for next month stands at 411 recalls (95% prediction interval [0, 1131]), with r²=0.643, slope 89.8/month and t=1.9 on 2 degrees of freedom. The estimated slope is not significant at the 5% level (two-sided critical t at α=0.05 is approximately 4.303 for df=2), but the result remains highly uncertain and should be treated as exploratory: it rests on only 4 monthly observations and may be sensitive to individual months. AFTS withholds trend claims below twelve monthly observations as a model-maturity reporting rule, which is a house convention rather than a statistical definition of significance. Documentation packages should be ready for rapid regulatory response given continued inspection intensity.\n\nProcess Authority Note: This window includes Clostridium botulinum or botulism-relevant recalls. The control review for such events is product-specific. For shelf-stable low-acid, acidified, aseptic, or commercially sterile products, scheduled-process adequacy under a qualified process authority is the central control. For refrigerated anaerobic products — peeled garlic, sous-vide, vacuum or modified-atmosphere packs, smoked or fermented fish — the operative controls are validated refrigeration discipline, water-activity, pH, salt content, oxygen barrier integrity, and shelf-life qualification, with or without a thermal step. Across global jurisdictions the regulatory architecture differs but the engineering principle converges. In the United States, FDA 21 CFR 113 (thermally processed low-acid canned foods) and 21 CFR 114 (acidified foods) require a scheduled process established by a qualified process authority. In the European Union, Regulation 852/2004 imposes general hygiene and HACCP obligations on food-business operators, and Regulation 2073/2005 fixes microbiological criteria — neither is a direct equivalent of US LACF/acidified-food filing, but both presuppose process control validated against a documented hazard analysis, with national LACF/acidified-food rules layered on top in some Member States. Canada's Safe Food for Canadians Regulations, FSA / FSS in the UK, FSANZ in Australia and New Zealand, and Japan's MHLW each impose comparable preventive-control obligations. The common engineering principle: shelf-stable low-acid, aseptic and commercially sterile products require a scientifically established and validated process, executed under documented GMP oversight. In the United States that process must be established by a qualified process authority under the LACF and acidified-food rules; other jurisdictions apply their own validation, HACCP and preventive-control requirements to the same end. Recall events in this category most commonly trace to one of: an unfiled or outdated scheduled process; a deviation resolved without qualified review; a formulation or packaging change introduced without process re-evaluation; a temperature-abuse event in the cold chain; or seal-integrity loss in anaerobic packaging. Manufacturers producing low-acid canned, acidified, fermented, or anaerobically packaged products — including refrigerated anaerobic products — should confirm with a qualified process authority that filings, multi-hurdle controls, GMP programmes, and deviation handling remain current before any production change.",
+  "narrative": "April 2026 produced 399 food-safety hazard recall incidents across the AFTS monitoring network, a 222% move above the prior month — the rolling baseline is too narrow for a Z estimate this early in the series. Listeria monocytogenes dominated with 161 of 399 incidents (40%). The composite severity index closed at 43.3/100 (moderate), with 283 Tier-1 critical events and 7 outbreak-associated incidents, forming 1 same-pathogen temporal cluster on record. The standout hotspot was Turkey × Ochratoxin A, with 20 recalls against an independence-baseline expectation of 2.79 (stdres +10.30).\n\nStructurally, the month is strongly concentrated across a limited number of reported countries or origins with a signal driven by one or two agencies (Source HHI 2814.0, Geographic Gini 0.697). For a Listeria monocytogenes-dominated month, the relevant failure modes are Listeria persistence on food-contact surfaces and in associated equipment niches, followed by post-process contamination of RTE foods, together with sanitation SOP drift and cold-chain lapses. These are the leading hypotheses for a Listeria monocytogenes-dominated month; inadequate process delivery or other control failures cannot be excluded without event-specific evidence. The Tier-1 intensity ratio of 1.17× vs the rolling baseline indicates severity is elevated.\n\nLooking forward, operators in Listeria monocytogenes-relevant commodity categories should re-verify the single highest-leverage control this month: environmental monitoring swab frequency on RTE deli and dairy lines, or product-specific thermal lethality validation for low-moisture commodities — measured under the actual water activity, formulation and process conditions rather than a generic D-value — whichever matches their product mix. The linear-trend projection for next month stands at 406 recalls (95% prediction interval [0, 1123]), with r²=0.638, slope 88.5/month and t=1.88 on 2 degrees of freedom. The estimated slope is not significant at the 5% level (two-sided critical t at α=0.05 is approximately 4.303 for df=2), but the result remains highly uncertain and should be treated as exploratory: it rests on only 4 monthly observations and may be sensitive to individual months. AFTS withholds trend claims below twelve monthly observations as a model-maturity reporting rule, which is a house convention rather than a statistical definition of significance. Documentation packages should be ready for rapid regulatory response given continued inspection intensity.\n\nProcess Authority Note: This window includes Clostridium botulinum or botulism-relevant recalls. The control review for such events is product-specific. For shelf-stable low-acid, acidified, aseptic, or commercially sterile products, scheduled-process adequacy under a qualified process authority is the central control. For refrigerated anaerobic products — peeled garlic, sous-vide, vacuum or modified-atmosphere packs, smoked or fermented fish — the operative controls are validated refrigeration discipline, water-activity, pH, salt content, oxygen barrier integrity, and shelf-life qualification, with or without a thermal step. Across global jurisdictions the regulatory architecture differs but the engineering principle converges. In the United States, FDA 21 CFR 113 (thermally processed low-acid canned foods) and 21 CFR 114 (acidified foods) require a scheduled process established by a qualified process authority. In the European Union, Regulation 852/2004 imposes general hygiene and HACCP obligations on food-business operators, and Regulation 2073/2005 fixes microbiological criteria — neither is a direct equivalent of US LACF/acidified-food filing, but both presuppose process control validated against a documented hazard analysis, with national LACF/acidified-food rules layered on top in some Member States. Canada's Safe Food for Canadians Regulations, FSA / FSS in the UK, FSANZ in Australia and New Zealand, and Japan's MHLW each impose comparable preventive-control obligations. The common engineering principle: shelf-stable low-acid, aseptic and commercially sterile products require a scientifically established and validated process, executed under documented GMP oversight. In the United States that process must be established by a qualified process authority under the LACF and acidified-food rules; other jurisdictions apply their own validation, HACCP and preventive-control requirements to the same end. Recall events in this category most commonly trace to one of: an unfiled or outdated scheduled process; a deviation resolved without qualified review; a formulation or packaging change introduced without process re-evaluation; a temperature-abuse event in the cold chain; or seal-integrity loss in anaerobic packaging. Manufacturers producing low-acid canned, acidified, fermented, or anaerobically packaged products — including refrigerated anaerobic products — should confirm with a qualified process authority that filings, multi-hurdle controls, GMP programmes, and deviation handling remain current before any production change.",
   "report_url": "https://fsis.advfood.tech/2026-M04.html",
   "all_month_url": "https://fsis.advfood.tech/2026-M04-all.html",
   "dashboard_url": "https://www.advfood.tech/fsis-recalls",
@@ -452,7 +452,7 @@
       "url_ok": true
     }
   ],
-  "email_html": "<!DOCTYPE html><html><body style=\"margin:0;padding:0;background:#f5f5f7;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;color:#1f2937\">\n<div style=\"max-width:600px;margin:20px auto;background:#fff;border:1px solid #e5e7eb\">\n\n<div style=\"background:#0a0e1a;color:#fff;padding:20px 24px\">\n<div style=\"font-family:Georgia,serif;font-weight:800;font-size:16px;text-transform:uppercase;letter-spacing:-0.01em\">\nAdvanced Food-Tech Solutions <span style=\"color:#E8601A\">·</span> AFTS</div>\n<div style=\"font-family:monospace;font-size:9px;color:#94a3b8;text-transform:uppercase;letter-spacing:0.14em;margin-top:3px\">\nMonthly Briefing · April 2026</div>\n</div>\n\n<div style=\"padding:28px 24px 16px\">\n<h1 style=\"font-family:Georgia,serif;font-weight:800;font-size:24px;margin:0 0 8px;color:#0a0e1a\">Hazard &amp; Pathogen Surveillance · April 2026</h1>\n<div style=\"font-family:monospace;font-size:10px;color:#6b7280;letter-spacing:0.1em;text-transform:uppercase;margin-bottom:18px\">\n01 Apr – 30 Apr 2026 · 403 recalls · 287 Tier-1 · 7 outbreaks\n</div>\n\n<table cellpadding=\"0\" cellspacing=\"0\" style=\"width:100%;border-collapse:collapse;margin-bottom:20px\">\n<tr>\n<td style=\"width:25%;padding:14px 12px;background:#f9fafb;border:1px solid #e5e7eb;text-align:center\">\n<div style=\"font-family:Georgia,serif;font-weight:800;font-size:26px;color:#0a0e1a\">403</div>\n<div style=\"font-family:monospace;font-size:9px;color:#6b7280;letter-spacing:0.08em;text-transform:uppercase;margin-top:4px\">Total</div>\n</td>\n<td style=\"width:25%;padding:14px 12px;background:#f9fafb;border:1px solid #e5e7eb;text-align:center\">\n<div style=\"font-family:Georgia,serif;font-weight:800;font-size:26px;color:#dc2626\">287</div>\n<div style=\"font-family:monospace;font-size:9px;color:#6b7280;letter-spacing:0.08em;text-transform:uppercase;margin-top:4px\">Tier-1</div>\n</td>\n<td style=\"width:25%;padding:14px 12px;background:#f9fafb;border:1px solid #e5e7eb;text-align:center\">\n<div style=\"font-family:Georgia,serif;font-weight:800;font-size:26px;color:#7c3aed\">7</div>\n<div style=\"font-family:monospace;font-size:9px;color:#6b7280;letter-spacing:0.08em;text-transform:uppercase;margin-top:4px\">Outbreak-assoc. records</div>\n</td>\n<td style=\"width:25%;padding:14px 12px;background:#f9fafb;border:1px solid #e5e7eb;text-align:center\">\n<div style=\"font-family:Georgia,serif;font-weight:800;font-size:18px;color:#E8601A;font-style:italic\">Listeria monocytogenes</div>\n<div style=\"font-family:monospace;font-size:9px;color:#6b7280;letter-spacing:0.08em;text-transform:uppercase;margin-top:4px\">Leading</div>\n</td>\n</tr>\n</table>\n\n<div style=\"background:#f9fafb;border-left:3px solid #E8601A;padding:14px 18px;margin-bottom:20px\">\n<div style=\"font-family:monospace;font-size:10px;color:#6b7280;letter-spacing:0.1em;text-transform:uppercase;font-weight:700;margin-bottom:6px\">Month signal</div>\n<div style=\"font-size:14px;line-height:1.55\"><strong>220%</strong> vs prior month\n\n· severity index <strong>43.4/100</strong> (moderate).</div>\n<div style=\"font-size:13px;margin-top:8px\"><strong>Top hotspot:</strong> Turkey × <em>Ochratoxin A</em> (20 recalls, 7.25× expected).</div><div style=\"font-size:13px;margin-top:8px\"><strong>Next-month forecast:</strong> 411 recalls (95% prediction interval [0, 1131]).</div>\n</div>\n\n<div style=\"text-align:center;margin:28px 0 12px\">\n<a href=\"https://fsis.advfood.tech/2026-M04.html\" target=\"_blank\" style=\"display:inline-block;background:#0a0e1a;color:#fff;padding:14px 28px;text-decoration:none;font-family:monospace;font-size:12px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;border-radius:3px\">View Full Monthly Report →</a>\n</div>\n\n<div style=\"font-size:11px;color:#94a3b8;text-align:center;margin-top:20px\">\nAdvanced Food-Tech Solutions · advfood.tech · info@advfood.tech\n</div>\n</div>\n</div>\n</body></html>",
-  "generated_utc": "2026-12-21T09:29:27.238096+00:00",
-  "generated_at": "2026-12-21T09:29:27.238103+00:00"
+  "email_html": "<!DOCTYPE html><html><body style=\"margin:0;padding:0;background:#f5f5f7;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;color:#1f2937\">\n<div style=\"max-width:600px;margin:20px auto;background:#fff;border:1px solid #e5e7eb\">\n\n<div style=\"background:#0a0e1a;color:#fff;padding:20px 24px\">\n<div style=\"font-family:Georgia,serif;font-weight:800;font-size:16px;text-transform:uppercase;letter-spacing:-0.01em\">\nAdvanced Food-Tech Solutions <span style=\"color:#E8601A\">·</span> AFTS</div>\n<div style=\"font-family:monospace;font-size:9px;color:#94a3b8;text-transform:uppercase;letter-spacing:0.14em;margin-top:3px\">\nMonthly Briefing · April 2026</div>\n</div>\n\n<div style=\"padding:28px 24px 16px\">\n<h1 style=\"font-family:Georgia,serif;font-weight:800;font-size:24px;margin:0 0 8px;color:#0a0e1a\">Hazard &amp; Pathogen Surveillance · April 2026</h1>\n<div style=\"font-family:monospace;font-size:10px;color:#6b7280;letter-spacing:0.1em;text-transform:uppercase;margin-bottom:18px\">\n01 Apr – 30 Apr 2026 · 399 recalls · 283 Tier-1 · 7 outbreaks\n</div>\n\n<table cellpadding=\"0\" cellspacing=\"0\" style=\"width:100%;border-collapse:collapse;margin-bottom:20px\">\n<tr>\n<td style=\"width:25%;padding:14px 12px;background:#f9fafb;border:1px solid #e5e7eb;text-align:center\">\n<div style=\"font-family:Georgia,serif;font-weight:800;font-size:26px;color:#0a0e1a\">399</div>\n<div style=\"font-family:monospace;font-size:9px;color:#6b7280;letter-spacing:0.08em;text-transform:uppercase;margin-top:4px\">Total</div>\n</td>\n<td style=\"width:25%;padding:14px 12px;background:#f9fafb;border:1px solid #e5e7eb;text-align:center\">\n<div style=\"font-family:Georgia,serif;font-weight:800;font-size:26px;color:#dc2626\">283</div>\n<div style=\"font-family:monospace;font-size:9px;color:#6b7280;letter-spacing:0.08em;text-transform:uppercase;margin-top:4px\">Tier-1</div>\n</td>\n<td style=\"width:25%;padding:14px 12px;background:#f9fafb;border:1px solid #e5e7eb;text-align:center\">\n<div style=\"font-family:Georgia,serif;font-weight:800;font-size:26px;color:#7c3aed\">7</div>\n<div style=\"font-family:monospace;font-size:9px;color:#6b7280;letter-spacing:0.08em;text-transform:uppercase;margin-top:4px\">Outbreak-assoc. records</div>\n</td>\n<td style=\"width:25%;padding:14px 12px;background:#f9fafb;border:1px solid #e5e7eb;text-align:center\">\n<div style=\"font-family:Georgia,serif;font-weight:800;font-size:18px;color:#E8601A;font-style:italic\">Listeria monocytogenes</div>\n<div style=\"font-family:monospace;font-size:9px;color:#6b7280;letter-spacing:0.08em;text-transform:uppercase;margin-top:4px\">Leading</div>\n</td>\n</tr>\n</table>\n\n<div style=\"background:#f9fafb;border-left:3px solid #E8601A;padding:14px 18px;margin-bottom:20px\">\n<div style=\"font-family:monospace;font-size:10px;color:#6b7280;letter-spacing:0.1em;text-transform:uppercase;font-weight:700;margin-bottom:6px\">Month signal</div>\n<div style=\"font-size:14px;line-height:1.55\"><strong>222%</strong> vs prior month\n\n· severity index <strong>43.3/100</strong> (moderate).</div>\n<div style=\"font-size:13px;margin-top:8px\"><strong>Top hotspot:</strong> Turkey × <em>Ochratoxin A</em> (20 recalls, 7.16× expected).</div><div style=\"font-size:13px;margin-top:8px\"><strong>Next-month forecast:</strong> 406 recalls (95% prediction interval [0, 1123]).</div>\n</div>\n\n<div style=\"text-align:center;margin:28px 0 12px\">\n<a href=\"https://fsis.advfood.tech/2026-M04.html\" target=\"_blank\" style=\"display:inline-block;background:#0a0e1a;color:#fff;padding:14px 28px;text-decoration:none;font-family:monospace;font-size:12px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;border-radius:3px\">View Full Monthly Report →</a>\n</div>\n\n<div style=\"font-size:11px;color:#94a3b8;text-align:center;margin-top:20px\">\nAdvanced Food-Tech Solutions · advfood.tech · info@advfood.tech\n</div>\n</div>\n</div>\n</body></html>",
+  "generated_utc": "2026-12-28T19:24:11.869474+00:00",
+  "generated_at": "2026-12-28T19:24:11.869483+00:00"
 }

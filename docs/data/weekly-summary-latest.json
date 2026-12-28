@@ -10,16 +10,16 @@
   "week_end_display": "27 Dec 2026",
   "span_days": 7,
   "bridge_edition": false,
-  "generated_utc": "2026-12-28T16:27:21.890264+00:00",
+  "generated_utc": "2026-12-28T19:17:32.331353+00:00",
   "prev_total": 73,
   "prev_span_days": 7,
   "delta_per_day_pct": null,
   "stats": {
-    "total": 91,
-    "tier1": 53,
+    "total": 92,
+    "tier1": 52,
     "outbreaks": 0,
-    "delta": 18,
-    "delta_pct": 25
+    "delta": 19,
+    "delta_pct": 26
   },
   "leading_pathogen": {
     "name": "Salmonella spp.",
@@ -99,5 +99,5 @@
       "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/895020"
     }
   ],
-  "country_count": 25
+  "country_count": 26
 }

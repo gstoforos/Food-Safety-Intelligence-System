@@ -80,11 +80,11 @@
     "month_name": "June 2026",
     "month_start": "2026-06-01",
     "month_end": "2026-06-30",
-    "total": 273,
+    "total": 272,
     "tier1": 200,
     "outbreaks": 4,
     "top_pathogen": "Salmonella spp.",
-    "summary": "June 2026: 273 recalls, 200 Tier-1, 4 outbreak(s). Leading pathogen: Salmonella spp..",
+    "summary": "June 2026: 272 recalls, 200 Tier-1, 4 outbreak(s). Leading pathogen: Salmonella spp..",
     "pdf_url": "https://fsis.advfood.tech/marketing/2026-M06-marketing.pdf",
     "notified_total": 243
   },
@@ -110,11 +110,11 @@
     "month_name": "April 2026",
     "month_start": "2026-04-01",
     "month_end": "2026-04-30",
-    "total": 403,
-    "tier1": 287,
+    "total": 399,
+    "tier1": 283,
     "outbreaks": 7,
     "top_pathogen": "Listeria monocytogenes",
-    "summary": "April 2026: 403 recalls, 287 Tier-1, 7 outbreak(s). Leading pathogen: Listeria monocytogenes.",
+    "summary": "April 2026: 399 recalls, 283 Tier-1, 7 outbreak(s). Leading pathogen: Listeria monocytogenes.",
     "pdf_url": "https://fsis.advfood.tech/marketing/2026-M04-marketing.pdf"
   },
   {
@@ -124,11 +124,11 @@
     "month_name": "March 2026",
     "month_start": "2026-03-01",
     "month_end": "2026-03-31",
-    "total": 126,
+    "total": 124,
     "tier1": 78,
     "outbreaks": 3,
     "top_pathogen": "Salmonella spp.",
-    "summary": "March 2026: 126 recalls, 78 Tier-1, 3 outbreak(s). Leading pathogen: Salmonella spp..",
+    "summary": "March 2026: 124 recalls, 78 Tier-1, 3 outbreak(s). Leading pathogen: Salmonella spp..",
     "pdf_url": "https://fsis.advfood.tech/marketing/2026-M03-marketing.pdf"
   },
   {
@@ -138,11 +138,11 @@
     "month_name": "February 2026",
     "month_start": "2026-02-01",
     "month_end": "2026-02-28",
-    "total": 107,
-    "tier1": 59,
+    "total": 106,
+    "tier1": 58,
     "outbreaks": 3,
-    "top_pathogen": "Bacillus cereus / Cereulide",
-    "summary": "February 2026: 107 recalls, 59 Tier-1, 3 outbreak(s). Leading pathogen: Bacillus cereus / Cereulide.",
+    "top_pathogen": "Salmonella spp.",
+    "summary": "February 2026: 106 recalls, 58 Tier-1, 3 outbreak(s). Leading pathogen: Salmonella spp..",
     "pdf_url": "https://fsis.advfood.tech/marketing/2026-M02-marketing.pdf"
   },
   {
