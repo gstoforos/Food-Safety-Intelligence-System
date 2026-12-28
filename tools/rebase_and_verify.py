@@ -405,13 +405,23 @@ class Run:
         pointer = self.repo / "docs" / "data" / "weekly-summary-latest.json"
         before_ptr = pointer.read_bytes() if pointer.exists() else None
         before_name = json.loads(before_ptr).get("filename") if before_ptr else None
-        weeks = sorted({iso_week_file(d) for d in dates})
+        weeks = {iso_week_file(d) for d in dates}
+        # A WEEKLY PAGE CAN SHOW A ROW FROM OUTSIDE ITS ISO WEEK (2026-12-27).
+        # The Friday report window straddles ISO weeks, so a row dated
+        # Friday 2026-03-27 (ISO W13) is also on 2026-W14.html. Rebuilding
+        # only the date's own ISO week left the removed MFDS row on W14 and
+        # the sweep below refused the pass. Every weekly page that still
+        # carries a removed URL is rebuilt too.
+        for wf in _pages_showing(self.repo, removed):
+            weeks.add(wf)
+        weeks = sorted(weeks)
         keep = before_ptr          # newest pointer content that still names the same week
         for wf in weeks:
             if not (self.repo / "docs" / wf).exists():
                 notes.append(f"{wf}: no published page — not built")
                 continue
-            anchor = next(d for d in dates if iso_week_file(d) == wf)
+            anchor = next((d for d in dates if iso_week_file(d) == wf), None) \
+                or _week_anchor(wf)
             py(self.repo, "docs/build_weekly_report_afts.py", "--week-end", anchor,
                "--xlsx", XLSX, "--no-refresh")
             notes.append(f"{wf}: rebuilt")
@@ -447,7 +457,7 @@ class Run:
         for p in pages:
             t = p.read_text(encoding="utf-8", errors="replace")
             for u in urls:
-                if u in t or u.replace("&", "&amp;") in t:
+                if _shows_url(t, u):
                     left.append(f"{p.relative_to(self.repo)} still shows {u[-70:]}")
         return left
 
@@ -604,6 +614,42 @@ def main(argv: Optional[List[str]] = None) -> int:
         print(f"\nREFUSED — nothing zipped.\n{e}", file=sys.stderr)
         return 2
 
+
+
+def _shows_url(text: str, url: str) -> bool:
+    """Does a published page link THIS url — the whole url, not a prefix?
+
+    2026-12-27: EFET's press-release landing page
+    (efet.gr/index.php/el/enimerosi/deltia-typou) was removed as a row URL,
+    and the old substring test found it inside every EFET item link
+    (.../deltia-typou/anakleiseis-cat/item/5424-...) on fifteen weekly
+    pages that never showed the removed row. A url counts as shown only
+    when it ends where an href or a text node ends.
+    """
+    for u in {url, url.replace("&", "&amp;")}:
+        for m in re.finditer(re.escape(u), text):
+            nxt = text[m.end():m.end() + 1]
+            if nxt in ('"', "'", "<", " ", "") :
+                return True
+    return False
+
+
+def _pages_showing(repo: Path, removed) -> set:
+    urls = [str(r.get("URL", "")).strip() for r in removed
+            if str(r.get("URL", "")).strip()]
+    out = set()
+    if not urls:
+        return out
+    for p in (repo / "docs").glob("*-W*.html"):
+        t = p.read_text(encoding="utf-8", errors="replace")
+        if any(_shows_url(t, u) for u in urls):
+            out.add(p.name)
+    return out
+
+
+def _week_anchor(wf: str) -> str:
+    m = re.match(r"(\d{4})-W(\d{2})\.html$", wf)
+    return date.fromisocalendar(int(m.group(1)), int(m.group(2)), 3).isoformat()
 
 if __name__ == "__main__":                                   # pragma: no cover
     raise SystemExit(main())

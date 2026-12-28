@@ -376,7 +376,13 @@ def _fmt_p(p: float) -> str:
         # Resolved once no threshold sits between the true value and the
         # printed one. A fixed +1 digit is not enough: p = 0.049996 prints
         # as 0.05000 at five places and still reads as equal to alpha.
-        if not any(p < a <= shown for a in _ALPHAS):
+        # 2026-12-27: and no value prints EXACTLY on a threshold it is not
+        # equal to. p = 0.00104 printed as "p 0.0010", which reads as sitting
+        # on alpha = 0.001; the same table carried p = 0.00089 printed as
+        # 0.0009, so the two looked one threshold-step apart in the wrong
+        # direction. Widen until the printed value is off the threshold.
+        if not any(p < a <= shown for a in _ALPHAS) and \
+                not any(shown == a != p for a in _ALPHAS):
             return f"p&nbsp;{p:.{places}f}"
     return f"p&nbsp;&lt;{min(a for a in _ALPHAS if p < a):g}"
 

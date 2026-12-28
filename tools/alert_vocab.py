@@ -249,8 +249,9 @@ PATHOGEN: dict[str, list[str]] = {
     # contaminants and it is the only term a subscriber can pick that would
     # ever reach the row. Found before publication, not after.
     "Heavy metals": ["heavy metal", "cadmium", "kadmium", "lead (",
-                     "mercury", "arsenic", "molybdenum", "thallium",
-                     "lithium", "litio"],  # 11
+                     "mercury", "arsenic", "molybdenum", "thallium"],
+    # "lithium" / "litio" REMOVED 2026-12-27 — operator ruling: lithium in
+    # a supplement is not in AFTS scope (see pipeline/_publish_gate.py).
     # "veterinary drug" and "doxycycline" added 2026-11-08. Hong Kong CFS
     # announced on 2026-11-06 that an imported frozen chicken leg sample
     # carried doxycycline at 180 ppb against a 100 ppb limit, and the
@@ -548,6 +549,7 @@ PATHOGEN: dict[str, list[str]] = {
                                            # product_axes (which reads Product).
                                            "plastic"],               # 42
     "Mold / spoilage": ["mold", "spoilage", "organoleptic", "coliform",
+                        "yeast growth",  # operator ruling 2026-12-28
                         "total bacterial count"],                   # 9
     "Rodent / pest contamination": ["rodent", "mouse contamination",
                                     "rat poison", "insect",
