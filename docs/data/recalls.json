@@ -52756,7 +52756,7 @@
   "Source": "RappelConso (FR)",
   "Company": "Les Salaisons Bernard",
   "Brand": "Les Salaisons Bernard",
-  "Product": "saucisson sec p'tit baptiste à la fourme d'ambert aop",
+  "Product": "Dry-cured fermented salami P'tit Baptiste with Fourme d'Ambert AOP cheese",
   "Pathogen": "Listeria monocytogenes",
   "Reason": "Presence of Listeria",
   "Class": "Voluntary",
@@ -52765,14 +52765,14 @@
   "Tier": 1,
   "Outbreak": 0,
   "URL": "https://rappel.conso.gouv.fr/fiche-rappel/24449/interne",
-  "Notes": "carrefour, vival [sous-categorie: viandes] [needs cleanup: Product not in English] [promote 2026-12-28: status 'pending'->'pending' — passes every publish-gate rule]"
+  "Notes": "carrefour, vival [sous-categorie: viandes] [original product: saucisson sec p'tit baptiste à la fourme d'ambert aop] [cleanup 2026-12-28 nightly operator: Product translated to English from the fiche's dénomination] [promote 2026-12-28: status 'pending'->'pending' — passes every publish-gate rule] [agent nightly-operator proposal b9cb4a650ace292e applied 2026-12-28: Product carried the fiche's French dénomination under a live Product-not-in-English cleanup stamp; translated, original kept in Notes.] [agent nightly-operator proposal 09932f82595e8f9d applied 2026-12-28: Refines this run's translation: saucisson sec is a dry-cured fermented sausage; 'Dry sausage' lost that and the derived ProcessType fell to 'raw'.] [agent nightly-operator proposal 11f2b60e53176a8a applied 2026-12-28: Audit-stamp wording only: the earlier stamp of this run quoted the cleanup-stamp literal, which reads as a live stamp. No data field changes.]"
  },
  {
   "Date": "2026-12-28",
   "Source": "RappelConso (FR)",
   "Company": "E.Leclerc Decize",
   "Brand": "E.Leclerc Decize",
-  "Product": "saint nectaire fermier",
+  "Product": "Saint-Nectaire farmhouse cheese (Saint Nectaire Fermier)",
   "Pathogen": "Listeria monocytogenes",
   "Reason": "Presence of Listeria monocytogenes",
   "Class": "Voluntary",
@@ -52781,14 +52781,14 @@
   "Tier": 1,
   "Outbreak": 0,
   "URL": "https://rappel.conso.gouv.fr/fiche-rappel/24506/interne",
-  "Notes": "e.leclerc decize [sous-categorie: lait et produits laitiers] [needs cleanup: Product not in English] [promote 2026-12-28: status 'pending'->'pending' — passes every publish-gate rule]"
+  "Notes": "e.leclerc decize [sous-categorie: lait et produits laitiers] [original product: saint nectaire fermier] [cleanup 2026-12-28 nightly operator: Product translated to English from the fiche's dénomination] [promote 2026-12-28: status 'pending'->'pending' — passes every publish-gate rule] [agent nightly-operator proposal 305774920191b096 applied 2026-12-28: Product carried the fiche's French dénomination under a live Product-not-in-English cleanup stamp; translated, original kept in Notes.] [agent nightly-operator proposal c4bda4360e9ee4bc applied 2026-12-28: Audit-stamp wording only: the earlier stamp of this run quoted the cleanup-stamp literal, which reads as a live stamp. No data field changes.]"
  },
  {
   "Date": "2026-12-28",
   "Source": "RappelConso (FR)",
   "Company": "Tallec",
   "Brand": "Tallec",
-  "Product": "ballottine de faisan au cognac",
+  "Product": "Pheasant ballotine with cognac",
   "Pathogen": "Listeria monocytogenes",
   "Reason": "Detection of Listeria monocytogenes",
   "Class": "Voluntary",
@@ -52797,7 +52797,7 @@
   "Tier": 1,
   "Outbreak": 0,
   "URL": "https://rappel.conso.gouv.fr/fiche-rappel/24393/interne",
-  "Notes": "intermarché, pomona, gp, groupement saveur passion [sous-categorie: viandes] [needs cleanup: Product not in English] [promote 2026-12-28: status 'pending'->'pending' — passes every publish-gate rule]"
+  "Notes": "intermarché, pomona, gp, groupement saveur passion [sous-categorie: viandes] [original product: ballottine de faisan au cognac] [cleanup 2026-12-28 nightly operator: Product translated to English from the fiche's dénomination] [promote 2026-12-28: status 'pending'->'pending' — passes every publish-gate rule] [agent nightly-operator proposal 75799c135b56bce3 applied 2026-12-28: Product carried the fiche's French dénomination under a live Product-not-in-English cleanup stamp; translated, original kept in Notes.] [agent nightly-operator proposal baf2a2515d95357e applied 2026-12-28: Audit-stamp wording only: the earlier stamp of this run quoted the cleanup-stamp literal, which reads as a live stamp. No data field changes.]"
  },
  {
   "Date": "2026-12-26",
@@ -52820,16 +52820,16 @@
   "Source": "NCC (ZA)",
   "Company": "Brenell Quality Desserts",
   "Brand": "Brenell Quality",
-  "Product": "frozen dessert products",
+  "Product": "Frozen desserts: Death by Chocolate 24cm, Death by Chocolate 160cm and Bar-1 24cm (batches RC-DBCH-2026/11/27-70, -71, RC16DBCH-2026/11/30-0017, RC-BAR1-2026/11/30-29, -30)",
   "Pathogen": "E. coli O157",
-  "Reason": "Exceeding microbiological specifications",
+  "Reason": "Laboratory testing on 7 December 2026 returned a positive result for E. coli O157",
   "Class": "Recall",
   "Country": "South Africa",
   "Region": "Africa",
   "Tier": 1,
   "Outbreak": 0,
   "URL": "https://thencc.org.za/product-safety-recall-brenell-quality-frozen-dessert-products/",
-  "Notes": "Discovered via news: thencc.org.za [reason-cleanup: the extractor's own empty-identifier template text was stripped from Reason — it names no identifier and would have been published verbatim. Same class of defect as the 'Recall ID 842632' prompt example named in publish-gate rule 2] [promote 2026-12-28: status 'pending'->'pending' — passes every publish-gate rule]"
+  "Notes": "Discovered via news: thencc.org.za [reason-cleanup: the extractor's own empty-identifier template text was stripped from Reason — it names no identifier and would have been published verbatim. Same class of defect as the 'Recall ID 842632' prompt example named in publish-gate rule 2] [promote 2026-12-28: status 'pending'->'pending' — passes every publish-gate rule] [agent nightly-operator proposal 4ca89027dff017fa applied 2026-12-28: Product was the generic 'frozen dessert products' and Reason a vague 'Exceeding microbiological specifications'; the NCC notice names the three products, their batches and the E. coli O157 result.]"
  },
  {
   "Date": "2026-12-28",
