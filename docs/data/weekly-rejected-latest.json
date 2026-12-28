@@ -1,7 +1,7 @@
 {
   "week_end": "2027-01-03",
-  "generated_utc": "2026-12-28T14:27:06+00:00",
-  "row_count": 224,
+  "generated_utc": "2026-12-28T20:56:49+00:00",
+  "row_count": 225,
   "tier1_count": 1,
   "outbreak_count": 0,
   "by_reviewer": {
@@ -14,8 +14,8 @@
     "gap_finder/de/rules.py": 12,
     "gap_finder/md/rules.py": 11,
     "gap_finder/be/rules.py": 11,
+    "gap_finder/ng/rules.py": 11,
     "gap_finder/za/rules.py": 10,
-    "gap_finder/ng/rules.py": 10,
     "gap_finder/cz/rules.py": 8,
     "gap_finder/nl/rules.py": 8,
     "gap_finder/cl/rules.py": 6,
@@ -284,8 +284,8 @@
       "LastChecked": "",
       "Week_Added": "2027-01-03",
       "RejectedBy": "unknown",
-      "RejectionReason": "Arrived already marked rejected; confirmer did not re-review",
-      "Reviewed": "N"
+      "RejectionReason": "[SUPERSEDED operator ruling 2026-12-28 — read on the regulator's own notice and queued for publication] Arrived already marked rejected; confirmer did not re-review",
+      "Reviewed": "SUPERSEDED"
     },
     {
       "Date": "2026-12-28",
@@ -4885,6 +4885,29 @@
       "Week_Added": "2027-01-03",
       "RejectedBy": "gap_finder/gr/rules.py",
       "RejectionReason": "no-authority-url: no official EFET press-release URL in the source article (news-only discovery)",
+      "Reviewed": "N"
+    },
+    {
+      "Date": "2026-12-15",
+      "Source": "NAFDAC (NG)",
+      "Company": "",
+      "Brand": "",
+      "Product": "Public Alert No: 021/2021 – Illegal Distribution And Sale Of Unregistered Brands Of Milky Creamer Products In Nigeria",
+      "Pathogen": "milk",
+      "Reason": "Undeclared allergen — out of scope (Rule B reject).",
+      "Class": "",
+      "Country": "Nigeria",
+      "Region": "",
+      "Tier": "",
+      "Outbreak": "",
+      "URL": "https://nafdac.gov.ng/public-alert-no-021-2021-illegal-distribution-and-sale-of-unregistered-brands-of-milky-creamer-products-in-nigeria/",
+      "Notes": "Discovered via news: allafrica.com",
+      "DateAdded": "2026-12-28T18:47:32.915255+00:00",
+      "LastUpdated": "",
+      "LastChecked": "",
+      "Week_Added": "2027-01-03",
+      "RejectedBy": "gap_finder/ng/rules.py",
+      "RejectionReason": "allergen: Undeclared allergen — out of scope (Rule B reject).",
       "Reviewed": "N"
     },
     {
