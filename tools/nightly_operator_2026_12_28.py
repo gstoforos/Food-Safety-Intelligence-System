@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Nightly operator 2026-12-28: move 5 rejected Pending rows to Weekly_Rejected.
+"""Nightly operator 2026-12-28: move 1 rejected Pending row (4 more already gone) to Weekly_Rejected.
 
 The curator stamped each row with its reject verdict
 (docs/data/agent-proposals/20261228T203000Z-nightly-operator.json). The
@@ -31,6 +31,13 @@ PENDING_OUT = {
         "(Plan de Maîtrise Sanitaire)', risque 'Anomalie d'étiquetage'; no agent "
         "named (verified 2026-12-28). Rejected 2026-12-25 (PR #78) and 2026-12-27 "
         "(PR #79); it returns because neither PR is merged.",
+}
+
+
+# Verdicts reached on four more Pending rows. The URL agent's 20:31 UTC pass
+# (main bb88832) dropped them from Pending before this branch was merged, so
+# there is no row left to move; the verdicts stay here as the record.
+ALREADY_GONE = {
     "thencc.org.za/product-recalls-tissue-box-toy":
         "out_of_scope: non-food articles. NCC page (verified 2026-12-28): "
         "'lithium-ion batteries of Santa Cruz Heckler 9 ebikes' and a Fisher-Price "
