@@ -149,3 +149,9 @@ if __name__ == "__main__":
     # Run 2026-12-28 in two steps: main() first, then the curator's
     # enrich proposals, then mirror_weekly_review().
     sys.exit(main() or mirror_weekly_review())
+
+# NOTE (applied after merging main 7b61c32): the four ALREADY_GONE rows were
+# archived to Weekly_Rejected by this run's first commit (42eb9b8) and then
+# dropped from Pending unarchived by the URL agent. They were copied back into
+# Weekly_Rejected from 42eb9b8's workbook so that no rejection lacks a record
+# (tests/test_register_never_shrinks.py).
