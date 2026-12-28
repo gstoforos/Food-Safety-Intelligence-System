@@ -247,6 +247,11 @@ MOULD = {
     "霉变", "发霉", "發霉",                                         # Chinese
     "เชื้อรา",                                                     # Thai
     "kapang", "cemaran jamur",                                     # Indonesian
+    # 2026-12-28 operator ruling: visible yeast growth on the food is in
+    # scope as mould is (CAA Saga-n kimchi). The publish gate's qualified
+    # forms, copied; "yeast contamination" stays out (fermentation).
+    "yeast growth", "visible yeast", "yeast colonies", "yeast spots",
+    "white spots of yeast", "酵母による白い斑点",
 }
 
 # ACCEPT — microbial-origin toxins (mycotoxins)
