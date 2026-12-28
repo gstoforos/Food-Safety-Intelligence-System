@@ -134,8 +134,9 @@ def test_lithium_is_reachable_by_an_alert_term():
                 return True
         return False
 
-    for hazard in ("Lithium exceeding limit",
-                   "Pyrrolizidine alkaloids exceeding limit"):
+    # "Lithium exceeding limit" was dropped from this list on 2026-12-27:
+    # the operator ruled lithium out of AFTS scope and the row is archived.
+    for hazard in ("Pyrrolizidine alkaloids exceeding limit",):
         reached = [k for k, v in av.PATHOGEN.items() if matches(v, hazard)]
         assert reached, (
             f"no subscriber alert term reaches {hazard!r} — a row with this "

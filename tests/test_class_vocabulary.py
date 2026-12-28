@@ -79,7 +79,8 @@ ALLOWED = {
     "Public Health Alert",
     "Public Health Alert (Product Contamination)",
     "Public advisory",
-    "Public health alert",
+    # "Public health alert" (lower-case a) retired 2026-12-27: its only row,
+    # the MFDS edible-ice survey, was archived as not a recall.
     "Public health warning",
     "Rapid Outbreak Assessment / Public Health Alert",
     "Recall",
@@ -94,7 +95,8 @@ ALLOWED = {
     # here rather than rediscovered a third time.
     "Withdrawal",
     "Sanitary alert",
-    "Sanitary alert (update)",
+    # "Sanitary alert (update)" retired 2026-12-27: its only row, the
+    # COFEPRIS Alula Gold update, was archived (no regulator page found).
     "Voluntary",
     "Voluntary recall",
 }

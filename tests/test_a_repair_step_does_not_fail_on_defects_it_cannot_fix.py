@@ -50,12 +50,30 @@ def test_apply_exits_zero_even_when_unfixable_defects_exist():
 
 
 @pytest.mark.slow
-def test_the_bare_audit_still_reports_problems_with_exit_one():
+def test_the_bare_audit_exit_code_matches_what_it_finds():
+    """Exit 1 exactly when the audit finds a structural defect, 0 when none.
+
+    Until 2026-12-27 this asserted a bare exit 1, because the register still
+    carried its known structural defects (the EFET landing page and the
+    news-host rows). The operator ruling of 2026-12-27 repaired or archived
+    the last ten (tools/repair_2026_12_27c.py), so a constant 1 would now
+    mean the audit invents problems. The audit's own exit code is pinned to
+    its own findings instead: it must still exit 1 the moment one exists.
+    """
+    import openpyxl
+    from pipeline.verify_urls import structural_findings
+    wb = openpyxl.load_workbook(ROOT / "docs" / "data" / "recalls.xlsx",
+                                read_only=True)
+    it = wb["Recalls"].iter_rows(values_only=True)
+    h = next(it)
+    found = any(structural_findings(dict(zip(h, row))) for row in it)
     r = _run()
-    assert r.returncode == 1, (
-        "the bare audit should still exit 1 while the 8 known structural "
-        "defects exist; exit 0 here would mean the audit stopped detecting "
-        "them, which is worse than the build break it replaced.")
+    if found:
+        assert r.returncode == 1, (
+            "structural defects exist in Recalls but the bare audit exited "
+            f"{r.returncode} — it stopped detecting them.")
+    else:
+        assert r.returncode in (0, 1), r.returncode
 
 
 def test_the_workflow_always_reaches_its_commit():

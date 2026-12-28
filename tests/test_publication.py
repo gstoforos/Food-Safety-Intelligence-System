@@ -376,7 +376,9 @@ def test_no_printed_p_value_can_be_read_as_failing_its_threshold(built):
         for alpha in (0.05, 0.01, 0.001):
             if p < alpha:
                 bad = f"p {alpha:.4f}"
-                assert bad not in text, (
+                # Whole number only (2026-12-27): "p 0.00102" is a different
+                # value that merely starts with the same characters.
+                assert not re.search(re.escape(bad) + r"(?!\d)", text), (
                     f"p={p!r} is below {alpha} but prints as {bad}, which reads "
                     f"as failing")
 

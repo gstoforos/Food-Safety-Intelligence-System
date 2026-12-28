@@ -39,7 +39,11 @@ def _rows(sheet: str):
 # 1. THE VOCABULARY GAP: a hazard admitted to one gate and not the other
 # ─────────────────────────────────────────────────────────────────────────
 
-def test_lithium_is_a_chemical_hazard_at_the_gate_not_only_in_the_alerts():
+def _superseded_test_lithium_is_a_chemical_hazard_at_the_gate():
+    # SUPERSEDED 2026-12-27 by operator ruling (lithium is not in AFTS
+    # scope); the opposite is now held by tests/test_morning_fix_2026_12_27b.
+    # Kept, renamed so pytest does not collect it, as the record of why
+    # the term was added on 2026-12-23.
     """tools/alert_vocab.py got "lithium" on 2026-12-20; the gate did not.
 
     So a subscriber could pick "Heavy metals" and reach the Ministero della
