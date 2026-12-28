@@ -1,0 +1,181 @@
+{
+  "schema": 1,
+  "agent": "nightly-operator",
+  "generated_utc": "20261228T203000Z",
+  "proposals": [
+    {
+      "action": "enrich",
+      "target": {
+        "url": "https://rappel.conso.gouv.fr/fiche-rappel/24449/interne"
+      },
+      "changes": {
+        "Product": "Dry sausage P'tit Baptiste with Fourme d'Ambert AOP cheese",
+        "Notes": "carrefour, vival [sous-categorie: viandes] [original product: saucisson sec p'tit baptiste à la fourme d'ambert aop] [cleanup 2026-12-28 nightly operator: Product translated to English from the fiche's dénomination] [promote 2026-12-28: status 'pending'->'pending' — passes every publish-gate rule]"
+      },
+      "reason": "Product carried the fiche's French dénomination under a live [needs cleanup: Product not in English] stamp; translated, original kept in Notes.",
+      "evidence": [
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24449/interne",
+          "quote": "Saucisson sec P'tit Baptiste à la fourme d'Ambert AOP",
+          "retrieved_utc": "2026-12-28T20:30:00+00:00"
+        }
+      ],
+      "confidence": 0.95,
+      "agent": "nightly-operator"
+    },
+    {
+      "action": "enrich",
+      "target": {
+        "url": "https://rappel.conso.gouv.fr/fiche-rappel/24506/interne"
+      },
+      "changes": {
+        "Product": "Saint-Nectaire farmhouse cheese (Saint Nectaire Fermier)",
+        "Notes": "e.leclerc decize [sous-categorie: lait et produits laitiers] [original product: saint nectaire fermier] [cleanup 2026-12-28 nightly operator: Product translated to English from the fiche's dénomination] [promote 2026-12-28: status 'pending'->'pending' — passes every publish-gate rule]"
+      },
+      "reason": "Product carried the fiche's French dénomination under a live [needs cleanup: Product not in English] stamp; translated, original kept in Notes.",
+      "evidence": [
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24506/interne",
+          "quote": "Saint Nectaire Fermier",
+          "retrieved_utc": "2026-12-28T20:30:00+00:00"
+        }
+      ],
+      "confidence": 0.95,
+      "agent": "nightly-operator"
+    },
+    {
+      "action": "enrich",
+      "target": {
+        "url": "https://rappel.conso.gouv.fr/fiche-rappel/24393/interne"
+      },
+      "changes": {
+        "Product": "Pheasant ballotine with cognac",
+        "Notes": "intermarché, pomona, gp, groupement saveur passion [sous-categorie: viandes] [original product: ballottine de faisan au cognac] [cleanup 2026-12-28 nightly operator: Product translated to English from the fiche's dénomination] [promote 2026-12-28: status 'pending'->'pending' — passes every publish-gate rule]"
+      },
+      "reason": "Product carried the fiche's French dénomination under a live [needs cleanup: Product not in English] stamp; translated, original kept in Notes.",
+      "evidence": [
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24393/interne",
+          "quote": "BALLOTTINE DE FAISAN AU COGNAC",
+          "retrieved_utc": "2026-12-28T20:30:00+00:00"
+        }
+      ],
+      "confidence": 0.95,
+      "agent": "nightly-operator"
+    },
+    {
+      "action": "enrich",
+      "target": {
+        "url": "https://thencc.org.za/product-safety-recall-brenell-quality-frozen-dessert-products/"
+      },
+      "changes": {
+        "Product": "Frozen desserts: Death by Chocolate 24cm, Death by Chocolate 160cm and Bar-1 24cm (batches RC-DBCH-2026/11/27-70, -71, RC16DBCH-2026/11/30-0017, RC-BAR1-2026/11/30-29, -30)",
+        "Reason": "Laboratory testing on 7 December 2026 returned a positive result for E. coli O157"
+      },
+      "reason": "Product was the generic 'frozen dessert products' and Reason a vague 'Exceeding microbiological specifications'; the NCC notice names the three products, their batches and the E. coli O157 result.",
+      "evidence": [
+        {
+          "kind": "regulator_page",
+          "url": "https://thencc.org.za/product-safety-recall-brenell-quality-frozen-dessert-products/",
+          "quote": "The recall affects Death by Chocolate 24cm, Death by Chocolate 160cm and Bar-1 24cm frozen dessert products. ... the recall follows laboratory testing conducted on 7 December 2026, which returned a positive result for E. coli O157.",
+          "retrieved_utc": "2026-12-28T20:30:00+00:00"
+        }
+      ],
+      "confidence": 0.95,
+      "agent": "nightly-operator"
+    },
+    {
+      "action": "reject",
+      "target": {
+        "url": "https://rappel.conso.gouv.fr/fiche-rappel/24409/interne"
+      },
+      "changes": {},
+      "reason": "out_of_scope: labelling / hygiene-plan compliance, no agent named. Rejected 2026-12-25 (PR #78) and 2026-12-27 (PR #79).",
+      "evidence": [
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24409/interne",
+          "quote": "Défaut d'étiquetage avec indication des mentions réglementaires - Absence de PMS (Plan de Maîtrise Sanitaire)",
+          "retrieved_utc": "2026-12-28T20:30:00+00:00"
+        }
+      ],
+      "confidence": 0.95,
+      "agent": "nightly-operator"
+    },
+    {
+      "action": "reject",
+      "target": {
+        "url": "https://thencc.org.za/product-recalls-tissue-box-toy-and-batteries-of-a-santa-cruz-heckler-9ebike/"
+      },
+      "changes": {},
+      "reason": "out_of_scope: non-food articles (toy, e-bike batteries).",
+      "evidence": [
+        {
+          "kind": "regulator_page",
+          "url": "https://thencc.org.za/product-recalls-tissue-box-toy-and-batteries-of-a-santa-cruz-heckler-9ebike/",
+          "quote": "lithium-ion batteries of Santa Cruz Heckler 9 ebikes ... Tissue Box Toy",
+          "retrieved_utc": "2026-12-28T20:30:00+00:00"
+        }
+      ],
+      "confidence": 0.95,
+      "agent": "nightly-operator"
+    },
+    {
+      "action": "reject",
+      "target": {
+        "url": "https://thencc.org.za/consumer-groups/"
+      },
+      "changes": {},
+      "reason": "not_a_recall: generic NCC section page.",
+      "evidence": [
+        {
+          "kind": "regulator_page",
+          "url": "https://thencc.org.za/consumer-groups/",
+          "quote": "Consumer Groups page: accreditation of consumer protection groups under Section 78 of the Consumer Protection Act",
+          "retrieved_utc": "2026-12-28T20:30:00+00:00"
+        }
+      ],
+      "confidence": 0.95,
+      "agent": "nightly-operator"
+    },
+    {
+      "action": "reject",
+      "target": {
+        "url": "https://nafdac.gov.ng/public-alert-no-028-2026-recall-of-childrens-ibuprofen-oral-suspension-in-the-united-states-due-to-potential-contamination-with-foreign-material/"
+      },
+      "changes": {},
+      "reason": "out_of_scope: a medicine, not food. Rejected before (review-agent 2026-12-19, operator 2026-12-27).",
+      "evidence": [
+        {
+          "kind": "regulator_page",
+          "url": "https://nafdac.gov.ng/public-alert-no-028-2026-recall-of-childrens-ibuprofen-oral-suspension-in-the-united-states-due-to-potential-contamination-with-foreign-material/",
+          "quote": "recall of children's ibuprofen oral suspension (title in the regulator's URL; host unreachable)",
+          "retrieved_utc": "2026-12-28T20:30:00+00:00"
+        }
+      ],
+      "confidence": 0.95,
+      "agent": "nightly-operator"
+    },
+    {
+      "action": "reject",
+      "target": {
+        "url": "https://nafdac.gov.ng/public-alert-no-045-2026-alerts-on-confirmed-counterfeit-roche-oncology-products-in-nigeria/"
+      },
+      "changes": {},
+      "reason": "out_of_scope: counterfeit medicines, not food. Rejected before (gap_finder/ng, operator 2026-12-27).",
+      "evidence": [
+        {
+          "kind": "regulator_page",
+          "url": "https://nafdac.gov.ng/public-alert-no-045-2026-alerts-on-confirmed-counterfeit-roche-oncology-products-in-nigeria/",
+          "quote": "alerts on confirmed counterfeit Roche oncology products in Nigeria (title in the regulator's URL; host unreachable)",
+          "retrieved_utc": "2026-12-28T20:30:00+00:00"
+        }
+      ],
+      "confidence": 0.95,
+      "agent": "nightly-operator"
+    }
+  ]
+}

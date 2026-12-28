@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "agent": "nightly-operator",
+  "generated_utc": "20261228T204500Z",
+  "proposals": [
+    {
+      "action": "enrich",
+      "target": {
+        "url": "https://rappel.conso.gouv.fr/fiche-rappel/24449/interne"
+      },
+      "changes": {
+        "Product": "Dry-cured fermented salami P'tit Baptiste with Fourme d'Ambert AOP cheese"
+      },
+      "reason": "Refines this run's translation: saucisson sec is a dry-cured fermented sausage; 'Dry sausage' lost that and the derived ProcessType fell to 'raw'.",
+      "evidence": [
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24449/interne",
+          "quote": "Saucisson sec P'tit Baptiste à la fourme d'Ambert AOP",
+          "retrieved_utc": "2026-12-28T20:30:00+00:00"
+        }
+      ],
+      "confidence": 0.9,
+      "agent": "nightly-operator"
+    }
+  ]
+}

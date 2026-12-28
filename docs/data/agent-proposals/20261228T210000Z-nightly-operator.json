@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "agent": "nightly-operator",
+  "generated_utc": "20261228T210000Z",
+  "proposals": [
+    {
+      "action": "enrich",
+      "target": {
+        "url": "https://rappel.conso.gouv.fr/fiche-rappel/24449/interne"
+      },
+      "changes": {
+        "Notes": "carrefour, vival [sous-categorie: viandes] [original product: saucisson sec p'tit baptiste à la fourme d'ambert aop] [cleanup 2026-12-28 nightly operator: Product translated to English from the fiche's dénomination] [promote 2026-12-28: status 'pending'->'pending' — passes every publish-gate rule] [agent nightly-operator proposal b9cb4a650ace292e applied 2026-12-28: Product carried the fiche's French dénomination under a live Product-not-in-English cleanup stamp; translated, original kept in Notes.] [agent nightly-operator proposal 09932f82595e8f9d applied 2026-12-28: Refines this run's translation: saucisson sec is a dry-cured fermented sausage; 'Dry sausage' lost that and the derived ProcessType fell to 'raw'.]"
+      },
+      "reason": "Audit-stamp wording only: the earlier stamp of this run quoted the cleanup-stamp literal, which reads as a live stamp. No data field changes.",
+      "evidence": [
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24449/interne",
+          "quote": "Saucisson sec P'tit Baptiste à la fourme d'Ambert AOP",
+          "retrieved_utc": "2026-12-28T20:30:00+00:00"
+        }
+      ],
+      "confidence": 0.95,
+      "agent": "nightly-operator"
+    },
+    {
+      "action": "enrich",
+      "target": {
+        "url": "https://rappel.conso.gouv.fr/fiche-rappel/24506/interne"
+      },
+      "changes": {
+        "Notes": "e.leclerc decize [sous-categorie: lait et produits laitiers] [original product: saint nectaire fermier] [cleanup 2026-12-28 nightly operator: Product translated to English from the fiche's dénomination] [promote 2026-12-28: status 'pending'->'pending' — passes every publish-gate rule] [agent nightly-operator proposal 305774920191b096 applied 2026-12-28: Product carried the fiche's French dénomination under a live Product-not-in-English cleanup stamp; translated, original kept in Notes.]"
+      },
+      "reason": "Audit-stamp wording only: the earlier stamp of this run quoted the cleanup-stamp literal, which reads as a live stamp. No data field changes.",
+      "evidence": [
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24506/interne",
+          "quote": "Saint Nectaire Fermier",
+          "retrieved_utc": "2026-12-28T20:30:00+00:00"
+        }
+      ],
+      "confidence": 0.95,
+      "agent": "nightly-operator"
+    },
+    {
+      "action": "enrich",
+      "target": {
+        "url": "https://rappel.conso.gouv.fr/fiche-rappel/24393/interne"
+      },
+      "changes": {
+        "Notes": "intermarché, pomona, gp, groupement saveur passion [sous-categorie: viandes] [original product: ballottine de faisan au cognac] [cleanup 2026-12-28 nightly operator: Product translated to English from the fiche's dénomination] [promote 2026-12-28: status 'pending'->'pending' — passes every publish-gate rule] [agent nightly-operator proposal 75799c135b56bce3 applied 2026-12-28: Product carried the fiche's French dénomination under a live Product-not-in-English cleanup stamp; translated, original kept in Notes.]"
+      },
+      "reason": "Audit-stamp wording only: the earlier stamp of this run quoted the cleanup-stamp literal, which reads as a live stamp. No data field changes.",
+      "evidence": [
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24393/interne",
+          "quote": "BALLOTTINE DE FAISAN AU COGNAC",
+          "retrieved_utc": "2026-12-28T20:30:00+00:00"
+        }
+      ],
+      "confidence": 0.95,
+      "agent": "nightly-operator"
+    }
+  ]
+}
