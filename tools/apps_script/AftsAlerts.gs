@@ -744,7 +744,7 @@ var PATHOGEN_VOCAB = {
   "Foreign material / physical hazard": ["foreign material", "foreign body", "foreign matter", "physical/foreign", "physical hazard", "glass", "metal fragment", "pieces of metal", "metal piece", "metal shard", "shell fragment", "stones", "sand)", "plastic"],
   "Mold / spoilage": ["mold", "spoilage", "organoleptic", "coliform", "yeast growth", "total bacterial count"],
   "Rodent / pest contamination": ["rodent", "mouse contamination", "rat poison", "insect", "pest infestation"],
-  "Process deviation (sterilisation / pasteurisation)": ["sterilization", "sterilisation", "pasteurization", "pasteurisation", "process deviation"],
+  "Process deviation (sterilisation / pasteurisation)": ["sterilization", "sterilisation", "pasteurization", "pasteurisation", "process deviation", "sterilizing value", "sterilising value", "commercial sterility", "commercially sterile", "valeur sterilisatrice", "valeur stérilisatrice"],
   "Uninspected product / false inspection mark": ["uninspected", "without the benefit of inspection", "without the benefit of federal inspection", "without benefit of inspection", "produced without inspection", "false inspection mark", "false mark of inspection", "false usda mark", "hazard not assessed"],
   "Temperature abuse / cold-chain failure": ["temperature abuse", "cold-chain", "cold chain", "temperature deviation"],
 };
