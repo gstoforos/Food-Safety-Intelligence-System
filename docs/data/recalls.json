@@ -1,5 +1,21 @@
 [
  {
+  "Date": "2026-12-29",
+  "Source": "RappelConso (FR)",
+  "Company": "Capitaine Cook",
+  "Brand": "Capitaine Cook",
+  "Product": "label rouge 2 tranches",
+  "Pathogen": "Listeria monocytogenes",
+  "Reason": "Un contrôle microbiologique a mis en évidence, dans ce produit, la présence de Listeria monocytogenes.",
+  "Class": "Voluntary",
+  "Country": "France",
+  "Region": "Europe",
+  "Tier": 1,
+  "Outbreak": 0,
+  "URL": "https://rappel.conso.gouv.fr/fiche-rappel/24509/interne",
+  "Notes": "intermarche [sous-categorie: produits de la pêche et d'aquaculture] [needs cleanup: Reason not in English] [promote 2026-12-29: status 'pending'->'pending' — passes every publish-gate rule]"
+ },
+ {
   "Date": "2026-12-28",
   "Source": "RappelConso (FR)",
   "Company": "Les Salaisons Bernard",
@@ -190,6 +206,22 @@
   "Outbreak": 0,
   "URL": "https://rappel.conso.gouv.fr/fiche-rappel/24518/interne",
   "Notes": "RappelConso fiche ref. 2026-12-0285, version 1, published 28/12/2026 [daily-global review 2026-12-29: MISSING, read on the RappelConso fiche] [original product: PATE DE TETE, Verrine 190g] [original reason (fr): \"VS insuffisante\"] [original risk (fr): \"Défaut de fabrication, défaut d'étanchéité (ex: micro fuites, thermoscellage défectueux) ou anomalies de conditionnement\"] [notice detail: all lots with a minimum durability date up to 31/12/2030; sold throughout France; sold direct by the GINISTY butcher's shop] [scope: VS = valeur stérilisatrice; an insufficient sterilizing value on a shelf-stable verrine is a loss of commercial sterility, in scope by the operator ruling of 2026-12-28 and by the register's own publication of RappelConso fiches 24489-24494 on 2026-12-24] [promote 2026-12-29: status 'pending'->'pending' — passes every publish-gate rule]"
+ },
+ {
+  "Date": "2026-12-28",
+  "Source": "RASFF (EU)",
+  "Company": "Origin: Austria | Notifying: Austria",
+  "Brand": "—",
+  "Product": "High levels of E. coli in cheese from Austria",
+  "Pathogen": "Escherichia coli (generic)",
+  "Reason": "High levels of E. coli in cheese from Austria; risk: potentially serious; category: milk and milk products",
+  "Class": "Information",
+  "Country": "Austria",
+  "Region": "Europe",
+  "Tier": 1,
+  "Outbreak": 0,
+  "URL": "https://webgate.ec.europa.eu/rasff-window/screen/notification/896230",
+  "Notes": "[RASFF #2026.11633; classification: information notification for follow-up; category: milk and milk products; notifId=896230] [promote 2026-12-29: status 'pending'->'pending' — passes every publish-gate rule] [tier-guard: Escherichia coli (generic) is always Tier 1; forced from Tier 2]"
  },
  {
   "Date": "2026-12-26",
@@ -52990,37 +53022,5 @@
   "Outbreak": 0,
   "URL": "https://recalls-rappels.canada.ca/en/alert-recall/so-delicious-dairy-free-brand-cashew-base-non-dairy-frozen-dessert-salted-caramel",
   "Notes": "Backfill audit 2026-12-21 — read on the regulator's notice: Original published 2026-01-02 (recall date 2025-12-22); Class 2; recalling firm Danone Inc.; So Delicious Dairy Free Cashew Base Non-Dairy Frozen Dessert Salted Caramel 500 ml, UPC 7 44473 27613 4, BB 13 FEB 2026 to 10 JUL 2027; Food - Extraneous Material, 'plastic-like and gravel-like fragments'; distribution National; no illness statement. [promote 2026-12-21: status 'pending'->'pending' — passes every publish-gate rule]"
- },
- {
-  "Date": "2026-12-29",
-  "Source": "RappelConso (FR)",
-  "Company": "Capitaine Cook",
-  "Brand": "Capitaine Cook",
-  "Product": "label rouge 2 tranches",
-  "Pathogen": "Listeria monocytogenes",
-  "Reason": "Un contrôle microbiologique a mis en évidence, dans ce produit, la présence de Listeria monocytogenes.",
-  "Class": "Voluntary",
-  "Country": "France",
-  "Region": "Europe",
-  "Tier": 1,
-  "Outbreak": 0,
-  "URL": "https://rappel.conso.gouv.fr/fiche-rappel/24509/interne",
-  "Notes": "intermarche [sous-categorie: produits de la pêche et d'aquaculture] [needs cleanup: Reason not in English] [promote 2026-12-29: status 'pending'->'pending' — passes every publish-gate rule]"
- },
- {
-  "Date": "2026-12-28",
-  "Source": "RASFF (EU)",
-  "Company": "Origin: Austria | Notifying: Austria",
-  "Brand": "—",
-  "Product": "High levels of E. coli in cheese from Austria",
-  "Pathogen": "Escherichia coli (generic)",
-  "Reason": "High levels of E. coli in cheese from Austria; risk: potentially serious; category: milk and milk products",
-  "Class": "Information",
-  "Country": "Austria",
-  "Region": "Europe",
-  "Tier": 1,
-  "Outbreak": 0,
-  "URL": "https://webgate.ec.europa.eu/rasff-window/screen/notification/896230",
-  "Notes": "[RASFF #2026.11633; classification: information notification for follow-up; category: milk and milk products; notifId=896230] [promote 2026-12-29: status 'pending'->'pending' — passes every publish-gate rule] [tier-guard: Escherichia coli (generic) is always Tier 1; forced from Tier 2]"
  }
 ]
