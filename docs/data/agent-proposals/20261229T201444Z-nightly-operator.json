@@ -1,0 +1,191 @@
+{
+  "schema": 1,
+  "agent": "nightly-operator",
+  "generated_utc": "20261229T201342Z",
+  "proposals": [
+    {
+      "action": "enrich",
+      "target": {
+        "url": "https://rappel.conso.gouv.fr/fiche-rappel/24509/interne"
+      },
+      "changes": {
+        "Product": "Label Rouge smoked Atlantic salmon, 2 slices, lot 34753B27, use-by 18/12/2026",
+        "Reason": "Microbiological testing found Listeria monocytogenes in this product",
+        "Notes": "intermarche [sous-categorie: produits de la pêche et d'aquaculture] [promote 2026-12-29: status 'pending'->'pending' — passes every publish-gate rule] [original product: \"SAUMON ATLANTIQUE FUME LABEL ROUGE\", model \"LABEL ROUGE 2 tranches\" (fr)] [original reason (fr): \"Un contrôle microbiologique a mis en évidence, dans ce produit, la présence de Listeria monocytogenes.\"]"
+      },
+      "reason": "Product was only the pack description and never said salmon; Reason was French. Both corrected from the fiche.",
+      "evidence": [
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24509/interne",
+          "quote": "SAUMON ATLANTIQUE FUME LABEL ROUGE — Un contrôle microbiologique a mis en évidence, dans ce produit, la présence de Listeria monocytogenes.",
+          "retrieved_utc": "2026-12-29T20:13:40+00:00"
+        }
+      ],
+      "confidence": 0.95,
+      "agent": "nightly-operator",
+      "proposal_id": "5e01706108a96048"
+    },
+    {
+      "action": "promote",
+      "target": {
+        "url": "https://rappel.conso.gouv.fr/fiche-rappel/24499/interne"
+      },
+      "changes": {
+        "Company": "Herbe A Chat CBD",
+        "Product": "THC gummies 10 mg, USA, cola and pineapple flavors (brown and yellow gummies), sold singly or in lots without a label, all lots",
+        "Pathogen": "Delta-9-THC (tetrahydrocannabinol)",
+        "Reason": "Prohibited substance: food containing cannabinoids, not authorized for sale; presence of delta-9-tetrahydrocannabinol",
+        "Notes": "herbe a chat cbd [sous-categorie: produits sucrés] [original product: \"GOMME THC 10 MG – USA – saveur coca et anans (gommes marron et jaune, vendues à l'unité ou par lot, sans étiquette)\" (fr)] [original reason (fr): \"Présence de THC (delta-9-tétrahydrocannabinol) : denrée alimentaire contenant des cannabinoïdes, non autorisée à la vente.\"]"
+      },
+      "reason": "THC gummies; same hazard and scope as published fiches 24463-24465. Fields filled and translated from the fiche.",
+      "evidence": [
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24499/interne",
+          "quote": "Présence de THC (delta-9-tétrahydrocannabinol) : denrée alimentaire contenant des cannabinoïdes, non autorisée à la vente.",
+          "retrieved_utc": "2026-12-29T20:13:40+00:00"
+        }
+      ],
+      "confidence": 0.95,
+      "agent": "nightly-operator",
+      "proposal_id": "46a94bff9d4117b4"
+    },
+    {
+      "action": "enrich",
+      "target": {
+        "url": "https://thencc.org.za/product-safety-recall-brenell-quality-frozen-dessert-products/"
+      },
+      "changes": {
+        "Product": "Frozen desserts: Death by Chocolate 24cm, Death by Chocolate 160cm and Bar-1 24cm (batches RC-DBCH-2026/11/27-70, -71, RC16DBCH-2026/11/30-0017, RC-BAR1-2026/11/30-29, -30)",
+        "Reason": "Laboratory testing on 7 December 2026 returned a positive result for E. coli O157"
+      },
+      "reason": "Generic Product and vague Reason; the notice names three desserts and the O157 result. Page read by the 2026-12-28 run (PR #80), not re-readable tonight.",
+      "evidence": [
+        {
+          "kind": "regulator_page",
+          "url": "https://thencc.org.za/product-safety-recall-brenell-quality-frozen-dessert-products/",
+          "quote": "The recall affects Death by Chocolate 24cm, Death by Chocolate 160cm and Bar-1 24cm … testing conducted on 7 December 2026, which returned a positive result for E. coli O157",
+          "retrieved_utc": "2026-12-28T20:30:00+00:00"
+        }
+      ],
+      "confidence": 0.95,
+      "agent": "nightly-operator",
+      "proposal_id": "4ca89027dff017fa"
+    },
+    {
+      "action": "reject",
+      "target": {
+        "url": "https://rappel.conso.gouv.fr/fiche-rappel/24409/interne"
+      },
+      "changes": {},
+      "reason": "Labelling / missing hygiene plan; no agent named.",
+      "evidence": [
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24409/interne",
+          "quote": "Défaut d'étiquetage avec indication des mentions réglementaires - Absence de PMS (Plan de Maîtrise Sanitaire)",
+          "retrieved_utc": "2026-12-29T20:13:40+00:00"
+        }
+      ],
+      "confidence": 0.95,
+      "agent": "nightly-operator",
+      "proposal_id": "1d9c297b09130718"
+    },
+    {
+      "action": "reject",
+      "target": {
+        "url": "https://www.recallswiss.admin.ch/customer-access/#Recalls/1225"
+      },
+      "changes": {},
+      "reason": "Duplicate of the published BLV TRS cinnamon row.",
+      "evidence": [
+        {
+          "kind": "corpus_row",
+          "url": "https://www.blv.admin.ch/de/newnsb/Jkelbg0yBRXO",
+          "quote": "Recalls: Barkat Cash & Carry GmbH | TRS | Cinnamon powder (Zimtpulver) | Lead (heavy metal)",
+          "retrieved_utc": "2026-12-29T20:13:40+00:00"
+        }
+      ],
+      "confidence": 0.95,
+      "agent": "nightly-operator",
+      "proposal_id": "58a9191732f3300e"
+    },
+    {
+      "action": "reject",
+      "target": {
+        "url": "https://nafdac.gov.ng/public-alert-no-047-2026-alerts-on-suspected-diverted-packs-of-exforge-10-160-mg-tablets-and-tegretol-cr-tablets/"
+      },
+      "changes": {},
+      "reason": "A medicine, not food; already in Rejected.",
+      "evidence": [
+        {
+          "kind": "corpus_row",
+          "url": "https://nafdac.gov.ng/public-alert-no-047-2026-alerts-on-suspected-diverted-packs-of-exforge-10-160-mg-tablets-and-tegretol-cr-tablets/",
+          "quote": "alerts-on-suspected-diverted-packs-of-exforge-10-160-mg-tablets-and-tegretol-cr-tablets",
+          "retrieved_utc": "2026-12-29T20:13:40+00:00"
+        }
+      ],
+      "confidence": 0.95,
+      "agent": "nightly-operator",
+      "proposal_id": "ecf1533c7f79154f"
+    },
+    {
+      "action": "reject",
+      "target": {
+        "url": "https://nafdac.gov.ng/public-alert-no-050-2026-voluntary-recall-of-selected-batches-of-doxycycline-100-mg-tablets/"
+      },
+      "changes": {},
+      "reason": "A medicine, not food; already in Rejected.",
+      "evidence": [
+        {
+          "kind": "corpus_row",
+          "url": "https://nafdac.gov.ng/public-alert-no-050-2026-voluntary-recall-of-selected-batches-of-doxycycline-100-mg-tablets/",
+          "quote": "voluntary-recall-of-selected-batches-of-doxycycline-100-mg-tablets",
+          "retrieved_utc": "2026-12-29T20:13:40+00:00"
+        }
+      ],
+      "confidence": 0.95,
+      "agent": "nightly-operator",
+      "proposal_id": "23fe10b2330fdffb"
+    },
+    {
+      "action": "reject",
+      "target": {
+        "url": "https://nafdac.gov.ng/public-alert-no-028-2026-recall-of-childrens-ibuprofen-oral-suspension-in-the-united-states-due-to-potential-contamination-with-foreign-material/"
+      },
+      "changes": {},
+      "reason": "A medicine, not food; already in Rejected.",
+      "evidence": [
+        {
+          "kind": "corpus_row",
+          "url": "https://nafdac.gov.ng/public-alert-no-028-2026-recall-of-childrens-ibuprofen-oral-suspension-in-the-united-states-due-to-potential-contamination-with-foreign-material/",
+          "quote": "recall-of-childrens-ibuprofen-oral-suspension",
+          "retrieved_utc": "2026-12-29T20:13:40+00:00"
+        }
+      ],
+      "confidence": 0.95,
+      "agent": "nightly-operator",
+      "proposal_id": "545d23de3a51a1a2"
+    },
+    {
+      "action": "reject",
+      "target": {
+        "url": "https://nafdac.gov.ng/public-alert-no-044-2026-alert-on-counterfeit-pyrantrin-pyrantel-pamoate-tablets-125-mg/"
+      },
+      "changes": {},
+      "reason": "A medicine, not food; already in Rejected.",
+      "evidence": [
+        {
+          "kind": "corpus_row",
+          "url": "https://nafdac.gov.ng/public-alert-no-044-2026-alert-on-counterfeit-pyrantrin-pyrantel-pamoate-tablets-125-mg/",
+          "quote": "alert-on-counterfeit-pyrantrin-pyrantel-pamoate-tablets-125-mg",
+          "retrieved_utc": "2026-12-29T20:13:40+00:00"
+        }
+      ],
+      "confidence": 0.95,
+      "agent": "nightly-operator",
+      "proposal_id": "b6a99d61084e98da"
+    }
+  ]
+}
