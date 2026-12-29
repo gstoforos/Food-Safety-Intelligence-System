@@ -4,7 +4,7 @@
   "Source": "RappelConso (FR)",
   "Company": "Les Salaisons Bernard",
   "Brand": "Les Salaisons Bernard",
-  "Product": "saucisson sec p'tit baptiste à la fourme d'ambert aop",
+  "Product": "P'tit Baptiste dry cured sausage with Fourme d'Ambert AOP (saucisson sec P'tit Baptiste à la fourme d'Ambert AOP)",
   "Pathogen": "Listeria monocytogenes",
   "Reason": "Presence of Listeria",
   "Class": "Voluntary",
@@ -13,14 +13,14 @@
   "Tier": 1,
   "Outbreak": 0,
   "URL": "https://rappel.conso.gouv.fr/fiche-rappel/24449/interne",
-  "Notes": "carrefour, vival [sous-categorie: viandes] [needs cleanup: Product not in English] [promote 2026-12-28: status 'pending'->'pending' — passes every publish-gate rule]"
+  "Notes": "carrefour, vival [sous-categorie: viandes] [promote 2026-12-28: status 'pending'->'pending' — passes every publish-gate rule] [original product: \"Saucisson sec P'tit Baptiste à la fourme d'Ambert AOP\" (fr)] [translated 2026-12-29 from the fiche; the brand name P'tit Baptiste and the protected name Fourme d'Ambert AOP are kept as the fiche prints them]"
  },
  {
   "Date": "2026-12-28",
   "Source": "RappelConso (FR)",
   "Company": "E.Leclerc Decize",
   "Brand": "E.Leclerc Decize",
-  "Product": "saint nectaire fermier",
+  "Product": "Saint Nectaire Fermier (farmhouse Saint-Nectaire cheese), unwrapped or film-wrapped, sold at the service counter or self-service",
   "Pathogen": "Listeria monocytogenes",
   "Reason": "Presence of Listeria monocytogenes",
   "Class": "Voluntary",
@@ -29,14 +29,14 @@
   "Tier": 1,
   "Outbreak": 0,
   "URL": "https://rappel.conso.gouv.fr/fiche-rappel/24506/interne",
-  "Notes": "e.leclerc decize [sous-categorie: lait et produits laitiers] [needs cleanup: Product not in English] [promote 2026-12-28: status 'pending'->'pending' — passes every publish-gate rule]"
+  "Notes": "e.leclerc decize [sous-categorie: lait et produits laitiers] [promote 2026-12-28: status 'pending'->'pending' — passes every publish-gate rule] [original product: \"Saint Nectaire Fermier\" (fr)] [translated 2026-12-29 from the fiche, Conditionnement \"Sans conditionnement ou sous film au rayon traditionnel ou en libre service\"; the protected name Saint Nectaire is kept as the fiche prints it]"
  },
  {
   "Date": "2026-12-28",
   "Source": "RappelConso (FR)",
   "Company": "Tallec",
   "Brand": "Tallec",
-  "Product": "ballottine de faisan au cognac",
+  "Product": "Pheasant ballotine with cognac (ballottine de faisan au cognac), vacuum-packed",
   "Pathogen": "Listeria monocytogenes",
   "Reason": "Detection of Listeria monocytogenes",
   "Class": "Voluntary",
@@ -45,7 +45,7 @@
   "Tier": 1,
   "Outbreak": 0,
   "URL": "https://rappel.conso.gouv.fr/fiche-rappel/24393/interne",
-  "Notes": "intermarché, pomona, gp, groupement saveur passion [sous-categorie: viandes] [needs cleanup: Product not in English] [promote 2026-12-28: status 'pending'->'pending' — passes every publish-gate rule]"
+  "Notes": "intermarché, pomona, gp, groupement saveur passion [sous-categorie: viandes] [promote 2026-12-28: status 'pending'->'pending' — passes every publish-gate rule] [original product: \"BALLOTTINE DE FAISAN AU COGNAC\" (fr)] [translated 2026-12-29 from the fiche, Conditionnement \"Sous-vide\"]"
  },
  {
   "Date": "2026-12-28",
@@ -2637,7 +2637,7 @@
   "Tier": 2,
   "Outbreak": 0,
   "URL": "https://webgate.ec.europa.eu/rasff-window/screen/notification/892654",
-  "Notes": "[RASFF #2026.11089; classification: alert notification; category: fish and fish products; notifId=892654] [promote 2026-12-15: status 'pending'->'pending' — passes every publish-gate rule]"
+  "Notes": "[RASFF #2026.11089; classification: alert notification; category: fish and fish products; notifId=892654] [promote 2026-12-15: status 'pending'->'pending' — passes every publish-gate rule] [outbreak check 2026-12-27: UNVERIFIABLE — the RASFF subject on this row says \"Foodborne outbreak presumably caused by histamine\", but the RASFF Window page and its backend refused automated reads today and no second authority source was found. Outbreak left 0 (never flipped on an unread page); decision for George.]"
  },
  {
   "Date": "2026-12-14",
@@ -6013,7 +6013,7 @@
   "Tier": 1,
   "Outbreak": 0,
   "URL": "https://webgate.ec.europa.eu/rasff-window/screen/notification/888825",
-  "Notes": "[RASFF #2026.10558; classification: information notification for attention; category: fish and fish products; notifId=888825] [promote 2026-11-28: status 'pending'->'pending' — passes every publish-gate rule]"
+  "Notes": "[RASFF #2026.10558; classification: information notification for attention; category: fish and fish products; notifId=888825] [promote 2026-11-28: status 'pending'->'pending' — passes every publish-gate rule] [outbreak check 2026-12-27: UNVERIFIABLE — the RASFF subject on this row says the Listeria was \"detected following an investigation for a human case of listeriosis\" (one case; no strain match stated in the subject). The RASFF page refused automated reads today. Outbreak left 0 (never flipped on an unread page); decision for George.]"
  },
  {
   "Date": "2026-11-26",
@@ -8221,7 +8221,7 @@
   "Tier": 1,
   "Outbreak": 0,
   "URL": "https://www.recallswiss.admin.ch/customer-access/#Recalls/1191",
-  "Notes": "listing (deterministic parse); FSVO title: \"Aldi Suisse AG ruft das Produkt «Mini-Hähnchenbrust-Filetstücke» in den Sorten «Mini Klassik, Mini Paprika und Mini Curry» wegen Nachweis auf Listerien zurück\" [promote 2026-11-13: status 'pending'->'pending' — passes every publish-gate rule] [morning fix pass 2026-11-15: a second German Product on the same Aldi Suisse Listeria recall, this one the FSVO's Recalls/1191 record, published 2026-11-13 and so OUTSIDE the 26-hour window the standing instruction names — which is how the by-hand read missed it too. It surfaced because the 13 November daily brief still rendered it in German. Translated from this row's own captured FSVO title, 'Aldi Suisse AG ruft das Produkt «Mini-Hähnchenbrust-Filetstücke» in den Sorten «Mini Klassik, Mini Paprika und Mini Curry» wegen Nachweis auf Listerien zurück'. The three variety names are the notice's own and are kept as written. pipeline/_language.product_needs_english returned False on this string — its Latin-script detectors were French-only — and is widened to Germanic and Nordic food words in the same pass, measured at one hit and no false positive across all 2,404 published Products. [original product: Mini-Hähnchenbrust-Filetstücke; Mini Klassik, Mini Paprika und Mini Curry]]"
+  "Notes": "listing (deterministic parse); FSVO title: \"Aldi Suisse AG ruft das Produkt «Mini-Hähnchenbrust-Filetstücke» in den Sorten «Mini Klassik, Mini Paprika und Mini Curry» wegen Nachweis auf Listerien zurück\" [promote 2026-11-13: status 'pending'->'pending' — passes every publish-gate rule] [morning fix pass 2026-11-15: a second German Product on the same Aldi Suisse Listeria recall, this one the FSVO's Recalls/1191 record, published 2026-11-13 and so OUTSIDE the 26-hour window the standing instruction names — which is how the by-hand read missed it too. It surfaced because the 13 November daily brief still rendered it in German. Translated from this row's own captured FSVO title, 'Aldi Suisse AG ruft das Produkt «Mini-Hähnchenbrust-Filetstücke» in den Sorten «Mini Klassik, Mini Paprika und Mini Curry» wegen Nachweis auf Listerien zurück'. The three variety names are the notice's own and are kept as written. pipeline/_language.product_needs_english returned False on this string — its Latin-script detectors were French-only — and is widened to Germanic and Nordic food words in the same pass, measured at one hit and no false positive across all 2,404 published Products. [original product: Mini-Hähnchenbrust-Filetstücke; Mini Klassik, Mini Paprika und Mini Curry]] [outbreak check 2026-12-27: the copy kept for this recall; the FSVO public-warning copy https://www.blv.admin.ch/de/newnsb/BRX4VP3-xxIP was removed as its duplicate. Read on that warning page: varieties Mini-Classic, Mini-Curry, Mini-Paprika, 150 g, best-before 14.11.2026, 17.11.2026, 20.11.2026, 24.11.2026, 30.11.2026, sold at all ALDI SUISSE stores; no illness stated, Outbreak 0.]"
  },
  {
   "Date": "2026-11-13",
@@ -8366,22 +8366,6 @@
   "Outbreak": 0,
   "URL": "https://webgate.ec.europa.eu/rasff-window/screen/notification/886844",
   "Notes": "[RASFF #2026.10124; classification: information notification for attention; category: nuts, nut products and seeds; notifId=886844] [promote 2026-11-14: status 'pending'->'pending' — passes every publish-gate rule]"
- },
- {
-  "Date": "2026-11-13",
-  "Source": "BLV (CH)",
-  "Company": "Aldi Suisse AG",
-  "Brand": "",
-  "Product": "Mini chicken breast fillet pieces, 150 g",
-  "Pathogen": "Listeria monocytogenes",
-  "Reason": "Listeria monocytogenes - FSVO public warning",
-  "Class": "Recall",
-  "Country": "Switzerland",
-  "Region": "Europe",
-  "Tier": 1,
-  "Outbreak": 0,
-  "URL": "https://www.blv.admin.ch/de/newnsb/BRX4VP3-xxIP",
-  "Notes": "listing (deterministic parse); FSVO title: \"Öffentliche Warnung: Listerien in Mini-Hähnchenbrust-Filetstücken 150g, verkauft bei ALDI SUISSE AG\" [review-agent 2026-11-14: reviewed and approved at status 'pending'; fields verified against the source, status left unchanged] [morning fix pass 2026-11-15: Product was published in German and carried no '' stamp — the detector needs two non-English word hits and this is one hyphenated compound plus a weight, which is the short-name blind spot the standing instruction to read every Product published in the last 26 h exists for. Translated from this row's own captured FSVO title, 'Öffentliche Warnung: Listerien in Mini-Hähnchenbrust-Filetstücken 150g, verkauft bei ALDI SUISSE AG'. The weight is the notice's own; no lot, species or pack detail is added. [original product: Mini-Hähnchenbrust-Filetstücke 150g]] [morning fix 2026-11-22: the Product on this row was already translated on an earlier pass; the stale needs-cleanup stamp is removed so later passes do not re-open a finished row.]"
  },
  {
   "Date": "2026-11-13",
@@ -48016,22 +48000,6 @@
   "Notes": "Backfill audit 2026-12-21 — read on the regulator's notice: published 26.03.2026; batch taken at ČESKÁ LÉKÁRNA HOLDING, a.s. (Dr. Max pharmacies); sales suspended; consumers advised not to use; SZÚ risk assessment requested (confirmed in SZPI update of 31.03.2026, not read separately); no illnesses reported. [original product: Nutrilon PRO futura DUO BIOTIK 1, počáteční mléko 0-6 měsíců, 800 g] [original reason: přítomnost toxinu cereulid v koncentraci 0,50 mikrogramu/kg potraviny] [promote 2026-12-21: status 'pending'->'pending' — passes every publish-gate rule]"
  },
  {
-  "Date": "2026-03-26",
-  "Source": "COMESA",
-  "Company": "Nutricia (Danone) — COMESA regional alert",
-  "Brand": "Aptamil Nutribiotik / Aptajunior Nutribiotik",
-  "Product": "Multiple batches: Nutricia Aptamil Nutribiotik 2 + Aptajunior Nutribiotik 3 (cereulide risk) — COMESA regional withdrawal covering Kenya and member states.",
-  "Pathogen": "Bacillus cereus / cereulide",
-  "Reason": "Public warning by COMESA Competition and Consumer Commission — regional alert covering 21 COMESA member states",
-  "Class": "Regional public warning",
-  "Country": "Kenya / Comesa",
-  "Region": "Africa",
-  "Tier": 1,
-  "Outbreak": 0,
-  "URL": "https://www.capitalfm.co.ke/news/2026/03/nutricia-recalls-aptamil-brands-over-toxin-contamination/",
-  "Notes": "[restored 2026-06-30: this is the distinct COMESA/Kenya regional recall (03-26), NOT a duplicate of the South African NCC recall. Was wrongly overwritten with SA data during dedup; identity restored. URL is regional news (capitalfm.co.ke) — COMESA does not publish a single canonical recall page; flagged for official-source upgrade.] [dateadded-stamp 2026-07-13: was blank; set = Date so back-filled historical rows are not treated as new by the alert matcher]"
- },
- {
   "Date": "2026-03-25",
   "Source": "FSA (UK)",
   "Company": "Gilbert's",
@@ -52704,22 +52672,6 @@
   "Notes": "Backfill audit 2026-12-21 — read on the regulator's notice: Recalled 7 January 2026. Nestlé brand Alfamino Infant Formula (0-12 months) 400 g tin, five batches listed. Possible presence of cereulide, a toxin produced by Bacillus cereus, following an international recall after cereulide was found in an ingredient. Imported/manufactured in Switzerland; supplied mainly via hospitals, pharmacies and GPs; not re-exported. 'There have been no reports of associated illness.' [promote 2026-12-21: status 'pending'->'pending' — passes every publish-gate rule]"
  },
  {
-  "Date": "2026-01-07",
-  "Source": "ANMAT (AR)",
-  "Company": "Nestlé Argentina S.A.",
-  "Brand": "Nestlé infant formulas",
-  "Product": "Multiple lots of infant formula milk",
-  "Pathogen": "Cereulide (Bacillus cereus toxin)",
-  "Reason": "Possible cereulide presence in raw material — voluntary preventive withdrawal",
-  "Class": "Preventive withdrawal",
-  "Country": "Argentina",
-  "Region": "Latin America",
-  "Tier": 1,
-  "Outbreak": 0,
-  "URL": "https://chequeado.com/el-explicador/la-anmat-ordeno-el-retiro-preventivo-de-leches-de-formula-para-bebes-cuales-son-los-lotes-afectados/",
-  "Notes": "[ANMAT alert; global cereulide infant formula crisis; URL is news-aggregator — needs official agency URL via url_resurrect]"
- },
- {
   "Date": "2026-01-06",
   "Source": "CFS (HK)",
   "Company": "— (infant formula manufacturer)",
@@ -52958,5 +52910,85 @@
   "Outbreak": 0,
   "URL": "https://recalls-rappels.canada.ca/en/alert-recall/so-delicious-dairy-free-brand-cashew-base-non-dairy-frozen-dessert-salted-caramel",
   "Notes": "Backfill audit 2026-12-21 — read on the regulator's notice: Original published 2026-01-02 (recall date 2025-12-22); Class 2; recalling firm Danone Inc.; So Delicious Dairy Free Cashew Base Non-Dairy Frozen Dessert Salted Caramel 500 ml, UPC 7 44473 27613 4, BB 13 FEB 2026 to 10 JUL 2027; Food - Extraneous Material, 'plastic-like and gravel-like fragments'; distribution National; no illness statement. [promote 2026-12-21: status 'pending'->'pending' — passes every publish-gate rule]"
+ },
+ {
+  "Date": "2026-12-17",
+  "Source": "Ministero della Salute (IT)",
+  "Company": "Cucina Nostrana Srl Unipersonale",
+  "Brand": "Cucina Nostrana",
+  "Product": "Sarde alla veneziana (Venetian-style sardines with sweet-and-sour onions), 250 g trays, lots 26491, 26492, 26493 and 26494",
+  "Pathogen": "Histamine",
+  "Reason": "Histamine above the regulatory limit",
+  "Class": "Recall",
+  "Country": "Italy",
+  "Region": "Europe",
+  "Tier": 2,
+  "Outbreak": 0,
+  "URL": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/Richiamo%2026491_26492_26493_26494%20Sarde%20veneziana%20porz%20CN_1797608210.pdf",
+  "Notes": "Discovered via news: ilfattoalimentare.it [locality: Venezia (province of Venezia Giulia, Italy)] [morning fix 2026-12-29: re-queued by the Italian gap finder with the three defects corrected on 2026-12-28, because that correction was written into the workbook and not into the code. Pathogen was \"Istamina exceeding limit\" — Italian, and no alert word reached it; the offline enricher now reads \"istamin\". Reason carried \"(Recall ID 234)\", which appears nowhere on the notice, in its file name or in its URL — the extractor's format example filled with an ascending digit run; merge_master's placeholder floor now catches three-digit runs. Product was \"Sardines in tomato sauce\", which the notice does not describe] [original pathogen: \"Istamina exceeding limit\" (it)] [original reason (it): \"Istamina\"] [promote 2026-12-29: status 'pending'->'pending' — passes every publish-gate rule]"
+ },
+ {
+  "Date": "2026-12-28",
+  "Source": "RappelConso (FR)",
+  "Company": "Maison Ginisty",
+  "Brand": "Maison Ginisty",
+  "Product": "Duck friton (friton de canard, duck cracklings), 190 g verrine, all lots made with a best-before date up to 31/12/2030",
+  "Pathogen": "Loss of commercial sterility (insufficient sterilization value)",
+  "Reason": "Insufficient sterilizing value; the notice states a risk of a manufacturing defect, a seal-integrity defect (for example micro-leaks or defective heat sealing) or packaging anomalies, and that the products may present a danger to consumers' health",
+  "Class": "Voluntary",
+  "Country": "France",
+  "Region": "Europe",
+  "Tier": 3,
+  "Outbreak": 0,
+  "URL": "https://rappel.conso.gouv.fr/fiche-rappel/24515/interne",
+  "Notes": "RappelConso fiche ref. 2026-12-0282, published 28/12/2026 [daily-global review 2026-12-29: MISSING, read on the RappelConso fiche] [original product: FRITON DE CANARD, Verrine 190g] [original reason (fr): \"VS insuffisante\"] [original risk (fr): \"Défaut de fabrication, défaut d'étanchéité (ex: micro fuites, thermoscellage défectueux) ou anomalies de conditionnement\"] [notice detail: all lots with a minimum durability date up to 31/12/2030; marketed 16/06/2023 to 28/12/2026; sold throughout France; sold direct by the Ginisty butcher's shop] [scope: VS = valeur stérilisatrice; an insufficient sterilizing value on a shelf-stable verrine is a loss of commercial sterility, in scope by the operator ruling of 2026-12-28 and by the register's own publication of RappelConso fiches 24489-24494 on 2026-12-24] [promote 2026-12-29: status 'pending'->'pending' — passes every publish-gate rule]"
+ },
+ {
+  "Date": "2026-12-28",
+  "Source": "RappelConso (FR)",
+  "Company": "Maison Ginisty",
+  "Brand": "Maison Ginisty",
+  "Product": "Country-style liver pâté (pâté de foie campagnard), 380 g verrine, all lots made with a best-before date up to 31/12/2030",
+  "Pathogen": "Loss of commercial sterility (insufficient sterilization value)",
+  "Reason": "Insufficient sterilizing value; the notice states a risk of a manufacturing defect, a seal-integrity defect (for example micro-leaks or defective heat sealing) or packaging anomalies, and that the products may present a danger to consumers' health",
+  "Class": "Voluntary",
+  "Country": "France",
+  "Region": "Europe",
+  "Tier": 3,
+  "Outbreak": 0,
+  "URL": "https://rappel.conso.gouv.fr/fiche-rappel/24516/interne",
+  "Notes": "RappelConso fiche ref. 2026-12-0283, version 1, published 28/12/2026 [daily-global review 2026-12-29: MISSING, read on the RappelConso fiche] [original product: PATE DE FOIE CAMPAGNARD, Verrine 380g] [original reason (fr): \"VS insuffisante\"] [original risk (fr): \"Défaut de fabrication, défaut d'étanchéité (ex: micro fuites, thermoscellage défectueux) ou anomalies de conditionnement\"] [notice detail: all lots with a minimum durability date up to 31/12/2030; sold throughout France; sold direct by the Ginisty butcher's shop] [scope: VS = valeur stérilisatrice; an insufficient sterilizing value on a shelf-stable verrine is a loss of commercial sterility, in scope by the operator ruling of 2026-12-28 and by the register's own publication of RappelConso fiches 24489-24494 on 2026-12-24] [promote 2026-12-29: status 'pending'->'pending' — passes every publish-gate rule]"
+ },
+ {
+  "Date": "2026-12-28",
+  "Source": "RappelConso (FR)",
+  "Company": "Maison Ginisty",
+  "Brand": "Maison Ginisty",
+  "Product": "Pork friton (friton de porc, pork cracklings), 190 g verrine, all lots made with a best-before date up to 31/12/2030",
+  "Pathogen": "Loss of commercial sterility (insufficient sterilization value)",
+  "Reason": "Insufficient sterilizing value; the notice states a risk of a manufacturing defect, a seal-integrity defect (for example micro-leaks or defective heat sealing) or packaging anomalies, and that the products may present a danger to consumers' health",
+  "Class": "Voluntary",
+  "Country": "France",
+  "Region": "Europe",
+  "Tier": 3,
+  "Outbreak": 0,
+  "URL": "https://rappel.conso.gouv.fr/fiche-rappel/24517/interne",
+  "Notes": "RappelConso fiche ref. 2026-12-0284, published 28/12/2026 [daily-global review 2026-12-29: MISSING, read on the RappelConso fiche] [original product: FRITON DE PORC, Verrine 190 g] [original reason (fr): \"VS insuffisante\"] [original risk (fr): \"Défaut de fabrication, défaut d'étanchéité (ex: micro fuites, thermoscellage défectueux) ou anomalies de conditionnement\"] [notice detail: all lots with a minimum durability date up to 31/12/2030; sold throughout France; sold direct by the GINISTY butcher's shop] [scope: VS = valeur stérilisatrice; an insufficient sterilizing value on a shelf-stable verrine is a loss of commercial sterility, in scope by the operator ruling of 2026-12-28 and by the register's own publication of RappelConso fiches 24489-24494 on 2026-12-24] [promote 2026-12-29: status 'pending'->'pending' — passes every publish-gate rule]"
+ },
+ {
+  "Date": "2026-12-28",
+  "Source": "RappelConso (FR)",
+  "Company": "Maison Ginisty",
+  "Brand": "Maison Ginisty",
+  "Product": "Head cheese pâté (pâté de tête, brawn), 190 g verrine, all lots made with a best-before date up to 31/12/2030",
+  "Pathogen": "Loss of commercial sterility (insufficient sterilization value)",
+  "Reason": "Insufficient sterilizing value; the notice states a risk of a manufacturing defect, a seal-integrity defect (for example micro-leaks or defective heat sealing) or packaging anomalies, and that the products may present a danger to consumers' health",
+  "Class": "Voluntary",
+  "Country": "France",
+  "Region": "Europe",
+  "Tier": 3,
+  "Outbreak": 0,
+  "URL": "https://rappel.conso.gouv.fr/fiche-rappel/24518/interne",
+  "Notes": "RappelConso fiche ref. 2026-12-0285, version 1, published 28/12/2026 [daily-global review 2026-12-29: MISSING, read on the RappelConso fiche] [original product: PATE DE TETE, Verrine 190g] [original reason (fr): \"VS insuffisante\"] [original risk (fr): \"Défaut de fabrication, défaut d'étanchéité (ex: micro fuites, thermoscellage défectueux) ou anomalies de conditionnement\"] [notice detail: all lots with a minimum durability date up to 31/12/2030; sold throughout France; sold direct by the GINISTY butcher's shop] [scope: VS = valeur stérilisatrice; an insufficient sterilizing value on a shelf-stable verrine is a loss of commercial sterility, in scope by the operator ruling of 2026-12-28 and by the register's own publication of RappelConso fiches 24489-24494 on 2026-12-24] [promote 2026-12-29: status 'pending'->'pending' — passes every publish-gate rule]"
  }
 ]
