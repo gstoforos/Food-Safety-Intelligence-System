@@ -554,9 +554,23 @@ PATHOGEN: dict[str, list[str]] = {
     "Rodent / pest contamination": ["rodent", "mouse contamination",
                                     "rat poison", "insect",
                                     "pest infestation"],            # 5
+    # "sterilizing value" / "sterilising value" / "commercial sterility"
+    # added 2026-12-29. RappelConso published four MAISON GINISTY verrine
+    # recalls on 28/12/2026 (fiches 24515-24518) whose Motif is "VS
+    # insuffisante" — valeur stérilisatrice insuffisante. The register's
+    # own label for that hazard is "Loss of commercial sterility
+    # (insufficient sterilization value)", which reaches this bucket only
+    # through the substring "sterilization"; written the natural US way,
+    # "sterilizing value", NO term here matched it, and the Abbott row of
+    # 2026-12-26 ("Loss of commercial sterility (potential spoilage,
+    # aseptically packaged)") reaches only "Mold / spoilage". A subscriber
+    # who asks to be told about process deviations should get both.
     "Process deviation (sterilisation / pasteurisation)": [
         "sterilization", "sterilisation", "pasteurization",
-        "pasteurisation", "process deviation"],                     # 2
+        "pasteurisation", "process deviation",
+        "sterilizing value", "sterilising value",
+        "commercial sterility", "commercially sterile",
+        "valeur sterilisatrice", "valeur stérilisatrice"],           # 2
 
     # --- inspection ------------------------------------------------------
     # Added 2026-09-25, with the hazard class itself. Without a subscriber
