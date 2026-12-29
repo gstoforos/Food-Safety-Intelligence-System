@@ -1,0 +1,65 @@
+[
+  {
+    "proposal_id": "5e01706108a96048",
+    "action": "enrich",
+    "applied": true,
+    "refusals": [],
+    "detail": "Recalls row 3314"
+  },
+  {
+    "proposal_id": "46a94bff9d4117b4",
+    "action": "promote",
+    "applied": true,
+    "refusals": [],
+    "detail": "Pending row 2"
+  },
+  {
+    "proposal_id": "4ca89027dff017fa",
+    "action": "enrich",
+    "applied": true,
+    "refusals": [],
+    "detail": "Recalls row 105"
+  },
+  {
+    "proposal_id": "1d9c297b09130718",
+    "action": "reject",
+    "applied": true,
+    "refusals": [],
+    "detail": "Pending row 3"
+  },
+  {
+    "proposal_id": "58a9191732f3300e",
+    "action": "reject",
+    "applied": true,
+    "refusals": [],
+    "detail": "Pending row 4"
+  },
+  {
+    "proposal_id": "ecf1533c7f79154f",
+    "action": "reject",
+    "applied": true,
+    "refusals": [],
+    "detail": "Pending row 6"
+  },
+  {
+    "proposal_id": "23fe10b2330fdffb",
+    "action": "reject",
+    "applied": true,
+    "refusals": [],
+    "detail": "Pending row 7"
+  },
+  {
+    "proposal_id": "545d23de3a51a1a2",
+    "action": "reject",
+    "applied": true,
+    "refusals": [],
+    "detail": "Pending row 8"
+  },
+  {
+    "proposal_id": "b6a99d61084e98da",
+    "action": "reject",
+    "applied": true,
+    "refusals": [],
+    "detail": "Pending row 9"
+  }
+]

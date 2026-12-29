@@ -1,5 +1,37 @@
 [
  {
+  "Date": "2026-12-29",
+  "Source": "RappelConso (FR)",
+  "Company": "Capitaine Cook",
+  "Brand": "Capitaine Cook",
+  "Product": "Label Rouge smoked Atlantic salmon, 2 slices, lot 34753B27, use-by 18/12/2026",
+  "Pathogen": "Listeria monocytogenes",
+  "Reason": "Microbiological testing found Listeria monocytogenes in this product",
+  "Class": "Voluntary",
+  "Country": "France",
+  "Region": "Europe",
+  "Tier": 1,
+  "Outbreak": 0,
+  "URL": "https://rappel.conso.gouv.fr/fiche-rappel/24509/interne",
+  "Notes": "intermarche [sous-categorie: produits de la pêche et d'aquaculture] [promote 2026-12-29: status 'pending'->'pending' — passes every publish-gate rule] [original product: \"SAUMON ATLANTIQUE FUME LABEL ROUGE\", model \"LABEL ROUGE 2 tranches\" (fr)] [original reason (fr): \"Un contrôle microbiologique a mis en évidence, dans ce produit, la présence de Listeria monocytogenes.\"] [agent nightly-operator proposal 5e01706108a96048 applied 2026-12-29: Product was only the pack description and never said salmon; Reason was French. Both corrected from the fiche.]"
+ },
+ {
+  "Date": "2026-12-29",
+  "Source": "RappelConso (FR)",
+  "Company": "Herbe A Chat CBD",
+  "Brand": "Unbranded",
+  "Product": "THC gummies 10 mg, USA, cola and pineapple flavors (brown and yellow gummies), sold singly or in lots without a label, all lots",
+  "Pathogen": "Delta-9-THC (tetrahydrocannabinol)",
+  "Reason": "Prohibited substance: food containing cannabinoids, not authorized for sale; presence of delta-9-tetrahydrocannabinol",
+  "Class": "Voluntary",
+  "Country": "France",
+  "Region": "Europe",
+  "Tier": 3,
+  "Outbreak": 0,
+  "URL": "https://rappel.conso.gouv.fr/fiche-rappel/24499/interne",
+  "Notes": "herbe a chat cbd [sous-categorie: produits sucrés] [original product: \"GOMME THC 10 MG – USA – saveur coca et anans (gommes marron et jaune, vendues à l'unité ou par lot, sans étiquette)\" (fr)] [original reason (fr): \"Présence de THC (delta-9-tétrahydrocannabinol) : denrée alimentaire contenant des cannabinoïdes, non autorisée à la vente.\"] [agent nightly-operator proposal 46a94bff9d4117b4 applied 2026-12-29: THC gummies; same hazard and scope as published fiches 24463-24465. Fields filled and translated from the fiche.] [promote 2026-12-29: status 'pending_enrichment'->'pending' — passes every publish-gate rule]"
+ },
+ {
   "Date": "2026-12-28",
   "Source": "RappelConso (FR)",
   "Company": "Les Salaisons Bernard",
@@ -190,6 +222,22 @@
   "Outbreak": 0,
   "URL": "https://rappel.conso.gouv.fr/fiche-rappel/24518/interne",
   "Notes": "RappelConso fiche ref. 2026-12-0285, version 1, published 28/12/2026 [daily-global review 2026-12-29: MISSING, read on the RappelConso fiche] [original product: PATE DE TETE, Verrine 190g] [original reason (fr): \"VS insuffisante\"] [original risk (fr): \"Défaut de fabrication, défaut d'étanchéité (ex: micro fuites, thermoscellage défectueux) ou anomalies de conditionnement\"] [notice detail: all lots with a minimum durability date up to 31/12/2030; sold throughout France; sold direct by the GINISTY butcher's shop] [scope: VS = valeur stérilisatrice; an insufficient sterilizing value on a shelf-stable verrine is a loss of commercial sterility, in scope by the operator ruling of 2026-12-28 and by the register's own publication of RappelConso fiches 24489-24494 on 2026-12-24] [promote 2026-12-29: status 'pending'->'pending' — passes every publish-gate rule]"
+ },
+ {
+  "Date": "2026-12-28",
+  "Source": "RASFF (EU)",
+  "Company": "Origin: Austria | Notifying: Austria",
+  "Brand": "—",
+  "Product": "High levels of E. coli in cheese from Austria",
+  "Pathogen": "Escherichia coli (generic)",
+  "Reason": "High levels of E. coli in cheese from Austria; risk: potentially serious; category: milk and milk products",
+  "Class": "Information",
+  "Country": "Austria",
+  "Region": "Europe",
+  "Tier": 1,
+  "Outbreak": 0,
+  "URL": "https://webgate.ec.europa.eu/rasff-window/screen/notification/896230",
+  "Notes": "[RASFF #2026.11633; classification: information notification for follow-up; category: milk and milk products; notifId=896230] [promote 2026-12-29: status 'pending'->'pending' — passes every publish-gate rule] [tier-guard: Escherichia coli (generic) is always Tier 1; forced from Tier 2]"
  },
  {
   "Date": "2026-12-26",
@@ -1652,16 +1700,16 @@
   "Source": "NCC (ZA)",
   "Company": "Brenell Quality Desserts",
   "Brand": "Brenell Quality",
-  "Product": "frozen dessert products",
+  "Product": "Frozen desserts: Death by Chocolate 24cm, Death by Chocolate 160cm and Bar-1 24cm (batches RC-DBCH-2026/11/27-70, -71, RC16DBCH-2026/11/30-0017, RC-BAR1-2026/11/30-29, -30)",
   "Pathogen": "E. coli O157",
-  "Reason": "Exceeding microbiological specifications",
+  "Reason": "Laboratory testing on 7 December 2026 returned a positive result for E. coli O157",
   "Class": "Recall",
   "Country": "South Africa",
   "Region": "Africa",
   "Tier": 1,
   "Outbreak": 0,
   "URL": "https://thencc.org.za/product-safety-recall-brenell-quality-frozen-dessert-products/",
-  "Notes": "Discovered via news: thencc.org.za [reason-cleanup: the extractor's own empty-identifier template text was stripped from Reason — it names no identifier and would have been published verbatim. Same class of defect as the 'Recall ID 842632' prompt example named in publish-gate rule 2] [promote 2026-12-28: status 'pending'->'pending' — passes every publish-gate rule]"
+  "Notes": "Discovered via news: thencc.org.za [reason-cleanup: the extractor's own empty-identifier template text was stripped from Reason — it names no identifier and would have been published verbatim. Same class of defect as the 'Recall ID 842632' prompt example named in publish-gate rule 2] [promote 2026-12-28: status 'pending'->'pending' — passes every publish-gate rule] [agent nightly-operator proposal 4ca89027dff017fa applied 2026-12-29: Generic Product and vague Reason; the notice names three desserts and the O157 result. Page read by the 2026-12-28 run (PR #80), not re-readable tonight.]"
  },
  {
   "Date": "2026-12-19",
@@ -52990,37 +53038,5 @@
   "Outbreak": 0,
   "URL": "https://recalls-rappels.canada.ca/en/alert-recall/so-delicious-dairy-free-brand-cashew-base-non-dairy-frozen-dessert-salted-caramel",
   "Notes": "Backfill audit 2026-12-21 — read on the regulator's notice: Original published 2026-01-02 (recall date 2025-12-22); Class 2; recalling firm Danone Inc.; So Delicious Dairy Free Cashew Base Non-Dairy Frozen Dessert Salted Caramel 500 ml, UPC 7 44473 27613 4, BB 13 FEB 2026 to 10 JUL 2027; Food - Extraneous Material, 'plastic-like and gravel-like fragments'; distribution National; no illness statement. [promote 2026-12-21: status 'pending'->'pending' — passes every publish-gate rule]"
- },
- {
-  "Date": "2026-12-29",
-  "Source": "RappelConso (FR)",
-  "Company": "Capitaine Cook",
-  "Brand": "Capitaine Cook",
-  "Product": "label rouge 2 tranches",
-  "Pathogen": "Listeria monocytogenes",
-  "Reason": "Un contrôle microbiologique a mis en évidence, dans ce produit, la présence de Listeria monocytogenes.",
-  "Class": "Voluntary",
-  "Country": "France",
-  "Region": "Europe",
-  "Tier": 1,
-  "Outbreak": 0,
-  "URL": "https://rappel.conso.gouv.fr/fiche-rappel/24509/interne",
-  "Notes": "intermarche [sous-categorie: produits de la pêche et d'aquaculture] [needs cleanup: Reason not in English] [promote 2026-12-29: status 'pending'->'pending' — passes every publish-gate rule]"
- },
- {
-  "Date": "2026-12-28",
-  "Source": "RASFF (EU)",
-  "Company": "Origin: Austria | Notifying: Austria",
-  "Brand": "—",
-  "Product": "High levels of E. coli in cheese from Austria",
-  "Pathogen": "Escherichia coli (generic)",
-  "Reason": "High levels of E. coli in cheese from Austria; risk: potentially serious; category: milk and milk products",
-  "Class": "Information",
-  "Country": "Austria",
-  "Region": "Europe",
-  "Tier": 1,
-  "Outbreak": 0,
-  "URL": "https://webgate.ec.europa.eu/rasff-window/screen/notification/896230",
-  "Notes": "[RASFF #2026.11633; classification: information notification for follow-up; category: milk and milk products; notifId=896230] [promote 2026-12-29: status 'pending'->'pending' — passes every publish-gate rule] [tier-guard: Escherichia coli (generic) is always Tier 1; forced from Tier 2]"
  }
 ]
