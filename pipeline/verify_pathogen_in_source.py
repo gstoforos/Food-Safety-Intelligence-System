@@ -115,7 +115,8 @@ PATHOGEN_ALIASES: Dict[str, List[str]] = {
 
     # ── Histamine ─────────────────────────────────────────────────────
     "Histamine": [
-        "histamine", "histamin", "scombro", "scombroid", "scombrotoxin",
+        "histamine", "histamin", "istamin", "scombro", "scombroid",
+        "scombrotoxin",
         "biotoxine endogène",
     ],
 
@@ -165,7 +166,7 @@ PATHOGEN_ALIASES: Dict[str, List[str]] = {
     ],
     "Shigella": ["shigella"],
     "Histamine / scombrotoxin": [
-        "histamine", "scombro", "scombroid", "scombrotoxin",
+        "histamine", "istamin", "scombro", "scombroid", "scombrotoxin",
     ],
 
     # ── Mycotoxins / chemical contaminants ────────────────────────────

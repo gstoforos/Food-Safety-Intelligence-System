@@ -566,7 +566,11 @@ HAZARD_CLASS_KEYWORDS = {
         "herbicide", "rodenticide", "antibiotic", "veterinary",
         "nitrofurazone", "chloramphenicol", "sulphonamide", "sulfonamide",
         "semicarbazide", " sem ", " sem)", " sem,",
-        "histamine",
+        # "istamin" subsumes "histamine": Italian and Romanian drop the
+        # initial H ("istamina"), and the Ministero della Salute sardine
+        # notice of 17/12/2026 reached Pending with Pathogen "Istamina
+        # exceeding limit", which classify_hazard() read as set().
+        "istamin",
         "heavy metal", " mercury ", " cadmium ", " arsenic ",
         # ── TWO MORE METALS (audit 2026-11-08) ───────────────────────────
         # This class knew four metals; merge_master's own in-scope token
@@ -1234,6 +1238,45 @@ HAZARD_CLASS_KEYWORDS = {
         "barème de stérilisation",
         "stérilisation insuffisante", "pasteurisation insuffisante",
         "traitement thermique insuffisant",
+        # ── THE WORD ORDER THE REGULATOR ACTUALLY PRINTS (2026-12-29) ──
+        #
+        # Measured this morning, and it is the worst kind of gap: the
+        # hazard statement of SIX ALREADY-PUBLISHED ROWS classified as
+        # nothing. RappelConso fiches 24489-24494 (L'Autrefois, 24/12/2026,
+        # Clostridium botulinum) carry Reason "Insufficient validation of
+        # the heat treatment (sterilization) for the stated shelf life",
+        # from Motif "Validation insuffisante du traitement thermique
+        # (stérilisation) au regard de la durée de conservation indiquée."
+        # classify_hazard() returned set() for both the French and the
+        # English: the list had "stérilisation insuffisante" and
+        # "unvalidated sterilization", and the regulator writes the two
+        # words the other way round with four words in between. Those six
+        # rows publish only because their Pathogen names the organism.
+        #
+        # WHAT IT COST. RappelConso published FOUR MORE recalls of this
+        # class on 28/12/2026 — MAISON GINISTY fiches 24515 (FRITON DE
+        # CANARD), 24516 (PATE DE FOIE CAMPAGNARD), 24517 (FRITON DE PORC)
+        # and 24518 (PATE DE TETE), all verrines, all lots with a
+        # best-before to 31/12/2030 — whose Motif is the ABBREVIATED form,
+        # "VS insuffisante" (valeur stérilisatrice insuffisante), and whose
+        # risk field names only a manufacturing/seal/packaging defect. No
+        # list in this repo spoke either string, so a shelf-stable meat
+        # product with a short sterilizing value read as packaging, which
+        # is out of scope, and all four were missed.
+        #
+        # "VS insuffisante" is matched as the whole phrase, never the bare
+        # token "vs". pipeline/gap_finder/rules.py takes its UNINSPECTED
+        # set straight from this dict, so one edit covers both gates.
+        "validation insuffisante du traitement thermique",
+        "insufficient validation of the heat treatment",
+        "insufficient validation of the thermal process",
+        "vs insuffisante", "v.s. insuffisante",
+        "valeur stérilisatrice insuffisante",
+        "valeur sterilisatrice insuffisante",
+        "valeurs stérilisatrices insuffisantes",
+        "valeurs sterilisatrices insuffisantes",
+        "insufficient sterilizing value", "insufficient sterilising value",
+        "sterilizing value", "sterilising value",
     ),
 }
 
@@ -3023,6 +3066,48 @@ def publish_blockers(row: Dict[str, Any]) -> List[str]:
             f"Product is a fragment of the notice headline "
             f"({str(row.get('Product'))[:60]!r}) — a product name does not "
             f"begin with a causal connector")
+
+    # 6h. A ROW WHOSE PRODUCT AND REASON ARE ONE AGGREGATOR HEADLINE.
+    #
+    # Added 2026-12-29. _url_guard.row_text_is_an_aggregator_headline was
+    # written yesterday for exactly this row and it works — but it is
+    # consulted in ONE place, reject_refusal, which only reviewer 1 calls.
+    # The row that found it had already escalated PAST reviewer 1 four
+    # days earlier:
+    #
+    #   Pending, "FDA (via Google News)", Date 2026-12-21, Company empty,
+    #   Product AND Reason both "Packaged Salad Recalled Over Listeria
+    #   Risk—Check Your Fridge - Martha Stewart", Status pending_gap_v2,
+    #   URL fda.gov/.../ready-pac-foods-inc-recalls-four-salad-kits-...
+    #
+    # pending_gap_v2 is not in recall-url-agent's AGENT1_STATUSES, so
+    # reviewer 1 never looks at the row again and the new predicate can
+    # never fire on it. The confirm agent holds it instead ("no recalling
+    # firm on the row"), for ever, and the one thing that would release
+    # that hold — writing a Company — is the one thing that would PUBLISH a
+    # February-2024 Ready Pac recall into ISO week 52 of 2026. Read on
+    # FDA's own page today: that notice is dated 8 February 2024, the firm
+    # is Ready Pac Foods, Inc., and the recall the headline describes is
+    # organicgirl 16 oz Baby Spring Mix, published in Recalls since
+    # 2026-12-19 under its own FDA URL.
+    #
+    # So the test belongs at the gate, where every row passes whatever its
+    # status: a row carrying a feed title in place of both a product and a
+    # hazard describes no recall and is not publishable, and filling in the
+    # missing firm must not change that. Measured over all five sheets of
+    # the 2026-12-29 workbook: true of ONE row, the one above, and of NO
+    # row in Recalls or Weekly_Review.
+    try:
+        from pipeline._url_guard import row_text_is_an_aggregator_headline
+    except Exception:                                            # noqa: BLE001
+        row_text_is_an_aggregator_headline = None                # type: ignore
+    if row_text_is_an_aggregator_headline is not None \
+            and row_text_is_an_aggregator_headline(row):
+        problems.append(
+            f"Product and Reason are one aggregator headline "
+            f"({str(row.get('Product'))[:60]!r}) — the row carries a news "
+            f"feed title in place of a product and a hazard, so it "
+            f"describes no recall; filling in the firm cannot repair it")
 
     # 6g. Product must name something. Added 2026-09-27 after an operator
     #     spotted it on the live dashboard: RappelConso fiche 23602 (Super U

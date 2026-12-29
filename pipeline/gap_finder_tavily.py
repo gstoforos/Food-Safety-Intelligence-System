@@ -254,7 +254,7 @@ PATHOGEN_PATTERNS: List[Tuple[str, str]] = [
     (r"\bergot\b|\bclaviceps\b|\bmutterkorn\b|\balcaloid\w*\s+(?:de|of|d['e]?)\s*ergot",
                                                                     "Ergot alkaloids"),
     (r"\bmycotoxin\b|\bmykotoxin\b|\bmicotoxin|\bmicotossin",       "Mycotoxin"),
-    (r"\bhistamine\b|\bscombroid\b",                                "Histamine"),
+    (r"\bh?istamin\w*\b|\bscombroid\b",                             "Histamine"),
     (r"\bethylene\s+oxide\b|\bETO\b",                               "Ethylene oxide"),
     # Physical hazards
     (r"\bglass\s+fragment|\bglass\s+pieces|\bbroken\s+glass\b",     "Glass fragments"),

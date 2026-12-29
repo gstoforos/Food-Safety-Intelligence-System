@@ -141,7 +141,7 @@ def main() -> int:
     for offset in range(0, LOOKBACK_WEEKS):
         week_end = anchor_week_end - timedelta(days=7 * offset)
         wnum = week_end.isocalendar()[1]
-        year = week_end.year
+        year = week_end.isocalendar()[0]  # ISO year: 2026-W53 ends 2027-01-03
         week_start = week_end - timedelta(days=6)
         filename = f"{year}-W{wnum:02d}.html"
         report_path = ROOT / "docs" / filename
@@ -312,7 +312,9 @@ def main() -> int:
     # When multiple weeks updated, fall back to the index dashboard with
     # a hash anchor pointing at the WEEKLY tab. Empty manifest → no email
     # so this field is unused.
-    INDEX_DASHBOARD_URL = "https://www.advfood.tech/#weekly"
+    # 2026-12-29: the subscriber dashboard, not the advfood.tech home page
+    # (the old "#weekly" anchor opened the public home, not the dashboard).
+    INDEX_DASHBOARD_URL = "https://www.advfood.tech/fsis-recalls"
     if len(updated) == 1:
         primary_cta = {
             "label": "VIEW REFRESHED REPORT",
@@ -320,7 +322,7 @@ def main() -> int:
         }
     elif len(updated) > 1:
         primary_cta = {
-            "label": "VIEW WEEKLY DASHBOARD",
+            "label": "OPEN THE DASHBOARD",
             "url": INDEX_DASHBOARD_URL,
         }
     else:

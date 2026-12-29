@@ -80,7 +80,8 @@ import build_weekly_report_afts as weekly  # noqa: E402
 LOOKBACK_MONTHS = 3       # check anchor + 2 priors
 SITE_URL_BASE = "https://fsis.advfood.tech"
 DASHBOARD_URL = "https://www.advfood.tech/fsis-recalls"
-INDEX_DASHBOARD_URL = "https://www.advfood.tech/#monthly"
+# 2026-12-29: the subscriber dashboard, not the advfood.tech home page.
+INDEX_DASHBOARD_URL = "https://www.advfood.tech/fsis-recalls"
 
 XLSX = ROOT / "docs" / "data" / "recalls.xlsx"
 INDEX_JSON = ROOT / "docs" / "data" / "monthly-index.json"
@@ -444,7 +445,7 @@ def main() -> int:
         }
     elif len(updated) > 1:
         primary_cta = {
-            "label": "VIEW MONTHLY DASHBOARD",
+            "label": "OPEN THE DASHBOARD",
             "url":   INDEX_DASHBOARD_URL,
         }
     else:

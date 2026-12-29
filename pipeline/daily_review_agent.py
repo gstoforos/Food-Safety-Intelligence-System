@@ -582,7 +582,7 @@ def detect_stale_reports(rows: List[Dict[str, Any]], today: date) -> Dict[str, L
                 continue
             if friday > today:
                 continue  # in-progress week — NEVER published until it closes
-            html = DOCS / f"{friday.year}-W{friday.isocalendar()[1]:02d}.html"
+            html = DOCS / f"{friday.isocalendar()[0]}-W{friday.isocalendar()[1]:02d}.html"
             if not html.exists():
                 continue  # never issued; not our job to first-publish here
             baked = bw._extract_total_from_html(html)

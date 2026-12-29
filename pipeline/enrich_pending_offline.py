@@ -174,10 +174,55 @@ RULES: Tuple[Tuple[str, str], ...] = (
     (r"methamidophos",                           "Methamidophos (pesticide residue)"),
     (r"\bacephate\b",                            "Acephate (pesticide residue)"),
     (r"\bethion\b",                              "Ethion (pesticide residue)"),
-    (r"\blead\b|\bplomb\b",                      "Lead (heavy metal)"),
-    (r"\bcadmium\b",                             "Cadmium (heavy metal)"),
-    (r"\bmercur|\bmercure\b",                    "Mercury (heavy metal)"),
-    (r"\barsenic\b",                             "Arsenic (heavy metal)"),
+    # ── THE METAL, IN THE REGULATOR'S OWN LANGUAGE (gap found 2026-12-29) ─
+    #
+    # The fifth BLV (CH) recallswiss row of exactly this shape, after the
+    # mycotoxin gap of 2026-12-06 and the chlorpyrifos gap of 2026-12-08:
+    # the hazard is named twice in the row's own text, in German, and this
+    # table only spoke English and French.
+    #
+    # THE ROW THAT FOUND IT. Pending, BLV (CH), Date 2026-12-22, Product
+    # "Cinnamon Powder der Marke TRS", Pathogen EMPTY, whose own Notes
+    # carry the FSVO title verbatim:
+    #
+    #   "BARKAT CASH + CARRY GmbH ruft das Produkt «Cinnamon Powder der
+    #    Marke TRS» wegen eines erhoehten Blei-Gehalts ueber dem
+    #    gesetzlichen Hoechstgehalt zurueck"
+    #
+    # — an elevated LEAD content over the legal maximum. It sat in Pending
+    # from 2026-12-25 to 2026-12-29 while reviewer 1 tried NINE times to
+    # reject it as "not a microbial pathogen" and _url_guard.reject_refusal
+    # refused every time, correctly: heavy metals are in scope, and
+    # in_scope_hazard_reason() already reads "Blei" as a whole word. So the
+    # GUARD spoke German and the ENRICHER did not, and the publish gate
+    # held the row on "Pathogen is empty" for four days.
+    #
+    # WHY THE EMPTY PATHOGEN WAS THE WHOLE DEFECT. The recall was ALREADY
+    # PUBLISHED — Recalls, BLV (CH), 2026-12-23, "Barkat Cash & Carry
+    # GmbH", Pathogen "Lead (heavy metal)", under the FSVO's OTHER URL for
+    # the same notice (blv.admin.ch/de/newnsb/Jkelbg0yBRXO, against the
+    # recallswiss portal link on the Pending row). merge_master's
+    # _near_dup_key is (source, normalised company, pathogen) and the two
+    # company spellings normalise to the SAME string, so the duplicate
+    # would have been caught on sight — except that the key returns "" when
+    # Pathogen is empty. Fill the hazard and the existing dedup does the
+    # rest; leave it empty and the row is invisible to every rule that
+    # could retire it.
+    #
+    # The spellings are the ones the regulators print, and every one was
+    # measured against all five sheets of the 2026-12-29 workbook before
+    # being added: 17 matches for lead, 2 for mercury, 1 for cadmium, 0 for
+    # arsenic, and NO false positive — "blei" is anchored as a whole word
+    # precisely so the German verb "bleiben" cannot match it, and the
+    # compound forms are spelled out instead.
+    (r"\blead\b|\bplomb\b|\bblei\b|\bbleigehalt|\bbleibelastung|"
+     r"\bbleigrenzwert|\bpiombo\b|\bplomo\b|\bchumbo\b|\bo[lł]owi",
+                                                 "Lead (heavy metal)"),
+    (r"\bcadmium\b|\bkadmium\b|\bcadmio\b",   "Cadmium (heavy metal)"),
+    (r"\bmercur|\bmercure\b|\bquecksilber|\bmercurio\b|"
+     r"\bkvikks[oø]lv|\bkvicksilver",         "Mercury (heavy metal)"),
+    (r"\barsenic\b|\barsen\b|\barsenico\b|\bars[eé]nico\b",
+                                                 "Arsenic (heavy metal)"),
     # ── biogenic amines / endogenous toxins ──────────────────────────────
     # GAP FOUND 2026-10-14. RappelConso fiche 23765 (13/10/2026, filet de
     # maquereau, SUPER U St Ciers sur Gironde) reached Pending TWICE with
@@ -191,7 +236,15 @@ RULES: Tuple[Tuple[str, str], ...] = (
     # biotoxin)" — including the near-identical Super U Mirepoix mackerel
     # fillet of 2026-08-20. The scombrotoxin spelling is matched too
     # because RappelConso and the FSA both use it.
-    (r"histamin|scombrotox",                     "Histamine"),
+    # WIDENED 2026-12-29 to "h?istamin". Italian and Romanian drop the
+    # initial H: the Ministero della Salute notice of 17/12/2026 (Cucina
+    # Nostrana Srl Unipersonale, sarde alla veneziana, lots 26491-26494)
+    # reached Pending with Pathogen "Istamina exceeding limit" and this
+    # table could not read its own Reason, "Istamina levels exceeded the
+    # regulatory limit" — the FOURTH time the register has had to deal
+    # with this one notice. "istamin" is not a substring of any food word,
+    # and it subsumes the English/German/Spanish spellings.
+    (r"h?istamin|scombrotox",                    "Histamine"),
     # ── undeclared pharmacological ingredients: IN SCOPE ─────────────────
     # GAP FOUND 2026-10-26. ALLERGEN_ONLY below opened with the bare word
     # "undeclared", so EVERY row whose hazard text contains it was reported

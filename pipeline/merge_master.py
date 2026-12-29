@@ -1583,7 +1583,9 @@ _NON_MICROBIAL_IN_SCOPE_HAZARDS = (
     "yohimbine", "dimethylamylamine", "dmaa", "opium alkaloid",
     # mycotoxins and other toxins
     "aflatoxin", "ochratoxin", "mycotoxin", "toxin", "alkaloid",
-    "cereulide", "histamine", "scombrotoxin", "muscimol",
+    # "istamin" subsumes "histamine" (2026-12-29 sweep): Italian and
+    # Romanian drop the initial H.
+    "cereulide", "istamin", "scombrotoxin", "muscimol",
     # metals and contaminants
     "cadmium", "lead", "mercury", "arsenic", "heavy metal", "nickel",
     "pesticide", "residue", "chlorate", "ethylene oxide", "dioxin",
@@ -4089,7 +4091,33 @@ def registry_source_label(raw: str, country: str) -> str:
 # never touch a real reference, which is the whole point of rule 10, and the
 # three KEEPERS in tests/test_empty_identifier_template_never_reaches_data.py
 # ("842632", "FSA-PRIN-47-2026", "H-0700-2026") pin that.
-_PLACEHOLDER_DIGITS = re.compile(r"^(?:(\d)\1{3,}|\d{4,})$")
+# ── THE FLOOR WAS ONE DIGIT TOO HIGH (2026-12-29) ──────────────────────
+#
+# Both patterns here asked for FOUR digits before the placeholder judge was
+# even consulted, so a three-digit dummy run was never tested. Found in
+# Pending this morning, on the Ministero della Salute sardine notice of
+# 17/12/2026 (Cucina Nostrana Srl Unipersonale, lots 26491-26494), whose
+# Reason read:
+#
+#     "Istamina levels exceeded the regulatory limit (Recall ID 234)"
+#
+# No "234" appears on the ministry's notice, in its file name or in its
+# URL. It is the extractor's own format example filled with an ascending
+# run — the same defect as the Ruokavirasto "1234567890" row of 2026-10-09
+# and the "(Recall ID AGES-12345)" row of 2026-10-16 — and
+# _is_placeholder_digits() would have called it a placeholder on sight,
+# because "234" IS an ascending run. Only the \d{4,} floor hid it.
+#
+# Lowered to three. MEASURED over all five sheets of the 2026-12-29
+# workbook: the three-digit floor newly matches exactly ONE row, the one
+# above, and nothing else; the three keepers pinned in
+# tests/test_empty_identifier_template_never_reaches_data.py are untouched
+# ("842632" is not an ascending, descending or repeated run, and
+# "FSA-PRIN-47-2026" and "H-0700-2026" are not <prefix><digit-run> at all).
+# Two digits is deliberately NOT included: a real reference can be two
+# digits (an FSAI alert number), and no invented one has ever been that
+# short.
+_PLACEHOLDER_DIGITS = re.compile(r"^(?:(\d)\1{2,}|\d{3,})$")
 
 
 def _is_placeholder_digits(digits: str) -> bool:
@@ -4160,7 +4188,8 @@ _EMPTY_ID_WORDS = re.compile(
 _EMPTY_ID_DIGITS = re.compile(
     r"\s*[(\[]\s*recall[\s_-]*id\s*[:\-]?\s*"
     r"(?:[A-Za-z][A-Za-z0-9]{1,9}[\s_-])?(?:(?:19|20)\d{2}[\s_-])?"
-    r"(\d{4,})\s*[)\]]\s*",
+    # Three, not four — see the note above _PLACEHOLDER_DIGITS (2026-12-29).
+    r"(\d{3,})\s*[)\]]\s*",
     re.IGNORECASE)
 
 
