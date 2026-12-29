@@ -3408,7 +3408,7 @@ def build_html(week_end, recalls, prev_week, original_published=None, all_rows=N
     # data window. Legacy reports (no stamped rows) keep Sat→Fri
     # (week_end−6 .. week_end). See _display_window() for full reasoning.
     ws, display_end_date = _display_window(week_end, recalls)
-    wnum = week_end.isocalendar()[1]; year = week_end.year
+    wnum = week_end.isocalendar()[1]; year = week_end.isocalendar()[0]  # ISO year (2026-W53 ends 2027-01-03)
     total = stats["total"]
     sr = sort_by_severity(recalls)
 
@@ -3715,7 +3715,7 @@ def update_dashboard_data(week_end, stats, all_recalls=None):
     out = ROOT / "docs" / "data" / "weekly-index.json"
 
     def _make_entry(we, st, wr_for_display=None):
-        wn = we.isocalendar()[1]; yr = we.year
+        wn = we.isocalendar()[1]; yr = we.isocalendar()[0]
         # Display window via _display_window so JSON matches HTML period.
         # New-rule (stamped) reports: ws=we−7 (Fri), we_display=we−1 (Thu).
         # Legacy reports: ws=we−6 (Sat), we_display=we (Fri).
@@ -3800,7 +3800,7 @@ def update_dashboard_data(week_end, stats, all_recalls=None):
 
 def write_weekly_summary_json(week_end, recalls, stats, data_dir,
                               prev_week_rows=None):
-    wnum = week_end.isocalendar()[1]; year = week_end.year
+    wnum = week_end.isocalendar()[1]; year = week_end.isocalendar()[0]  # ISO year (2026-W53 ends 2027-01-03)
     # Audit 2026-05-12: week_end in this JSON is the DISPLAY end (Thu for
     # new-rule, Fri for legacy) so the dashboard formats it correctly.
     # The HTML filename and isocalendar-derived wnum still anchor to the
@@ -4070,7 +4070,7 @@ def refresh_stale_weeks(all_recalls, current_week_end, n_previous=1):
         prev_end = anchor_for(current_week_end - timedelta(days=7 * offset))
         prev_prev_end = anchor_for(prev_end - timedelta(days=7))
         wnum = prev_end.isocalendar()[1]
-        year = prev_end.year
+        year = prev_end.isocalendar()[0]
         report_path = ROOT / "docs" / "{}-W{:02d}.html".format(year, wnum)
 
         dataset_recalls = filter_week(all_recalls, prev_end)
@@ -4138,7 +4138,7 @@ def main():
     pr = filter_week(all_r, anchor_for(week_end - timedelta(days=7)))
     log.info("This week: %d  Prev: %d", len(wr), len(pr))
     wnum = week_end.isocalendar()[1]
-    out = Path(args.output) if args.output else ROOT/"docs"/"{}-W{:02d}.html".format(week_end.year, wnum)
+    out = Path(args.output) if args.output else ROOT/"docs"/"{}-W{:02d}.html".format(week_end.isocalendar()[0], wnum)
     # Existing report on disk => REBUILD: preserve original publish date and
     # flip masthead to "UPDATED · {today}". Without this, manual/CLI rebuilds
     # silently re-stamped "PUBLISHED" (operator bug report 2026-07-13).
