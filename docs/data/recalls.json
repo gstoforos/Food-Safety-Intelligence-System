@@ -112,6 +112,22 @@
   "Notes": "source_id=CAA-00000036368 [operator ruling 2026-12-28: visible yeast growth is in scope, as visible mold] [read on the CAA notice] [original company: 乃市商店] [original brand: 乃市商店] [original product: 佐賀んキムチ] [original reason (ja): \"酵母による白い斑点のようなものが発生\"] [notice detail: sold in Kyushu; response start 2026-12-24; refund / recall; identification fields blank] [promote 2026-12-28: status 'pending'->'pending' — passes every publish-gate rule]"
  },
  {
+  "Date": "2026-12-28",
+  "Source": "BVL (DE)",
+  "Company": "Greenland Seafood Europe GmbH",
+  "Brand": "ja!",
+  "Product": "Fish sticks",
+  "Pathogen": "Foreign body",
+  "Reason": "Foreign body (Recall ID L62821)",
+  "Class": "Recall",
+  "Country": "Germany",
+  "Region": "Europe",
+  "Tier": 3,
+  "Outbreak": 0,
+  "URL": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/12_Dezember/261228_17_HB_ja_Backfisch_Staebchen/261228_17_HB_ja_Backfisch_Staebchen.html",
+  "Notes": "Discovered via news: tagesschau.de [locality: Niedersachsen, Hamburg, Schleswig-Holstein, Hessen] [confirm-agent 2026-12-29: pending → pending; deterministic checks passed; reviewer 2 did NOT review this row]"
+ },
+ {
   "Date": "2026-12-26",
   "Source": "FDA",
   "Company": "Abbott",
