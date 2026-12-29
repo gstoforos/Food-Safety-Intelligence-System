@@ -219,7 +219,7 @@ PATHOGEN_PATTERNS: List[Tuple[str, str]] = [
     (r"\bochratoxin",                                               "Ochratoxin"),
     (r"\bpatulin\b",                                                "Patulin"),
     (r"\balternaria\s+toxin",                                       "Alternaria toxins"),
-    (r"\bhistamine\b|\bscombroid\b",                                "Histamine"),
+    (r"\bh?istamin\w*\b|\bscombroid\b",                             "Histamine"),
     (r"\bethylene\s+oxide\b|\bETO\b",                               "Ethylene oxide"),
     # Physical hazards
     (r"\bglass\s+fragment|\bglass\s+pieces|\bbroken\s+glass\b",     "Glass fragments"),
