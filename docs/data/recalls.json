@@ -32,6 +32,22 @@
   "Notes": "Discovered via news: tagesschau.de [reason-cleanup: the extractor's own empty-identifier template text was stripped from Reason — it names no identifier and would have been published verbatim. Same class of defect as the 'Recall ID 842632' prompt example named in publish-gate rule 2] [confirm-agent 2026-12-30: pending → pending; deterministic checks passed; reviewer 2 did NOT review this row]"
  },
  {
+  "Date": "2026-12-29",
+  "Source": "Mattilsynet",
+  "Company": "Foodtrade AS",
+  "Brand": "",
+  "Product": "Red bell pepper and pepper blend with red bell pepper",
+  "Pathogen": "Abrus precatorius",
+  "Reason": "Possible contamination with highly toxic seeds",
+  "Class": "Recall",
+  "Country": "Norway",
+  "Region": "Europe",
+  "Tier": 2,
+  "Outbreak": 0,
+  "URL": "https://www.mattilsynet.no/tilbakekallinger/hel-rosepepper-og-blanding-med-hel-rosepepper-tilbakekalles-pa-grunn-av-mulig-forurensning-med-giftige-fro",
+  "Notes": "Discovered via news: mattilsynet.no [locality: Oslo, Norway] [reason-cleanup: the extractor's own empty-identifier template text was stripped from Reason — it names no identifier and would have been published verbatim. Same class of defect as the 'Recall ID 842632' prompt example named in publish-gate rule 2] [reviewer-1 holds: verify-and-tag-only; reviewer 3 publishes]"
+ },
+ {
   "Date": "2026-12-28",
   "Source": "RappelConso (FR)",
   "Company": "Les Salaisons Bernard",
@@ -286,6 +302,22 @@
   "Outbreak": 0,
   "URL": "https://www.hapih.hr/opoziv-proizvoda-spar-dalmatinska-panceta-zozp-100-g/",
   "Notes": "Discovered via news: index.hr [locality: Croatia] [reason-cleanup: the extractor's own empty-identifier template text was stripped from Reason — it names no identifier and would have been published verbatim. Same class of defect as the 'Recall ID 842632' prompt example named in publish-gate rule 2] [reviewer-1 holds: verify-and-tag-only; reviewer 3 publishes]"
+ },
+ {
+  "Date": "2026-12-25",
+  "Source": "ANSA (MD)",
+  "Company": "Unimedia SRL",
+  "Brand": "MD",
+  "Product": "Eggs",
+  "Pathogen": "Salmonella",
+  "Reason": "Contaminated with Salmonella (Recall ID ANSA-2027-001)",
+  "Class": "Alert",
+  "Country": "Moldova",
+  "Region": "Europe",
+  "Tier": 1,
+  "Outbreak": 0,
+  "URL": "https://www.ansa.gov.md/media/rechemare-retragere/atentie-rechemare-de-produs-alimentar.html-7",
+  "Notes": "Discovered via news: unimedia.info [reviewer-1 holds: verify-and-tag-only; reviewer 3 publishes]"
  },
  {
   "Date": "2026-12-24",
