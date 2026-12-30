@@ -1,7 +1,7 @@
-# FSIS Daily Review — 2026-12-27 (Athens)
+# FSIS Daily Review — 2026-12-30 (Athens)
 
-Mode: **live** · generated 2026-12-27T14:18:05+02:00
-Recalls rows reviewed: **3309** · in-progress week (never published): **W52**
+Mode: **live** · generated 2026-12-30T15:22:04+02:00
+Recalls rows reviewed: **3315** · in-progress week (never published): **W53**
 
 ## 1. Integrity
 - Duplicate URL groups: **0**
@@ -14,7 +14,7 @@ Recalls rows reviewed: **3309** · in-progress week (never published): **W52**
 - none
 
 ## 3. Lane B — proposed deletions (QUEUED, nothing deleted)
-> ⚠️ **29 proposed deletions exceed the 25/day link limit — this digest escalates to a single manual review instead of per-item links.**
+> ⚠️ **27 proposed deletions exceed the 25/day link limit — this digest escalates to a single manual review instead of per-item links.**
 
 - **[cfs_foreign_repost · high]** 2026-09-04 · Noja Fine Trade Limited, Maxly Food Company Limited and King Rise (Asia) Limited (importers) · Listeria monocytogenes — https://www.cfs.gov.hk/english/whatsnew/whatsnew_fa/2026_628.html
   - Evidence: cfs.gov.hk row whose origin Country is not Hong Kong — cross-source re-post of an upstream regulator's recall
@@ -61,14 +61,6 @@ Recalls rows reviewed: **3309** · in-progress week (never published): **W52**
 - **[cfs_foreign_repost · high]** 2026-03-02 · Czech Agriculture & Food Inspection · Bacillus cereus / cereulide — https://www.cfs.gov.hk/english/rc/subject/files/20260302_1.pdf
   - Evidence: cfs.gov.hk row whose origin Country is not Hong Kong — cross-source re-post of an upstream regulator's recall
   - id `524140746fb766d1` — Approve: ⟨token⟩ · Reject: ⟨token⟩  _(Phase 2 fills signed links)_
-- **[cfia_duplicate · high]** 2026-12-23 · L'ACIA révoque la licence pour la salubrité des aliments au Canada de l'entreprise Le Fromage au Village Inc. (licence n · Listeria monocytogenes — https://inspection.canada.ca/fr/inspection-application/mesures-prises/permis/fromage-au-village-inc-1
-  - Evidence: CFIA slug variants of one recall (shared stem: au-fromage-village)
-  - Duplicate of: https://inspection.canada.ca/en/inspection-and-enforcement/actions-taken/licences/fromage-au-village-inc-1
-  - id `8ee9d1564485e84e` — Approve: ⟨token⟩ · Reject: ⟨token⟩  _(Phase 2 fills signed links)_
-- **[cfia_duplicate · high]** 2026-12-23 · CFIA cancels the Safe Food for Canadians licence of Le Fromage au Village Inc. (Licence #9DM4P9DP), Lorrainville, Quebec · Listeria monocytogenes — https://inspection.canada.ca/en/inspection-and-enforcement/actions-taken/licences/fromage-au-village-inc-1
-  - Evidence: CFIA slug variants of one recall (shared stem: au-fromage-village)
-  - Duplicate of: https://recalls-rappels.canada.ca/en/alert-recall/fromage-au-village-brand-freshfun-fantastic-brand-and-fromagerie-taiga-brand-cheese-0?wbdisable=true
-  - id `2c34d65e5ce154d7` — Approve: ⟨token⟩ · Reject: ⟨token⟩  _(Phase 2 fills signed links)_
 - **[cfia_duplicate · high]** 2026-11-27 · Nature's Emporium · Sudan I (unauthorised dye) — https://recalls-rappels.canada.ca/en/alert-recall/cold-grind-brand-organic-turmeric-powder-recalled-due-non-permitted-colour
   - Evidence: CFIA slug variants of one recall (shared stem: cold-colour-grind-non-organic-permitted-powder-turmeric)
   - Duplicate of: https://recalls-rappels.canada.ca/en/alert-recall/cold-grind-brand-organic-turmeric-powder-may-be-unsafe-due-non-permitted-colour
