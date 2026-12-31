@@ -332,6 +332,14 @@ except Exception:  # pragma: no cover
         return ""
 
 
+#: Percent-escapes that are safe to decode in a dedup key: punctuation a
+#: regulator's own CMS escapes in one address and prints literally in
+#: another. Structural escapes (%2F %3F %23 %26 %3D %25) are NOT here on
+#: purpose — see the note inside _normalize_url_for_dedup.
+_PUNCT_ESCAPES = {"%28": "(", "%29": ")", "%27": "'", "%2c": ",", "%21": "!"}
+_PUNCT_ESCAPE_RX = re.compile("|".join(_PUNCT_ESCAPES), re.IGNORECASE)
+
+
 def _normalize_url_for_dedup(url: str) -> str:
     """Normalize a URL for dedup comparison.
 
@@ -385,6 +393,36 @@ def _normalize_url_for_dedup(url: str) -> str:
         s = s[7:]
     if s.startswith("www."):
         s = s[4:]
+    # ── Percent-escaped punctuation (audit 2026-12-31) ────────────────────
+    # The SAME identity-split as admin.ch, AESAN and FSA above, and this one
+    # needs no language segment and no host rule: one percent-escape is
+    # enough. FSAI's listing addresses alert 2026.74 as
+    #
+    #   fsai.ie/News-and-Alerts/Food-Alerts/Recall-of-EL-AVION-Pink-Pepper-
+    #   %28Botes-gigantes-pim
+    #
+    # and the official-feed collector addresses the same page with a literal
+    # "(". Lowercasing (above) already handles the case difference; "%28"
+    # against "(" is what is left, and it gave one alert two dedup keys.
+    # Measured on the workbook of 2026-12-31: SEVEN copies of that one alert
+    # across five sheets, split 5/2 between the two keys — published as
+    # Recalls[66], live in Pending, twice in Weekly_Rejected and twice in
+    # Rejected — each copy having taken its own independent trip through the
+    # reviewers and come back with a different verdict on the same recall.
+    #
+    # Only the punctuation escapes are decoded, and deliberately not %2F,
+    # %3F, %23, %26, %3D or %25: those decode to the characters that give a
+    # URL its structure, so decoding them could fold a query or a path
+    # boundary into the key and collapse two genuinely different recalls.
+    # Multi-byte escapes (%C3%A9 and the like) are left alone for the same
+    # reason — a half-decoded UTF-8 sequence is not an identity.
+    #
+    # MEASURED BEFORE IT WAS WRITTEN, over all 6,281 URLs in all five sheets
+    # of the 2026-12-31 workbook: exactly two dedup groups change. This FSAI
+    # alert (two keys collapse to one) and the Italian courgette-jam PDF,
+    # whose published and rejected copies are re-keyed together and do not
+    # merge with anything. No other key in the register moves.
+    s = _PUNCT_ESCAPE_RX.sub(lambda m: _PUNCT_ESCAPES[m.group(0).lower()], s)
     # admin.ch newsroom (2026-09-07): one federal release is served at
     # /de/, /fr/, /it/ (and mirrored on every department host) under the
     # same message id, e.g. blv.admin.ch/de/newnsb/vJOE6VgGBqlJ and

@@ -237,6 +237,9 @@ _SOURCE_PRIORITY = (
 )
 
 
+_KEEPER = "[outbreak-keeper]"
+
+
 def _source_rank(source: str) -> int:
     s = str(source or "").lower()
     for i, key in enumerate(_SOURCE_PRIORITY):
@@ -386,7 +389,14 @@ def dedupe_outbreak_flags(rows: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
     for event, members in slug_groups.items():
         if len(members) < 2:
             continue
-        members.sort(key=lambda r: (_source_rank(r.get("Source", "")),
+        # Operator keeper (2026-12-31): "[outbreak-keeper]" in Notes makes
+        # that row the event's representative whatever its source or date.
+        # Needed when two rows of ONE agency are one event and the earlier is
+        # not the notice of record — the FDA moringa pair, where the Art
+        # Monkey recall (28 Jan) only cites the 97 cases that Ambrosia's
+        # recall (13 Feb) is the origin of.
+        members.sort(key=lambda r: (0 if _KEEPER in str(r.get("Notes", "") or "") else 1,
+                                    _source_rank(r.get("Source", "")),
                                     str(r.get("Date", ""))))
         keeper = members[0]
         for r in members[1:]:
