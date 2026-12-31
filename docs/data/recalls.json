@@ -4,23 +4,23 @@
   "Source": "RappelConso (FR)",
   "Company": "La Fabrique Chez Vincent",
   "Brand": "La Fabrique Chez Vincent",
-  "Product": "soupes de poisson artisanale 890g",
-  "Pathogen": "Listeria monocytogenes",
-  "Reason": "Défaut de traitement thermique (risque de développement de micro-organismes)",
+  "Product": "Artisanal fish soup, 890 g Weck glass jar (soupe de poisson artisanale)",
+  "Pathogen": "Loss of commercial sterility (heat-treatment defect)",
+  "Reason": "Heat-treatment defect, with a risk of microbial growth, on a shelf-stable glass jar",
   "Class": "Voluntary",
   "Country": "France",
   "Region": "Europe",
-  "Tier": 1,
+  "Tier": 3,
   "Outbreak": 0,
   "URL": "https://rappel.conso.gouv.fr/fiche-rappel/24533/interne",
-  "Notes": "e. leclerc soustons [sous-categorie: soupes, sauces et condiments] [needs cleanup: Reason not in English] [needs cleanup: Product not in English] [promote 2026-12-30: status 'pending'->'pending' — passes every publish-gate rule]"
+  "Notes": "e. leclerc soustons [sous-categorie: soupes, sauces et condiments] [promote 2026-12-30: status 'pending'->'pending' — passes every publish-gate rule] [original product: \"soupes de poisson artisanale 890g\" (fr)] [original reason (fr): \"Défaut de traitement thermique (risque de développement de micro-organismes)\"] [risks listed on the fiche: Bacillus cereus, Clostridium botulinum, Escherichia coli, Listeria monocytogenes, Salmonella spp, Staphylococcus aureus] [notice detail: fiche ref. 2026-12-0299; GTIN 3770004029129, lot 633616019, best before 01/12/2028; Weck glass jar; sold 10/12/2026 to 14/12/2026 at E. Leclerc Soustons] [corrected 2026-12-30: was published as Listeria monocytogenes, Tier 1 — Listeria is one of six organisms the fiche lists for a heat-treatment defect on a shelf-stable jar; recorded as loss of commercial sterility, as the Maison Ginisty verrines of 28/12/2026 (operator ruling 2026-12-28)] [translated 2026-12-30 from the fiche]"
  },
  {
   "Date": "2026-12-30",
   "Source": "RappelConso (FR)",
   "Company": "GAEC du Serre de Courpatas",
   "Brand": "GAEC du Serre de Courpatas",
-  "Product": "godiveaux de porc",
+  "Product": "Pork godiveaux (godiveaux de porc, pork forcemeat sausages)",
   "Pathogen": "Salmonella",
   "Reason": "Presence of Salmonella",
   "Class": "Voluntary",
@@ -29,23 +29,23 @@
   "Tier": 1,
   "Outbreak": 0,
   "URL": "https://rappel.conso.gouv.fr/fiche-rappel/24519/interne",
-  "Notes": "magasin de producteur l'arc paysan le teil; magasin de producteurs la chèvre et le chou villeneuve de berg; [sous-categorie: viandes] [needs cleanup: Product not in English] [promote 2026-12-30: status 'pending'->'pending' — passes every publish-gate rule]"
+  "Notes": "magasin de producteur l'arc paysan le teil; magasin de producteurs la chèvre et le chou villeneuve de berg; [sous-categorie: viandes] [promote 2026-12-30: status 'pending'->'pending' — passes every publish-gate rule] [original product: \"Godiveaux de porc\" (fr)] [original reason (fr): \"présence de salmonelle\"] [translated 2026-12-30 from the fiche]"
  },
  {
   "Date": "2026-12-30",
   "Source": "RappelConso (FR)",
   "Company": "Saint Nicolas Gourmet",
   "Brand": "Saint Nicolas Gourmet",
-  "Product": "salade de harengs",
+  "Product": "Herring salad (salade de harengs), use-by 31/12/2026 and 03/01/2027",
   "Pathogen": "Listeria monocytogenes",
-  "Reason": "Listeria",
+  "Reason": "Listeria monocytogenes",
   "Class": "Voluntary",
   "Country": "France",
   "Region": "Europe",
   "Tier": 1,
   "Outbreak": 0,
   "URL": "https://rappel.conso.gouv.fr/fiche-rappel/24524/interne",
-  "Notes": "intermarche les saverney, drapeau et universite [sous-categorie: autres] [scraper-flag: Product taken from the fiche title; the model/reference field held only lot codes] [needs cleanup: Product not in English] [promote 2026-12-30: status 'pending'->'pending' — passes every publish-gate rule]"
+  "Notes": "intermarche les saverney, drapeau et universite [sous-categorie: autres] [scraper-flag: Product taken from the fiche title; the model/reference field held only lot codes] [promote 2026-12-30: status 'pending'->'pending' — passes every publish-gate rule] [original product: \"SALADE DE HARENGS\" (fr)] [original reason (fr): \"LISTERIA\"] [translated 2026-12-30 from the fiche; reference field \"DLC 31/12/2026 DLC 03/01/2027\"]"
  },
  {
   "Date": "2026-12-30",
@@ -68,16 +68,16 @@
   "Source": "RappelConso (FR)",
   "Company": "Capitaine Cook",
   "Brand": "Capitaine Cook",
-  "Product": "label rouge 2 tranches",
+  "Product": "Label Rouge Atlantic smoked salmon, 2 slices (saumon Atlantique fumé Label Rouge)",
   "Pathogen": "Listeria monocytogenes",
-  "Reason": "Un contrôle microbiologique a mis en évidence, dans ce produit, la présence de Listeria monocytogenes.",
+  "Reason": "A microbiological test found Listeria monocytogenes in this product",
   "Class": "Voluntary",
   "Country": "France",
   "Region": "Europe",
   "Tier": 1,
   "Outbreak": 0,
   "URL": "https://rappel.conso.gouv.fr/fiche-rappel/24509/interne",
-  "Notes": "intermarche [sous-categorie: produits de la pêche et d'aquaculture] [needs cleanup: Reason not in English] [promote 2026-12-29: status 'pending'->'pending' — passes every publish-gate rule]"
+  "Notes": "intermarche [sous-categorie: produits de la pêche et d'aquaculture] [promote 2026-12-29: status 'pending'->'pending' — passes every publish-gate rule] [original product: \"SAUMON ATLANTIQUE FUME LABEL ROUGE\", reference \"LABEL ROUGE 2 tranches\" (fr)] [original reason (fr): \"Un contrôle microbiologique a mis en évidence, dans ce produit, la présence de Listeria monocytogenes.\"] [translated 2026-12-30 from the fiche]"
  },
  {
   "Date": "2026-12-29",
