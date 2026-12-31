@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "agent": "thursday-sweep",
+  "generated_utc": "20261231T182500Z",
+  "proposals": [
+    {
+      "action": "enrich",
+      "target": {
+        "url": "https://rappel.conso.gouv.fr/fiche-rappel/24540/interne"
+      },
+      "changes": {
+        "Product": "Herring fillets (Filety Sledziowe), lot 327K0, best before 21/02/2027",
+        "Notes": "voir fichier distribution [sous-categorie: produits de la pêche et d'aquaculture] [promote 2026-12-31: status 'pending'->'pending' — passes every publish-gate rule] [original product: \"voir lot\" (fiche reference field); fiche title \"Filety Sledziowe\"; fiche ref. 2026-12-0304] [translated 2026-12-31 from the fiche]"
+      },
+      "reason": "English-output rule / product identity: read on the fiche 2026-12-31",
+      "evidence": [
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24540/interne",
+          "quote": "Filety Sledziowe",
+          "retrieved_utc": "2026-12-31T18:25:00Z"
+        }
+      ],
+      "confidence": 0.95,
+      "agent": "thursday-sweep"
+    },
+    {
+      "action": "enrich",
+      "target": {
+        "url": "https://rappel.conso.gouv.fr/fiche-rappel/24537/interne"
+      },
+      "changes": {
+        "Product": "Chicken samosas (samoussa poulet), frozen, 330 g bag of 6, GTIN 3474930707167, lot 120827, best before 12/08/2027",
+        "Notes": "voir fichier  liste des clients retrait-rappel 11-12-2026 [sous-categorie: viandes] [offline-enrich 2026-12-31: Pathogen '' -> 'Salmonella', read from this row's own hazard text; no fetch, no model] [promote 2026-12-31: status 'pending_enrichment'->'pending' — passes every publish-gate rule] [tier-guard: Salmonella is always Tier 1; forced from Tier 3] [original product: \"samoussas poulet x6 pcs\" (fr)] [original reason (fr): \"Détection Salmonella\"; fiche ref. 2026-12-0302] [translated 2026-12-31 from the fiche]"
+      },
+      "reason": "English-output rule / product identity: read on the fiche 2026-12-31",
+      "evidence": [
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24537/interne",
+          "quote": "Samoussa Poulet",
+          "retrieved_utc": "2026-12-31T18:25:00Z"
+        }
+      ],
+      "confidence": 0.95,
+      "agent": "thursday-sweep"
+    },
+    {
+      "action": "enrich",
+      "target": {
+        "url": "https://rappel.conso.gouv.fr/fiche-rappel/24499/interne"
+      },
+      "changes": {
+        "Product": "THC gummies 10 mg – USA – cola and pineapple flavor (brown and yellow gummies, sold singly or by the lot, unlabeled)",
+        "Reason": "Presence of THC (delta-9-tetrahydrocannabinol): a food containing cannabinoids, not authorized for sale",
+        "Pathogen": "Delta-9-THC (tetrahydrocannabinol)",
+        "Notes": "herbe a chat cbd [sous-categorie: produits sucrés] [original product: \"gomme thc 10 mg – usa – saveur coca et anans\" (fr)] [wording translated 2026-12-30 by tools/repair_2026_12_30.py, lost when the scraper re-ingested the row; restored 2026-12-31 after re-reading the fiche, ref. 2026-12-0266] [left in Pending for review]"
+      },
+      "reason": "English-output rule / product identity: read on the fiche 2026-12-31",
+      "evidence": [
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24499/interne",
+          "quote": "GOMME THC 10 MG – USA – saveur coca et anans",
+          "retrieved_utc": "2026-12-31T18:25:00Z"
+        }
+      ],
+      "confidence": 0.95,
+      "agent": "thursday-sweep"
+    }
+  ]
+}
