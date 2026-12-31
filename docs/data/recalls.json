@@ -672,6 +672,22 @@
   "Notes": "[RASFF #2026.11610; classification: alert notification; category: fish and fish products; notifId=896015] [reviewer-1 holds: verify-and-tag-only; reviewer 3 publishes]"
  },
  {
+  "Date": "2026-12-24",
+  "Source": "AESAN (ES)",
+  "Company": "Salsafran",
+  "Brand": "Salsafran",
+  "Product": "Seasoning",
+  "Pathogen": "Semillas de Abrus precatorius",
+  "Reason": "Possible presence of Abrus precatorius seeds in seasoning containing pink peppercorn, origin: Spain with raw material from Brazil",
+  "Class": "Alert",
+  "Country": "Spain",
+  "Region": "Europe",
+  "Tier": 2,
+  "Outbreak": 0,
+  "URL": "https://www.aesan.gob.es/alertas/2026_103",
+  "Notes": "Discovered via news: lavanguardia.com [locality: Valencia Community] [reviewer-1 holds: verify-and-tag-only; reviewer 3 publishes]"
+ },
+ {
   "Date": "2026-12-23",
   "Source": "FSA BiH (BA)",
   "Company": "Ledo d.o.o. Čitluk",
