@@ -130,6 +130,20 @@ jobs:
         run: |
           python -m pipeline.build_monthly_updates_check
 
+      - name: Rebuild the yearly report (January only)
+        if: steps.guard.outputs.run == 'true'
+        run: |
+          # On the 10th of January the previous year's edition is rebuilt
+          # with the December notices regulators published after 1 January,
+          # the same way the check above reissues a drifted month.
+          if [ "$(TZ=Europe/Athens date +%m)" != "01" ]; then
+            echo "Not January: no yearly rebuild."
+            exit 0
+          fi
+          YEAR=$(( $(TZ=Europe/Athens date +%Y) - 1 ))
+          python docs/build_yearly_report_afts.py --year "$YEAR" --xlsx docs/data/recalls.xlsx
+          python -m pipeline.build_yearly_marketing --summary "docs/data/yearly-summary-$YEAR.json" --out-dir docs/marketing
+
       - name: Validate generated JSON before staging
         if: steps.guard.outputs.run == 'true'
         run: |
@@ -178,6 +192,9 @@ jobs:
           git add 'docs/20*-M*.html' 2>/dev/null || true
           git add 'docs/marketing/20*-M*-marketing.pdf' 2>/dev/null || true
           git add 'docs/marketing/20*-M*.html' 2>/dev/null || true
+          git add 'docs/20*-Y.html' 2>/dev/null || true
+          git add 'docs/marketing/20*-annual-marketing.pdf' 2>/dev/null || true
+          git add 'docs/data/yearly-summary-20*.json' 2>/dev/null || true
 
           if git diff --cached --quiet; then
             echo "No file changes to commit (everything matches HEAD)."

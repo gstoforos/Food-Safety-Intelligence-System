@@ -39,6 +39,9 @@ on:
         description: "YYYY-MM: oldest month to check in gap-fill (default 2026-03)"
         required: false
         default: "2026-03"
+      force_year:
+        description: "YYYY: build the yearly report for this year (a year not yet closed builds as a PREVIEW)"
+        required: false
 
 permissions:
   contents: write
@@ -157,6 +160,26 @@ jobs:
             --docs-dir docs \
             --site-url "https://fsis.advfood.tech"
 
+      - name: Yearly report + yearly marketing PDF (January run, or force_year)
+        if: steps.guard.outputs.run == 'true'
+        env:
+          FORCE_YEAR: ${{ github.event.inputs.force_year }}
+        run: |
+          # The January run builds the year that just closed, from the same
+          # register and with the same counting rules as the monthly editions
+          # (docs/build_yearly_report_afts.py). Any other month skips this
+          # step unless force_year is given on a manual dispatch.
+          YEAR="$FORCE_YEAR"
+          if [ -z "$YEAR" ] && [ "$(TZ=Europe/Athens date +%m)" = "01" ]; then
+            YEAR=$(( $(TZ=Europe/Athens date +%Y) - 1 ))
+          fi
+          if [ -z "$YEAR" ]; then
+            echo "Not the January run and no force_year: no yearly build."
+            exit 0
+          fi
+          python docs/build_yearly_report_afts.py --year "$YEAR" --xlsx docs/data/recalls.xlsx
+          python -m pipeline.build_yearly_marketing --summary "docs/data/yearly-summary-$YEAR.json" --out-dir docs/marketing
+
       - name: Commit outputs
         if: steps.guard.outputs.run == 'true'
         run: |
@@ -187,7 +210,10 @@ jobs:
                     'docs/social/20*-M*-caption.txt' \
                     'docs/data/monthly-summary-latest.json' \
                     'docs/data/monthly-summary-20*.json' \
-                    'docs/data/monthly-index.json'; do
+                    'docs/data/monthly-index.json' \
+                    'docs/20*-Y.html' \
+                    'docs/marketing/20*-annual-marketing.pdf' \
+                    'docs/data/yearly-summary-20*.json'; do
             git add $_p 2>/dev/null || echo "  (no match: $_p)"
           done
           if git diff --staged --quiet; then
