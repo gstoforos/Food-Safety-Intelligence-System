@@ -42,9 +42,16 @@ CZECHIA = CountryConfig(
     #   szpi.gov.cz/clanek/<slug>.aspx          (Czech regulator article)
     #   szpi.gov.cz/en/article/<slug>.aspx      (English regulator article)
     #   potravinynapranyri.cz/Detail.aspx?id=N  (pillory per-recall; NOT WDetail/EDetail)
+    #   szpi.gov.cz/[en/]docDetail.aspx?docid=N (2026-12-31: the address SZPI's own
+    #       RSS hands out — e.g. docid=3914895, Salmonella in imported poultry,
+    #       30/12/2026. Refused until today: the published row failed this
+    #       regex, and a warning found only at that address would have been
+    #       archived as "no-authority-url". The 31/12 daily-global run found
+    #       the 17, 18 and 30 December poultry warnings missing)
     authority_item_url_regex=(
         r"(/clanek/[a-z0-9][a-z0-9\-]+\.aspx"
         r"|/en/article/[a-z0-9][a-z0-9\-]+\.aspx"
+        r"|/(?:en/)?docDetail\.aspx\?docid=\d+"
         r"|(?<![A-Za-z])Detail\.aspx\?id=\d+)"
     ),
     # Static English news index — lists every article as a parseable link.
