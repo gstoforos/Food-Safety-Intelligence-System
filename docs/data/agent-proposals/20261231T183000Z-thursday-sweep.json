@@ -1,0 +1,241 @@
+{
+  "schema": 1,
+  "agent": "thursday-sweep",
+  "generated_utc": "20261231T183000Z",
+  "proposals": [
+    {
+      "action": "promote",
+      "target": {
+        "url": "https://rappel.conso.gouv.fr/fiche-rappel/24547/interne"
+      },
+      "changes": {},
+      "reason": "Thursday sweep: published 2026-12-31, in no sheet; page opened and read",
+      "evidence": [
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24547/interne",
+          "quote": "listeria monocytogenes",
+          "retrieved_utc": "2026-12-31T18:20:00Z"
+        }
+      ],
+      "confidence": 0.95,
+      "agent": "thursday-sweep"
+    },
+    {
+      "action": "promote",
+      "target": {
+        "url": "https://rappel.conso.gouv.fr/fiche-rappel/24521/interne"
+      },
+      "changes": {},
+      "reason": "Thursday sweep: published 2026-12-29, in no sheet; page opened and read",
+      "evidence": [
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24521/interne",
+          "quote": "Un contrôle à mis en évidence la présence de glycoalcaloïdes dans le produit.",
+          "retrieved_utc": "2026-12-31T18:20:00Z"
+        }
+      ],
+      "confidence": 0.95,
+      "agent": "thursday-sweep"
+    },
+    {
+      "action": "promote",
+      "target": {
+        "url": "https://rappel.conso.gouv.fr/fiche-rappel/24497/interne"
+      },
+      "changes": {},
+      "reason": "Thursday sweep: published 2026-12-24, in no sheet; page opened and read",
+      "evidence": [
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24497/interne",
+          "quote": "présence de glycoalcaloïdes dans le produit",
+          "retrieved_utc": "2026-12-31T18:20:00Z"
+        }
+      ],
+      "confidence": 0.95,
+      "agent": "thursday-sweep"
+    },
+    {
+      "action": "promote",
+      "target": {
+        "url": "https://rappel.conso.gouv.fr/fiche-rappel/24510/interne"
+      },
+      "changes": {},
+      "reason": "Thursday sweep: published 2026-12-29, in no sheet; page opened and read",
+      "evidence": [
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24510/interne",
+          "quote": "Teneur en PFOS (acide perfluorooctanesulfonique)",
+          "retrieved_utc": "2026-12-31T18:20:00Z"
+        }
+      ],
+      "confidence": 0.95,
+      "agent": "thursday-sweep"
+    },
+    {
+      "action": "promote",
+      "target": {
+        "url": "https://rappel.conso.gouv.fr/fiche-rappel/24511/interne"
+      },
+      "changes": {},
+      "reason": "Thursday sweep: published 2026-12-29, in no sheet; page opened and read",
+      "evidence": [
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24511/interne",
+          "quote": "Teneur en PFOS (acide perfluorooctanesulfonique)",
+          "retrieved_utc": "2026-12-31T18:20:00Z"
+        }
+      ],
+      "confidence": 0.95,
+      "agent": "thursday-sweep"
+    },
+    {
+      "action": "promote",
+      "target": {
+        "url": "https://rappel.conso.gouv.fr/fiche-rappel/24512/interne"
+      },
+      "changes": {},
+      "reason": "Thursday sweep: published 2026-12-29, in no sheet; page opened and read",
+      "evidence": [
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24512/interne",
+          "quote": "Teneur en PFOS (acide perfluorooctanesulfonique)",
+          "retrieved_utc": "2026-12-31T18:20:00Z"
+        }
+      ],
+      "confidence": 0.95,
+      "agent": "thursday-sweep"
+    },
+    {
+      "action": "promote",
+      "target": {
+        "url": "https://rappel.conso.gouv.fr/fiche-rappel/24513/interne"
+      },
+      "changes": {},
+      "reason": "Thursday sweep: published 2026-12-29, in no sheet; page opened and read",
+      "evidence": [
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24513/interne",
+          "quote": "Teneur en PFOS (acide perfluorooctanesulfonique)",
+          "retrieved_utc": "2026-12-31T18:20:00Z"
+        }
+      ],
+      "confidence": 0.95,
+      "agent": "thursday-sweep"
+    },
+    {
+      "action": "promote",
+      "target": {
+        "url": "https://rappel.conso.gouv.fr/fiche-rappel/24514/interne"
+      },
+      "changes": {},
+      "reason": "Thursday sweep: published 2026-12-29, in no sheet; page opened and read",
+      "evidence": [
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24514/interne",
+          "quote": "Teneur en PFOS (acide perfluorooctanesulfonique)",
+          "retrieved_utc": "2026-12-31T18:20:00Z"
+        }
+      ],
+      "confidence": 0.95,
+      "agent": "thursday-sweep"
+    },
+    {
+      "action": "promote",
+      "target": {
+        "url": "https://rappel.conso.gouv.fr/fiche-rappel/24500/interne"
+      },
+      "changes": {},
+      "reason": "Thursday sweep: published 2026-12-29, in no sheet; page opened and read",
+      "evidence": [
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24500/interne",
+          "quote": "Non conformité des produits dù à un taux de THC trop élevé",
+          "retrieved_utc": "2026-12-31T18:20:00Z"
+        }
+      ],
+      "confidence": 0.95,
+      "agent": "thursday-sweep"
+    },
+    {
+      "action": "promote",
+      "target": {
+        "url": "https://rappel.conso.gouv.fr/fiche-rappel/24501/interne"
+      },
+      "changes": {},
+      "reason": "Thursday sweep: published 2026-12-28, in no sheet; page opened and read",
+      "evidence": [
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24501/interne",
+          "quote": "Non conformité des produits dù à un taux de THC trop élevé",
+          "retrieved_utc": "2026-12-31T18:20:00Z"
+        }
+      ],
+      "confidence": 0.95,
+      "agent": "thursday-sweep"
+    },
+    {
+      "action": "promote",
+      "target": {
+        "url": "https://rappel.conso.gouv.fr/fiche-rappel/24502/interne"
+      },
+      "changes": {},
+      "reason": "Thursday sweep: published 2026-12-28, in no sheet; page opened and read",
+      "evidence": [
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24502/interne",
+          "quote": "Non conformité des produits dù à un taux de THC trop élevé",
+          "retrieved_utc": "2026-12-31T18:20:00Z"
+        }
+      ],
+      "confidence": 0.95,
+      "agent": "thursday-sweep"
+    },
+    {
+      "action": "promote",
+      "target": {
+        "url": "https://rappel.conso.gouv.fr/fiche-rappel/24503/interne"
+      },
+      "changes": {},
+      "reason": "Thursday sweep: published 2026-12-28, in no sheet; page opened and read",
+      "evidence": [
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24503/interne",
+          "quote": "Non conformité des produits dù à un taux de THC trop élevé",
+          "retrieved_utc": "2026-12-31T18:20:00Z"
+        }
+      ],
+      "confidence": 0.95,
+      "agent": "thursday-sweep"
+    },
+    {
+      "action": "promote",
+      "target": {
+        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/south-asian-food-inc-issues-alert-uneviscerated-dry-silver-pomfret"
+      },
+      "changes": {},
+      "reason": "Thursday sweep: published 2026-12-28, in no sheet; page opened and read",
+      "evidence": [
+        {
+          "kind": "regulator_page",
+          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/south-asian-food-inc-issues-alert-uneviscerated-dry-silver-pomfret",
+          "quote": "Uneviscerated fish have been linked to outbreaks of botulism poisoning",
+          "retrieved_utc": "2026-12-31T18:20:00Z"
+        }
+      ],
+      "confidence": 0.95,
+      "agent": "thursday-sweep"
+    }
+  ]
+}
