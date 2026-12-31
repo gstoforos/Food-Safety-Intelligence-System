@@ -4,23 +4,23 @@
   "Source": "RappelConso (FR)",
   "Company": "La Fabrique Chez Vincent",
   "Brand": "La Fabrique Chez Vincent",
-  "Product": "Artisanal fish soup, 890 g Weck glass jar (soupe de poisson artisanale)",
+  "Product": "Artisanal fish soup (soupes de poisson artisanale), 890 g, Weck glass bottle, lot 633616019",
   "Pathogen": "Loss of commercial sterility (heat-treatment defect)",
-  "Reason": "Heat-treatment defect, with a risk of microbial growth, on a shelf-stable glass jar",
+  "Reason": "Thermal processing defect (risk of microbial growth)",
   "Class": "Voluntary",
   "Country": "France",
   "Region": "Europe",
   "Tier": 3,
   "Outbreak": 0,
   "URL": "https://rappel.conso.gouv.fr/fiche-rappel/24533/interne",
-  "Notes": "e. leclerc soustons [sous-categorie: soupes, sauces et condiments] [promote 2026-12-30: status 'pending'->'pending' — passes every publish-gate rule] [original product: \"soupes de poisson artisanale 890g\" (fr)] [original reason (fr): \"Défaut de traitement thermique (risque de développement de micro-organismes)\"] [risks listed on the fiche: Bacillus cereus, Clostridium botulinum, Escherichia coli, Listeria monocytogenes, Salmonella spp, Staphylococcus aureus] [notice detail: fiche ref. 2026-12-0299; GTIN 3770004029129, lot 633616019, best before 01/12/2028; Weck glass jar; sold 10/12/2026 to 14/12/2026 at E. Leclerc Soustons] [corrected 2026-12-30: was published as Listeria monocytogenes, Tier 1 — Listeria is one of six organisms the fiche lists for a heat-treatment defect on a shelf-stable jar; recorded as loss of commercial sterility, as the Maison Ginisty verrines of 28/12/2026 (operator ruling 2026-12-28)] [translated 2026-12-30 from the fiche]"
+  "Notes": "e. leclerc soustons [sous-categorie: soupes, sauces et condiments] [promote 2026-12-30: status 'pending'->'pending' — passes every publish-gate rule] [original product: \"soupes de poisson artisanale 890g\" (fr)] [original reason (fr): \"Défaut de traitement thermique (risque de développement de micro-organismes)\"] [risks listed on the fiche: Bacillus cereus, Clostridium botulinum, Escherichia coli, Listeria monocytogenes, Salmonella spp, Staphylococcus aureus] [notice detail: fiche ref. 2026-12-0299; GTIN 3770004029129, lot 633616019, best before 01/12/2028; Weck glass jar; sold 10/12/2026 to 14/12/2026 at E. Leclerc Soustons] [corrected 2026-12-30: was published as Listeria monocytogenes, Tier 1 — Listeria is one of six organisms the fiche lists for a heat-treatment defect on a shelf-stable jar; recorded as loss of commercial sterility, as the Maison Ginisty verrines of 28/12/2026 (operator ruling 2026-12-28)] [translated 2026-12-30 from the fiche] [original product: \"soupes de poisson artisanale 890g\" (fr)] [original Reason (fr): \"Défaut de traitement thermique (risque de développement de micro-organismes)\"] [translated 2026-12-31 from fiche 24533 (Fiche réf. 2026-12-0299 • Version 1, 30/12/2026): Titre \"soupes de poisson artisanale 890g\", Marque \"La Fabrique Chez Vincent\", Origine de la fiche \"SOVIMAR La Fabrique chez Vincent\", Conditionnements \"Bouteille Weck en verre\", lot 633616019, DDM 01/12/2028, sold 10/12/2026-14/12/2026] [morning fix 2026-12-31: the fiche names SIX hazards under \"Risques encourus\" — Bacillus cereus, Clostridium botulinum, Escherichia coli, Listeria monocytogenes, Salmonella spp and Staphylococcus aureus. Recorded since repair 2026-12-30 (operator request \"fix everything\") as loss of commercial sterility, Tier 3, as the Maison Ginisty verrines of 28/12/2026; this pass changes only Product and Reason]"
  },
  {
   "Date": "2026-12-30",
   "Source": "RappelConso (FR)",
   "Company": "GAEC du Serre de Courpatas",
   "Brand": "GAEC du Serre de Courpatas",
-  "Product": "Pork godiveaux (godiveaux de porc, pork forcemeat sausages)",
+  "Product": "Pork forcemeat quenelles (godiveaux de porc), vacuum-packed, lot 08/12/2026, use-by 23/12/2026",
   "Pathogen": "Salmonella",
   "Reason": "Presence of Salmonella",
   "Class": "Voluntary",
@@ -29,14 +29,14 @@
   "Tier": 1,
   "Outbreak": 0,
   "URL": "https://rappel.conso.gouv.fr/fiche-rappel/24519/interne",
-  "Notes": "magasin de producteur l'arc paysan le teil; magasin de producteurs la chèvre et le chou villeneuve de berg; [sous-categorie: viandes] [promote 2026-12-30: status 'pending'->'pending' — passes every publish-gate rule] [original product: \"Godiveaux de porc\" (fr)] [original reason (fr): \"présence de salmonelle\"] [translated 2026-12-30 from the fiche]"
+  "Notes": "magasin de producteur l'arc paysan le teil; magasin de producteurs la chèvre et le chou villeneuve de berg; [sous-categorie: viandes] [promote 2026-12-30: status 'pending'->'pending' — passes every publish-gate rule] [original product: \"Godiveaux de porc\" (fr)] [original reason (fr): \"présence de salmonelle\"] [translated 2026-12-30 from the fiche] [original product: \"Godiveaux de porc\" (fr)] [translated 2026-12-31 from fiche 24519 (Fiche réf. 2026-12-0286 • Version 1, 30/12/2026): Titre \"Godiveaux de porc\", Marque \"GAEC du Serre de Courpatas\", Conditionnements \"emballage sous vide\", GTIN 2603090011086, lot 08/12/2026, DLC 23/12/2026, Motif \"présence de salmonelle\". The Reason was already published in English]"
  },
  {
   "Date": "2026-12-30",
   "Source": "RappelConso (FR)",
   "Company": "Saint Nicolas Gourmet",
   "Brand": "Saint Nicolas Gourmet",
-  "Product": "Herring salad (salade de harengs), use-by 31/12/2026 and 03/01/2027",
+  "Product": "Herring salad (salade de harengs), tray, use-by between 31/12/2026 and 03/01/2027",
   "Pathogen": "Listeria monocytogenes",
   "Reason": "Listeria monocytogenes",
   "Class": "Voluntary",
@@ -45,7 +45,7 @@
   "Tier": 1,
   "Outbreak": 0,
   "URL": "https://rappel.conso.gouv.fr/fiche-rappel/24524/interne",
-  "Notes": "intermarche les saverney, drapeau et universite [sous-categorie: autres] [scraper-flag: Product taken from the fiche title; the model/reference field held only lot codes] [promote 2026-12-30: status 'pending'->'pending' — passes every publish-gate rule] [original product: \"SALADE DE HARENGS\" (fr)] [original reason (fr): \"LISTERIA\"] [translated 2026-12-30 from the fiche; reference field \"DLC 31/12/2026 DLC 03/01/2027\"]"
+  "Notes": "intermarche les saverney, drapeau et universite [sous-categorie: autres] [scraper-flag: Product taken from the fiche title; the model/reference field held only lot codes] [promote 2026-12-30: status 'pending'->'pending' — passes every publish-gate rule] [original product: \"SALADE DE HARENGS\" (fr)] [original reason (fr): \"LISTERIA\"] [translated 2026-12-30 from the fiche; reference field \"DLC 31/12/2026 DLC 03/01/2027\"] [original product: \"SALADE DE HARENGS\" (fr)] [translated 2026-12-31 from fiche 24524 (Fiche réf. 2026-12-0291 • Version 1, 30/12/2026): Titre \"SALADE DE HARENGS\", Marque \"SAINT NICOLAS GOURMET\", Conditionnements \"BARQUETTE SOUS/AT\", GTIN 3700502001013, DLC between 31/12/2026 and 03/01/2027, Motif \"LISTERIA\". The Reason was already published in English]"
  },
  {
   "Date": "2026-12-30",
@@ -68,16 +68,16 @@
   "Source": "RappelConso (FR)",
   "Company": "Capitaine Cook",
   "Brand": "Capitaine Cook",
-  "Product": "Label Rouge Atlantic smoked salmon, 2 slices (saumon Atlantique fumé Label Rouge)",
+  "Product": "Smoked Atlantic salmon, Label Rouge, 2 slices (saumon atlantique fumé Label Rouge), lot 34753B27, use-by 18/12/2026",
   "Pathogen": "Listeria monocytogenes",
-  "Reason": "A microbiological test found Listeria monocytogenes in this product",
+  "Reason": "A microbiological check found Listeria monocytogenes in this product.",
   "Class": "Voluntary",
   "Country": "France",
   "Region": "Europe",
   "Tier": 1,
   "Outbreak": 0,
   "URL": "https://rappel.conso.gouv.fr/fiche-rappel/24509/interne",
-  "Notes": "intermarche [sous-categorie: produits de la pêche et d'aquaculture] [promote 2026-12-29: status 'pending'->'pending' — passes every publish-gate rule] [original product: \"SAUMON ATLANTIQUE FUME LABEL ROUGE\", reference \"LABEL ROUGE 2 tranches\" (fr)] [original reason (fr): \"Un contrôle microbiologique a mis en évidence, dans ce produit, la présence de Listeria monocytogenes.\"] [translated 2026-12-30 from the fiche]"
+  "Notes": "intermarche [sous-categorie: produits de la pêche et d'aquaculture] [promote 2026-12-29: status 'pending'->'pending' — passes every publish-gate rule] [original product: \"SAUMON ATLANTIQUE FUME LABEL ROUGE\", reference \"LABEL ROUGE 2 tranches\" (fr)] [original reason (fr): \"Un contrôle microbiologique a mis en évidence, dans ce produit, la présence de Listeria monocytogenes.\"] [translated 2026-12-30 from the fiche] [original product: \"LABEL ROUGE 2 tranches\" (fr) — the fiche's \"Modèles ou références\" field, which names no food] [original Reason (fr): \"Un contrôle microbiologique a mis en évidence, dans ce produit, la présence de Listeria monocytogenes.\"] [translated 2026-12-31 from fiche 24509 (Fiche réf. 2026-12-0276 • Version 1, 29/12/2026): Titre \"SAUMON ATLANTIQUE FUME LABEL ROUGE\", Marque \"CAPITAINE COOK\", Origine de la fiche \"SILVE INTERMARCHE\", Conditionnements \"2 tranches\", GTIN 3250392269906, lot 34753B27, DLC 18/12/2026, sold 02/12/2026-18/12/2026. The Label Rouge quality mark is kept as the fiche prints it] [morning fix 2026-12-31: this row carried NO \"needs cleanup: Product not in English\" stamp — the published Product was the reference field, not a French food name, so no language guard could see it. It was found by the by-hand read of every Product published in the last 26 hours]"
  },
  {
   "Date": "2026-12-29",
@@ -50493,7 +50493,7 @@
   "Tier": 1,
   "Outbreak": 1,
   "URL": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/ambrosia-brands-llc-recalls-rosabella-moringa-capsules-because-possible-health-risk",
-  "Notes": "[FDA Class I OUTBREAK ORIGIN: 97 ill, 26 hosp, 32 states; Salmonella Newport in moringa supplement; this is the ORIGINATING US outbreak that triggered ANVISA BR Apr 8 ban (already in workbook batch 7) + BLV CH Mar 30 Govinda moringa Salmonella (batch 12) — global moringa Salmonella supply-chain event] [dateadded-stamp 2026-07-13: was blank; set = Date so back-filled historical rows are not treated as new by the alert matcher] [week-fix 2026-07-25: report_week W07->W08; Thursday-to-Thursday rule — week runs 2026-02-13 Fri -> 2026-02-19 Thu, labelled by ISO week of the closing Thursday]"
+  "Notes": "[outbreak:fda:salmonella-newport-moringa-2026] [outbreak-keeper] [FDA Class I OUTBREAK ORIGIN: 97 ill, 26 hosp, 32 states; Salmonella Newport in moringa supplement; this is the ORIGINATING US outbreak that triggered ANVISA BR Apr 8 ban (already in workbook batch 7) + BLV CH Mar 30 Govinda moringa Salmonella (batch 12) — global moringa Salmonella supply-chain event] [dateadded-stamp 2026-07-13: was blank; set = Date so back-filled historical rows are not treated as new by the alert matcher] [week-fix 2026-07-25: report_week W07->W08; Thursday-to-Thursday rule — week runs 2026-02-13 Fri -> 2026-02-19 Thu, labelled by ISO week of the closing Thursday] [operator ruling 2026-12-31: one outbreak with the other FDA moringa Salmonella Newport recall (Art Monkey / Ambrosia), counted once]"
  },
  {
   "Date": "2026-02-13",
@@ -51581,7 +51581,7 @@
   "Tier": 1,
   "Outbreak": 1,
   "URL": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/why-not-natural-houston-texas-recalling-its-why-not-natural-organic-moringa-green-superfood-because",
-  "Notes": "[FDA Class I; OUTBREAK: part of multistate Salmonella Newport moringa outbreak (Houston, TX). Cluster: Why Not Natural (Jan 28) → Rosabella/Ambrosia Brands Feb 13 outbreak origin (97 ill, 26 hosp, 32 states) → Govinda BLV CH Mar 30 → ANVISA BR Apr 8]"
+  "Notes": "[outbreak:fda:salmonella-newport-moringa-2026] [FDA Class I; OUTBREAK: part of multistate Salmonella Newport moringa outbreak (Houston, TX). Cluster: Why Not Natural (Jan 28) → Rosabella/Ambrosia Brands Feb 13 outbreak origin (97 ill, 26 hosp, 32 states) → Govinda BLV CH Mar 30 → ANVISA BR Apr 8] [operator ruling 2026-12-31: one outbreak with the other FDA moringa Salmonella Newport recall (Art Monkey / Ambrosia), counted once]"
  },
  {
   "Date": "2026-01-28",
@@ -53182,5 +53182,53 @@
   "Outbreak": 0,
   "URL": "https://recalls-rappels.canada.ca/en/alert-recall/so-delicious-dairy-free-brand-cashew-base-non-dairy-frozen-dessert-salted-caramel",
   "Notes": "Backfill audit 2026-12-21 — read on the regulator's notice: Original published 2026-01-02 (recall date 2025-12-22); Class 2; recalling firm Danone Inc.; So Delicious Dairy Free Cashew Base Non-Dairy Frozen Dessert Salted Caramel 500 ml, UPC 7 44473 27613 4, BB 13 FEB 2026 to 10 JUL 2027; Food - Extraneous Material, 'plastic-like and gravel-like fragments'; distribution National; no illness statement. [promote 2026-12-21: status 'pending'->'pending' — passes every publish-gate rule]"
+ },
+ {
+  "Date": "2026-12-30",
+  "Source": "AESAN (ES)",
+  "Company": "The Saffron Company JJ",
+  "Brand": "The Saffron Company JJ",
+  "Product": "Pepper mixes: 4 pepper gourmet grinder 75 g, mixed pepper grinder 45 g, mixed peppers 500 g bags, all lot 26141, best before 12/2030",
+  "Pathogen": "Toxic seeds of Abrus precatorius",
+  "Reason": "Possible presence of highly toxic Abrus precatorius seeds (abrin) in seasonings containing pink pepper made in Spain with raw material from Brazil (Recall ID ES2026/774)",
+  "Class": "Alert",
+  "Country": "Spain",
+  "Region": "Europe",
+  "Tier": 3,
+  "Outbreak": 0,
+  "URL": "https://www.aesan.gob.es/alertas/2026_102",
+  "Notes": "[daily-global review 2026-12-31: MISSING, read on AESAN's own page] [notice detail: ref. ES2026/774, dated 30/12/2026; ambient; distributed initially to Canarias, Cataluña, Comunitat Valenciana and Región de Murcia, onward redistribution not ruled out; the page names no operator, only the brand] [original products (es): \"4 pimientas molinillo gourmet\" 75 g, \"Mix Pimientas molinillo\" 45 g, \"Mix Pimientas\" 500 g] [Brazilian pink-pepper / abrin cluster] [promote 2026-12-31: status 'pending'->'pending' — passes every publish-gate rule]"
+ },
+ {
+  "Date": "2026-12-29",
+  "Source": "AESAN (ES)",
+  "Company": "Producer not named on the notice",
+  "Brand": "Acierto; Eroski; Carnaval; Consum; Diana; La Cuna; Oro de España; Pepe la Sal; Salazar; Mendoza; Chiquilin",
+  "Product": "Pepper mixes and pink pepper (grinders, bags, jars and bulk), many lots, best before 01/2029-11/2029 (Acierto, Eroski, Carnaval, Consum, Diana, La Cuna, Oro de España, Pepe la Sal, Salazar, Mendoza, Chiquilin)",
+  "Pathogen": "Toxic seeds of Abrus precatorius",
+  "Reason": "Possible presence of highly toxic Abrus precatorius seeds (abrin) in seasonings containing pink pepper from Spain with raw material from Brazil (Recall ID ES2026/763)",
+  "Class": "Alert",
+  "Country": "Spain",
+  "Region": "Europe",
+  "Tier": 3,
+  "Outbreak": 0,
+  "URL": "https://www.aesan.gob.es/alertas/2026_101",
+  "Notes": "[daily-global review 2026-12-31: absent from all sheets (missed the window by hours), read on AESAN's own page] [notice detail: ref. ES2026/763, dated 29/12/2026; notified by the Comunitat Valenciana through SCIRI; distributed to almost all of Spain; ambient; the page names no manufacturer or operator; lots and best-before dates listed per brand on the notice] [original products (es) include \"Molinillo 5 pimientas\", \"Molinillo mezcla de pimientas\", \"Molinillo 4 bayas\", \"Pimienta rosa\", \"Bote cinco pimientas mezcladas\"] [Brazilian pink-pepper / abrin cluster] [promote 2026-12-31: status 'pending'->'pending' — passes every publish-gate rule]"
+ },
+ {
+  "Date": "2026-12-30",
+  "Source": "SZPI (CZ)",
+  "Company": "Avicarvil Food & Distribution SRL (RO 100 EC); Gallicoop Pltd (HU 130 EK)",
+  "Brand": "—",
+  "Product": "Chicken breast schnitzels, batches 0093430374 (use-by 18/12/2026) and 0043440286 (use-by 19/12/2026); boneless skinless turkey breast, chilled, class A, batch 1603344 (produced 11/12/2026, use-by 25/12/2026)",
+  "Pathogen": "Salmonella",
+  "Reason": "Salmonella confirmed by accredited laboratory analysis in three batches of imported poultry meat",
+  "Class": "Alert",
+  "Country": "Czechia",
+  "Region": "Europe",
+  "Tier": 1,
+  "Outbreak": 0,
+  "URL": "https://www.szpi.gov.cz/docDetail.aspx?docid=3914895&docType=ART&nid=13461",
+  "Notes": "[daily-global review 2026-12-31: MISSING, read on SZPI's own page] [notice detail: SZPI consumer warning 30/12/2026; producers Avicarvil Food & Distribution SRL, Romania, RO 100 EC (batches 1-2) and Gallicoop PLTD, Szarvas, Hungary, HU 130 EK (batch 3); sampled at Albert Česká republika s.r.o. stores in Prague 8, Kladno and Brno; past use-by and no longer on sale; SZPI orders accredited testing of the next delivery, will notify RASFF and opens fine proceedings] [original title (cs): \"Varování spotřebitelům: salmonela v dalších třech šaržích drůbežího masa ze zahraničí\"] [promote 2026-12-31: status 'pending'->'pending' — passes every publish-gate rule]"
  }
 ]
