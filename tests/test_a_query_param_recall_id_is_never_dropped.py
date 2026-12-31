@@ -84,6 +84,22 @@ INTENTIONAL = (
     # while two more copies waited in Pending and three sat in Rejected.
     # The alert id is in the path either way, so no identifier is lost.
     re.compile(r"^aesan\.gob\.es/"),
+    # 2026-12-31. FSAI's listing addresses one alert as
+    #   fsai.ie/News-and-Alerts/Food-Alerts/Recall-of-…-%28Botes-gigantes-pim
+    # and the official-feed collector addresses the SAME page with a literal
+    # "(". The normalizer already lowercased, so the only thing left to split
+    # them was one percent-escape — and it split FSAI alert 2026.74 into two
+    # keys carrying seven copies of that one recall across five sheets, with
+    # a different reviewer verdict on each: PUBLISHED under the escaped
+    # address, live in Pending under the literal one, twice in
+    # Weekly_Rejected and twice in Rejected.
+    #
+    # Collapsing them loses no identifier: the alert's identity is the slug,
+    # which is byte-identical once the escape is decoded. The decode is
+    # host-agnostic but narrow — only ( ) ' , ! — and deliberately excludes
+    # %2F %3F %23 %26 %3D %25, the escapes that carry a URL's structure.
+    # Pinned the other way by tests/test_morning_fix_2026_12_31.py.
+    re.compile(r"^fsai\.ie/news-and-alerts/food-alerts/"),
     # 2026-11-14. salute.gov.it/new/it/avvisi/avvisi-e-richiami-di-prodotti-
     # alimentari is the Ministero della Salute's LISTING INDEX, not a recall
     # notice, and "?tab=1&offset=0&pageElements=10" is that listing's own
