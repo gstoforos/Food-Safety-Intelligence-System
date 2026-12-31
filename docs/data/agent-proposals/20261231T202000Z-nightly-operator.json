@@ -1,0 +1,153 @@
+{
+ "schema": 1,
+ "agent": "nightly-operator",
+ "generated_utc": "20261231T202000Z",
+ "proposals": [
+  {
+   "action": "enrich",
+   "target": {
+    "url": "https://rappel.conso.gouv.fr/fiche-rappel/24540/interne"
+   },
+   "changes": {
+    "Product": "Herring fillets (Filety Sledziowe), lot 327K0, use-by 21/02/2027",
+    "Notes": "voir fichier distribution [sous-categorie: produits de la pêche et d'aquaculture] [promote 2026-12-31: status 'pending'->'pending' — passes every publish-gate rule] [original product: \"voir lot\" (fiche reference field); fiche title \"Filety Sledziowe\"] [translated 2026-12-31 from the fiche]"
+   },
+   "reason": "Product read 'voir lot' and named no food; fiche title is 'Filety Sledziowe'",
+   "evidence": [
+    {
+     "kind": "regulator_page",
+     "url": "https://rappel.conso.gouv.fr/fiche-rappel/24540/interne",
+     "quote": "Filety Sledziowe",
+     "retrieved_utc": "2026-12-31T20:20:00Z"
+    }
+   ],
+   "confidence": 0.95,
+   "agent": "nightly-operator",
+   "proposal_id": "7a3c60bb6319d635"
+  },
+  {
+   "action": "enrich",
+   "target": {
+    "url": "https://rappel.conso.gouv.fr/fiche-rappel/24537/interne"
+   },
+   "changes": {
+    "Product": "Chicken samosas (samoussa poulet), frozen, 330 g bag of 6, lot 120827, best before 12/08/2027",
+    "Notes": "voir fichier  liste des clients retrait-rappel 11-12-2026 [sous-categorie: viandes] [offline-enrich 2026-12-31: Pathogen '' -> 'Salmonella', read from this row's own hazard text; no fetch, no model] [promote 2026-12-31: status 'pending_enrichment'->'pending' — passes every publish-gate rule] [tier-guard: Salmonella is always Tier 1; forced from Tier 3] [original product: \"samoussas poulet x6 pcs\" (fr)] [original reason (fr): \"Détection Salmonella\"; fiche ref. 2026-12-0302] [translated 2026-12-31 from the fiche]"
+   },
+   "reason": "Product was left in French",
+   "evidence": [
+    {
+     "kind": "regulator_page",
+     "url": "https://rappel.conso.gouv.fr/fiche-rappel/24537/interne",
+     "quote": "Samoussas Poulet x6 PCS",
+     "retrieved_utc": "2026-12-31T20:20:00Z"
+    }
+   ],
+   "confidence": 0.95,
+   "agent": "nightly-operator",
+   "proposal_id": "641041be58f42186"
+  },
+  {
+   "action": "enrich",
+   "target": {
+    "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/robert-giacomini-dairy-inc-dba-point-reyes-farmstead-cheese-company-voluntarily-recalls-soft-ripened"
+   },
+   "changes": {
+    "Product": "Brie, Truffle Brie and Quinta soft-ripened cheeses, batches B04826-B06626, T06726-T08426 and Q05126-Q08926, best by December 12, 2026 through April 7, 2027"
+   },
+   "reason": "Product named no cheese; the FDA notice lists three with batches",
+   "evidence": [
+    {
+     "kind": "regulator_page",
+     "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/robert-giacomini-dairy-inc-dba-point-reyes-farmstead-cheese-company-voluntarily-recalls-soft-ripened",
+     "quote": "Point Reyes Farmstead Cheese Co. Truffle Brie Cheese",
+     "retrieved_utc": "2026-12-31T20:20:00Z"
+    }
+   ],
+   "confidence": 0.95,
+   "agent": "nightly-operator",
+   "proposal_id": "7ef519ebca1f714b"
+  },
+  {
+   "action": "enrich",
+   "target": {
+    "url": "https://rappel.conso.gouv.fr/fiche-rappel/24499/interne"
+   },
+   "changes": {
+    "Product": "THC gummies 10 mg, USA, cola and pineapple flavor (brown and yellow, sold singly or by the lot, unlabeled), all lots",
+    "Pathogen": "Delta-9-THC (tetrahydrocannabinol)",
+    "Reason": "Presence of THC (delta-9-tetrahydrocannabinol): food containing cannabinoids, not authorized for sale",
+    "Notes": "herbe a chat cbd [sous-categorie: produits sucrés] [original product: \"GOMME THC 10 MG – USA – saveur coca et anans\" (fr)] [wording translated 2026-12-30 by tools/repair_2026_12_30.py, lost when the scraper re-ingested the row; restored 2026-12-31 after re-reading the fiche, ref. 2026-12-0266] [earlier rejection \"listing page\" does not hold: the URL is the specific fiche; same hazard as published fiches 24463-24465; left in Pending: cannabinoid scope is for the operator to decide]"
+   },
+   "reason": "Fields filled and translated from the fiche; left in Pending, scope is for the operator to decide (repair 2026-12-30)",
+   "evidence": [
+    {
+     "kind": "regulator_page",
+     "url": "https://rappel.conso.gouv.fr/fiche-rappel/24499/interne",
+     "quote": "denrée alimentaire contenant des cannabinoïdes, non autorisée à la vente",
+     "retrieved_utc": "2026-12-31T20:20:00Z"
+    }
+   ],
+   "confidence": 0.95,
+   "agent": "nightly-operator",
+   "proposal_id": "8a328abe16962ba6"
+  },
+  {
+   "action": "reject",
+   "target": {
+    "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/gasco-industrial-corp-issues-voluntary-recall-five-lots-ethyl-alcohol-70-products-due-possible"
+   },
+   "changes": {},
+   "reason": "out_of_scope: ethyl alcohol antiseptic and sanitizing spray, a drug and not food; methanol. Read on the FDA page 2026-12-31",
+   "evidence": [
+    {
+     "kind": "regulator_page",
+     "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/gasco-industrial-corp-issues-voluntary-recall-five-lots-ethyl-alcohol-70-products-due-possible",
+     "quote": "first aid antiseptic",
+     "retrieved_utc": "2026-12-31T20:20:00Z"
+    }
+   ],
+   "confidence": 0.95,
+   "agent": "nightly-operator",
+   "proposal_id": "61341a7f94d7ae01"
+  },
+  {
+   "action": "reject",
+   "target": {
+    "url": "https://nafdac.gov.ng/public-alert-no-028-2026-recall-of-childrens-ibuprofen-oral-suspension-in-the-united-states-due-to-potential-contamination-with-foreign-material/"
+   },
+   "changes": {},
+   "reason": "out_of_scope: medicine, not food; already in Weekly_Rejected. Page unreachable from this session, judged on the alert title in the URL",
+   "evidence": [
+    {
+     "kind": "corpus_row",
+     "url": "https://nafdac.gov.ng/public-alert-no-028-2026-recall-of-childrens-ibuprofen-oral-suspension-in-the-united-states-due-to-potential-contamination-with-foreign-material/",
+     "quote": "public-alert-no-028-2026-recall-of-childrens-ibuprofen-oral-suspension-in-the-united-states-due-to-potential-contamination-with-foreign-material",
+     "retrieved_utc": "2026-12-31T20:20:00Z"
+    }
+   ],
+   "confidence": 0.95,
+   "agent": "nightly-operator",
+   "proposal_id": "545d23de3a51a1a2"
+  },
+  {
+   "action": "reject",
+   "target": {
+    "url": "https://nafdac.gov.ng/public-alert-no-045-2026-alerts-on-confirmed-counterfeit-roche-oncology-products-in-nigeria/"
+   },
+   "changes": {},
+   "reason": "out_of_scope: medicine, not food; already in Weekly_Rejected. Page unreachable from this session, judged on the alert title in the URL",
+   "evidence": [
+    {
+     "kind": "corpus_row",
+     "url": "https://nafdac.gov.ng/public-alert-no-045-2026-alerts-on-confirmed-counterfeit-roche-oncology-products-in-nigeria/",
+     "quote": "public-alert-no-045-2026-alerts-on-confirmed-counterfeit-roche-oncology-products-in-nigeria",
+     "retrieved_utc": "2026-12-31T20:20:00Z"
+    }
+   ],
+   "confidence": 0.95,
+   "agent": "nightly-operator",
+   "proposal_id": "d4342ae25c556f29"
+  }
+ ]
+}
