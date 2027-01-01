@@ -4,7 +4,7 @@
   "Source": "RappelConso (FR)",
   "Company": "Seko",
   "Brand": "Seko",
-  "Product": "voir lot",
+  "Product": "Herring fillets (Filety Sledziowe), lot 327K0, use-by 21/02/2027",
   "Pathogen": "Listeria monocytogenes",
   "Reason": "Presence of Listeria",
   "Class": "Voluntary",
@@ -13,14 +13,14 @@
   "Tier": 1,
   "Outbreak": 0,
   "URL": "https://rappel.conso.gouv.fr/fiche-rappel/24540/interne",
-  "Notes": "voir fichier distribution [sous-categorie: produits de la pêche et d'aquaculture] [promote 2026-12-31: status 'pending'->'pending' — passes every publish-gate rule]"
+  "Notes": "voir fichier distribution [sous-categorie: produits de la pêche et d'aquaculture] [promote 2026-12-31: status 'pending'->'pending' — passes every publish-gate rule] [original product: \"voir lot\" (fiche reference field); fiche title \"Filety Sledziowe\"; fiche ref. 2026-12-0304] [translated 2026-12-31 from the fiche] [agent nightly-operator proposal a960d50cd40c33b9 applied 2027-01-01: Wording/product identity, re-read on the regulator page 2027-01-01 (same wording as open PRs #83/#84)]"
  },
  {
   "Date": "2026-12-31",
   "Source": "RappelConso (FR)",
   "Company": "Hoa Nam",
   "Brand": "Hoa Nam",
-  "Product": "samoussas poulet x6 pcs",
+  "Product": "Chicken samosas (samoussa poulet), frozen, 330 g bag of 6, GTIN 3474930707167, lot 120827, best before 12/08/2027",
   "Pathogen": "Salmonella",
   "Reason": "Detection of Salmonella",
   "Class": "Voluntary",
@@ -29,7 +29,7 @@
   "Tier": 1,
   "Outbreak": 0,
   "URL": "https://rappel.conso.gouv.fr/fiche-rappel/24537/interne",
-  "Notes": "voir fichier  liste des clients retrait-rappel 11-12-2026 [sous-categorie: viandes] [needs cleanup: Product not in English] [offline-enrich 2026-12-31: Pathogen '' -> 'Salmonella', read from this row's own hazard text; no fetch, no model] [promote 2026-12-31: status 'pending_enrichment'->'pending' — passes every publish-gate rule] [tier-guard: Salmonella is always Tier 1; forced from Tier 3]"
+  "Notes": "voir fichier  liste des clients retrait-rappel 11-12-2026 [sous-categorie: viandes] [offline-enrich 2026-12-31: Pathogen '' -> 'Salmonella', read from this row's own hazard text; no fetch, no model] [promote 2026-12-31: status 'pending_enrichment'->'pending' — passes every publish-gate rule] [tier-guard: Salmonella is always Tier 1; forced from Tier 3] [original product: \"samoussas poulet x6 pcs\" (fr)] [original reason (fr): \"Détection Salmonella\"; fiche ref. 2026-12-0302] [translated 2026-12-31 from the fiche] [agent nightly-operator proposal e215c29a135f55c3 applied 2027-01-01: Wording/product identity, re-read on the regulator page 2027-01-01 (same wording as open PRs #83/#84)]"
  },
  {
   "Date": "2026-12-31",
@@ -116,7 +116,7 @@
   "Source": "FDA",
   "Company": "Robert Giacomini Dairy, Inc.",
   "Brand": "Point Reyes Farmstead Cheese Co.",
-  "Product": "Soft-Ripened Cheese",
+  "Product": "Brie, Truffle Brie and Quinta soft-ripened cheeses, batches B04826-B06626, T06726-T08426 and Q05126-Q08926, best by December 12, 2026 through April 7, 2027",
   "Pathogen": "Listeria monocytogenes",
   "Reason": "Potential to be contaminated with Listeria monocytogenes",
   "Class": "Recall",
@@ -125,7 +125,7 @@
   "Tier": 1,
   "Outbreak": 0,
   "URL": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/robert-giacomini-dairy-inc-dba-point-reyes-farmstead-cheese-company-voluntarily-recalls-soft-ripened",
-  "Notes": "FDA listing HTML (Layer 1) [reviewer-1 holds: verify-and-tag-only; reviewer 3 publishes]"
+  "Notes": "FDA listing HTML (Layer 1) [reviewer-1 holds: verify-and-tag-only; reviewer 3 publishes] [agent nightly-operator proposal 7ef519ebca1f714b applied 2027-01-01: Wording/product identity, re-read on the regulator page 2027-01-01 (same wording as open PRs #83/#84)]"
  },
  {
   "Date": "2026-12-30",

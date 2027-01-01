@@ -1,0 +1,48 @@
+[
+  {
+    "proposal_id": "a960d50cd40c33b9",
+    "action": "enrich",
+    "applied": true,
+    "refusals": [],
+    "detail": "Recalls row 2"
+  },
+  {
+    "proposal_id": "e215c29a135f55c3",
+    "action": "enrich",
+    "applied": true,
+    "refusals": [],
+    "detail": "Recalls row 3"
+  },
+  {
+    "proposal_id": "3cb576feba602f57",
+    "action": "enrich",
+    "applied": true,
+    "refusals": [],
+    "detail": "Pending row 3"
+  },
+  {
+    "proposal_id": "7ef519ebca1f714b",
+    "action": "enrich",
+    "applied": true,
+    "refusals": [],
+    "detail": "Recalls row 9"
+  },
+  {
+    "proposal_id": "d00e1212b4ac84a8",
+    "action": "enrich",
+    "applied": false,
+    "refusals": [
+      "Company is not English: 'Nos R\u00e9gions Ont du Talent'"
+    ],
+    "detail": ""
+  },
+  {
+    "proposal_id": "92af4e1d01c73518",
+    "action": "enrich",
+    "applied": false,
+    "refusals": [
+      "URL returns HTTP 403"
+    ],
+    "detail": ""
+  }
+]
