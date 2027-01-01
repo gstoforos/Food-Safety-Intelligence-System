@@ -1,5 +1,19 @@
 [
   {
+    "filename": "2026-M12.html",
+    "year": 2026,
+    "month_num": 12,
+    "month_name": "December 2026",
+    "month_start": "2026-12-01",
+    "month_end": "2026-12-31",
+    "total": 335,
+    "tier1": 176,
+    "outbreaks": 0,
+    "top_pathogen": "Salmonella spp.",
+    "summary": "December 2026: 335 recalls, 176 Tier-1, 0 outbreak(s). Leading pathogen: Salmonella spp..",
+    "pdf_url": "https://fsis.advfood.tech/marketing/2026-M12-marketing.pdf"
+  },
+  {
     "filename": "2026-M11.html",
     "year": 2026,
     "month_num": 11,

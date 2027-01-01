@@ -1,0 +1,450 @@
+{
+  "year": 2026,
+  "tag": "2026-Y",
+  "closed": true,
+  "window_start": "2026-01-01",
+  "window_end": "2026-12-31",
+  "data_through": "2026-12-31",
+  "stats": {
+    "total": 3278,
+    "notices": 3329,
+    "tier1": 2149,
+    "outbreaks": 45,
+    "countries": 90,
+    "sources": 48,
+    "cbotulinum": 65
+  },
+  "leading_pathogen": {
+    "name": "Listeria monocytogenes",
+    "count": 869
+  },
+  "months": [
+    {
+      "month": "2026-M01",
+      "label": "Jan",
+      "name": "January",
+      "notices": 110,
+      "edition_total": 110,
+      "edition_tier1": 71,
+      "edition_outbreaks": 6,
+      "leading": "Bacillus cereus / Cereulide",
+      "total": 110,
+      "tier1": 71,
+      "outbreaks": 6
+    },
+    {
+      "month": "2026-M02",
+      "label": "Feb",
+      "name": "February",
+      "notices": 107,
+      "edition_total": 106,
+      "edition_tier1": 58,
+      "edition_outbreaks": 3,
+      "leading": "Salmonella spp.",
+      "total": 105,
+      "tier1": 57,
+      "outbreaks": 2
+    },
+    {
+      "month": "2026-M03",
+      "label": "Mar",
+      "name": "March",
+      "notices": 124,
+      "edition_total": 124,
+      "edition_tier1": 78,
+      "edition_outbreaks": 3,
+      "leading": "Salmonella spp.",
+      "total": 124,
+      "tier1": 78,
+      "outbreaks": 3
+    },
+    {
+      "month": "2026-M04",
+      "label": "Apr",
+      "name": "April",
+      "notices": 399,
+      "edition_total": 399,
+      "edition_tier1": 283,
+      "edition_outbreaks": 7,
+      "leading": "Listeria monocytogenes",
+      "total": 399,
+      "tier1": 283,
+      "outbreaks": 7
+    },
+    {
+      "month": "2026-M05",
+      "label": "May",
+      "name": "May",
+      "notices": 296,
+      "edition_total": 296,
+      "edition_tier1": 225,
+      "edition_outbreaks": 6,
+      "leading": "Salmonella spp.",
+      "total": 296,
+      "tier1": 225,
+      "outbreaks": 6
+    },
+    {
+      "month": "2026-M06",
+      "label": "Jun",
+      "name": "June",
+      "notices": 273,
+      "edition_total": 272,
+      "edition_tier1": 200,
+      "edition_outbreaks": 4,
+      "leading": "Salmonella spp.",
+      "total": 272,
+      "tier1": 200,
+      "outbreaks": 4
+    },
+    {
+      "month": "2026-M07",
+      "label": "Jul",
+      "name": "July",
+      "notices": 340,
+      "edition_total": 340,
+      "edition_tier1": 244,
+      "edition_outbreaks": 4,
+      "leading": "Listeria monocytogenes",
+      "total": 340,
+      "tier1": 244,
+      "outbreaks": 4
+    },
+    {
+      "month": "2026-M08",
+      "label": "Aug",
+      "name": "August",
+      "notices": 279,
+      "edition_total": 260,
+      "edition_tier1": 184,
+      "edition_outbreaks": 4,
+      "leading": "Listeria monocytogenes",
+      "total": 260,
+      "tier1": 184,
+      "outbreaks": 4
+    },
+    {
+      "month": "2026-M09",
+      "label": "Sep",
+      "name": "September",
+      "notices": 337,
+      "edition_total": 308,
+      "edition_tier1": 209,
+      "edition_outbreaks": 7,
+      "leading": "Salmonella spp.",
+      "total": 308,
+      "tier1": 209,
+      "outbreaks": 5
+    },
+    {
+      "month": "2026-M10",
+      "label": "Oct",
+      "name": "October",
+      "notices": 397,
+      "edition_total": 397,
+      "edition_tier1": 254,
+      "edition_outbreaks": 4,
+      "leading": "Salmonella spp.",
+      "total": 397,
+      "tier1": 254,
+      "outbreaks": 4
+    },
+    {
+      "month": "2026-M11",
+      "label": "Nov",
+      "name": "November",
+      "notices": 332,
+      "edition_total": 332,
+      "edition_tier1": 168,
+      "edition_outbreaks": 0,
+      "leading": "Salmonella spp.",
+      "total": 332,
+      "tier1": 168,
+      "outbreaks": 0
+    },
+    {
+      "month": "2026-M12",
+      "label": "Dec",
+      "name": "December",
+      "notices": 335,
+      "edition_total": 335,
+      "edition_tier1": 176,
+      "edition_outbreaks": 0,
+      "leading": "Salmonella spp.",
+      "total": 335,
+      "tier1": 176,
+      "outbreaks": 0
+    }
+  ],
+  "hazards": [
+    [
+      "Listeria monocytogenes",
+      869
+    ],
+    [
+      "Salmonella spp.",
+      850
+    ],
+    [
+      "Foreign material",
+      250
+    ],
+    [
+      "Aflatoxin",
+      209
+    ],
+    [
+      "Pathogenic E. coli",
+      207
+    ],
+    [
+      "Ochratoxin / Ochratoxin A",
+      134
+    ],
+    [
+      "Bacillus cereus / Cereulide",
+      80
+    ],
+    [
+      "Mold",
+      73
+    ],
+    [
+      "Clostridium botulinum",
+      65
+    ],
+    [
+      "Histamine / scombrotoxin",
+      37
+    ]
+  ],
+  "countries": [
+    [
+      "France",
+      1145
+    ],
+    [
+      "United States",
+      230
+    ],
+    [
+      "Poland",
+      144
+    ],
+    [
+      "Canada",
+      123
+    ],
+    [
+      "Japan",
+      118
+    ],
+    [
+      "Germany",
+      102
+    ],
+    [
+      "Italy",
+      102
+    ],
+    [
+      "Turkey",
+      99
+    ],
+    [
+      "Spain",
+      93
+    ],
+    [
+      "Ireland",
+      83
+    ]
+  ],
+  "sources": [
+    [
+      "RappelConso (FR)",
+      1078
+    ],
+    [
+      "RASFF (EU)",
+      936
+    ],
+    [
+      "FDA",
+      149
+    ],
+    [
+      "CAA (JP)",
+      117
+    ],
+    [
+      "CFIA",
+      109
+    ],
+    [
+      "FSAI (IE)",
+      71
+    ],
+    [
+      "BVL (DE)",
+      69
+    ],
+    [
+      "BLV (CH)",
+      55
+    ],
+    [
+      "HAH (HR)",
+      54
+    ],
+    [
+      "AESAN (ES)",
+      52
+    ]
+  ],
+  "top10": [
+    {
+      "rank": 1,
+      "date": "2026-07-18",
+      "pathogen": "Cyclospora",
+      "pathogen_raw": "Cyclospora",
+      "company": "Taylor Fresh Foods (implicated supply: Taylor Farms de Mexico)",
+      "brand": "CV / JB / MARK / MKTSD / PK / SUB / SY / TF",
+      "product": "Iceberg lettuce from central Mexico (shredded/chopped/blend food-service & retail; multiple lot codes, best-by 7/16/2026–8/3/2026)",
+      "country": "United States",
+      "source": "FDA",
+      "tier": 1,
+      "outbreak": 1,
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/taylor-fresh-foods-recalls-iceberg-lettuce-central-mexico-because-possible-health-risk"
+    },
+    {
+      "rank": 2,
+      "date": "2026-08-05",
+      "pathogen": "Salmonella Javiana",
+      "pathogen_raw": "Salmonella Javiana",
+      "company": "Coast Citrus Distributors",
+      "brand": "Unbranded",
+      "product": "Fresh jalapeño peppers grown in Sinaloa, Mexico — distributed to wholesalers, restaurants and food-service companies nationwide",
+      "country": "United States",
+      "source": "FDA",
+      "tier": 1,
+      "outbreak": 1,
+      "url": "https://www.fda.gov/food/outbreaks-foodborne-illness/outbreak-investigation-salmonella-jalapeno-august-2026"
+    },
+    {
+      "rank": 3,
+      "date": "2026-03-16",
+      "pathogen": "Salmonella spp.",
+      "pathogen_raw": "Salmonella",
+      "company": "Multiple firms (Tootsi Impex et al.)",
+      "brand": "Various pistachios",
+      "product": "Pistachios + 300+ pistachio-containing products",
+      "country": "Canada",
+      "source": "CFIA",
+      "tier": 1,
+      "outbreak": 1,
+      "url": "https://recalls-rappels.canada.ca/en/alert-recall/various-pistachios-and-pistachio-containing-products-recalled-due-salmonella-5"
+    },
+    {
+      "rank": 4,
+      "date": "2026-04-06",
+      "pathogen": "Salmonella spp.",
+      "pathogen_raw": "Salmonella",
+      "company": "Multiple (Kaohsiung outbreak)",
+      "brand": "Unbranded",
+      "product": "Spring rolls — Kaohsiung outbreak cluster",
+      "country": "Taiwan",
+      "source": "BeaconBio (TW)",
+      "tier": 1,
+      "outbreak": 1,
+      "url": "https://beaconbio.org/en/report/?reportid=3b6a3e2e-b70c-4f9f-a5ea-4263d3779787&eventid=3ef2c366-0f67-4b48-ab53-ab77c5772c16&page=2"
+    },
+    {
+      "rank": 5,
+      "date": "2026-07-22",
+      "pathogen": "Salmonella Enteritidis",
+      "pathogen_raw": "Salmonella Enteritidis",
+      "company": "Midwest Poultry Services, L.P.",
+      "brand": "Kroger / Simple Truth / Brookshire's / Country Morning / Sunups (multiple)",
+      "product": "White shell eggs & brown cage-free shell eggs, 1,589,577 dozen (codes P-1950 or 0840962, Julian 157-184, best/sell-by 2026-07-20 to 2026-08-17)",
+      "country": "United States",
+      "source": "FDA",
+      "tier": 1,
+      "outbreak": 1,
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/midwest-poultry-services-lp-recalls-shell-eggs-due-possible-salmonella-enteritidis-contamination"
+    },
+    {
+      "rank": 6,
+      "date": "2026-06-25",
+      "pathogen": "Salmonella spp.",
+      "pathogen_raw": "Salmonella",
+      "company": "Multiple producers",
+      "brand": "Various / Unbranded",
+      "product": "Alfalfa sprouted seeds (and possibly other sprouted seeds)",
+      "country": "Multiple EU/EEA + UK",
+      "source": "ECDC",
+      "tier": 1,
+      "outbreak": 1,
+      "url": "https://www.ecdc.europa.eu/en/publications-data/multi-country-outbreak-salmonella-bovismorbificans-st377-infections-linked"
+    },
+    {
+      "rank": 7,
+      "date": "2026-02-13",
+      "pathogen": "Salmonella Newport",
+      "pathogen_raw": "Salmonella Newport",
+      "company": "Ambrosia Brands, LLC",
+      "brand": "Rosabella",
+      "product": "Pure Organic Moringa Powder Capsules 800 mg",
+      "country": "United States",
+      "source": "FDA",
+      "tier": 1,
+      "outbreak": 1,
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/ambrosia-brands-llc-recalls-rosabella-moringa-capsules-because-possible-health-risk"
+    },
+    {
+      "rank": 8,
+      "date": "2026-03-03",
+      "pathogen": "Salmonella Typhimurium",
+      "pathogen_raw": "Salmonella Typhimurium",
+      "company": "Sacor (Compleat Food Group)",
+      "brand": "Bastides",
+      "product": "Saucisson Sec 200 g — Tesco-exclusive",
+      "country": "United Kingdom",
+      "source": "FSA (UK)",
+      "tier": 1,
+      "outbreak": 1,
+      "url": "https://www.food.gov.uk/news-alerts/alert/fsa-prin-11-2026"
+    },
+    {
+      "rank": 9,
+      "date": "2026-08-28",
+      "pathogen": "Salmonella spp.",
+      "pathogen_raw": "Salmonella",
+      "company": "ALIMENTATION GROS IMPORT DIFFUS RHONE-A EPICERIE",
+      "brand": "Unbranded",
+      "product": "Pumpkin seeds",
+      "country": "France",
+      "source": "RappelConso (FR)",
+      "tier": 1,
+      "outbreak": 1,
+      "url": "https://rappel.conso.gouv.fr/fiche-rappel/23359/Interne"
+    },
+    {
+      "rank": 10,
+      "date": "2026-01-20",
+      "pathogen": "Salmonella Typhimurium",
+      "pathogen_raw": "Salmonella Typhimurium",
+      "company": "Superfoods, Inc. (dba Live it Up)",
+      "brand": "Live it Up",
+      "product": "Super Greens dietary supplement powder (Original + Wild Berry)",
+      "country": "United States",
+      "source": "FDA",
+      "tier": 1,
+      "outbreak": 1,
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/superfoods-inc-dba-live-it-recalls-live-it-super-greens-because-possible-health-risk"
+    }
+  ],
+  "report_url": "https://fsis.advfood.tech/2026-Y.html",
+  "dashboard_url": "https://www.advfood.tech/fsis-recalls",
+  "generated_utc": "2027-01-01T02:12:31.653310+00:00"
+}
