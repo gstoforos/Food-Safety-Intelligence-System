@@ -1,0 +1,317 @@
+{
+  "schema": 1,
+  "agent": "weekly-reviewer",
+  "generated_utc": "2027-01-01T02:50:00Z",
+  "proposals": [
+    {
+      "action": "enrich",
+      "target": {
+        "url": "https://rappel.conso.gouv.fr/fiche-rappel/24540/interne"
+      },
+      "changes": {
+        "Product": "Herring fillets (Filety Sledziowe), lot 327K0, best before 21/02/2027",
+        "Notes": "voir fichier distribution [sous-categorie: produits de la pêche et d'aquaculture] [promote 2026-12-31: status 'pending'->'pending' — passes every publish-gate rule] [original product: \"voir lot\" (fiche reference field); fiche title \"Filety Sledziowe\"; fiche ref. 2026-12-0304] [translated 2026-12-31 from the fiche]"
+      },
+      "reason": "English-output rule / product identity: read on the fiche 2026-12-31",
+      "evidence": [
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24540/interne",
+          "quote": "Filety Sledziowe",
+          "retrieved_utc": "2026-12-31T18:25:00Z"
+        }
+      ],
+      "confidence": 0.95,
+      "agent": "thursday-sweep"
+    },
+    {
+      "action": "enrich",
+      "target": {
+        "url": "https://rappel.conso.gouv.fr/fiche-rappel/24537/interne"
+      },
+      "changes": {
+        "Product": "Chicken samosas (samoussa poulet), frozen, 330 g bag of 6, GTIN 3474930707167, lot 120827, best before 12/08/2027",
+        "Notes": "voir fichier  liste des clients retrait-rappel 11-12-2026 [sous-categorie: viandes] [offline-enrich 2026-12-31: Pathogen '' -> 'Salmonella', read from this row's own hazard text; no fetch, no model] [promote 2026-12-31: status 'pending_enrichment'->'pending' — passes every publish-gate rule] [tier-guard: Salmonella is always Tier 1; forced from Tier 3] [original product: \"samoussas poulet x6 pcs\" (fr)] [original reason (fr): \"Détection Salmonella\"; fiche ref. 2026-12-0302] [translated 2026-12-31 from the fiche]"
+      },
+      "reason": "English-output rule / product identity: read on the fiche 2026-12-31",
+      "evidence": [
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24537/interne",
+          "quote": "Samoussa Poulet",
+          "retrieved_utc": "2026-12-31T18:25:00Z"
+        }
+      ],
+      "confidence": 0.95,
+      "agent": "thursday-sweep"
+    },
+    {
+      "action": "enrich",
+      "target": {
+        "url": "https://rappel.conso.gouv.fr/fiche-rappel/24499/interne"
+      },
+      "changes": {
+        "Product": "THC gummies 10 mg – USA – cola and pineapple flavor (brown and yellow gummies, sold singly or by the lot, unlabeled)",
+        "Reason": "Presence of THC (delta-9-tetrahydrocannabinol): a food containing cannabinoids, not authorized for sale",
+        "Pathogen": "Delta-9-THC (tetrahydrocannabinol)",
+        "Notes": "herbe a chat cbd [sous-categorie: produits sucrés] [original product: \"gomme thc 10 mg – usa – saveur coca et anans\" (fr)] [wording translated 2026-12-30 by tools/repair_2026_12_30.py, lost when the scraper re-ingested the row; restored 2026-12-31 after re-reading the fiche, ref. 2026-12-0266] [left in Pending for review]"
+      },
+      "reason": "English-output rule / product identity: read on the fiche 2026-12-31",
+      "evidence": [
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24499/interne",
+          "quote": "GOMME THC 10 MG – USA – saveur coca et anans",
+          "retrieved_utc": "2026-12-31T18:25:00Z"
+        }
+      ],
+      "confidence": 0.95,
+      "agent": "thursday-sweep"
+    },
+    {
+      "action": "reject",
+      "target": {
+        "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/895681"
+      },
+      "changes": {},
+      "reason": "Out of scope: RASFF classes this notification as product type 'feed' (feed materials). AFTS-FSIS covers human food only; animal feed is excluded by the scope printed on every weekly report.",
+      "evidence": [
+        {
+          "kind": "regulator_api",
+          "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/view/id/895681/en/",
+          "quote": "Subject \"Salmonella in processed animal proteins (Ovis aries) from Australia\"; productType \"feed\"; productCategory \"feed materials\"",
+          "retrieved_utc": "2027-01-01T02:50:00Z"
+        }
+      ],
+      "confidence": 0.97,
+      "agent": "weekly-reviewer"
+    },
+    {
+      "action": "enrich",
+      "target": {
+        "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/895684"
+      },
+      "changes": {
+        "Country": "Poland",
+        "Brand": "—",
+        "Region": "Europe",
+        "Company": "Origin: Poland | Notifying: Czechia"
+      },
+      "reason": "Country was the placeholder 'European Union'; RASFF's own record flags the ORIGIN country",
+      "evidence": [
+        {
+          "kind": "regulator_api",
+          "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/view/id/895684/en/",
+          "quote": "Salmonella Newport in chilled chicken breast from Poland",
+          "retrieved_utc": "2027-01-01T02:50:00Z"
+        }
+      ],
+      "confidence": 0.97,
+      "agent": "weekly-reviewer"
+    },
+    {
+      "action": "enrich",
+      "target": {
+        "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/895725"
+      },
+      "changes": {
+        "Country": "Poland",
+        "Brand": "—",
+        "Region": "Europe",
+        "Company": "Origin: Poland | Notifying: Czechia"
+      },
+      "reason": "Country was the placeholder 'European Union'; RASFF's own record flags the ORIGIN country",
+      "evidence": [
+        {
+          "kind": "regulator_api",
+          "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/view/id/895725/en/",
+          "quote": "Salmonella Infantis in chilled chicken breasts from Poland",
+          "retrieved_utc": "2027-01-01T02:50:00Z"
+        }
+      ],
+      "confidence": 0.97,
+      "agent": "weekly-reviewer"
+    },
+    {
+      "action": "enrich",
+      "target": {
+        "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/895572"
+      },
+      "changes": {
+        "Country": "Brazil",
+        "Brand": "—",
+        "Region": "Latin America",
+        "Company": "Origin: Brazil | Notifying: Czechia"
+      },
+      "reason": "Country was the placeholder 'European Union'; RASFF's own record flags the ORIGIN country",
+      "evidence": [
+        {
+          "kind": "regulator_api",
+          "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/view/id/895572/en/",
+          "quote": "Salmonella spp. in frozen chicken half breast skinless from Brazil via Netherlands",
+          "retrieved_utc": "2027-01-01T02:50:00Z"
+        }
+      ],
+      "confidence": 0.97,
+      "agent": "weekly-reviewer"
+    },
+    {
+      "action": "enrich",
+      "target": {
+        "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/895751"
+      },
+      "changes": {
+        "Country": "Poland",
+        "Brand": "—",
+        "Region": "Europe",
+        "Company": "Origin: Poland | Notifying: Czechia"
+      },
+      "reason": "Country was the placeholder 'European Union'; RASFF's own record flags the ORIGIN country",
+      "evidence": [
+        {
+          "kind": "regulator_api",
+          "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/view/id/895751/en/",
+          "quote": "Salmonella spp. in chilled chicken breasts from Poland",
+          "retrieved_utc": "2027-01-01T02:50:00Z"
+        }
+      ],
+      "confidence": 0.97,
+      "agent": "weekly-reviewer"
+    },
+    {
+      "action": "enrich",
+      "target": {
+        "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/895078"
+      },
+      "changes": {
+        "Country": "Italy",
+        "Brand": "—",
+        "Region": "Europe",
+        "Company": "Origin: Italy | Notifying: Germany"
+      },
+      "reason": "Country was the placeholder 'European Union'; RASFF's own record flags the ORIGIN country",
+      "evidence": [
+        {
+          "kind": "regulator_api",
+          "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/view/id/895078/en/",
+          "quote": "Salmonella spp. in organic pine nuts from Germany, with raw material from Italy",
+          "retrieved_utc": "2027-01-01T02:50:00Z"
+        }
+      ],
+      "confidence": 0.97,
+      "agent": "weekly-reviewer"
+    },
+    {
+      "action": "enrich",
+      "target": {
+        "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/895247"
+      },
+      "changes": {
+        "Country": "Poland",
+        "Brand": "—",
+        "Region": "Europe",
+        "Company": "Origin: Poland | Notifying: Czechia"
+      },
+      "reason": "Country was the placeholder 'European Union'; RASFF's own record flags the ORIGIN country",
+      "evidence": [
+        {
+          "kind": "regulator_api",
+          "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/view/id/895247/en/",
+          "quote": "Salmonella spp. in chilled chicken quarters from Poland",
+          "retrieved_utc": "2027-01-01T02:50:00Z"
+        }
+      ],
+      "confidence": 0.97,
+      "agent": "weekly-reviewer"
+    },
+    {
+      "action": "enrich",
+      "target": {
+        "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/895243"
+      },
+      "changes": {
+        "Country": "Ukraine",
+        "Brand": "—",
+        "Region": "Europe",
+        "Company": "Origin: Ukraine | Notifying: Czechia"
+      },
+      "reason": "Country was the placeholder 'European Union'; RASFF's own record flags the ORIGIN country",
+      "evidence": [
+        {
+          "kind": "regulator_api",
+          "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/view/id/895243/en/",
+          "quote": "Salmonella Infantis in chilled chicken breast fillets from Ukraine, packaged in Slovakia",
+          "retrieved_utc": "2027-01-01T02:50:00Z"
+        }
+      ],
+      "confidence": 0.97,
+      "agent": "weekly-reviewer"
+    },
+    {
+      "action": "enrich",
+      "target": {
+        "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/894571"
+      },
+      "changes": {
+        "Country": "Turkey",
+        "Brand": "—",
+        "Region": "Europe",
+        "Company": "Origin: Türkiye | Notifying: Bulgaria"
+      },
+      "reason": "Country was the placeholder 'European Union'; RASFF's own record flags the ORIGIN country",
+      "evidence": [
+        {
+          "kind": "regulator_api",
+          "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/view/id/894571/en/",
+          "quote": "Ochratoxin A  in dried figs from Türkiye",
+          "retrieved_utc": "2027-01-01T02:50:00Z"
+        }
+      ],
+      "confidence": 0.97,
+      "agent": "weekly-reviewer"
+    },
+    {
+      "action": "enrich",
+      "target": {
+        "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/895992"
+      },
+      "changes": {
+        "Country": "Argentina",
+        "Region": "Latin America",
+        "Company": "Origin: Argentina | Notifying: France"
+      },
+      "reason": "Country held the notifying authority (France); the product's origin is Argentina",
+      "evidence": [
+        {
+          "kind": "regulator_api",
+          "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/view/id/895992/en/",
+          "quote": "Aflatoxin B1 and total aflatoxins in peanuts from Argentina",
+          "retrieved_utc": "2027-01-01T02:50:00Z"
+        }
+      ],
+      "confidence": 0.97,
+      "agent": "weekly-reviewer"
+    },
+    {
+      "action": "enrich",
+      "target": {
+        "url": "https://rappel.conso.gouv.fr/fiche-rappel/24440/interne"
+      },
+      "changes": {
+        "Product": "White pudding with mushrooms (boudin blanc forestier), 120 g, packs of 3, 14 and 20",
+        "Reason": "Presence of a foreign body"
+      },
+      "reason": "English-output rule; original product 'Boudin Blanc forestier 120g x 3; x 14; x 20', original reason 'Corps étranger'",
+      "evidence": [
+        {
+          "kind": "regulator_page",
+          "url": "https://rappel.conso.gouv.fr/fiche-rappel/24440/interne",
+          "quote": "Corps étranger",
+          "retrieved_utc": "2027-01-01T02:50:00Z"
+        }
+      ],
+      "confidence": 0.97,
+      "agent": "weekly-reviewer"
+    }
+  ]
+}

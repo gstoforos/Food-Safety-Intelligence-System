@@ -1,0 +1,100 @@
+[
+  {
+    "proposal_id": "20a3f71436d8b334",
+    "action": "enrich",
+    "applied": true,
+    "refusals": [],
+    "detail": "Recalls row 2"
+  },
+  {
+    "proposal_id": "e215c29a135f55c3",
+    "action": "enrich",
+    "applied": true,
+    "refusals": [],
+    "detail": "Recalls row 3"
+  },
+  {
+    "proposal_id": "3cb576feba602f57",
+    "action": "enrich",
+    "applied": true,
+    "refusals": [],
+    "detail": "Pending row 4"
+  },
+  {
+    "proposal_id": "4ecc4b269d94b5e3",
+    "action": "reject",
+    "applied": true,
+    "refusals": [],
+    "detail": "Recalls row 62"
+  },
+  {
+    "proposal_id": "eb5d82c5ef1074a2",
+    "action": "enrich",
+    "applied": true,
+    "refusals": [],
+    "detail": "Recalls row 63"
+  },
+  {
+    "proposal_id": "d5323155a7053b93",
+    "action": "enrich",
+    "applied": true,
+    "refusals": [],
+    "detail": "Recalls row 64"
+  },
+  {
+    "proposal_id": "a7df20c7dada2732",
+    "action": "enrich",
+    "applied": true,
+    "refusals": [],
+    "detail": "Recalls row 65"
+  },
+  {
+    "proposal_id": "ad3a72672ff10e41",
+    "action": "enrich",
+    "applied": true,
+    "refusals": [],
+    "detail": "Recalls row 66"
+  },
+  {
+    "proposal_id": "192268acdebbdc3d",
+    "action": "enrich",
+    "applied": true,
+    "refusals": [],
+    "detail": "Recalls row 98"
+  },
+  {
+    "proposal_id": "b736f48450f74415",
+    "action": "enrich",
+    "applied": true,
+    "refusals": [],
+    "detail": "Recalls row 99"
+  },
+  {
+    "proposal_id": "f0b2d8694868fe89",
+    "action": "enrich",
+    "applied": true,
+    "refusals": [],
+    "detail": "Recalls row 100"
+  },
+  {
+    "proposal_id": "47462444969c1f8c",
+    "action": "enrich",
+    "applied": true,
+    "refusals": [],
+    "detail": "Recalls row 118"
+  },
+  {
+    "proposal_id": "b8008b3d94dbf6c7",
+    "action": "enrich",
+    "applied": true,
+    "refusals": [],
+    "detail": "Recalls row 43"
+  },
+  {
+    "proposal_id": "053941ddc0f856b7",
+    "action": "enrich",
+    "applied": true,
+    "refusals": [],
+    "detail": "Recalls row 104"
+  }
+]

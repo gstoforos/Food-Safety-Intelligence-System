@@ -157,6 +157,18 @@ _PATHOGEN_SYNONYMS = {
     "Histamine":                                           "Histamine / scombrotoxin",
     "Histamine (biotoxine endogène)":                      "Histamine / scombrotoxin",
     "Scombrotoxin":                                        "Histamine / scombrotoxin",
+    # Abrus precatorius seeds (abrin) — review 2027-01-01. W52 printed one
+    # hazard on three Hazard Profile rows (3 + 3 + 1), one of them in Spanish,
+    # so no single row showed its true count of 7.
+    "Abrus precatorius":                                   "Abrus precatorius seeds (abrin)",
+    "Abrus precatorius seeds":                             "Abrus precatorius seeds (abrin)",
+    "Abrus precatorius seeds (abrin)":                     "Abrus precatorius seeds (abrin)",
+    "Abrin":                                               "Abrus precatorius seeds (abrin)",
+    "Toxic seeds of Abrus precatorius":                    "Abrus precatorius seeds (abrin)",
+    "Semillas de Abrus precatorius":                       "Abrus precatorius seeds (abrin)",
+    # Same-hazard label pairs split the same way in W52.
+    "Foreign body":                                        "Foreign material",
+    "Pesticide residue exceeding limit":                   "Pesticide residue",
 }
 
 
@@ -1927,10 +1939,15 @@ def _pathogen_narrative(pathogen, pct, commodity_mix=""):
                       "raw-ingredient contamination entering through "
                       "supplier-side controls."
                       ).format(intensity=intensity)
-        return (spread + " The common-cause pattern points to gaps in "
-                "supplier-verification, post-process recontamination control, "
-                "validated kill-step parameters, and raw-material handling "
-                "hygiene. The relevant frameworks are 21 CFR 117 Preventive "
+        # Review 2027-01-01: "The common-cause pattern points to gaps in ..."
+        # asserted a cause recall notices cannot establish (and contradicted
+        # the sentence before it). Same rule as the Listeria branch above:
+        # say what an operator should verify, not what the pattern proves.
+        return (spread + " The notices themselves do not establish a cause. "
+                "The controls an operator should re-verify against a signal "
+                "like this are supplier verification, raw-material handling "
+                "hygiene, post-process recontamination control and, where the "
+                "process has one, the validated kill step. The relevant frameworks are 21 CFR 117 Preventive "
                 "Controls, HACCP critical limits on any validated kill step, "
                 "supplier-verification programmes, and the FDA Produce Safety "
                 "Rule (21 CFR 112) where applicable.")
