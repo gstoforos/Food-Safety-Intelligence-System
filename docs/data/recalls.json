@@ -32,6 +32,38 @@
   "Notes": "voir fichier  liste des clients retrait-rappel 11-12-2026 [sous-categorie: viandes] [needs cleanup: Product not in English] [offline-enrich 2026-12-31: Pathogen '' -> 'Salmonella', read from this row's own hazard text; no fetch, no model] [promote 2026-12-31: status 'pending_enrichment'->'pending' — passes every publish-gate rule] [tier-guard: Salmonella is always Tier 1; forced from Tier 3]"
  },
  {
+  "Date": "2026-12-31",
+  "Source": "FSA (UK)",
+  "Company": "Luis Penalva",
+  "Brand": "Luis Penalva",
+  "Product": "Chiquilin XL Mixed Peppercorns Grinder",
+  "Pathogen": "Abrus",
+  "Reason": "Luis Penalva recalls Chiquilin Mixed Peppercorns Grinder XL because of possible contamination with Abrus precatorius seeds",
+  "Class": "Recall",
+  "Country": "United Kingdom",
+  "Region": "Europe",
+  "Tier": 2,
+  "Outbreak": 0,
+  "URL": "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-58-2026",
+  "Notes": "source_id=FSA-PRIN-58-2026 [via official-feed collector] [url-guard 2027-01-01: reviewer 1 tried to reject this row as 'Unable to find the official recall page for Luis Penalva Chiquilin XL Mixed Peppercorns Grinder Abrus United K'; refused — the official URL is on the row. Left in Pending for a later run.] [confirm-agent 2027-01-01: pending_gap → pending; deterministic checks passed; reviewer 2 did NOT review this row]"
+ },
+ {
+  "Date": "2026-12-31",
+  "Source": "RappelConso (FR)",
+  "Company": "Nos Régions Ont du Talent",
+  "Brand": "Nos Régions Ont du Talent",
+  "Product": "saint nectaire aop laitier nrt",
+  "Pathogen": "Listeria monocytogenes",
+  "Reason": "Listeria monocytogenes",
+  "Class": "Voluntary",
+  "Country": "France",
+  "Region": "Europe",
+  "Tier": 1,
+  "Outbreak": 0,
+  "URL": "https://rappel.conso.gouv.fr/fiche-rappel/24547/interne",
+  "Notes": "leclerc vitrolles [sous-categorie: lait et produits laitiers] [reviewer-1 holds: verify-and-tag-only; reviewer 3 publishes]"
+ },
+ {
   "Date": "2026-12-30",
   "Source": "RappelConso (FR)",
   "Company": "La Fabrique Chez Vincent",
@@ -126,6 +158,22 @@
   "Outbreak": 0,
   "URL": "https://www.szpi.gov.cz/docDetail.aspx?docid=3914895&docType=ART&nid=13461",
   "Notes": "[daily-global review 2026-12-31: MISSING, read on SZPI's own page] [notice detail: SZPI consumer warning 30/12/2026; producers Avicarvil Food & Distribution SRL, Romania, RO 100 EC (batches 1-2) and Gallicoop PLTD, Szarvas, Hungary, HU 130 EK (batch 3); sampled at Albert Česká republika s.r.o. stores in Prague 8, Kladno and Brno; past use-by and no longer on sale; SZPI orders accredited testing of the next delivery, will notify RASFF and opens fine proceedings] [original title (cs): \"Varování spotřebitelům: salmonela v dalších třech šaržích drůbežího masa ze zahraničí\"] [promote 2026-12-31: status 'pending'->'pending' — passes every publish-gate rule]"
+ },
+ {
+  "Date": "2026-12-30",
+  "Source": "RASFF (EU)",
+  "Company": "Origin: Spain | Notifying: Spain",
+  "Brand": "—",
+  "Product": "Bacillus cereus in Boletus edulis flour",
+  "Pathogen": "Bacillus cereus",
+  "Reason": "Bacillus cereus in Boletus edulis flour; risk: potential risk; category: fruits and vegetables",
+  "Class": "Information",
+  "Country": "Spain",
+  "Region": "Europe",
+  "Tier": 1,
+  "Outbreak": 0,
+  "URL": "https://webgate.ec.europa.eu/rasff-window/screen/notification/896782",
+  "Notes": "[RASFF #2026.11694; classification: information notification for follow-up; category: fruits and vegetables; notifId=896782] [tier-guard: Bacillus cereus bare Bacillus cereus in low-moisture product (cereulide risk) is Tier 1; forced from Tier 2] [reviewer-1 holds: verify-and-tag-only; reviewer 3 publishes]"
  },
  {
   "Date": "2026-12-29",
