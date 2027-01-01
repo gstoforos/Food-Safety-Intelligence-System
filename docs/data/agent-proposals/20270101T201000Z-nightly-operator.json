@@ -1,0 +1,133 @@
+{
+ "schema": 1,
+ "agent": "nightly-operator",
+ "generated_utc": "20270101T201000Z",
+ "proposals": [
+  {
+   "action": "enrich",
+   "target": {
+    "url": "https://rappel.conso.gouv.fr/fiche-rappel/24540/interne"
+   },
+   "changes": {
+    "Product": "Herring fillets (Filety Sledziowe), lot 327K0, use-by 21/02/2027",
+    "Notes": "voir fichier distribution [sous-categorie: produits de la pêche et d'aquaculture] [promote 2026-12-31: status 'pending'->'pending' — passes every publish-gate rule] [original product: \"voir lot\" (fiche reference field); fiche title \"Filety Sledziowe\"; fiche ref. 2026-12-0304] [translated 2026-12-31 from the fiche]"
+   },
+   "reason": "Wording/product identity, re-read on the regulator page 2027-01-01 (same wording as open PRs #83/#84)",
+   "evidence": [
+    {
+     "kind": "regulator_page",
+     "url": "https://rappel.conso.gouv.fr/fiche-rappel/24540/interne",
+     "quote": "Filety Sledziowe; Date limite de consommation 21/02/2027",
+     "retrieved_utc": "2027-01-01T20:10:00Z"
+    }
+   ],
+   "confidence": 0.95,
+   "agent": "nightly-operator"
+  },
+  {
+   "action": "enrich",
+   "target": {
+    "url": "https://rappel.conso.gouv.fr/fiche-rappel/24537/interne"
+   },
+   "changes": {
+    "Product": "Chicken samosas (samoussa poulet), frozen, 330 g bag of 6, GTIN 3474930707167, lot 120827, best before 12/08/2027",
+    "Notes": "voir fichier  liste des clients retrait-rappel 11-12-2026 [sous-categorie: viandes] [offline-enrich 2026-12-31: Pathogen '' -> 'Salmonella', read from this row's own hazard text; no fetch, no model] [promote 2026-12-31: status 'pending_enrichment'->'pending' — passes every publish-gate rule] [tier-guard: Salmonella is always Tier 1; forced from Tier 3] [original product: \"samoussas poulet x6 pcs\" (fr)] [original reason (fr): \"Détection Salmonella\"; fiche ref. 2026-12-0302] [translated 2026-12-31 from the fiche]"
+   },
+   "reason": "Wording/product identity, re-read on the regulator page 2027-01-01 (same wording as open PRs #83/#84)",
+   "evidence": [
+    {
+     "kind": "regulator_page",
+     "url": "https://rappel.conso.gouv.fr/fiche-rappel/24537/interne",
+     "quote": "Samoussa Poulet",
+     "retrieved_utc": "2027-01-01T20:10:00Z"
+    }
+   ],
+   "confidence": 0.95,
+   "agent": "nightly-operator"
+  },
+  {
+   "action": "enrich",
+   "target": {
+    "url": "https://rappel.conso.gouv.fr/fiche-rappel/24499/interne"
+   },
+   "changes": {
+    "Product": "THC gummies 10 mg – USA – cola and pineapple flavor (brown and yellow gummies, sold singly or by the lot, unlabeled)",
+    "Reason": "Presence of THC (delta-9-tetrahydrocannabinol): a food containing cannabinoids, not authorized for sale",
+    "Pathogen": "Delta-9-THC (tetrahydrocannabinol)",
+    "Notes": "herbe a chat cbd [sous-categorie: produits sucrés] [original product: \"gomme thc 10 mg – usa – saveur coca et anans\" (fr)] [wording translated 2026-12-30 by tools/repair_2026_12_30.py, lost when the scraper re-ingested the row; restored 2026-12-31 after re-reading the fiche, ref. 2026-12-0266] [left in Pending for review]"
+   },
+   "reason": "Wording/product identity, re-read on the regulator page 2027-01-01 (same wording as open PRs #83/#84)",
+   "evidence": [
+    {
+     "kind": "regulator_page",
+     "url": "https://rappel.conso.gouv.fr/fiche-rappel/24499/interne",
+     "quote": "denrée alimentaire contenant des cannabinoïdes, non autorisée à la vente",
+     "retrieved_utc": "2027-01-01T20:10:00Z"
+    }
+   ],
+   "confidence": 0.95,
+   "agent": "nightly-operator"
+  },
+  {
+   "action": "enrich",
+   "target": {
+    "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/robert-giacomini-dairy-inc-dba-point-reyes-farmstead-cheese-company-voluntarily-recalls-soft-ripened"
+   },
+   "changes": {
+    "Product": "Brie, Truffle Brie and Quinta soft-ripened cheeses, batches B04826-B06626, T06726-T08426 and Q05126-Q08926, best by December 12, 2026 through April 7, 2027"
+   },
+   "reason": "Wording/product identity, re-read on the regulator page 2027-01-01 (same wording as open PRs #83/#84)",
+   "evidence": [
+    {
+     "kind": "regulator_page",
+     "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/robert-giacomini-dairy-inc-dba-point-reyes-farmstead-cheese-company-voluntarily-recalls-soft-ripened",
+     "quote": "Point Reyes Farmstead Cheese Co. Truffle Brie Cheese",
+     "retrieved_utc": "2027-01-01T20:10:00Z"
+    }
+   ],
+   "confidence": 0.95,
+   "agent": "nightly-operator"
+  },
+  {
+   "action": "enrich",
+   "target": {
+    "url": "https://rappel.conso.gouv.fr/fiche-rappel/24547/interne"
+   },
+   "changes": {
+    "Product": "Saint-Nectaire laitier AOP cheese, use-by 16/01/2027",
+    "Reason": "Presence of Listeria monocytogenes"
+   },
+   "reason": "Product was the scraper reference string \"saint nectaire aop laitier nrt\"; fiche 2026-12-0311 title is SAINT-NECTAIRE LAITIER",
+   "evidence": [
+    {
+     "kind": "regulator_page",
+     "url": "https://rappel.conso.gouv.fr/fiche-rappel/24547/interne",
+     "quote": "SAINT-NECTAIRE LAITIER",
+     "retrieved_utc": "2027-01-01T20:10:00Z"
+    }
+   ],
+   "confidence": 0.95,
+   "agent": "nightly-operator"
+  },
+  {
+   "action": "enrich",
+   "target": {
+    "url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-58-2026"
+   },
+   "changes": {
+    "Pathogen": "Abrus precatorius seeds"
+   },
+   "reason": "Pathogen was the bare genus \"Abrus\"",
+   "evidence": [
+    {
+     "kind": "regulator_api",
+     "url": "https://data.food.gov.uk/food-alerts/id/FSA-PRIN-58-2026",
+     "quote": "Physical contamination with Abrus precatorius seeds which makes it unsafe to eat.",
+     "retrieved_utc": "2027-01-01T20:10:00Z"
+    }
+   ],
+   "confidence": 0.95,
+   "agent": "nightly-operator"
+  }
+ ]
+}
